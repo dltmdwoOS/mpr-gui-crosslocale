@@ -1,0 +1,5 @@
+text_dependency,matched_num,n_rows,n_items,correct,accuracy,condition
+independent,0,1920,64,1154,0.6010416666666667,mismatch
+independent,1,384,64,229,0.5963541666666666,matched
+dependent,0,9060,302,4434,0.48940397350993375,mismatch
+dependent,1,1812,302,1126,0.6214128035320088,matched

@@ -1,0 +1,2 @@
+2026-11-16T08:44:06Z [qwen3_vl_8b consistency/b4] consistency run started (600 inferences, batch 4)
+2026-11-16T08:50:49Z [qwen3_vl_8b consistency/b4] consistency check done: label agreement 0.9917 ( 595 of 600 ) accuracy old 0.785 new 0.785

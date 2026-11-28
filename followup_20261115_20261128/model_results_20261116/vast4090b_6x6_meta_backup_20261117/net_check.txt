@@ -1,0 +1,2 @@
+huggingface.co 105.3 MB/s
+download.pytorch.org 14.9 MB/s

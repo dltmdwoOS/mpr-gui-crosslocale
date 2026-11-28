@@ -1,0 +1,10 @@
+2026-11-17T07:08:35Z [qwen3_vl_4b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-17T07:08:35Z [qwen3_vl_4b expA6/new/b1] smoke started (--max-items 3)
+2026-11-17T07:10:20Z [qwen3_vl_4b expA6/new/b1] smoke passed
+2026-11-17T10:44:41Z [qwen3_vl_4b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-17T10:44:41Z [qwen3_vl_4b expA6/new/b1] ETA check ok: ETA 1.2 h (smoke median x 8532 remaining inferences) vs step timeout 3.0 h
+2026-11-17T10:44:41Z [qwen3_vl_4b expA6/new/b1] Exp A full started (8532 inferences, scope new)
+2026-11-17T11:55:09Z [qwen3_vl_4b expA6/new/b1] Exp A full done
+2026-11-17T11:55:33Z [qwen3_vl_4b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-17T11:55:33Z [qwen3_vl_4b expA6/new/b1] Exp A T_retry started (444 inferences)
+2026-11-17T11:59:28Z [qwen3_vl_4b expA6/new/b1] Exp A T_retry done

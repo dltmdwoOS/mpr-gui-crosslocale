@@ -1,0 +1,52 @@
+config ok: Qwen/Qwen3-VL-4B-Instruct ebb281ec70b05090aa6165b016eac8ec08e71b17 family qwen3_vl
+dry-run plan: input_ids 79020 unique 79020 semantic_items 2195
+plan ids sha256 22ac60aa9b02a10ddc840e8e1a2d44c0bac4c3015678e9ff42b0a072ecd7b4c8
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.56s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.37s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.40s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "run_id": "cross-locale-460684d4b3b1",
+  "language_pairs": [
+    "en:en",
+    "en:zh",
+    "en:fr",
+    "en:ru",
+    "en:ja",
+    "en:th",
+    "zh:en",
+    "zh:zh",
+    "zh:fr",
+    "zh:ru",
+    "zh:ja",
+    "zh:th",
+    "fr:en",
+    "fr:zh",
+    "fr:fr",
+    "fr:ru",
+    "fr:ja",
+    "fr:th",
+    "ru:en",
+    "ru:zh",
+    "ru:fr",
+    "ru:ru",
+    "ru:ja",
+    "ru:th",
+    "ja:en",
+    "ja:zh",
+    "ja:fr",
+    "ja:ru",
+    "ja:ja",
+    "ja:th",
+    "th:en",
+    "th:zh",
+    "th:fr",
+    "th:ru",
+    "th:ja",
+    "th:th"
+  ],
+  "n_semantic_items": 6,
+  "n_evaluations": 216,
+  "missing": 0,
+  "sample_unit": "semantic_items",
+  "sample_size": 6
+}
+GATE passed unique_success=216/216 parse_rate=1.0 unparsed=0 median_s=0.477 eta_full_h=10.5 acc=0.7269

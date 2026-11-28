@@ -1,0 +1,7 @@
+2026-11-26T18:17:24Z [heldout OT qwen3_vl_4b] preflight passed
+2026-11-26T18:17:24Z [heldout OT qwen3_vl_4b] smoke started (--max-items 2 = 120 inferences)
+2026-11-26T18:18:40Z [heldout OT qwen3_vl_4b] smoke passed
+2026-11-26T18:20:06Z [heldout OT qwen3_vl_4b] preflight passed
+2026-11-26T18:20:06Z [heldout OT qwen3_vl_4b] ETA check ok: ETA 1.7 h (smoke median x 12400 remaining inferences) vs step timeout 24.0 h
+2026-11-26T18:20:06Z [heldout OT qwen3_vl_4b] full started (12400 inferences)
+2026-11-26T20:00:23Z [heldout OT qwen3_vl_4b] full done

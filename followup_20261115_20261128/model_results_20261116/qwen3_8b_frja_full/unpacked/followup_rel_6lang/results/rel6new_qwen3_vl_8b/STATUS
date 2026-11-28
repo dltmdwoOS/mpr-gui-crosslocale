@@ -1,0 +1,7 @@
+2026-11-16T08:39:29Z [qwen3_vl_8b rel6/new_only/b4] preflight passed (REL batch size 4)
+2026-11-16T08:39:29Z [qwen3_vl_8b rel6/new_only/b4] smoke started (--max-items 2)
+2026-11-16T08:41:09Z [qwen3_vl_8b rel6/new_only/b4] smoke passed
+2026-11-16T08:51:20Z [qwen3_vl_8b rel6/new_only/b4] preflight passed (REL batch size 4)
+2026-11-16T08:51:20Z [qwen3_vl_8b rel6/new_only/b4] ETA check ok: ETA 5.1 h (smoke median x 26057 remaining inferences) vs step timeout 8.0 h
+2026-11-16T08:51:20Z [qwen3_vl_8b rel6/new_only/b4] REL fr/ja full started (26057 inferences, 29148 condition rows)
+2026-11-16T13:26:18Z [qwen3_vl_8b rel6/new_only/b4] REL fr/ja full done

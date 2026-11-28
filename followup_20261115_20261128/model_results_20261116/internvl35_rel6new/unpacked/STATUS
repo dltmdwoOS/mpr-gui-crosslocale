@@ -1,0 +1,13 @@
+2026-11-16T10:57:01Z b2_step1_ivl35_rel: queue_b2_step1_ivl35_rel started (internvl35_8b, new_only, batch 1)
+2026-11-16T10:57:01Z b2_step1_ivl35_rel: GPU idle (0 MiB, no compute process)
+2026-11-16T10:57:06Z b2_step1_ivl35_rel: network check (15s): huggingface.co 93.1 MB/s; minimum 20 MB/s
+2026-11-16T10:57:06Z b2_step1_ivl35_rel: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 67 GB free
+2026-11-16T10:57:06Z b2_step1_ivl35_rel: step setup started (limit 60 min)
+2026-11-16T10:57:10Z b2_step1_ivl35_rel: step setup ok
+2026-11-16T10:57:10Z b2_step1_ivl35_rel: step model started (limit 120 min)
+2026-11-16T10:59:45Z b2_step1_ivl35_rel: step model ok
+2026-11-16T10:59:45Z b2_step1_ivl35_rel: step smoke started (limit 40 min)
+2026-11-16T11:01:41Z b2_step1_ivl35_rel: step smoke ok
+2026-11-16T11:01:41Z b2_step1_ivl35_rel: smoke gate: acc 0.9554 unparsed 0 median 0.657 s/inf ETA full 4.76 h visual tokens {'min': 1792, 'max': 2304, 'n': 112} | 
+2026-11-16T11:01:41Z b2_step1_ivl35_rel: step full started (limit 540 min)
+2026-11-16T16:30:05Z b2_step1_ivl35_rel: step full ok

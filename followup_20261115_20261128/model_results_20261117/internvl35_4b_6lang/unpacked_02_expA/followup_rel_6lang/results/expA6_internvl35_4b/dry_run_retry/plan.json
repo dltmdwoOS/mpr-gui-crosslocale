@@ -1,0 +1,22 @@
+{
+  "model": "internvl35_4b",
+  "scope": "new",
+  "variant": "retry",
+  "pairs": 148,
+  "items": 51,
+  "inferences": 444,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 148,
+    "T_retry": 148,
+    "R": 148
+  },
+  "by_split": {
+    "main": 148
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 3,
+  "T_condition": "T_retry",
+  "retry_unchanged_pairs_skipped": 2901,
+  "experiment_fingerprint": "20217f94fece45371d51446c43fbbdc3bc971bc577ecf255f20301c6660e29c0"
+}

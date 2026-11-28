@@ -1,0 +1,24 @@
+[
+  {
+    "parallel_id": "rel::2/home_9.png",
+    "languages": [
+      "ja"
+    ],
+    "reason": "Japanese option D is 再生停止中 (not playing), not Do Not Disturb (6-language extension)."
+  },
+  {
+    "parallel_id": "rel::3/map_1.jpg",
+    "languages": [
+      "fr",
+      "ja"
+    ],
+    "reason": "Home/Transit option labels are not straightforward translation equivalents; Japanese 交通状況 means traffic conditions (6-language extension)."
+  },
+  {
+    "parallel_id": "rel::3/calendar_5.jpg",
+    "languages": [
+      "fr"
+    ],
+    "reason": "French option A is Actualiser (refresh), not Load events from 2027 (6-language extension)."
+  }
+]

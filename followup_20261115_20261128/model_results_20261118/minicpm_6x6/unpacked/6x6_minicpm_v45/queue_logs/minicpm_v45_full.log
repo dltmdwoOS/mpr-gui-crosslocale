@@ -1,0 +1,51 @@
+/workspace/mpr-minicpm/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py:647: FutureWarning: The image_processor_class argument is deprecated and will be removed in v4.42. Please use `slow_image_processor_class`, or `fast_image_processor_class` instead
+  warnings.warn(
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 44.42it/s]
+{
+  "run_id": "cross-locale-a21ffa060202",
+  "language_pairs": [
+    "en:en",
+    "en:zh",
+    "en:fr",
+    "en:ru",
+    "en:ja",
+    "en:th",
+    "zh:en",
+    "zh:zh",
+    "zh:fr",
+    "zh:ru",
+    "zh:ja",
+    "zh:th",
+    "fr:en",
+    "fr:zh",
+    "fr:fr",
+    "fr:ru",
+    "fr:ja",
+    "fr:th",
+    "ru:en",
+    "ru:zh",
+    "ru:fr",
+    "ru:ru",
+    "ru:ja",
+    "ru:th",
+    "ja:en",
+    "ja:zh",
+    "ja:fr",
+    "ja:ru",
+    "ja:ja",
+    "ja:th",
+    "th:en",
+    "th:zh",
+    "th:fr",
+    "th:ru",
+    "th:ja",
+    "th:th"
+  ],
+  "n_semantic_items": 2195,
+  "n_evaluations": 79020,
+  "missing": 0,
+  "sample_unit": "semantic_items",
+  "sample_size": null
+}

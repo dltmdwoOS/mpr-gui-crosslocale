@@ -1,0 +1,366 @@
+{"image_path": "../images/6/zh/camera_zh_1.jpg", "question": "“照片”模式选项在界面底部工具栏的其他模式选项中相对位置在哪里？ A: 在所有模式选项的最右边。 B: 在所有模式选项的最左边。 C: 在中间，“视频”和“人像”之间。 D: 就在“全景”模式的左边。", "answer": "C"}
+{"image_path": "../images/6/zh/camera_zh_10.jpg", "question": "曝光指示器“0.0”相对于录制按钮的位置是什么？ A: 上方和左侧 B: 直接上方 C: 下方和右侧 D: 直接下方", "answer": "B"}
+{"image_path": "../images/6/zh/camera_zh_2.jpg", "question": "“RAW”图标相对于“0.0”测量值的位置在哪里？ A: 直接在左边 B: 直接在右边 C: 上方 D: 下方", "answer": "B"}
+{"image_path": "../images/6/zh/camera_zh_3.jpg", "question": "哪个图标在“RAW”标签的左边？ A: 月亮图标 B: 计时器图标 C: 绿色点图标 D: 箭头图标", "answer": "D"}
+{"image_path": "../images/6/zh/camera_zh_4.jpg", "question": "在显示的移动界面中，“电影效果”标签相对于“延时摄影”标签的位置在哪里？ A: 直接上方 B: 直接下方 C: 右侧 D: 左侧", "answer": "C"}
+{"image_path": "../images/6/zh/camera_zh_5.jpg", "question": "“1x”按钮在界面上位于“自然光”标签的哪个位置？ A: 左边 B: 上方 C: 右边 D: 下方", "answer": "A"}
+{"image_path": "../images/6/zh/camera_zh_6.jpg", "question": "“全景”模式选项在屏幕上的相对位置是什么？ A: 在“人像”模式的右边 B: 在“照片”模式的左边 C: 在白色拍摄按钮的下方 D: 在变焦级别选项（.5, 1x, 3）的上方", "answer": "A"}
+{"image_path": "../images/6/zh/camera_zh_7.jpg", "question": "在移动UI截图中，“实况”按钮相对于“RAW”按钮的位置在哪里？ A: 在“RAW”按钮上方 B: 在“RAW”按钮下方 C: 在“RAW”按钮左侧 D: 在“RAW”按钮右侧", "answer": "C"}
+{"image_path": "../images/6/zh/camera_zh_9.jpg", "question": "界面上哪个元素位于时间计数器“00:00:00”正下方？ A: “0.0”指示器 B: 相机模式指示器（慢动作） C: 红色录制按钮 D: “高清 · 240”标签", "answer": "B"}
+{"image_path": "../images/6/zh/health_zh_1.jpg", "question": "界面上位于“你的定时”部分正上方的元素是什么？ A: 显示更多睡眠数据 B: 编辑 C: 睡眠 D: 摘要", "answer": "A"}
+{"image_path": "../images/6/zh/health_zh_10.jpg", "question": "“显示更多数据”选项在“暴露量”按钮的哪个位置？ A: 直接在“暴露量”按钮上方。 B: 直接在“暴露量”按钮下方。 C: 在“暴露量”按钮右侧。 D: 在“暴露量”按钮左侧。", "answer": "B"}
+{"image_path": "../images/6/zh/health_zh_2.jpg", "question": "“添加数据”按钮相对于“划水次数”标题的位置是什么？ A: 直接在标题下方 B: 直接在标题上方 C: 直接在标题左侧 D: 直接在标题右侧", "answer": "D"}
+{"image_path": "../images/6/zh/health_zh_3.jpg", "question": "哪一天的柱状图几乎达到图表的顶部？ A: 周一 B: 周二 C: 周三 D: 周四", "answer": "A"}
+{"image_path": "../images/6/zh/health_zh_4.jpg", "question": "哪个元素位于屏幕的右上角？ A: 添加数据 B: 已爬楼层 C: 月亮图标 D: 71 (电池百分比)", "answer": "D"}
+{"image_path": "../images/6/zh/health_zh_5.jpg", "question": "文本“昨天”相对于“活动”圆形指示器的位置是什么？ A: 直接在“活动”圆形指示器下方 B: 直接在“活动”圆形指示器上方 C: 直接在“活动”圆形指示器左侧 D: 直接在“活动”圆形指示器右侧", "answer": "A"}
+{"image_path": "../images/6/zh/health_zh_7.jpg", "question": "哪个选项直接出现在中间菜单栏的“6个月”按钮右侧？ A: D B: Y C: 总计 11.5 公里 D: 添加数据", "answer": "B"}
+{"image_path": "../images/6/zh/health_zh_9.jpg", "question": "在“耳机音量”屏幕中，哪个元素位于“暴露量”标签的右侧？ A: 蓝色“暴露量”按钮 B: “显示更多数据”按钮 C: 绿色对号 D: 日期范围“2025年6月7日至13日”", "answer": "C"}
+{"image_path": "../images/6/zh/message_zh_1.jpg", "question": "“最近删除”文件夹在截图中相对于“未读信息”位于哪里？ A: 直接在“未读信息”下面。 B: 在“未读信息”左边。 C: 直接在“未读信息”上面。 D: 在“未读信息”右边。", "answer": "A"}
+{"image_path": "../images/6/zh/message_zh_2.jpg", "question": "哪个元素位于列表中“95539”联系人正上方？ A: “最近删除”标题 B: “全部删除”按钮 C: “106918395361”联系人 D: “95539”的消息数量", "answer": "C"}
+{"image_path": "../images/6/zh/message_zh_3.jpg", "question": "关于第三个联系人的“8天”标签，哪个陈述准确描述了它的位置？ A: 它在“删除”按钮的正上方。 B: 它与联系人的电话号码在右侧直接对齐。 C: 它在“最近删除”标题的正下方。 D: 它在“恢复”按钮的下方。", "answer": "B"}
+{"image_path": "../images/6/zh/message_zh_7.jpg", "question": "哪个元素在标题“新信息”正下方？ A: 取消按钮 B: 收件人：字段 C: 加号图标 D: 麦克风图标", "answer": "B"}
+{"image_path": "../images/6/zh/phone_zh_10.jpg", "question": "哪个电话号码列在号码+86 162 6746 0018的正上方？ A: +86 (755) 2393 7079 B: +86 184 0408 5448 C: +86 (21) 3411 4814 D: 9523542", "answer": "A"}
+{"image_path": "../images/6/zh/phone_zh_2.jpg", "question": "哪个语音信箱条目位于+86 184 0408 5448的正下方？ A: 9523542 B: 9522343 C: +86 (21) 3411 4814 D: +86 (21) 3986 5819", "answer": "A"}
+{"image_path": "../images/6/zh/phone_zh_3.jpg", "question": "哪个电话号码在列表中直接位于“9522343”正下方？ A: +86 184 0408 5448 B: +86 10 5259 9058 C: +86 (21) 3986 5819 D: 9523542", "answer": "C"}
+{"image_path": "../images/6/zh/phone_zh_4.jpg", "question": "“取消”按钮相对于“存储”按钮的位置在哪里？ A: 直接在“存储”按钮下方 B: 直接在“自定义”选项上方 C: 直接在“播放”标签右侧 D: 直接在“播放”标签左侧", "answer": "D"}
+{"image_path": "../images/6/zh/phone_zh_5.jpg", "question": "哪个元素位于“添加电话”按钮的正上方？ A: 姓氏 B: 添加照片 C: 公司 D: 名字", "answer": "C"}
+{"image_path": "../images/6/zh/phone_zh_6.jpg", "question": "“个人收藏”标签在移动界面上的哪个位置？ A: 时间显示下方的右上角 B: 屏幕顶部中间靠近“无个人收藏”文本 C: 导航栏旁边的左下角 D: Wi-Fi符号正下方的左上角", "answer": "C"}
+{"image_path": "../images/6/zh/phone_zh_7.jpg", "question": "哪个选项位于界面中“屏蔽来电号码”的正上方？ A: 共享联系人 B: 添加到紧急联系人 C: 2025年6月6日 D: 新建联系人", "answer": "B"}
+{"image_path": "../images/6/zh/phone_zh_9.jpg", "question": "哪个元素位于“iCloud”部分的正下方？ A: “取消”按钮。 B: “所有联系人”列表。 C: “所有 iCloud 联系人”列表。 D: “所有 Gmail 联系人”列表。", "answer": "C"}
+{"image_path": "../images/6/zh/record_zh_1.jpg", "question": "“取消”按钮在“新建文件夹”窗口中的相对位置是什么？ A: 在“名称”文本字段上方 B: 在“存储”按钮右侧 C: 在“存储”按钮下方 D: 在“存储”按钮左侧", "answer": "D"}
+{"image_path": "../images/6/zh/record_zh_5.jpg", "question": "哪个元素位于“语音备忘录”标题的正右方？ A: 所有录音 B: 最近删除 C: 编辑 D: 文件夹图标", "answer": "C"}
+{"image_path": "../images/6/zh/safari_zh_10.jpg", "question": "在当前界面中，“选项”按钮相对于应用图标的位置在哪里？ A: 在应用图标的右边。 B: 在应用图标的上方。 C: 在应用图标的下方。 D: 在应用图标的左边。", "answer": "B"}
+{"image_path": "../images/6/zh/safari_zh_2.jpg", "question": "“无痕浏览”选项相对于“新建空标签页组”选项的位置在哪里？ A: 直接上方 B: 直接下方 C: 右侧 D: 左侧", "answer": "A"}
+{"image_path": "../images/6/zh/safari_zh_3.jpg", "question": "“无痕浏览”标签页组在“175 个标签页”标签页组的哪个位置？ A: 在“175 个标签页”标签页组的正下方。 B: 在“175 个标签页”标签页组的正上方。 C: 在“175 个标签页”标签页组的右侧。 D: 在“175 个标签页”标签页组的左侧。", "answer": "A"}
+{"image_path": "../images/6/zh/safari_zh_5.jpg", "question": "在截图中，“完成”按钮位于哪里？ A: 左上角 B: 底部中心 C: 右上角 D: 右下角", "answer": "C"}
+{"image_path": "../images/6/zh/safari_zh_6.jpg", "question": "哪个图标位于截图中搜索输入栏的左侧？ A: 麦克风图标 B: 眼镜图标 C: 书本图标 D: 历史图标", "answer": "C"}
+{"image_path": "../images/6/zh/safari_zh_7.jpg", "question": "哪个选项在截图中列表显示的“网页归档”设置上方？ A: 自动 B: PDF C: 完成 D: Send As", "answer": "B"}
+{"image_path": "../images/6/zh/sport_zh_1.jpg", "question": "哪个部分直接位于截图中的「训练与练习」卡片上方？ A: 奖章 B: 步数 C: 健身圆环 D: 步行距离", "answer": "C"}
+{"image_path": "../images/6/zh/sport_zh_10.jpg", "question": "界面上哪个活动类型按钮位于“户外滑冰/滑板”的左边？ A: 羽毛球 B: 跑步 C: 户外单车 D: 摘要", "answer": "B"}
+{"image_path": "../images/6/zh/sport_zh_2.jpg", "question": "“摘要”按钮相对于“共享”按钮的位置在哪里？ A: 在右边 B: 在上面 C: 在左边 D: 在下面", "answer": "C"}
+{"image_path": "../images/6/zh/sport_zh_3.jpg", "question": "“距离”文本相对于“计数”文本的垂直位置是什么？ A: 在“计数”上方 B: 在“计数”下方 C: 在“计数”旁边 D: 与“计数”同一水平线", "answer": "B"}
+{"image_path": "../images/6/zh/sport_zh_4.jpg", "question": "界面中哪个标签当前处于活动状态？ A: 日 B: 周 C: 月 D: 年", "answer": "C"}
+{"image_path": "../images/6/zh/sport_zh_5.jpg", "question": "以下哪个元素位于“距离”标签的正上方？ A: 显示每月步数的图表。 B: “日”、“周”、“月”、“年”的切换选项。 C: 带有绿色图标的“摘要”按钮。 D: 显示在右上角的电池百分比。", "answer": "A"}
+{"image_path": "../images/6/zh/sport_zh_6.jpg", "question": "距离为0.90公里的活动相对于标记为泳池游泳375米的活动的相对位置是什么？ A: 在泳池游泳活动375米上方 B: 在泳池游泳活动375米下方 C: 与泳池游泳活动375米处于同一水平 D: 在泳池游泳活动375米旁边", "answer": "A"}
+{"image_path": "../images/6/zh/sport_zh_7.jpg", "question": "在移动界面中，哪个元素位于选定的“高山滑雪”标签的右侧？ A: 步行 B: 摘要 C: 共享 D: 全部", "answer": "A"}
+{"image_path": "../images/6/zh/sport_zh_8.jpg", "question": "底部导航栏中位于“共享”图标左侧的元素是什么？ A: 移动图表 B: 摘要图标 C: 日历图标 D: 锻炼图表", "answer": "B"}
+{"image_path": "../images/6/zh/sport_zh_9.jpg", "question": "在移动UI截图中，哪个元素位于「摘要」标题的右侧？ A: Summary button B: 羽毛球标签 C: 2024年11月文本 D: 没有元素直接在右侧", "answer": "D"}
+{"image_path": "../images/6/zh/wallet_zh_1.jpg", "question": "在给定的截图中，“获取”按钮相对于“查找 App 并开始积累凭证。”文本的位置在哪里？ A: 文本的左边 B: 文本的正上方 C: 文本的右边 D: 文本的下方", "answer": "C"}
+{"image_path": "../images/6/zh/wallet_zh_2.jpg", "question": "“预授权付款”选项在菜单中相对于“设置”选项的位置在哪里？ A: 上方并且在右侧 B: 直接在上方 C: 直接在下方 D: 在左侧并且在上方", "answer": "B"}
+{"image_path": "../images/6/zh/wallet_zh_3.jpg", "question": "在“订单”标题下，屏幕上元素从上到下的直接顺序是什么？ A: 搜索栏，无订单文本，进一步了解链接 B: 搜索栏，无订单文本，箱子图标，进一步了解链接 C: 箱子图标，无订单文本，搜索栏，进一步了解链接 D: 搜索栏，箱子图标，无订单文本，进一步了解链接", "answer": "D"}
+{"image_path": "../images/6/zh/wallet_zh_4.jpg", "question": "“移除卡片”选项在显示卡片的哪个位置？ A: 直接在显示卡片下方。 B: 在显示卡片上方。 C: 在显示卡片右侧。 D: 在显示卡片左侧。", "answer": "A"}
+{"image_path": "../images/6/zh/wallet_zh_6.jpg", "question": "界面上“附近”标签正下方的元素是什么？ A: 搜索字段 B: 吉林通 C: 北京T-Union交通卡 D: 中国标签", "answer": "B"}
+{"image_path": "../images/6/zh/wallet_zh_7.jpg", "question": "“进一步了解”链接相对于“无预授权付款”文本的位置在哪里？ A: 上方并且在右侧 B: 直接在下方 C: 在美元符号旁边 D: 在“完成”按钮上方", "answer": "B"}
+{"image_path": "../images/6/zh/wallet_zh_8.jpg", "question": "什么位于“查找钱包适用 App”文本的正上方？ A: 电池指示器 B: “获取”按钮 C: “收纳登机牌和票券”文本 D: 时间显示", "answer": "C"}
+{"image_path": "../images/6/zh/camera_zh_8.jpg", "question": "在此用户界面中，哪个模式直接位于“照片”模式的左侧？ A: 视频 B: 人像 C: 电影效果 D: 全景", "answer": "A"}
+{"image_path": "../images/6/zh/health_zh_8.jpg", "question": "哪个窦性心律报告记录的最低心率？ A: 第一份报告 B: 第二份报告 C: 第三份报告 D: 未定义报告", "answer": "C"}
+{"image_path": "../images/6/zh/message_zh_10.jpg", "question": "麦克风图标相对于搜索栏和“取消”文本的位置在哪里？ A: 在搜索栏和“取消”文本的右边 B: 在搜索栏的左边，但在“取消”文本的右边 C: 在搜索栏的右边，但在“取消”文本的左边 D: 在搜索栏和“取消”文本的左边", "answer": "C"}
+{"image_path": "../images/6/zh/phone_zh_1.jpg", "question": "+86 (755) 2393 7079的语音邮件相对于+86 162 2450 2526的语音邮件的位置是什么？ A: 在它上面 B: 在它下面 C: 在它上面两个位置 D: 在它下面两个位置", "answer": "B"}
+{"image_path": "../images/6/zh/health_zh_6.jpg", "question": "什么位于“显示更多血氧数据”按钮的正上方？ A: 血氧数据摘要 B: “最新：昨天”信息 C: 关于血氧部分 D: 教育部分", "answer": "B"}
+{"image_path": "../images/3/zh/calendar_zh_1.jpg", "question": "界面中哪个元素位于“结束时间”部分的正下方？ A: 重复 B: 全天事件 C: 提醒 D: 时区", "answer": "A"}
+{"image_path": "../images/3/zh/clock_zh_1.jpg", "question": "以下哪个时间直接出现在时间09:30的上方？ A: 08:00 B: 14:00 C: 07:55 D: 07:50", "answer": "A"}
+{"image_path": "../images/3/zh/homescreen_zh_1.jpg", "question": "“Play 商店”图标相对于“Chrome”图标的位置是什么？ A: 直接上方 B: 紧邻左侧 C: 直接下方 D: 紧邻右侧", "answer": "A"}
+{"image_path": "../images/3/zh/map_zh_1.jpg", "question": "界面中哪个元素位于搜索栏正下方？ A: 语音搜索图标 B: \"通勤\"按钮 C: \"默认\"地图类型选项 D: \"公交\"地图详情", "answer": "C"}
+{"image_path": "../images/3/zh/music_zh_1.jpg", "question": "“收藏的歌曲”图标相对于“最近播放”图标在界面中的相对位置是什么？ A: 直接下面 B: 右边 C: 左边 D: 直接上面", "answer": "B"}
+{"image_path": "../images/3/zh/note_zh_1.jpg", "question": "哪个便签卡片在标记为“#5”的便签卡片正下方？ A: #1 B: #4 C: #3 D: 678", "answer": "C"}
+{"image_path": "../images/3/zh/settings_zh_1.jpg", "question": "在设置列表中，哪个元素位于“位置信息”正上方？ A: 隐私权 B: Google C: 数字健康与家长控制 D: 特色功能", "answer": "A"}
+{"image_path": "../images/3/zh/backend_zh_2.jpg", "question": "“随机播放”选项相对于“最近播放”选项卡的位置在哪里？ A: 直接下面 B: 上面 C: 左边 D: 右边", "answer": "A"}
+{"image_path": "../images/3/zh/calendar_zh_2.jpg", "question": "哪个图标位于“生日”标题的右侧？ A: 勾选图标 B: 电池图标 C: 星星图标 D: WiFi图标", "answer": "A"}
+{"image_path": "../images/3/zh/clock_zh_2.jpg", "question": "哪个元素位于界面上“更多设置”按钮的正上方？ A: 数字07 B: “周一至周五”的切换开关 C: 数字50 D: 顶部的时钟图标", "answer": "A"}
+{"image_path": "../images/3/zh/homescreen_zh_2.jpg", "question": "哪个应用程序图标位于移动界面上“日历”图标的左侧？ A: Mi Community B: 笔记 C: 天气 D: Mi Store", "answer": "B"}
+{"image_path": "../images/3/zh/map_zh_2.jpg", "question": "哪个选项位于“管理此设备上的帐号”正下方？ A: 您的个人资料 B: 添加其他帐号 C: 您的时间轴 D: 位置信息分享", "answer": "A"}
+{"image_path": "../images/3/zh/music_zh_2.jpg", "question": "在屏幕元素的层次结构中，哪个歌曲标题在当前播放的歌曲上方？ A: 4 B: 5 C: 3 D: 0", "answer": "A"}
+{"image_path": "../images/3/zh/settings_zh_2.jpg", "question": "哪个元素位于“安装证书”正下方？ A: Wi-Fi直连 B: 管理已保存网络 C: MAC地址 D: IP地址", "answer": "A"}
+{"image_path": "../images/3/zh/calendar_zh_3.jpg", "question": "哪个图标位于界面顶部附近蜡烛形状图标的右侧？ A: 方框中的对勾 B: 星形图标 C: 书签图标 D: 铃铛图标", "answer": "C"}
+{"image_path": "../images/3/zh/clock_zh_3.jpg", "question": "界面上哪个元素紧接在“重复”下面？ A: 响铃时振动 B: 响铃后删除此闹钟 C: 铃声 D: 备注", "answer": "A"}
+{"image_path": "../images/3/zh/homescreen_zh_3.jpg", "question": "哪个图标出现在界面上录音机应用程序的右侧？ A: 时钟 B: 屏幕录制 C: 计算器 D: 下载管理", "answer": "B"}
+{"image_path": "../images/3/zh/map_zh_3.jpg", "question": "哪个选项位于此界面中“电动汽车设置”正下方？ A: 通知 B: 距离单位 C: 在地图上显示比例尺 D: 地图历史记录", "answer": "A"}
+{"image_path": "../images/3/zh/music_zh_3.jpg", "question": "哪个播放列表位于“#1 共5首歌”正上方？ A: #4 共8首歌 B: #2 共6首歌 C: #3 共4首歌 D: 随机播放", "answer": "C"}
+{"image_path": "../images/3/zh/settings_zh_3.jpg", "question": "以下哪个元素位于“蓝牙设备黑名单”正下方？ A: 应用打开蓝牙行为记录 B: 配对兼容设备 C: 显示没有名称的蓝牙设备 D: BLUETOOTH CONNECTION SETTINGS", "answer": "C"}
+{"image_path": "../images/3/zh/backend_zh_4.jpg", "question": "在任务管理器视图中，哪个应用图标位于“时钟”应用的正右方？ A: 计算器 B: 相机 C: 设置 D: 信息", "answer": "B"}
+{"image_path": "../images/3/zh/calendar_zh_4.jpg", "question": "界面中星形图标相对于“倒数日”标题的位置在哪里？ A: 标题的左边 B: 标题的正下方 C: 标题的右边 D: 标题的上方", "answer": "C"}
+{"image_path": "../images/3/zh/clock_zh_4.jpg", "question": "以下哪个元素位于界面上“返回无”选项的正下方？ A: 选取在线铃声 B: 选取本地铃声 C: 天气动态铃声 D: 元素动态铃声", "answer": "C"}
+{"image_path": "../images/3/zh/map_zh_4.jpg", "question": "哪个选项位于“通勤方式”标题的正下方？ A: 输入单位地址 B: 让地图使用位置记录功能提高您的通勤时间准确性 C: 选择交通模式 D: 未设置", "answer": "C"}
+{"image_path": "../images/3/zh/music_zh_4.jpg", "question": "“随机播放”按钮在界面中相对于显示的歌曲列表的位置在哪里？ A: 直接在列表中第一首歌的上方。 B: 在播放列表图像下方和“删除”按钮上方。 C: 在界面底部靠近播放控制。 D: 在“加歌”选项旁边。", "answer": "A"}
+{"image_path": "../images/3/zh/note_zh_4.jpg", "question": "“宫格模式”选项在列表中与“5783829”项的相对位置在哪里？ A: 直接在其上方 B: 直接在其下方 C: 在其右侧 D: 在其左侧", "answer": "C"}
+{"image_path": "../images/3/zh/settings_zh_4.jpg", "question": "界面中哪个项目位于“VPN”选项的正上方？ A: 投屏 B: 个人热点 C: 私人 DNS D: 打印", "answer": "B"}
+{"image_path": "../images/3/zh/backend_zh_5.jpg", "question": "在截图中，「音乐」图标相对于「日历」图标的位置在哪里？ A: 直接上方 B: 右侧 C: 直接下方 D: 左侧", "answer": "B"}
+{"image_path": "../images/3/zh/calendar_zh_5.jpg", "question": "哪个元素位于“日程”标签的正下方？ A: 加载2027年日程按钮 B: 主页按钮 C: 日期选项 D: 日历日期", "answer": "D"}
+{"image_path": "../images/3/zh/clock_zh_5.jpg", "question": "关于此界面上可见的“铃声”元素，哪个元素位于其正下方？ A: 周一至周五 B: 只响一次 C: 自定义 D: 默认铃声", "answer": "B"}
+{"image_path": "../images/3/zh/homescreen_zh_5.jpg", "question": "在移动UI界面中，哪个元素直接位于「勿扰模式」选项下方？ A: 省电模式 B: 小米互传 C: 振动 D: 迷你小窗", "answer": "B"}
+{"image_path": "../images/3/zh/map_zh_5.jpg", "question": "界面上哪个应用程序缩略图位于“垃圾清理”图标的正下方？ A: 相机 B: 地图 C: Via D: 设置", "answer": "B"}
+{"image_path": "../images/3/zh/note_zh_5.jpg", "question": "哪个元素直接位于与数字'&513'相关联的复选框上方？ A: 与'456'相关联的复选框 B: 文本'明天 20:00' C: 与'789'相关联的复选框 D: 与'1314'相关联的复选框", "answer": "B"}
+{"image_path": "../images/3/zh/homescreen_zh_6.jpg", "question": "以下哪个元素在“位置信息”图标的正下方？ A: 锁屏 B: 深色模式 C: 勿扰模式 D: 护眼模式", "answer": "C"}
+{"image_path": "../images/3/zh/map_zh_6.jpg", "question": "在“在地图上选择”按钮的右边是什么？ A: 搜索框 B: “地图”按钮 C: 键盘 D: 返回箭头图标", "answer": "B"}
+{"image_path": "../images/3/zh/note_zh_6.jpg", "question": "哪个项目位于标记为“+800”的复选框正上方？ A: #178 B: @246 C: (9) D: 明天 20:00", "answer": "A"}
+{"image_path": "../images/3/zh/settings_zh_6.jpg", "question": "“桌面布局”开关相对于“系统导航方式”文本在屏幕上的位置是什么？ A: 上方 B: 下方 C: 左侧 D: 右侧", "answer": "A"}
+{"image_path": "../images/3/zh/backend_zh_7.jpg", "question": "哪个元素在界面中直接位于“垃圾清理”图标上方？ A: “安全扫描”图标 B: 没有，因为“垃圾清理”在界面的顶部 C: 包含状态图标的顶部栏 D: 将“垃圾清理”与搜索栏分隔开的空白区域", "answer": "B"}
+{"image_path": "../images/3/zh/clock_zh_7.jpg", "question": "底部导航栏中哪个图标位于“夏夜”图标的左侧？ A: 海滩 B: 森林 C: 默认 D: 雪花", "answer": "B"}
+{"image_path": "../images/3/zh/map_zh_7.jpg", "question": "哪个元素在“您的时间轴”部分的正上方？ A: 加星标的地点 B: 收藏 C: 想去的地点 D: 新建列表", "answer": "A"}
+{"image_path": "../images/3/zh/note_zh_7.jpg", "question": "在截图中，哪个元素位于“设置提醒”按钮的正上方？ A: 点击“回车即可连续添加待办”创建子任务文本 B: “明天 20:00”文本 C: “搜索待办”栏 D: 剪贴板图标", "answer": "A"}
+{"image_path": "../images/3/zh/settings_zh_7.jpg", "question": "哪个菜单选项在“应用双开”上方？ A: 桌面图标管理 B: 已删除的系统应用 C: 授权管理 D: 系统应用设置", "answer": "B"}
+{"image_path": "../images/3/zh/backend_zh_8.jpg", "question": "“深度清理”图标相对于“安全扫描”图标在移动界面中的相对位置是什么？ A: 上方 B: 左侧 C: 右侧 D: 下方", "answer": "C"}
+{"image_path": "../images/3/zh/clock_zh_8.jpg", "question": "“Play”按钮相对于“15分钟”按钮在界面上的相对位置是什么？ A: 在“15分钟”按钮正下方并居中 B: 在“15分钟”按钮正上方并靠右 C: 在“15分钟”按钮左侧并稍微上方 D: 在“15分钟”按钮右侧并稍微下方", "answer": "C"}
+{"image_path": "../images/3/zh/homescreen_zh_8.jpg", "question": "“卸载应用后自动补位”开关相对于“布局设置”选项5x6的位置在哪里？ A: 直接在下方和右侧 B: 直接在上方和左侧 C: 直接在上方和右侧 D: 直接在下方和左侧", "answer": "A"}
+{"image_path": "../images/3/zh/map_zh_8.jpg", "question": "哪个选项位于移动用户界面中“说明”输入字段的正下方？ A: “保存”按钮 B: “不公开”单选选项 C: 文本“为此列表添加描述” D: “新建列表”标题", "answer": "B"}
+{"image_path": "../images/3/zh/music_zh_8.jpg", "question": "「铃声编辑」选项在上下文菜单中相对于「修改歌曲信息」选项的位置是什么？ A: 上方和左侧 B: 下方和右侧 C: 直接上方 D: 直接下方", "answer": "C"}
+{"image_path": "../images/3/zh/note_zh_8.jpg", "question": "在“提醒时间”界面中，哪个元素位于“重复提醒”标签的正上方？ A: 日期和时间选择区域 B: “取消”按钮 C: 任务搜索栏 D: “确定”按钮", "answer": "A"}
+{"image_path": "../images/3/zh/settings_zh_8.jpg", "question": "“地区”选项在“语言与输入法”选项的哪个位置？ A: 直接在下面 B: 直接在上面 C: 下方两个位置 D: 直接在旁边", "answer": "A"}
+{"image_path": "../images/3/zh/backend_zh_9.jpg", "question": "哪个图标在“添加遥控器”按钮的正上方？ A: 垃圾清理 B: 万能遥控 C: 屏幕录制 D: 应用管理", "answer": "B"}
+{"image_path": "../images/3/zh/clock_zh_9.jpg", "question": "界面中哪个元素位于“响铃时长”正上方？ A: 响铃音量 B: 计时结束铃声 C: 闹钟铃声 D: 更多闹钟设置", "answer": "A"}
+{"image_path": "../images/3/zh/homescreen_zh_9.jpg", "question": "界面顶部“垃圾清理”右侧的元素是什么？ A: 安全扫描 B: 深度清理 C: 应用管理 D: 设置", "answer": "A"}
+{"image_path": "../images/3/zh/map_zh_9.jpg", "question": "“在地图上选择”文本相对于蓝色麦克风图标的位置是什么？ A: 上方并稍微偏左 B: 下方并偏右 C: 上方并偏右 D: 直接在下方", "answer": "A"}
+{"image_path": "../images/3/zh/music_zh_9.jpg", "question": "在用户界面中，“随机播放”选项相对于“按专辑”排序选项的位置在哪里？ A: 直接下面 B: 直接上面 C: 左边 D: 右边", "answer": "B"}
+{"image_path": "../images/3/zh/note_zh_9.jpg", "question": "以下哪个元素直接位于“强提醒”切换开关上方？ A: 字体大小下拉菜单 B: 速记 C: 选择排序方式下拉菜单 D: 快捷删除设置切换开关", "answer": "B"}
+{"image_path": "../images/3/zh/settings_zh_9.jpg", "question": "界面中列在“自由窗口”正下方的功能是什么？ A: 极简模式 B: 手机分身 C: 视频工具箱 D: 游戏加速", "answer": "B"}
+{"image_path": "../images/3/zh/backend_zh_10.jpg", "question": "在给定的移动UI截图中，哪个元素位于“Via”应用图标的正上方？ A: 垃圾清理 B: 深度清理 C: 应用管理 D: 安全扫描", "answer": "B"}
+{"image_path": "../images/3/zh/clock_zh_10.jpg", "question": "以下哪个选项在界面中位于“铃声渐响”和“稍后再响”之间？ A: 关机闹钟响铃 B: 即将响铃通知 C: 默认响铃时振动 D: 按键设置", "answer": "B"}
+{"image_path": "../images/3/zh/homescreen_zh_10.jpg", "question": "“资讯”项目在此界面中相对于“推荐”部分的相对位置是什么？ A: 直接下面 B: 直接上面 C: 右侧并且下面 D: 左侧并且上面", "answer": "A"}
+{"image_path": "../images/3/zh/music_zh_10.jpg", "question": "哪个元素位于界面中“自动升级”选项的正上方？ A: 版本信息 B: 用户协议 C: 隐私政策 D: 更高级设置", "answer": "A"}
+{"image_path": "../images/3/zh/note_zh_10.jpg", "question": "哪个功能位于顶部菜单栏中“安全扫描”的右侧？ A: 垃圾清理 B: 深度清理 C: 应用管理 D: 笔记", "answer": "B"}
+{"image_path": "../images/3/zh/settings_zh_10.jpg", "question": "界面上哪个元素紧接在“显示密码”下面？ A: 权限管理器 B: Google 位置记录 C: Google 提供的自动填充服务 D: 广告", "answer": "C"}
+{"image_path": "../images/3/zh/backend_zh_1.jpg", "question": "在此手机截图中，“计算器”应用界面的右上角是哪一个元素？ A: 安全扫描 B: 垃圾清理 C: 深度清理 D: 应用管理", "answer": "D"}
+{"image_path": "../images/3/zh/note_zh_2.jpg", "question": "屏幕右上角的三点菜单图标相对于分享图标的位置在哪里？ A: 在三点菜单图标的左边 B: 直接在三点菜单图标的下方 C: 在三点菜单图标的右边 D: 在三点菜单图标的左下方", "answer": "A"}
+{"image_path": "../images/3/zh/homescreen_zh_4.jpg", "question": "界面中哪个元素位于“无线网络”按钮的正下方？ A: Blu-ray B: 蓝牙 C: 自动亮度 D: 位置信息", "answer": "B"}
+{"image_path": "../images/3/zh/settings_zh_5.jpg", "question": "以下哪个元素位于界面中“电话铃声”选项的正下方？ A: 闹钟铃声 B: 静音/勿扰 C: 来电、提醒、通知 D: 通知", "answer": "A"}
+{"image_path": "../images/3/zh/clock_zh_6.jpg", "question": "“确定”按钮相对于“取消”按钮的位置在哪里？ A: 在“取消”按钮的左边 B: 在“取消”按钮的上方 C: 在“取消”按钮的下方 D: 在“取消”按钮的右边", "answer": "D"}
+{"image_path": "../images/3/zh/music_zh_6.jpg", "question": "哪个元素位于截图中进度条的正上方？ A: 播放按钮 B: 音符图标 C: 心形图标 D: 循环图标", "answer": "B"}
+{"image_path": "../images/3/zh/homescreen_zh_7.jpg", "question": "关于“手机管家”应用图标，“Play商店”应用图标在界面的哪个位置？ A: 直接在“手机管家”应用图标上方。 B: 直接在“手机管家”应用图标左侧。 C: 斜上方并在“手机管家”应用图标右侧。 D: 直接在“手机管家”应用图标右侧。", "answer": "A"}
+{"image_path": "../images/3/zh/backend_zh_3.jpg", "question": "哪个元素位于界面的正中底部？ A: 日历应用图标 B: Via应用窗口 C: 关闭所有按钮 D: 深度清理图标", "answer": "C"}
+{"image_path": "../images/3/zh/music_zh_5.jpg", "question": "哪个图标位于播放列表标题为“#2”正上方？ A: 搜索图标 B: 最近播放图标 C: 本地音乐图标 D: 收藏图标", "answer": "B"}
+{"image_path": "../images/3/zh/backend_zh_6.jpg", "question": "哪个应用窗口位于计算器窗口的右侧？ A: 垃圾清理 B: 笔记 C: 时钟 D: 深度清理", "answer": "C"}
+{"image_path": "../images/3/zh/music_zh_7.jpg", "question": "以下哪个选项位于菜单中“全部循环”选项的正下方？ A: 0 未知歌手 | 未知专辑 B: 4 未知歌手 | 未知专辑 C: 关闭 D: 3 未知歌手 | 未知专辑", "answer": "A"}
+{"image_path": "../images/3/zh/map_zh_10.jpg", "question": "哪个图标位于移动界面上“添加地点”按钮的正下方？ A: 铅笔图标 B: 地图针图标 C: 相机图标 D: 语音气泡图标", "answer": "B"}
+{"image_path": "../images/3/zh/note_zh_3.jpg", "question": "哪个元素位于界面中带下划线数字的正上方？ A: 一个向后箭头 B: 一个对号 C: 一个向前箭头 D: 时间显示", "answer": "D"}
+{"image_path": "../images/5/zh/phone_zh_1.jpg", "question": "界面中哪个设置位于“通话录音存储上限”选项的正上方？ A: 指定号码录音 B: 所有陌生号码录音 C: 所有通话录音 D: 查看通话录音", "answer": "C"}
+{"image_path": "../images/5/zh/forest_zh_1.jpg", "question": "哪个元素位于“tree_type_121_title”文本的正下方？ A: 种植任意树种 25 分钟进度条 B: 每日签到部分 C: 种植大王花 30 分钟挑战 D: 17天倒计时文本", "answer": "D"}
+{"image_path": "../images/5/zh/manager_zh_1.jpg", "question": "哪个元素位于“放心清理”按钮的正下方？ A: 应用专清部分标题 B: 202 MB存储详情 C: 存储空间信息 D: QQ专清", "answer": "C"}
+{"image_path": "../images/5/zh/record_zh_1.jpg", "question": "界面中哪个元素直接位于“关于录音”上方？ A: 收集个人信息明示清单 B: 版本号 C: 录音文件格式 D: 录音云同步", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_1.jpg", "question": "哪个元素位于“清理统计”标题的正下方？ A: 缓存垃圾 B: 共清理 6.81 GB C: 垃圾安装包 D: 分类统计", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_1.jpg", "question": "哪个元素位于“照片”模式按钮的正上方？ A: AI按钮 B: 视频模式文本 C: 缩放级别指示器 D: AI场景增强通知", "answer": "C"}
+{"image_path": "../images/5/zh/message_zh_1.jpg", "question": "哪个元素位于“锁屏隐藏通知内容”正上方？ A: 锁屏 B: 允许通知 C: 铃声 D: 类别", "answer": "A"}
+{"image_path": "../images/5/zh/phone_zh_2.jpg", "question": "哪个元素位于截图中开关按钮的左侧？ A: 多用户文本 B: 添加用户以共享您的设备文本 C: 返回箭头 D: 通知图标", "answer": "A"}
+{"image_path": "../images/5/zh/camera_zh_2.jpg", "question": "哪个元素位于“照片”模式选择按钮的右侧？ A: 圆形快门按钮 B: “人像”模式选择按钮 C: 标有“1x”的放大切换按钮 D: 用于增强照片的魔术棒符号", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_2.jpg", "question": "哪个元素位于“视频”部分的正上方？ A: 音频 B: 图片 C: 云盘 D: 全部文件", "answer": "D"}
+{"image_path": "../images/5/zh/forest_zh_2.jpg", "question": "哪个元素位于“戴上草帽”成就标签的正下方？ A: 返回箭头图标 B: “奖励已领取”文本 C: “分享”按钮 D: 时间“15:22”", "answer": "B"}
+{"image_path": "../images/5/zh/manager_zh_2.jpg", "question": "“清理 202 MB”按钮在“缓存垃圾”部分的哪个位置？ A: 直接在“缓存垃圾”部分上方 B: 在“缓存垃圾”部分下方 C: 在“缓存垃圾”部分右侧 D: 与“缓存垃圾”部分融合在一起", "answer": "B"}
+{"image_path": "../images/5/zh/message_zh_2.jpg", "question": "哪个切换开关位于“智能信息识别”选项的正下方？ A: 验证码安全保护 B: 服务信息 C: 卡片化显示 D: 接收服务信息的号码", "answer": "C"}
+{"image_path": "../images/5/zh/record_zh_2.jpg", "question": "哪个选项位于界面上“设为闹钟铃声”正下方？ A: 设为电话铃声 B: 设为信息铃声 C: 设为联系人铃声 D: 取消", "answer": "C"}
+{"image_path": "../images/5/zh/file_zh_3.jpg", "question": "“升级云空间”按钮在“云空间使用明细”部分的哪个位置？ A: 在“我的云空间”标签的上方和正下方。 B: 在“我的云空间”部分中“云空间已满，无法上传新内容”文本的正下方。 C: 在屏幕顶部的“管理云空间”标题旁边。 D: 在“云备份”和“使用云同步的应用”图标下方。", "answer": "B"}
+{"image_path": "../images/5/zh/manager_zh_3.jpg", "question": "哪个日期对应于图表中释放空间最多的日期？ A: 06/06 B: 06/07 C: 06/10 D: 06/12", "answer": "C"}
+{"image_path": "../images/5/zh/phone_zh_3.jpg", "question": "在截图中，哪个菜单选项直接位于“数据服务”上方？ A: 扫名片 B: 骚扰拦截 C: 联系人管理 D: 设置", "answer": "C"}
+{"image_path": "../images/5/zh/record_zh_3.jpg", "question": "“接收器模式”按钮相对于“标准录音 1”标签的位置在哪里？ A: 直接在下面 B: 直接在上面 C: 在右边 D: 在左边", "answer": "A"}
+{"image_path": "../images/5/zh/camera_zh_3.jpg", "question": "哪个图标位于“视频”按钮的左侧？ A: AI B: Flash C: Aperture D: Zoom", "answer": "C"}
+{"image_path": "../images/5/zh/message_zh_3.jpg", "question": "界面中哪个元素直接位于“接收即显短信”选项上方？ A: WAP PUSH B: 自动下载彩信 C: 获取送达报告 D: 信息中心号码", "answer": "B"}
+{"image_path": "../images/5/zh/forest_zh_3.jpg", "question": "“限定活动”标签相对于“经典树种”标签的位置是什么？ A: 在“经典树种”标签的右边 B: 在“经典树种”标签的左边 C: 在“经典树种”标签的上方 D: 在“经典树种”标签的下方", "answer": "A"}
+{"image_path": "../images/5/zh/file_zh_4.jpg", "question": "界面中哪个项目位于“文件默认打开应用”正下方？ A: 版本号 B: 显示隐藏文件 C: 功能项 D: 最近页显示截图录屏与相机文件", "answer": "B"}
+{"image_path": "../images/5/zh/message_zh_4.jpg", "question": "界面中哪个元素位于“位置解析功能”切换按钮的正上方？ A: 第三方信息共享清单 B: 收集个人信息明示清单 C: 个人信息保护政策 D: 用户同意选项", "answer": "A"}
+{"image_path": "../images/5/zh/phone_zh_4.jpg", "question": "哪个选项在“自动接听延时”下面？ A: 按电源键结束通话 B: 连接外部设备时自动接听 C: 接听/挂断通话 D: 蓝牙耳机、线控耳机等设备", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_4.jpg", "question": "哪个选项在录音文件格式选择菜单中位于“AAC”正下方？ A: 录音云同步 B: MP3 C: WAV D: 图片标记推荐", "answer": "C"}
+{"image_path": "../images/5/zh/forest_zh_4.jpg", "question": "哪个树图标位于地上有散落叶子的橙色树的左边？ A: 树上有粉色花朵和数字10的树 B: 有紫色花的树 C: 有白色云状花的树 D: 有大绿色叶子的树", "answer": "C"}
+{"image_path": "../images/5/zh/manager_zh_4.jpg", "question": "哪个元素位于“隐私保护”正下方？ A: 应用锁 B: 应用隐藏 C: 医疗信息 D: 紧急求助", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_4.jpg", "question": "哪个元素位于屏幕底部中心“景深”文字的正上方？ A: f 2.8 B: 红色录制按钮 C: AI 图标 D: 1080P 图标", "answer": "A"}
+{"image_path": "../images/5/zh/file_zh_5.jpg", "question": "添加按钮相对于一个拿着盒子的人插图的位置是什么？ A: 直接在插图上方 B: 直接在插图左侧 C: 直接在插图下方 D: 直接在插图右侧", "answer": "D"}
+{"image_path": "../images/5/zh/message_zh_5.jpg", "question": "哪个图标出现在界面底部的“短信”文本输入字段旁边？ A: 加号图标 B: 发送邮件图标 C: 联系人图标 D: 取消图标", "answer": "A"}
+{"image_path": "../images/5/zh/forest_zh_5.jpg", "question": "哪个元素位于“载入失败”文本的正上方？ A: “常见问题”按钮 B: 一个表示硬币的绿色图标 C: 一个商店的插图 D: 菜单栏图标", "answer": "C"}
+{"image_path": "../images/5/zh/camera_zh_5.jpg", "question": "什么位于标记为“夜景”选项的正上方？ A: 相机图标 B: 网格覆盖 C: 1:1比例图标 D: 比例选项（0.6, 1x, 2）", "answer": "D"}
+{"image_path": "../images/5/zh/record_zh_5.jpg", "question": "在移动界面中，“录音自动同步”开关下方直接是什么元素？ A: “录音云同步”标题 B: “允许使用移动网络同步”开关 C: 返回箭头图标 D: 底部的菜单图标", "answer": "B"}
+{"image_path": "../images/5/zh/manager_zh_5.jpg", "question": "“支付保护”开关相对于屏幕上显示的时间在哪里？ A: 直接在时间下面 B: 直接在时间上面 C: 在时间右边 D: 在时间左边", "answer": "A"}
+{"image_path": "../images/5/zh/manager_zh_6.jpg", "question": "“一键优化”按钮相对于“应用管理”部分的位置在哪里？ A: 直接上方 B: 直接下方 C: 直接左侧 D: 直接右侧", "answer": "A"}
+{"image_path": "../images/5/zh/camera_zh_6.jpg", "question": "哪个元素位于界面中“手势拍照”开关的正上方？ A: 触屏拍照开关 B: 拍摄方式返回箭头 C: 点击预览画面拍摄照片文本 D: 电池图标", "answer": "A"}
+{"image_path": "../images/5/zh/forest_zh_6.jpg", "question": "哪个元素位于截图的左上角？ A: 累积专注时长：1467分钟 B: 年选择下拉菜单 C: 总览 D: 返回箭头", "answer": "C"}
+{"image_path": "../images/5/zh/record_zh_6.jpg", "question": "选择“标准录音 1”的复选框相对于项目的文本信息位于哪里？ A: 在文本信息上方 B: 在文本信息右侧 C: 在文本信息下方 D: 在文本信息左侧", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_6.jpg", "question": "界面上哪个项目位于“横幅”这个词的正上方？ A: 绿色圆圈 B: 红色圆圈 C: 灰色矩形 D: 通知图标", "answer": "B"}
+{"image_path": "../images/5/zh/message_zh_6.jpg", "question": "哪个元素位于“无收藏信息”文本的正上方？ A: 返回箭头 B: 一个人伸手摘星星的插图 C: 三个竖点 D: 时间显示", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_6.jpg", "question": "哪个元素位于“抖音专清”选项的正上方？ A: 照片 B: QQ专清 C: 微信专清 D: 安装包", "answer": "C"}
+{"image_path": "../images/5/zh/phone_zh_7.jpg", "question": "哪个设置选项位于“拨号盘搜索”设置的正上方？ A: 漫游拨号助理 B: 来电闪光灯 C: 更多设置 D: “来电闪光灯”的切换开关", "answer": "A"}
+{"image_path": "../images/5/zh/manager_zh_7.jpg", "question": "哪个选项位于界面上“清理规则自动更新”正下方？ A: 自动清理垃圾 B: 病毒库自动更新 C: 应用专项清理提醒 D: 拦截名单自动更新", "answer": "B"}
+{"image_path": "../images/5/zh/forest_zh_7.jpg", "question": "“种植”按钮相对于“种植真树”文本的位置是什么？ A: 上方并且在左侧 B: 下方并且在右侧 C: 直接在上方 D: 直接在下方", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_7.jpg", "question": "“水印”按钮在“水印应用于”部分的哪个位置？ A: 直接上方 B: 右侧 C: 直接下方 D: 左侧", "answer": "A"}
+{"image_path": "../images/5/zh/message_zh_7.jpg", "question": "“左滑删除”开关相对于“恶意网址识别”开关的位置是什么？ A: 在同一垂直列中直接在其下方。 B: 在同一垂直列中直接在其上方。 C: 在同一水平行中直接在其右侧。 D: 在同一水平行中直接在其左侧。", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_7.jpg", "question": "“标准录音 1”播放按钮相对于“全部录音”标题的位置在哪里？ A: 直接在“全部录音”标题上方 B: 直接在“全部录音”标题下方 C: 在“标准录音 1”标签的右侧 D: 在屏幕的最底部", "answer": "C"}
+{"image_path": "../images/5/zh/file_zh_7.jpg", "question": "哪个元素位于“抖音专清”正上方？ A: “微信专清”的“前往”按钮 B: “深度清理”部分 C: “QQ专清” D: “微信专清”", "answer": "D"}
+{"image_path": "../images/5/zh/manager_zh_8.jpg", "question": "界面上直接位于“重新扫描”按钮上方的是什么？ A: 文本“腾讯、安天等提供技术支持，智能护盾判定最终结果” B: 时间“19:15” C: Wi-Fi图标 D: 通知铃铛图标", "answer": "A"}
+{"image_path": "../images/5/zh/message_zh_8.jpg", "question": "“开放源代码许可”按钮相对于“信息”应用图标的位置在哪里？ A: 在“信息”应用图标上方 B: 在“信息”应用图标左侧 C: 在“信息”应用图标下方 D: 在“信息”应用图标右侧", "answer": "C"}
+{"image_path": "../images/5/zh/forest_zh_8.jpg", "question": "在此界面中，哪个元素位于“好友”选项的正下方？ A: 成就 B: 商店 C: 种植真树 D: 项目标签", "answer": "A"}
+{"image_path": "../images/5/zh/file_zh_8.jpg", "question": "搜索框右边直接是什么元素？ A: 搜索历史 B: 取消 C: 垃圾桶图标 D: Screenshot", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_8.jpg", "question": "哪个元素位于顶部“1:1”图标的右侧？ A: AI图标 B: 叉号(X)图标 C: 计时器图标 D: “设置”文本", "answer": "B"}
+{"image_path": "../images/5/zh/record_zh_8.jpg", "question": "界面中哪个元素位于“标记”按钮的右侧？ A: 取消 B: 暂停 C: 图片标记 D: 保存", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_8.jpg", "question": "哪个消息选项位于“请稍等，我马上到。”的正上方？ A: 稍后给您回电话。 B: 现在不方便接听，有什么事吗？ C: 现在不方便接听，稍后联系。 D: 回复短信。", "answer": "A"}
+{"image_path": "../images/5/zh/manager_zh_9.jpg", "question": "界面中哪个元素位于“验证码安全检测”部分的正下方？ A: 微信 B: 系统安全检测 C: 应用安全检测 D: UnionPay", "answer": "C"}
+{"image_path": "../images/5/zh/message_zh_9.jpg", "question": "在界面中，“消息”标签在底部导航栏中位于“通知”标签的哪个位置？ A: 在“通知”左边 B: 在“通知”右边 C: 在“通知”标签上方 D: 在“通知”标签下方", "answer": "A"}
+{"image_path": "../images/5/zh/file_zh_9.jpg", "question": "以下哪个文件夹位于“.7934039a”文件夹的正下方？ A: .aaa B: .ad_res C: .Application D: bbb", "answer": "A"}
+{"image_path": "../images/5/zh/phone_zh_9.jpg", "question": "哪个元素位于“国家反诈中心拦截服务”正下方？ A: 拦截来电 B: 白名单 C: 黑名单 D: 拦截时提醒", "answer": "C"}
+{"image_path": "../images/5/zh/forest_zh_9.jpg", "question": "界面中哪个元素位于“深度专注”文本的正上方？ A: 正计时按钮 B: 倒计时按钮 C: 深度专注图标 D: 开始种植文本", "answer": "C"}
+{"image_path": "../images/5/zh/record_zh_9.jpg", "question": "“开放源代码许可”按钮在屏幕上相对于版本信息文本的位置在哪里？ A: 直接在版本信息文本上方 B: 直接在版本信息文本下方 C: 在版本信息文本左侧 D: 在版本信息文本右侧", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_9.jpg", "question": "截图中哪个切换选项位于“美化效果”切换选项的正下方？ A: 保留设置 B: 拍摄模式 C: 专业拍摄 D: 美化效果", "answer": "C"}
+{"image_path": "../images/5/zh/forest_zh_10.jpg", "question": "在移动界面上，什么在\"00:00\"计时器的正上方？ A: 标记为\"学习\"的语言切换按钮 B: 标记为\"569\"的硬币计数器 C: 开始种植今天！按钮 D: 种植按钮", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_10.jpg", "question": "哪个元素位于对话框的底部中心？ A: 取消按钮 B: 删除全部按钮 C: 标准录音 1 复选框 D: 要删除全部录音吗？文本", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_10.jpg", "question": "在截图中，哪个元素位于“智能识别陌生号码”开关的正下方？ A: 快捷标记陌生号码描述 B: “关于”链接 C: “智能识别陌生号码”描述 D: 当前时间显示", "answer": "A"}
+{"image_path": "../images/5/zh/message_zh_10.jpg", "question": "界面中哪个选项位于“通话”标签的右侧？ A: 选择项目 B: 群组 C: 联系人 D: 无群组", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_10.jpg", "question": "哪个元素位于标记为“允许访问本设备文件”的切换按钮正下方？ A: 收集个人信息明示清单 B: 连接密码 C: 登录cloud.oppo.com D: 隐私", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_10.jpg", "question": "界面上哪个选项位于“电影”元素的正下方？ A: 微距 B: 全景 C: 超级文本 D: 萌拍", "answer": "A"}
+{"image_path": "../images/5/zh/manager_zh_10.jpg", "question": "在“手机管家服务”开关的正下方是什么？ A: 撤回个人信息保护政策同意按钮 B: 个性化内容推荐部分 C: 个人信息保护政策链接 D: 手机管家用户协议链接", "answer": "B"}
+{"image_path": "../images/5/zh/manager_zh_11.jpg", "question": "哪个元素位于“手机管家”标志图标的正上方？ A: “开放源代码许可”按钮 B: 显示时间和通知的状态栏 C: 文本“关于手机管家” D: 文本“版本: 15.21.4”", "answer": "C"}
+{"image_path": "../images/5/zh/file_zh_11.jpg", "question": "界面上哪个元素位于“允许使用移动数据上传/下载”切换开关的左侧？ A: 显示为“20:56”的时间 B: 文本“管理云空间” C: 返回箭头图标 D: 文本“允许使用移动数据上传/下载”", "answer": "D"}
+{"image_path": "../images/5/zh/record_zh_11.jpg", "question": "“不保存”选项相对于“保存”选项在对话框中的相对位置是什么？ A: 在“保存”选项上方 B: 在“保存”选项下方 C: 在“保存”选项左侧 D: 在“保存”选项右侧", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_11.jpg", "question": "'语音信箱'元素与位置4的'添加'元素之间的空间关系是什么？ A: 语音信箱在位置4的正上方。 B: 语音信箱在位置4的正下方。 C: 语音信箱在位置4的左边。 D: 语音信箱在位置4的右边。", "answer": "A"}
+{"image_path": "../images/5/zh/forest_zh_11.jpg", "question": "“云端同步”选项在界面中相对于“专业版 Forest”选项的位置在哪里？ A: 直接在“礼物中心”选项下方 B: 在“专业版 Forest”选项上方 C: 在“礼物中心”选项右侧 D: 在“专业版 Forest”选项下方", "answer": "D"}
+{"image_path": "../images/5/zh/message_zh_11.jpg", "question": "在截图中，哪个选项位于下拉菜单中“我的收藏”正下方？ A: 编辑 B: 设置 C: 骚扰拦截 D: 全部已读", "answer": "C"}
+{"image_path": "../images/5/zh/camera_zh_11.jpg", "question": "“画面比例”标签相对于“照片”模式按钮的位置是什么？ A: 上方稍微偏右 B: 正上方 C: 下方偏左 D: 正下方", "answer": "A"}
+{"image_path": "../images/5/zh/phone_zh_5.jpg", "question": "哪个选项正确描述了“充流量”元素相对于“充话费”元素的位置？ A: 左上方 B: 右上方 C: 正下方 D: 右下方", "answer": "D"}
+{"image_path": "../images/5/zh/record_zh_12.jpg", "question": "“全部录音”标签相对于时间指示器“16:01”位于哪里？ A: 直接在时间指示器上方 B: 直接在时间指示器下方 C: 在时间指示器右侧 D: 在时间指示器左侧", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_12.jpg", "question": "“添加应用”按钮在示例图像的哪个位置？ A: 直接在图像上方 B: 直接在图像下方 C: 在图像左侧 D: 在图像右侧", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_12.jpg", "question": "哪个菜单选项在“来电短信回复”上方？ A: 来电样式 B: 快速拨号 C: 接听与挂断 D: 通话录音", "answer": "A"}
+{"image_path": "../images/5/zh/forest_zh_12.jpg", "question": "哪个元素位于屏幕顶部“槲寄生花环”文本的正下方？ A: 槲寄生花环的描述 B: 指示15:22的时钟 C: 槲寄生花环的动画图像 D: “150”硬币费用显示", "answer": "A"}
+{"image_path": "../images/5/zh/camera_zh_12.jpg", "question": "界面中哪个设置在“记录地理位置”上方？ A: 参考线 B: 保存自拍镜像 C: 保留设置 D: 快门声音", "answer": "B"}
+{"image_path": "../images/5/zh/message_zh_12.jpg", "question": "在移动界面截图中，“通知”标签在底部导航栏的右侧是什么？ A: 红色圆圈内的“+”图标 B: 方形图标 C: 圆形图标 D: “消息”标签", "answer": "A"}
+{"image_path": "../images/5/zh/camera_zh_13.jpg", "question": "哪个选项在“收集个人信息明示清单”下面？ A: 隐私保护政策 B: 开放源代码许可 C: 位置信息服务 D: 关于相机", "answer": "C"}
+{"image_path": "../images/5/zh/file_zh_13.jpg", "question": "哪个选项在“云盘”下面？ A: 清理存储 B: 私密保险箱 C: 管理功能 D: 腾讯文档", "answer": "A"}
+{"image_path": "../images/5/zh/phone_zh_13.jpg", "question": "哪个元素在移动界面上直接位于“联系人”下方？ A: 导入 SIM 卡联系人 B: 云同步暂停 C: 本机 D: 导入到以下位置", "answer": "B"}
+{"image_path": "../images/5/zh/record_zh_13.jpg", "question": "在给定的移动用户界面中，哪个操作按钮位于底部导航栏的最右边？ A: 分享 B: 重命名 C: 设为铃声 D: 删除", "answer": "D"}
+{"image_path": "../images/5/zh/forest_zh_13.jpg", "question": "在移动界面中，哪个成就图标位于“种下树苗”成就的正上方？ A: Expert Planter B: Adept Planter C: Apprentice Planter D: Novice Planter", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_14.jpg", "question": "“扬声器播放”按钮相对于“标准录音 1”条目的位置在哪里？ A: 正上方 B: 下方并且在右侧 C: 正下方 D: 上方并且在左侧", "answer": "B"}
+{"image_path": "../images/5/zh/camera_zh_14.jpg", "question": "哪个元素位于标记为“照片”的模式选择器的左侧？ A: 夜景 B: 视频 C: 人像 D: 闪光灯", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_14.jpg", "question": "哪个选项位于列表底部且没有分配默认设置？ A: 浏览器 B: 文本文档 C: 桌面 D: 信息", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_14.jpg", "question": "界面底部“通话”图标的正上方是什么元素？ A: 单词“通话” B: 数字“9” C: 短语“拼音9键搜索” D: 三点菜单图标", "answer": "D"}
+{"image_path": "../images/5/zh/record_zh_15.jpg", "question": "菜单打开时，哪个元素位于“设置”菜单项的正下方？ A: “编辑”菜单项 B: “标准录音 1”列表项 C: 播放按钮 D: 时钟图标", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_15.jpg", "question": "“去开启”按钮相对于“取消”按钮位于哪里？ A: 右边 B: 左边 C: 正下方 D: 正上方", "answer": "A"}
+{"image_path": "../images/5/zh/file_zh_15.jpg", "question": "哪个元素位于截图中“文件管理”文本的正下方？ A: 开放源代码许可 B: 关于文件管理 C: 文件夹图标 D: 版本：15.10.26", "answer": "D"}
+{"image_path": "../images/5/zh/phone_zh_16.jpg", "question": "图中数字“8”正上方的元素是什么？ A: 数字“7” B: 数字“5” C: 文本“JKL” D: 文本“WXYZ”", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_16.jpg", "question": "哪个按钮位于手机屏幕顶部？ A: 撤回个人信息保护政策同意 B: 个人信息保护政策 C: 隐私 D: 返回箭头", "answer": "B"}
+{"image_path": "../images/5/zh/record_zh_16.jpg", "question": "在筛选菜单中，哪个选项位于“全部录音”选项的正下方？ A: 通话录音 B: 取消 C: 最近删除 D: 筛选录音文本", "answer": "A"}
+{"image_path": "../images/5/zh/phone_zh_17.jpg", "question": "哪个元素位于导入联系人对话框列表的顶部？ A: 导入其他设备的联系人 B: 导入 SIM 卡联系人 C: 同步其他账号联系人 D: 导入存储设备中的 vCard 名片", "answer": "B"}
+{"image_path": "../images/5/zh/file_zh_17.jpg", "question": "“无内容”文本相对于举起手臂的人的插图位于哪里？ A: 直接在人的手臂下方 B: 在人的头上方 C: 在人的身体左侧 D: 在人伸手去拿的文件夹内", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_17.jpg", "question": "哪个选项位于界面上的“取消”按钮正上方？ A: 采访 B: 会议 C: 标准 D: 录音云同步", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_18.jpg", "question": "界面上哪个元素位于“隐私”标题的正下方？ A: 撤回个人信息保护政策同意 B: 录音个人信息保护政策 C: 电池图标 D: 导航栏", "answer": "B"}
+{"image_path": "../images/5/zh/phone_zh_18.jpg", "question": "在界面中，“查看”选项的正下方是什么？ A: 导入存储设备中的 vCard 名片 B: 导入 SIM 卡联系人 C: 同步其他账号联系人 D: SIM 卡异常，请检查后重试", "answer": "B"}
+{"image_path": "../images/5/zh/record_zh_19.jpg", "question": "界面上哪个元素直接位于“取消”按钮上方？ A: “不取消”按钮 B: “录音隐私声明”文本 C: 返回箭头图标 D: 电池百分比指示器", "answer": "A"}
+{"image_path": "../images/5/zh/record_zh_20.jpg", "question": "哪个元素位于“录音文件格式”的右边？ A: MP3 B: 仅 WLAN 下 C: 标准模式 D: 已开启", "answer": "A"}
+{"image_path": "../images/2/zh/calendar_zh_1.png", "question": "在周视图中，哪一天有安排的事件，该事件在一天中的相对位置是什么？ A: 8周日，在一天的顶部 B: 11周三，在一天的开始附近 C: 13周五，在一天的中间 D: 10周二，在一天的底部", "answer": "B"}
+{"image_path": "../images/2/zh/calendar_zh_2.png", "question": "哪个元素位于“全天”切换开关的正下方？ A: “开始”日期字段 B: “结束”日期字段 C: “标题”输入字段 D: “位置或视频通话”输入字段", "answer": "A"}
+{"image_path": "../images/2/zh/calendar_zh_3.png", "question": "哪个元素位于“重复”下拉菜单的正下方？ A: “提醒”部分 B: 键盘 C: “结束”日期字段 D: “添加”按钮", "answer": "A"}
+{"image_path": "../images/2/zh/calendar_zh_4.png", "question": "哪个元素位于“结束”字段下方的“编辑日程”对话框中？ A: 行程时间 B: 重复 C: 提醒 D: 添加附件...", "answer": "A"}
+{"image_path": "../images/2/zh/calendar_zh_5.png", "question": "在事件详情弹出窗口中，哪个元素位于“编辑”按钮的右侧？ A: “删除日程”选项 B: “日历”标签 C: 日期“2025年6月11日 星期三” D: 时间“12:00 – 13:00”", "answer": "C"}
+{"image_path": "../images/2/zh/calendar_zh_6.png", "question": "哪一天有预定事件，与周四相比它的相对位置是什么？ A: 周二，提前一天 B: 周三，提前一天 C: 周五，延后一天 D: 周日，提前三天", "answer": "B"}
+{"image_path": "../images/2/zh/calendar_zh_7.png", "question": "哪个月份在包含红色日期的月份的右边？ A: 七月 B: 五月 C: 八月 D: 四月", "answer": "A"}
+{"image_path": "../images/2/zh/calendar_zh_8.png", "question": "在事件详情部分，“日历”标签右侧直接显示的元素是什么？ A: 日期“2025年6月11日 星期三” B: 时间“12:00 – 13:00” C: 紫色圆圈图标 D: 单词“编辑”", "answer": "C"}
+{"image_path": "../images/2/zh/calendar_zh_9.png", "question": "在事件创建面板中，哪个元素位于“新建日程”文本框的右侧？ A: “添加”按钮 B: “位置或视频通话”字段 C: “全天”切换开关 D: “重复”下拉菜单", "answer": "A"}
+{"image_path": "../images/2/zh/calendar_zh_10.png", "question": "哪个元素位于界面顶部“周”按钮的右侧？ A: 月 B: 年 C: 日 D: 搜索栏", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_1.png", "question": "哪个元素位于“次数”列标题的右侧？ A: 分段 B: 累计 C: 启动按钮 D: 世界时钟", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_2.png", "question": "哪个元素位于计时器倒计时的正下方但不在屏幕中央？ A: 继续按钮 B: 计时结束时启用选项 C: 完成按钮 D: 雷达选项", "answer": "D"}
+{"image_path": "../images/2/zh/clock_zh_3.png", "question": "哪个元素位于屏幕顶部中心的「闹钟」标签右侧？ A: 电池图标 B: Wi-Fi信号指示器 C: 加号（+）图标 D: 时间显示（19:51）", "answer": "C"}
+{"image_path": "../images/2/zh/clock_zh_4.png", "question": "哪个元素位于界面右上角“铃声”标题的左侧？ A: 返回按钮 B: 编辑按钮 C: 铃声部分 D: 选取歌曲选项", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_5.png", "question": "哪个元素位于“计时结束时启用”选项的正右方？ A: 开始按钮 B: 雷达选项 C: 秒表标签 D: 完成按钮", "answer": "B"}
+{"image_path": "../images/2/zh/clock_zh_6.png", "question": "哪个声音选项在列表中位于“海边”正下方？ A: 欢乐时光 B: 缓慢上升 C: 急板 D: 煮茶", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_7.png", "question": "哪个城市的时钟在界面上位于巴黎的右侧？ A: 莫斯科 B: 北京 C: 伦敦 D: 东京", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_8.png", "question": "界面上哪个城市的时钟位于伦敦时钟的正右方？ A: 巴黎 B: 莫斯科 C: 纽约 D: 北京", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_9.png", "question": "在闹钟设置面板中，哪个元素位于“铃声”选项的正下方？ A: 稍后提醒 B: 标签 C: 重复 D: 存储", "answer": "A"}
+{"image_path": "../images/2/zh/clock_zh_10.png", "question": "哪个元素位于屏幕底部“闹钟”标签的右侧？ A: 秒表 B: 世界时钟 C: 计时器 D: 编辑", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_1.png", "question": "哪个元素位于圆形对话气泡的正上方和圆形的下方？ A: 箭头 B: 星形 C: 正方形 D: 菱形", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_2.png", "question": "哪个元素位于上下文菜单中“锁定”选项的右侧？ A: 锁图标 B: 铅笔图标 C: 垃圾桶图标 D: 复制图标", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_3.png", "question": "哪个元素位于“选择”按钮的右侧？ A: 搜索栏 B: 电池图标 C: 网格图标 D: 铅笔图标", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_4.png", "question": "哪个元素位于侧边栏“最近使用”部分的右侧？ A: 搜索栏 B: “所有看板”部分 C: 最近笔记缩略图 D: “共享”部分", "answer": "C"}
+{"image_path": "../images/2/zh/freeform_zh_5.png", "question": "哪个选项位于菜单中“个人收藏”选项的正下方？ A: 查找 B: 重命名 C: 复制 D: 隐藏网格", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_6.png", "question": "哪个元素位于下拉菜单中“相机”选项的右侧？ A: 链接 B: 扫描 C: 一个相机图标 D: 插入自...", "answer": "C"}
+{"image_path": "../images/2/zh/freeform_zh_7.png", "question": "哪个元素位于文本框上方，显示“轻点两下输入文本”？ A: 字体大小选择器 B: 撤销按钮 C: 分享按钮 D: 笑脸图标", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_8.png", "question": "在协作菜单中，哪个元素位于“邮件”图标的右侧？ A: 信息 B: QQ C: 提醒事项 D: Zoom", "answer": "B"}
+{"image_path": "../images/2/zh/freeform_zh_9.png", "question": "在下拉菜单中，哪个元素位于“隐藏网格”选项的右侧？ A: “200%”缩放选项 B: 界面的网格区域 C: “75%”缩放选项 D: 电池图标", "answer": "B"}
+{"image_path": "../images/2/zh/freeform_zh_10.png", "question": "哪个元素位于“用手指涂画”切换开关的正下方？ A: 触控笔设置... B: 自动最小化切换开关 C: 颜色选择圆圈 D: 撤销按钮", "answer": "A"}
+{"image_path": "../images/2/zh/freeform_zh_11.png", "question": "哪个元素位于侧边栏“最近使用”类别的右侧？ A: “已共享”类别 B: 数字“1” C: “个人收藏”类别 D: 搜索栏", "answer": "B"}
+{"image_path": "../images/2/zh/home_zh_1.png", "question": "哪个应用图标位于“微信”应用的左侧？ A: Freeform B: QQ C: Calendar D: Weather", "answer": "B"}
+{"image_path": "../images/2/zh/home_zh_2.png", "question": "哪个应用图标位于“Procreate”应用的正右方和“QQ”应用的下方？ A: 通讯录 B: 哔哩哔哩 C: 无边记 D: 微信", "answer": "A"}
+{"image_path": "../images/2/zh/home_zh_3.png", "question": "哪个小部件位于“Beijing 26°”天气小部件的正下方？ A: “所有收件箱”小部件 B: “继续播放”小部件 C: “开始听播客”小部件 D: “星期四 19”日历小部件", "answer": "B"}
+{"image_path": "../images/2/zh/home_zh_4.png", "question": "哪个元素位于“Beijing 26°”天气小部件的正下方？ A: “继续播放”媒体控制 B: “所有收件箱”消息部分 C: “开始听播客”按钮 D: 显示“星期四 19”的日期小部件", "answer": "A"}
+{"image_path": "../images/2/zh/home_zh_5.png", "question": "哪个应用图标位于“哔哩哔哩”应用的右边并且在“微信”应用的下面？ A: 通讯录 B: App Store C: Goodnotes D: Freeform", "answer": "D"}
+{"image_path": "../images/2/zh/home_zh_6.png", "question": "哪个应用图标位于“邮件”应用的右侧和“天气”应用的左侧？ A: 图书 B: Procreate C: 音乐 D: 地图", "answer": "A"}
+{"image_path": "../images/2/zh/home_zh_7.png", "question": "哪个类别位于「工具」类别的正下方并且在「效率与财务」类别的右边？ A: 信息与阅读 B: 社交 C: 创意 D: 娱乐", "answer": "B"}
+{"image_path": "../images/2/zh/home_zh_8.png", "question": "哪个应用位于“播客”应用正下方并且在“查找”应用的右边？ A: 快捷指令 B: 时钟 C: 股市 D: 语音备忘录", "answer": "A"}
+{"image_path": "../images/2/zh/home_zh_9.png", "question": "哪个元素位于「专注模式」图标的右侧？ A: 亮度滑块 B: 音量控制 C: 飞行模式切换 D: 勿扰模式图标", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_1.png", "question": "哪个元素位于“设置联系人名片”文本的右侧？ A: 完成 B: 打开我的联系人名片 C: “地图”使用联系人名片上的家庭、工作和学校地址 D: 联系人名片图标", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_2.png", "question": "哪个元素位于“新指南”文本的右侧？ A: 创建 B: 取消 C: 0个地点 D: 地图视图", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_3.png", "question": "哪个元素位于“最近搜索”部分的正下方？ A: 我的指南部分 B: 朗特惠尼标签 C: 美国标签 D: 加拿大标签", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_4.png", "question": "哪个元素位于“选择地点”对话框的右侧？ A: 报告菜单 B: 显示加拿大和美国的地图 C: 键盘 D: 电池图标", "answer": "B"}
+{"image_path": "../images/2/zh/map_zh_5.png", "question": "哪个元素位于“最近搜索”部分的正下方和“我的指南”部分的正上方？ A: 新指南 B: 哈尔滨工业大学科学园 C: 共享我的位置 D: 标记我的位置", "answer": "B"}
+{"image_path": "../images/2/zh/map_zh_6.png", "question": "哪个元素位于“添加车牌”文本的正下方？ A: 继续按钮 B: 稍后设置链接 C: 地图将与服务伙伴合作... D: XXX - XX车牌图标", "answer": "C"}
+{"image_path": "../images/2/zh/map_zh_7.png", "question": "哪个元素位于弹出对话框中“添加到‘地图’”按钮的右侧？ A: “发送”按钮 B: 地图预览部分 C: “取消”按钮 D: 文本“你想向此位置添加什么内容？”", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_8.png", "question": "哪个元素位于“报告街道问题”选项的正下方？ A: 报告地点问题 B: 添加到“地图” C: 取消 D: 发送", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_9.png", "question": "哪个元素位于“避开收费站”切换开关的正下方？ A: 避开高速公路 B: 避开楼梯 C: 电动自行车 D: 地铁与轻轨", "answer": "A"}
+{"image_path": "../images/2/zh/map_zh_10.png", "question": "哪个元素位于「隔空投送」图标的右侧？ A: 复制部分 B: 加利福尼亚和内华达之间的边界 C: 「信息」图标 D: 「邮件」图标", "answer": "C"}
+{"image_path": "../images/2/zh/note_zh_1.png", "question": "哪个元素位于“用手指涂画”开关的正下方？ A: 触控笔设置... B: 自动最小化开关 C: 颜色选择圆圈 D: 橡皮擦图标", "answer": "A"}
+{"image_path": "../images/2/zh/note_zh_2.png", "question": "哪个元素位于分享菜单中“标记”选项的右侧？ A: 拷贝 B: 一个类似铅笔和纸的图标 C: 存储到“文件” D: 打印", "answer": "B"}
+{"image_path": "../images/2/zh/note_zh_3.png", "question": "哪个元素位于下拉菜单中“扫描文本”选项的正下方？ A: 拍照或录像 B: 一个分享笔记的图标 C: 扫描文稿 D: 选取照片或视频", "answer": "A"}
+{"image_path": "../images/2/zh/note_zh_4.png", "question": "哪个元素位于备注预览中“1”的右下角？ A: 搜索栏 B: 时间戳“19:35” C: 文本“无附加文本” D: “备忘录”标题", "answer": "C"}
+{"image_path": "../images/2/zh/note_zh_5.png", "question": "哪个元素位于文本格式图标（Aa）右侧？ A: 撤销箭头 B: 待办事项列表创建图标 C: 表格创建图标 D: 相机图标", "answer": "B"}
+{"image_path": "../images/2/zh/note_zh_6.png", "question": "哪个元素位于“排序方式”下拉菜单的右侧？ A: “按日期分组”选项 B: “查看附件”选项 C: “默认（编辑日期）”选项 D: “默认（编辑日期）”选项", "answer": "D"}
+{"image_path": "../images/2/zh/note_zh_7.png", "question": "哪个元素位于搜索栏的左侧？ A: 电池图标 B: 「新建备忘录」按钮 C: 「表情符号」图标 D: 时间显示", "answer": "B"}
+{"image_path": "../images/2/zh/note_zh_8.png", "question": "在自定义菜单中，哪个元素位于“自定”选项的右侧？ A: 完成 B: 还原 C: 拖移来移除项目 D: 相机图标", "answer": "A"}
+{"image_path": "../images/2/zh/note_zh_9.png", "question": "哪个元素位于侧边栏中“含标签的备忘录”选项的右侧？ A: 搜索栏 B: 键盘 C: “含涂鸦的备忘录”选项 D: 主备忘录编辑区域", "answer": "D"}
+{"image_path": "../images/2/zh/note_zh_10.png", "question": "哪个元素位于下拉菜单中“横线与网格”选项的右侧？ A: 删除 B: 移动备忘录 C: 网格图标 D: 自定工具栏", "answer": "C"}
+{"image_path": "../images/2/zh/note_zh_11.png", "question": "哪个元素位于“文件夹”部分的右侧并在备注内容的上方？ A: “备忘录”标题 B: 电池图标 C: “编辑”按钮 D: 时钟图标", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_1.png", "question": "在通用设置菜单中，哪个设置位于「隔空播放与接力」的正下方？ A: 画中画 B: iPad储存空间 C: 后台App刷新 D: 日期与时间", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_2.png", "question": "哪个设置位于左侧边栏中“控制中心”选项的正上方？ A: 通用 B: 屏幕使用时间 C: 专注模式 D: 显示与亮度", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_3.png", "question": "哪个元素位于“手写”按钮的右侧？ A: 删除 B: 选择 C: 插入 D: 组合", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_4.png", "question": "哪个元素位于“共享订阅项目”部分的正下方？ A: 共享购买项目 B: 设置家长控制 C: 继续按钮 D: 取消链接", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_5.png", "question": "哪个元素位于“iCloud照片”部分的正下方？ A: “最近删除”相簿 B: Goodnotes C: 微信 D: 控制中心", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_6.png", "question": "在自动下载部分中，哪个设置位于“App 更新”正下方？ A: App 中的内容 B: App 下载 C: 视频自动播放 D: 语言", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_7.png", "question": "哪个设置位于左侧边栏菜单中“专注模式”正下方？ A: 屏幕使用时间 B: 通用 C: 控制中心 D: 显示与亮度", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_8.png", "question": "在“显示与亮度”菜单中，哪个设置位于“文字大小”选项的正下方？ A: 粗体文本 B: 夜览 C: 原彩显示 D: 自动锁定", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_9.png", "question": "哪个设置位于隐私与安全性菜单中直接在“提醒事项”下方和“蓝牙”上方？ A: 本地网络 B: 照片 C: 麦克风 D: 语音识别", "answer": "B"}
+{"image_path": "../images/2/zh/setting_zh_10.png", "question": "哪个设置位于“显示与文字大小”正下方和“朗读内容”正上方？ A: 动态效果 B: 口述影像 C: 缩放 D: 指针控制", "answer": "A"}
+{"image_path": "../images/2/zh/setting_zh_11.png", "question": "在声音菜单中，哪个设置位于“电话铃声”选项的正下方？ A: 短信铃声 B: 收到新邮件 C: 发送邮件 D: 日历提醒", "answer": "A"}
+{"image_path": "../images/2/zh/weather_zh_1.png", "question": "哪个元素位于“风”部分的右侧？ A: 能见度 B: 10日天气预报 C: 空气质量地图 D: 紫外线指数", "answer": "A"}
+{"image_path": "../images/2/zh/weather_zh_2.png", "question": "哪个元素位于“彩虹”选项的正下方，在“其他天气状况”部分？ A: 闪电 B: 冰雹 C: 描述 D: 雾霾", "answer": "A"}
+{"image_path": "../images/2/zh/weather_zh_3.png", "question": "哪个元素位于「风」部分的右侧并且在气压表上方？ A: 「10日天气预报」 B: 「空气质量地图」 C: 「每日概要」文本 D: 温度刻度", "answer": "B"}
+{"image_path": "../images/2/zh/weather_zh_4.png", "question": "哪个元素位于“空气质量”部分的右侧？ A: 每小时天气预报 B: 空气质量地图 C: 10日天气预报 D: 搜索城市或机场", "answer": "B"}
+{"image_path": "../images/2/zh/weather_zh_5.png", "question": "在详细天气预报中，哪个元素位于“气温”标签的右侧？ A: 关闭按钮 (X) B: 日期选择区域 C: 气压计 D: 每日概要部分", "answer": "A"}
+{"image_path": "../images/2/zh/weather_zh_6.png", "question": "哪个元素位于下拉菜单中“编辑列表”选项的正下方？ A: 通知 B: 摄氏度 C: 华氏度 D: 报告问题", "answer": "A"}
+{"image_path": "../images/2/zh/weather_zh_7.png", "question": "哪个元素位于“能见度”部分的右侧，气压表的上方？ A: 10日天气预报 B: 空气质量地图 C: 每日概要文本 D: 温度图表", "answer": "B"}
+{"image_path": "../images/2/zh/weather_zh_8.png", "question": "哪个元素位于“紫外线指数”部分的右侧并在“空气质量图”下方？ A: 10日天气预报 B: 空气质量文本 C: 显示997百帕的气压表 D: 日期“2025年6月22日星期日”", "answer": "C"}
+{"image_path": "../images/2/zh/weather_zh_9.png", "question": "哪个元素位于反馈对话框中“气温”部分的正下方？ A: “提交”按钮 B: “比较准确”选项 C: “多云”条件 D: “10日天气预报”部分", "answer": "B"}
+{"image_path": "../images/2/zh/weather_zh_10.png", "question": "哪个元素位于中央弹出窗口中“日出”时间的右侧？ A: “日落”时间 B: 关闭按钮 (X) C: 图表区域 D: “第一束光”时间", "answer": "B"}
+{"image_path": "../images/4/zh/Gmail_zh_4.jpg", "question": "哪个设置已启用并位于“会话列表显示密度”设置的正上方？ A: 主题背景 B: 会话视图 C: 管理通知 D: 滑动操作", "answer": "B"}
+{"image_path": "../images/4/zh/Gmail_zh_5.jpg", "question": "“深色”选项在主题选择弹出窗口中相对于“系统默认设置”选项的位置是什么？ A: 上方 B: 下方 C: 左侧 D: 右侧", "answer": "A"}
+{"image_path": "../images/4/zh/Gmail_zh_6.jpg", "question": "哪个设置位于“收件箱类型”设置的正下方？ A: 通知提示音 B: 通知 C: 管理标签 D: 收件箱类别", "answer": "D"}
+{"image_path": "../images/4/zh/Gmail_zh_8.jpg", "question": "哪个元素位于“撰写电子邮件”占位符文本的正上方？ A: 发件人字段 B: 键盘 C: 收件人字段 D: 主题字段", "answer": "D"}
+{"image_path": "../images/4/zh/Gmail_zh_9.jpg", "question": "在上下文菜单中，哪个选项位于“定时发送”正下方？ A: 帮助和反馈 B: 保存草稿 C: 设置 D: 从通讯录中添加", "answer": "D"}
+{"image_path": "../images/4/zh/google_play_zh_10.jpg", "question": "哪个选项位于“详细了解个性化体验”链接的正下方？ A: Play 保存的数据 B: Play 个性化和使用记录 C: 其他 Play 个性化选项 D: Play 历史记录", "answer": "B"}
+{"image_path": "../images/4/zh/google_play_zh_3.jpg", "question": "哪个元素位于“概览”标签的正下方？ A: 未发现任何有害应用 B: 有可用更新 C: 已使用 192 GB，共 492 GB D: 将应用同步到设备", "answer": "A"}
+{"image_path": "../images/4/zh/google_play_zh_4.jpg", "question": "界面中哪个选项位于“订阅”选项的正下方？ A: 付款方式 B: 设置 C: 兑换代码 D: 预算与开支", "answer": "D"}
+{"image_path": "../images/4/zh/google_play_zh_5.jpg", "question": "哪个元素位于“扫描”按钮的正下方？ A: 近期扫描的应用部分 B: 未发现任何有害应用消息 C: 了解详情链接 D: 设置图标", "answer": "A"}
+{"image_path": "../images/4/zh/google_play_zh_6.jpg", "question": "哪个元素位于“心愿单”部分的正下方？ A: 一个“图书”部分 B: 一个用于添加新书的图标 C: 一个编辑列表的按钮 D: 一个设置菜单", "answer": "A"}
+{"image_path": "../images/4/zh/google_play_zh_7.jpg", "question": "哪个设置位于设置菜单中“家庭”部分的正上方？ A: 购买验证 B: 网络偏好设置 C: 常规 D: 关于", "answer": "A"}
+{"image_path": "../images/4/zh/google_play_zh_8.jpg", "question": "在设置菜单中，哪个设置位于“使用设备位置信息”选项的正上方？ A: Google Play 商店反馈 B: Google Play 免安装体验 C: 通知 D: 账号和设备偏好设置", "answer": "A"}
+{"image_path": "../images/4/zh/twitter_zh_1.jpg", "question": "侧边菜单中哪个菜单项位于“Premium”选项的正下方？ A: 聊天 B: 书签 C: 职位 D: 列表", "answer": "A"}
+{"image_path": "../images/4/zh/twitter_zh_10.jpg", "question": "哪个元素位于“位置”设置中切换开关的左侧？ A: 用户名 B: 切换开关的描述 C: 返回按钮 D: VPN指示器", "answer": "B"}
+{"image_path": "../images/4/zh/twitter_zh_2.jpg", "question": "界面上哪个设置位于“Accessibility”设置的正下方？ A: 语言 B: 数据使用 C: 显示 D: 帐户设置", "answer": "C"}
+{"image_path": "../images/4/zh/twitter_zh_3.jpg", "question": "哪个操作位于个人资料生日信息的正下方？ A: 编辑个人资料 B: 关注5个账户 C: 加入时间 D: 查看帖子", "answer": "C"}
+{"image_path": "../images/4/zh/twitter_zh_4.jpg", "question": "界面中哪个设置位于“Languages”选项的正上方？ A: 辅助功能 B: 显示 C: 数据使用 D: 帐户设置", "answer": "B"}
+{"image_path": "../images/4/zh/twitter_zh_5.jpg", "question": "在个人资料菜单中，哪个菜单项位于“聊天”选项的正上方？ A: Lists B: 职位 C: 书签 D: Monetization", "answer": "A"}
+{"image_path": "../images/4/zh/twitter_zh_6.jpg", "question": "在设置菜单中，哪个设置位于“安全性和账号访问权限”选项的正下方？ A: Premium B: 盈利 C: 隐私与安全 D: 通知", "answer": "A"}
+{"image_path": "../images/4/zh/twitter_zh_7.jpg", "question": "哪个选项位于“账户信息”部分的正下方？ A: 下载你的数据存档 B: 随时更改你的密码 C: 更改你的密码 D: 账户信息", "answer": "C"}
+{"image_path": "../images/4/zh/twitter_zh_8.jpg", "question": "界面上哪个职位名称列在“Project Manager”上方？ A: 产品经理 B: 业务分析师 C: 客户主管 D: 设计师", "answer": "B"}
+{"image_path": "../images/4/zh/twitter_zh_9.jpg", "question": "在通知屏幕上，哪个元素位于用户名的正下方？ A: VPN指示器 B: 偏好设置 C: 返回箭头 D: 筛选器", "answer": "D"}
+{"image_path": "../images/4/zh/Youtube_zh_1.jpg", "question": "界面上哪个元素位于“播放列表”部分的正上方？ A: 账户头像 B: 订阅按钮 C: 历史记录部分 D: “我的视频”按钮", "answer": "C"}
+{"image_path": "../images/4/zh/Youtube_zh_2.jpg", "question": "哪个元素位于“标识名”字段的右侧？ A: 创建频道按钮 B: 相机图标 C: 编辑图标 D: 信息图标", "answer": "C"}
+{"image_path": "../images/4/zh/Youtube_zh_4.jpg", "question": "图表中蓝色条代表的是星期几？ A: 周四 B: 周五 C: 周日 D: 周一", "answer": "D"}
+{"image_path": "../images/4/zh/Youtube_zh_5.jpg", "question": "哪个播放列表位于“新建播放列表”按钮的正上方？ A: 最近添加 B: 稍后观看 C: 赞过的视频 D: 自有", "answer": "C"}
+{"image_path": "../images/4/zh/Youtube_zh_7.jpg", "question": "哪个图标位于“开启通知功能”按钮的正上方？ A: 首页图标 B: 搜索图标 C: 铃铛图标 D: 订阅图标", "answer": "C"}
+{"image_path": "../images/4/zh/Youtube_zh_8.jpg", "question": "哪个设置位于账户设置中“家庭中心”选项的正下方？ A: 试用新的实验性功能 B: 结算与付款 C: 隐私设置 D: 通知", "answer": "D"}
+{"image_path": "../images/4/zh/Youtube_zh_9.jpg", "question": "哪个设置位于设置菜单中“受限模式”选项的正上方？ A: 语音搜索语言 B: 浏览时自动播放视频 C: 位置 D: 应用语言", "answer": "C"}
+{"image_path": "../images/4/zh/Youtube_zh_3.jpg", "question": "“搜索观看记录”栏在“A bizarre probability fact”视频缩略图的哪个位置？ A: 视频缩略图上方 B: 视频缩略图下方 C: 视频缩略图左侧 D: 视频缩略图右侧", "answer": "A"}
+{"image_path": "../images/1/zh/booking_zh_1.jpg", "question": "在选择客人数的行中，哪个输入字段位于蓝色“搜索”按钮的水平中心正上方？ A: “成人”输入字段 B: “儿童”输入字段 C: “客房”输入字段 D: “退房日期”输入字段", "answer": "B"}
+{"image_path": "../images/1/zh/booking_zh_2.jpg", "question": "以下哪个菜单项是在“帮助和支持”部分中列出的最后一个，并出现在“旅行灵感”部分标题之前？ A: 联系客服 B: 上线我的住宿 C: 合作伙伴申诉 D: 季节和假日优惠", "answer": "C"}
+{"image_path": "../images/1/zh/booking_zh_3.jpg", "question": "首尔“蒙德里安首尔梨泰...”酒店卡片中哪个元素与东京酒店卡片中的“9.5 优异的”评级大致处于相同的垂直位置？ A: “Genius”标签 B: 文本“首尔，韩国” C: “8.6 很棒”评级 D: “年中大促”标签", "answer": "C"}
+{"image_path": "../images/1/zh/booking_zh_4.jpg", "question": "以下哪个UI元素最直接与蓝色“Genius”礼盒插图的最右边缘垂直对齐？ A: “注册”链接 B: “寻找热门景点/体验”栏中的尖括号图标（>） C: “国外城市”标签 D: “花费更少”文本在“旅行更多，花费更少”标题中", "answer": "B"}
+{"image_path": "../images/1/zh/booking_zh_6.jpg", "question": "在主照片下方的四项设施网格中，哪个设施与“公寓”设施对角相对？ A: 私人浴室 B: 浴缸 C: 景观 D: 分享图标", "answer": "C"}
+{"image_path": "../images/1/zh/booking_zh_7.jpg", "question": "考虑到主段落中“evolve”一词的水平位置，下面列表中的哪个UI组件与其最直接垂直对齐？ A: 非洲地区的出行限制及建议中的文本“Travel restrictions” B: 亚太地区的出行限制及建议中的下拉箭头图标 (v) C: 欧洲地区的出行限制及建议中的文本“Europe” D: 主标题“政府出行限制及建议”", "answer": "A"}
+{"image_path": "../images/1/zh/booking_zh_8.jpg", "question": "如果从主标题中“遍布全世界”这个词的中心向下画一条垂直线，这条线最接近穿过黄色搜索表单中的哪个元素？ A: “入住日期”字段 B: “退房日期”字段 C: “儿童”输入字段 D: “我要出差”复选框", "answer": "B"}
+{"image_path": "../images/1/zh/booking_zh_9.jpg", "question": "哪个图标与文本行“许多住宿支持免费取消”位于同一水平线上？ A: 蓝色锁与百分号 B: 智能手机图标 C: 坐在椅子上的人图标 D: “简易别墅”图片", "answer": "C"}
+{"image_path": "../images/1/zh/podcast_zh_1.jpg", "question": "“编辑”选项在界面上的资料库菜单中相对于“已存储”部分的位置是什么？ A: 直接在下面 B: 在右边 C: 在上面并且在左边 D: 在最左边", "answer": "B"}
+{"image_path": "../images/1/zh/podcast_zh_2.jpg", "question": "从“主页”标签到侧边栏中的“最新单集”部分的导航顺序是什么？ A: 主页 > 浏览 > 节目 > 最新单集 B: 主页 > 搜索 > 排行榜 > 最新单集 C: 主页 > 节目 > 已存储 > 最新单集 D: 主页 > 资料库 > 最新单集", "answer": "D"}
+{"image_path": "../images/1/zh/podcast_zh_3.jpg", "question": "界面中哪个元素位于“主页”图标的右侧？ A: 播客 B: 浏览 C: 排行榜 D: 搜索", "answer": "B"}
+{"image_path": "../images/1/zh/podcast_zh_4.jpg", "question": "“隐藏已播放的单集”选项相对于“无最新单集”文本的位置在哪里？ A: 直接下面 B: 上面并且在右边 C: 上面并且在左边 D: 直接右边", "answer": "B"}
+{"image_path": "../images/1/zh/booking_zh_5.jpg", "question": "“免费取消”标签在“排序”和“筛选”选项的什么位置？ A: 在“排序”和“筛选”选项的下方 B: 直接在“排序”选项的右边和“筛选”选项的左边 C: 在“排序”和“筛选”选项的上方 D: 在“排序”选项的右边和“筛选”选项的下方", "answer": "A"}
+{"image_path": "../images/1/zh/podcast_zh_5.jpg", "question": "“已下载”选项相对于“资料库”标题在哪里？ A: 在“资料库”标题上方 B: 在“已存储”选项下方 C: 在“最近更新”选项上方 D: 在“资料库”标题右侧", "answer": "B"}
+{"image_path": "../images/1/zh/booking_zh_10.jpg", "question": "哪个货币选项在“为你推荐”部分的正下方？ A: 新加坡元 B: 欧元 C: 加拿大元 D: 美元", "answer": "B"}

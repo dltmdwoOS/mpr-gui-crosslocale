@@ -1,0 +1,7 @@
+2026-11-18T06:24:15Z [rstem6 qwen3_vl_8b] preflight passed
+2026-11-18T06:24:15Z [rstem6 qwen3_vl_8b] smoke started (--max-items 2 = 240 inferences)
+2026-11-18T06:27:05Z [rstem6 qwen3_vl_8b] smoke passed
+2026-11-18T06:27:10Z [rstem6 qwen3_vl_8b] preflight passed
+2026-11-18T06:27:10Z [rstem6 qwen3_vl_8b] ETA check ok: ETA 3.4 h (smoke median x 18960 remaining inferences) vs step timeout 8.0 h
+2026-11-18T06:27:10Z [rstem6 qwen3_vl_8b] full started (18,960 inferences)
+2026-11-18T09:45:04Z [rstem6 qwen3_vl_8b] full done

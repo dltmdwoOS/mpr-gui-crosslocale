@@ -1,0 +1,70 @@
+{
+  "mode": "smoke",
+  "expected": 216,
+  "planned": 216,
+  "output_lines": 216,
+  "unreadable_lines": 0,
+  "unique_success": 216,
+  "unique_failed_last": 0,
+  "missing": 0,
+  "extra": 0,
+  "batch_sizes": {
+    "1": 216
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "parse_rate": 1.0,
+  "by_dimension(n,unparsed)": {
+    "ael": [
+      36,
+      0
+    ],
+    "ap": [
+      36,
+      0
+    ],
+    "au": [
+      36,
+      0
+    ],
+    "rel": [
+      36,
+      0
+    ],
+    "wf": [
+      36,
+      0
+    ],
+    "wi": [
+      36,
+      0
+    ]
+  },
+  "median_s_per_inference": 0.477,
+  "mean_s_per_inference": 0.51,
+  "eta_hours_full_at_median": 10.5,
+  "visual_tokens_max": null,
+  "eta_full_seconds": 37732.05,
+  "model_key": "qwen3_vl_4b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 121,
+      "C": 57,
+      "B": 37,
+      "D": 1
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2093,
+      "max": 2315,
+      "n": 216
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.7269
+  },
+  "warnings": [],
+  "problems": [],
+  "status": "passed"
+}
+GATE passed unique_success=216/216 parse_rate=1.0 unparsed=0 median_s=0.477 eta_full_h=10.5 acc=0.7269

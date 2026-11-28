@@ -1,0 +1,15 @@
+#!/bin/bash
+# fake `hf download <model> --revision <rev>`.
+#  FAIL_DL=<model>: always fails but leaves a partial file.  FAIL_DL_FIRST=<n>: the first n calls fail.
+#  A snapshot that already exists counts as "cached" (no transfer); a real transfer increments $FAKE_STATE/transfers.
+mid=$2; rev=$4
+b="$HF_HOME/hub/models--${mid//\//--}"; mkdir -p "$b/blobs" "$FAKE_STATE"
+if [ -n "${FAIL_DL_FIRST:-}" ]; then
+  c=$(cat "$FAKE_STATE/hf_calls" 2>/dev/null); c=${c:-0}; echo $((c + 1)) > "$FAKE_STATE/hf_calls"
+  [ "$c" -lt "$FAIL_DL_FIRST" ] && { echo "fake transient failure (SSL EOF) call $c"; exit 1; }
+fi
+if [ "$mid" = "${FAIL_DL:-}" ]; then head -c 100000 /dev/zero > "$b/blobs/part.incomplete"; echo "fake download failure"; exit 1; fi
+d="$b/snapshots/$rev"
+if [ -s "$d/config.json" ]; then echo "cached, nothing to transfer"; exit 0; fi
+mkdir -p "$d"; echo '{}' > "$d/config.json"; head -c 1048576 /dev/zero > "$b/blobs/blob"
+t=$(cat "$FAKE_STATE/transfers" 2>/dev/null); echo $(( ${t:-0} + 1 )) > "$FAKE_STATE/transfers"

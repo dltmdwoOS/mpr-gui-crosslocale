@@ -1,0 +1,10 @@
+Accuracy split by whether the method prompt is identical to the O prompt (rendered_prompt equality), per model and condition.
+format: n pairs, method accuracy %, O accuracy % on the same pairs (descriptive, no CI)
+uitars_15_7b M_S unchanged 3429: 62.3 / 62.3; edited 1311: 52.9 / 62.7
+uitars_15_7b M_H unchanged 857: 64.9 / 64.9; edited 3883: 54.8 / 61.9
+qwen3_vl_8b M_S unchanged 347: 70.0 / 70.3; edited 4393: 76.9 / 72.9
+qwen3_vl_8b M_H unchanged 3: 66.7 / 66.7; edited 4737: 78.2 / 72.7
+internvl35_8b M_S unchanged 494: 64.6 / 64.6; edited 4246: 72.6 / 72.3
+internvl35_8b M_H unchanged 19: 42.1 / 42.1; edited 4721: 69.5 / 71.6
+qwen3_vl_4b M_S unchanged 818: 65.3 / 65.3; edited 3922: 75.3 / 72.2
+qwen3_vl_4b M_H unchanged 74: 58.1 / 58.1; edited 4666: 74.2 / 71.2

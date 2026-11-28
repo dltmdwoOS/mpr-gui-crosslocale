@@ -1,0 +1,2 @@
+#!/bin/bash
+exec "${TEST_PY_REAL:-/private/tmp/claude-501/-Users-baegihyeon-Desktop-CUAI-CUAI--------/b5a8af9e-f465-4056-a1af-44075fdce6c1/scratchpad/mc/venv/bin/python}" "$@"

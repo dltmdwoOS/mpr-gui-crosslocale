@@ -1,0 +1,16 @@
+2026-11-16T16:31:11Z b2_frja: queue_b2_frja started; models: internvl25_8b internvl35_8b uitars_15_7b
+2026-11-16T16:31:11Z b2_frja: GPU idle (0 MiB, no compute process)
+2026-11-16T16:31:16Z b2_frja: network check (15s): huggingface.co 88.8 MB/s; minimum 20 MB/s
+2026-11-16T16:31:16Z b2_frja: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 66 GB free; image tar: 1
+2026-11-16T16:31:16Z b2_frja: === internvl25_8b: OpenGVLab/InternVL2_5-8B @ e9e4c0dc1db56bfab10458671519b7fa3dd29463 (repo mpr-ivl, Exp A scope all6, batch 1) ===
+2026-11-16T16:31:16Z b2_frja: step setup_internvl25_8b started (limit 60 min)
+2026-11-16T16:31:22Z b2_frja: step setup_internvl25_8b ok
+2026-11-16T16:31:22Z b2_frja: step model_internvl25_8b started (limit 150 min)
+2026-11-16T16:34:10Z b2_frja: step model_internvl25_8b ok
+2026-11-16T16:34:10Z b2_frja: step smoke_expa_internvl25_8b started (limit 40 min)
+2026-11-16T16:36:40Z b2_frja: step smoke_expa_internvl25_8b ok
+2026-11-16T16:36:40Z b2_frja: smoke gate: internvl25_8b expA all6: acc 0.6222 unparsed 0 median 0.326 s/inf ETA full 1.29 h visual tokens {'min': 768, 'max': 1792, 'n': 270} prompt tokens {'min': 884, 'max': 2001, 'n': 270} | 
+2026-11-16T16:36:40Z b2_frja: step full_expa_internvl25_8b started (limit 180 min)
+2026-11-16T18:06:59Z b2_frja: step full_expa_internvl25_8b ok
+2026-11-16T18:06:59Z b2_frja: step retry_expa_internvl25_8b started (limit 60 min)
+2026-11-16T18:12:01Z b2_frja: step retry_expa_internvl25_8b ok

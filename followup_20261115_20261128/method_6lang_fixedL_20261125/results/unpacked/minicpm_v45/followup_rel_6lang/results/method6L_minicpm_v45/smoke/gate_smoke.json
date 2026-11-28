@@ -1,0 +1,145 @@
+{
+  "mode": "smoke",
+  "model": "minicpm_v45",
+  "batch": 1,
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "batch_sizes": {
+    "1": 120
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/M_H": {
+      "correct": 43,
+      "n": 60,
+      "rate": 0.7167
+    },
+    "main/M_S": {
+      "correct": 39,
+      "n": 60,
+      "rate": 0.65
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      60,
+      39
+    ],
+    "M_H": [
+      60,
+      43
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        20,
+        15,
+        0
+      ],
+      "fr": [
+        20,
+        15,
+        0
+      ],
+      "ja": [
+        20,
+        16,
+        0
+      ],
+      "ru": [
+        20,
+        11,
+        0
+      ],
+      "th": [
+        20,
+        14,
+        0
+      ],
+      "zh": [
+        20,
+        11,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        20,
+        13,
+        0
+      ],
+      "ja": [
+        20,
+        11,
+        0
+      ],
+      "ru": [
+        20,
+        20,
+        0
+      ],
+      "th": [
+        20,
+        8,
+        0
+      ],
+      "zh": [
+        20,
+        14,
+        0
+      ],
+      "en": [
+        20,
+        16,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_minicpm_v45_labels.jsonl.gz",
+      "common_rows": 16,
+      "label_agreement": 1.0,
+      "by_condition": {
+        "M_S==O/same": 9,
+        "M_S==R_stem/same": 7
+      }
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 32,
+      "A": 33,
+      "C": 54,
+      "D": 1
+    },
+    "median_abcd_mass": 0.9999,
+    "visual_token_count": {
+      "min": 576,
+      "max": 576,
+      "n": 120
+    },
+    "prompt_token_count": {
+      "min": 711,
+      "max": 802,
+      "n": 120
+    },
+    "accuracy": 0.6833
+  },
+  "warnings": [
+    "reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.504,
+    "full_inferences": 9480,
+    "eta_full_seconds": 4780.99,
+    "eta_full_hours": 1.33
+  },
+  "problems": [],
+  "status": "passed"
+}

@@ -1,0 +1,60 @@
+### plan: prints, changes nothing
+  PASS plan lists the five models in the required order
+  PASS plan shows 18,960 / batch / limits
+  PASS plan created nothing in the workspace
+  PASS ONLY keeps the fixed order (qwen3_vl_8b before internvl25_8b)
+### ok: five models, order, packages, COMPLETE, cache deletion
+  PASS QUEUE_RSTEM6_DONE = OK, exit 0
+  PASS step order = setup, model, smoke, full for the five models in order
+  PASS every model has COMPLETE, package .tar.gz + .sha256 + .files.sha256, sha verifies
+  PASS package holds the result folder and a results_files.sha256
+  PASS model caches deleted after each finished model (qwen/uitars repo, minicpm, ivl)
+  PASS status lines: smoke gate and complete gate per model
+  PASS PACKAGES_SHA256.txt has 5 model packages + queue logs
+  PASS old queue names untouched (no QUEUE_C_*, QUEUE6_*)
+  PASS rerun: every model skipped as complete, verdict OK, no step ran again
+  PASS KEEP_MODEL_CACHE=1 keeps the caches
+  PASS ONLY subset: two models run, DONE OK
+### failure rules
+  PASS minicpm smoke fails: full skipped, other four complete, verdict FAILED steps: smoke_minicpm_v45
+  PASS failed model keeps its cache; later models run
+  PASS ivl35 setup fails: model-specific, uitars and ivl25 continue (ivl25 setup runs again and passes)
+  PASS model download/check fails: no smoke/full for that model, others run
+  PASS ETA stop (exit 3): FAILED steps: full_uitars_15_7b_eta, partial package, ivl25 still runs
+  PASS timeout reported, queue continues
+  PASS CUDA fatal text in a step log: queue stops, later models not started
+  PASS full fails without CUDA text: partial package, queue continues
+  PASS failed run: GPU re-check passes with idle GPU (message in status)
+### start conditions: GPU, other queues, net, disk, sha
+  PASS GPU process: FAILED steps: gpu, nothing started
+  PASS GPU memory 1500 MiB (limit): refused
+  PASS GPU memory 1499 MiB: starts
+  PASS not a 4090: refused
+  PASS another queue_*.sh running: refused (FAILED steps: others)
+  PASS slow net: FAILED steps: network
+  PASS FORCE_SLOW_NET=1: OK
+  PASS slow download.pytorch.org (mpr-ivl needs a venv): refused; not checked when ONLY has no InternVL
+  PASS ONLY without InternVL: pytorch speed not needed, OK
+  PASS 19 GB free for qwen3 (needs 20): refused (FAILED steps: disk_qwen3_vl_8b)
+  PASS 29 GB free (vast4090c now, df is constant in the test): qwen3 + minicpm run; new mpr-ivl needs 20+10 GB: STOP disk_internvl35_8b, queue stops
+  PASS 36 GB free: all five models pass their disk rule (uitars needs exactly 36)
+  PASS 35 GB free: stops at uitars_15_7b (needs 36 GB), earlier models complete
+  PASS addon tar modified: FAILED steps: addon, nothing started
+  PASS addon tar missing: refused
+  PASS wrong images tar sha: refused
+  PASS existing repo without .venv: STOP repo_minicpm_v45 (environmental), later models not started
+### cache deletion is scoped
+  PASS other model caches, older results and old DONE files untouched
+  PASS own result folders are kept after the cache deletion
+### dup and signal
+  PASS second copy refuses (already running), exit 1
+  PASS SIGTERM: no QUEUE_RSTEM6_DONE, status says interrupted
+### static
+  PASS bash -n (queue, runner sh, tests)
+  PASS ADDON_SHA in the queue equals the real tar
+  PASS addon tar holds only followup_rel_6lang/rstem6/
+  PASS rm -rf occurrences: exactly 4 and each one is a stage dir, the guarded model-cache delete or the .venv of the new mpr-ivl
+  PASS only delete_cache removes a model cache and it checks the path pattern
+  PASS SHA256SUMS inside the addon folder verifies
+  PASS queue never reads AGENTS.md / CLAUDE.md of the server
+passed checks: 52, failed checks: 0

@@ -1,0 +1,138 @@
+{
+  "kind": "rel",
+  "mode": "complete",
+  "expected_rows": 26057,
+  "rows": 26057,
+  "statuses": {
+    "success": 26057
+  },
+  "batch_sizes": {
+    "4": 26056,
+    "1": 1
+  },
+  "expected_batch_size": 4,
+  "rows_in_smaller_tail_batches": 1,
+  "parse_failures": 1,
+  "parse_failure_rate": 0.0,
+  "by_condition(n,correct,unparsed)": {
+    "O": [
+      7287,
+      5467,
+      1
+    ],
+    "R": [
+      6108,
+      4958,
+      0
+    ],
+    "C": [
+      6554,
+      4618,
+      0
+    ],
+    "F": [
+      6108,
+      4923,
+      0
+    ]
+  },
+  "note": "REL rows are deduplicated inferences (conditions with identical prompts share one row)",
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        2800,
+        2250,
+        0
+      ],
+      "fr": [
+        7411,
+        5629,
+        0
+      ],
+      "ja": [
+        7386,
+        5521,
+        1
+      ],
+      "ru": [
+        2822,
+        2244,
+        0
+      ],
+      "th": [
+        2810,
+        2120,
+        0
+      ],
+      "zh": [
+        2828,
+        2202,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        7411,
+        5845,
+        0
+      ],
+      "ja": [
+        7386,
+        5741,
+        0
+      ],
+      "en": [
+        2800,
+        2277,
+        1
+      ],
+      "ru": [
+        2822,
+        2229,
+        0
+      ],
+      "th": [
+        2810,
+        1756,
+        0
+      ],
+      "zh": [
+        2828,
+        2118,
+        0
+      ]
+    }
+  },
+  "model_key": "qwen3_vl_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 9130,
+      "B": 8775,
+      "C": 5924,
+      "D": 2227
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 1712,
+      "max": 2284,
+      "n": 26057
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "rendered_prompt_checked": 26057,
+    "accuracy": 0.7662
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.601,
+    "median_s_by_batch_size": {
+      "1": 0.576,
+      "4": 0.601
+    },
+    "full_inferences": 26057,
+    "eta_full_seconds": 15664.95,
+    "eta_full_hours": 4.35
+  },
+  "problems": [],
+  "status": "passed"
+}

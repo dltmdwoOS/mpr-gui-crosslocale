@@ -1,0 +1,49 @@
+{
+  "items": 64,
+  "languages": [
+    "en",
+    "zh",
+    "th",
+    "ru",
+    "fr",
+    "ja"
+  ],
+  "pairs": 2304,
+  "condition_rows": 9216,
+  "items_by_dependency": {
+    "independent": 64
+  },
+  "rows_by_dependency": {
+    "independent": 9216
+  },
+  "rows_by_condition": {
+    "O": 2304,
+    "R": 2304,
+    "C": 2304,
+    "F": 2304
+  },
+  "mismatch_condition_rows": 7680,
+  "items_without_reference_spans": [
+    "rel::5/forest_4.jpg",
+    "rel::2/freeform_1.png",
+    "rel::3/calendar_3.jpg",
+    "rel::3/music_6.jpg",
+    "rel::3/note_3.jpg",
+    "rel::5/file_5.jpg",
+    "rel::2/note_7.png",
+    "rel::6/safari_6.jpg",
+    "rel::3/note_2.jpg"
+  ],
+  "R_equals_O_mismatch_pairs": 674,
+  "unique_condition_texts_within_pairs": 6714,
+  "known_source_issue_pairs": 128,
+  "human_reviewed": false,
+  "screenshot_verified_all": false,
+  "source": {
+    "annotation_sha256": "10cf72990699fb917eca03da8841b33979e1f6c87f64695a0e59de850b098e2a",
+    "manifest_sha256": "fa8f6ea6393dd5ecb60740a83bff2e50bd18934771e673d744d98e798b5af4f1",
+    "github_commit": "e4f1cfcd11ee0d0dfa8ee6a0a97c2c782ce21aba",
+    "hf_repo": "chenruihan/MPR-GUI-Bench",
+    "hf_revision": "c1edb808d424a2fa7bc4a2e601d39b431b04acd5"
+  }
+}

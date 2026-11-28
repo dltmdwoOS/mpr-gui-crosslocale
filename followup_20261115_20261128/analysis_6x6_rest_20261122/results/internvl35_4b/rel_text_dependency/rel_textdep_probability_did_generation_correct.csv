@@ -1,0 +1,2 @@
+contrast,estimate,conf.low,conf.high,nsim,estimand
+dependent_bonus_minus_independent_bonus,0.08060068125264297,0.037698799842074235,0.12738319055512864,2000,difference in item-marginal standardized concordance bonuses; fixed-effect covariance propagated; random-intercept SD plug-in

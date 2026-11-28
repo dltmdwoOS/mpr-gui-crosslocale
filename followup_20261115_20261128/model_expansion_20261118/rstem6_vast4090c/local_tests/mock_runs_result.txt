@@ -1,0 +1,30 @@
+qwen3_vl_8b smoke rc=0
+qwen3_vl_8b full rc=0
+  qwen3_vl_8b smoke: status passed rows 240 batch 4 sizes {'4': 240} parse_fail 0 problems [] ref_common {'rstem4lang': 96, 'rel_OR': 72}
+  qwen3_vl_8b full: status passed rows 18960 batch 4 sizes {'4': 18960} parse_fail 0 problems [] ref_common {'rstem4lang': 7584, 'rel_OR': 5682}
+2026-11-18T04:15:34Z [rstem6 qwen3_vl_8b] full started (18,960 inferences)
+2026-11-18T04:15:37Z [rstem6 qwen3_vl_8b] full done
+uitars_15_7b smoke rc=0
+uitars_15_7b full rc=0
+  uitars_15_7b smoke: status passed rows 240 batch 1 sizes {'1': 240} parse_fail 0 problems [] ref_common {'rel_OR': 120}
+  uitars_15_7b full: status passed rows 18960 batch 1 sizes {'1': 18960} parse_fail 0 problems [] ref_common {'rel_OR': 9474}
+2026-11-18T04:15:42Z [rstem6 uitars_15_7b] full started (18,960 inferences)
+2026-11-18T04:15:45Z [rstem6 uitars_15_7b] full done
+minicpm_v45 smoke rc=0
+minicpm_v45 full rc=0
+  minicpm_v45 smoke: status passed rows 240 batch 1 sizes {'1': 240} parse_fail 0 problems [] ref_common {'rel_OR': 120}
+  minicpm_v45 full: status passed rows 18960 batch 1 sizes {'1': 18960} parse_fail 0 problems [] ref_common {'rel_OR': 9474}
+2026-11-18T04:15:50Z [rstem6 minicpm_v45] full started (18,960 inferences)
+2026-11-18T04:15:54Z [rstem6 minicpm_v45] full done
+internvl35_8b smoke rc=0
+internvl35_8b full rc=0
+  internvl35_8b smoke: status passed rows 240 batch 1 sizes {'1': 240} parse_fail 0 problems [] ref_common {'rstem4lang': 96, 'rel_OR': 72}
+  internvl35_8b full: status passed rows 18960 batch 1 sizes {'1': 18960} parse_fail 0 problems [] ref_common {'rstem4lang': 7584, 'rel_OR': 5682}
+2026-11-18T04:15:58Z [rstem6 internvl35_8b] full started (18,960 inferences)
+2026-11-18T04:16:02Z [rstem6 internvl35_8b] full done
+internvl25_8b smoke rc=0
+internvl25_8b full rc=0
+  internvl25_8b smoke: status passed rows 240 batch 1 sizes {'1': 240} parse_fail 0 problems [] ref_common {'rel_OR': 120}
+  internvl25_8b full: status passed rows 18960 batch 1 sizes {'1': 18960} parse_fail 0 problems [] ref_common {'rel_OR': 9474}
+2026-11-18T04:16:07Z [rstem6 internvl25_8b] full started (18,960 inferences)
+2026-11-18T04:16:10Z [rstem6 internvl25_8b] full done

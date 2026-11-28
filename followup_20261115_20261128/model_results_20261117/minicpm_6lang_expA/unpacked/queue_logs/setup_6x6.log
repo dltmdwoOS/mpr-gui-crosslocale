@@ -1,0 +1,20 @@
+check_6x6_gate.py: OK
+configs/internvl3_5_1b_4090.yaml: OK
+configs/internvl3_5_2b_4090.yaml: OK
+configs/internvl3_5_4b_4090.yaml: OK
+configs/qwen3_vl_2b_4090_channels_last.yaml: OK
+configs/qwen3_vl_4b_4090_channels_last.yaml: OK
+configs/uitars_1_5_7b_4090.yaml: OK
+internvl35_constraints_20261109.txt: OK
+ivl_patches/0001-Add-InternVL3.5-8B-single-4090-run-path-config-adapt.patch: OK
+ivl_patches/0002-Apply-review-fixes-measure-attention-eos-set-repo-lo.patch: OK
+ivl_patches/0003-InternVL3.5-max_num-8-2-304-visual-tokens-to-match-Q.patch: OK
+ivl_patches/0004-Unattended-all-stage-preflight-ETA-smoke-gate-full-r.patch: OK
+ivl_patches/0005-Runbook-time-estimate-anchored-on-Qwen3-measured-run.patch: OK
+minicpm_patches/0001-Add-MiniCPM-V-4.5-adapter-minicpmv-model-family.patch: OK
+commit/patch state ok: b66da60 (1 patches over 6664400)
+venv ok (reused)
+reusing raw data of /workspace/mpr-gui-crosslocale
+copying manifest of /workspace/mpr-gui-crosslocale
+manifest sha256: 4dd919fc9ddfeee6b3b807bba79191614bf7a475bafebc401329497c2a61aa59  (13470 lines)
+family mc ready in /workspace/mpr-minicpm

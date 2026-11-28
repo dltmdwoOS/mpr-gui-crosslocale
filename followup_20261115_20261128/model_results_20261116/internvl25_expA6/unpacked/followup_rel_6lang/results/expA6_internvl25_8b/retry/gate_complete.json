@@ -1,0 +1,157 @@
+{
+  "variant": "retry",
+  "mode": "complete",
+  "batch": 1,
+  "rows": 786,
+  "statuses": {
+    "success": 786
+  },
+  "batch_sizes": {
+    "1": 786
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 118,
+      "n": 262,
+      "rate": 0.4504
+    },
+    "main/R": {
+      "correct": 168,
+      "n": 262,
+      "rate": 0.6412
+    },
+    "main/T_retry": {
+      "correct": 145,
+      "n": 262,
+      "rate": 0.5534
+    }
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        189,
+        115,
+        0
+      ],
+      "fr": [
+        153,
+        82,
+        0
+      ],
+      "ja": [
+        147,
+        84,
+        0
+      ],
+      "zh": [
+        84,
+        43,
+        0
+      ],
+      "ru": [
+        132,
+        68,
+        0
+      ],
+      "th": [
+        81,
+        39,
+        0
+      ]
+    },
+    "gui": {
+      "th": [
+        249,
+        102,
+        0
+      ],
+      "zh": [
+        198,
+        138,
+        0
+      ],
+      "en": [
+        15,
+        6,
+        0
+      ],
+      "fr": [
+        21,
+        14,
+        0
+      ],
+      "ja": [
+        171,
+        97,
+        0
+      ],
+      "ru": [
+        132,
+        74,
+        0
+      ]
+    }
+  },
+  "by_split_condition(n,correct)": {
+    "main/O": [
+      262,
+      118
+    ],
+    "main/T_retry": [
+      262,
+      145
+    ],
+    "main/R": [
+      262,
+      168
+    ]
+  },
+  "anchor_vs_rel_new_only_run": {
+    "anchor_rows": 524,
+    "label_agreement": 1.0,
+    "rows_without_rel_row": 0,
+    "question_text_differs_from_rel_row": 0,
+    "by_condition": {
+      "O/same": 262,
+      "R/same": 262
+    }
+  },
+  "T_equals_R_same_input_check": {
+    "pairs_T_equals_R": 3,
+    "same_answer": 3
+  },
+  "model_key": "internvl25_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 262,
+      "C": 266,
+      "D": 114,
+      "A": 144
+    },
+    "median_abcd_mass": 0.9988,
+    "visual_token_count": {
+      "min": 768,
+      "max": 1792,
+      "n": 786
+    },
+    "prompt_token_count": {
+      "min": 864,
+      "max": 2034,
+      "n": 786
+    },
+    "rendered_prompt_checked": 786,
+    "accuracy": 0.5483
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.265,
+    "full_inferences": 786,
+    "eta_full_seconds": 208.62,
+    "eta_full_hours": 0.06
+  },
+  "problems": [],
+  "status": "passed"
+}

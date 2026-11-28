@@ -1,0 +1,102 @@
+2026-11-14T03:29:52Z minicpm: queue_minicpm started; waiting for /workspace/QUEUE_DONE
+2026-11-14T03:59:52Z minicpm: still waiting for QUEUE_DONE (1800s)
+2026-11-14T04:29:52Z minicpm: still waiting for QUEUE_DONE (3600s)
+2026-11-14T04:59:52Z minicpm: still waiting for QUEUE_DONE (5400s)
+2026-11-14T05:29:52Z minicpm: still waiting for QUEUE_DONE (7200s)
+2026-11-14T05:59:52Z minicpm: still waiting for QUEUE_DONE (9000s)
+2026-11-14T06:29:53Z minicpm: still waiting for QUEUE_DONE (10800s)
+2026-11-14T06:59:53Z minicpm: still waiting for QUEUE_DONE (12600s)
+2026-11-14T07:29:53Z minicpm: still waiting for QUEUE_DONE (14400s)
+2026-11-14T07:59:53Z minicpm: still waiting for QUEUE_DONE (16200s)
+2026-11-14T08:29:53Z minicpm: still waiting for QUEUE_DONE (18000s)
+2026-11-14T08:59:53Z minicpm: still waiting for QUEUE_DONE (19800s)
+2026-11-14T09:29:53Z minicpm: still waiting for QUEUE_DONE (21600s)
+2026-11-14T09:59:53Z minicpm: still waiting for QUEUE_DONE (23400s)
+2026-11-14T10:29:53Z minicpm: still waiting for QUEUE_DONE (25200s)
+2026-11-14T10:59:54Z minicpm: still waiting for QUEUE_DONE (27000s)
+2026-11-14T11:29:54Z minicpm: still waiting for QUEUE_DONE (28800s)
+2026-11-14T11:59:54Z minicpm: still waiting for QUEUE_DONE (30600s)
+2026-11-14T12:29:54Z minicpm: still waiting for QUEUE_DONE (32400s)
+2026-11-14T12:59:54Z minicpm: still waiting for QUEUE_DONE (34200s)
+2026-11-14T13:29:54Z minicpm: still waiting for QUEUE_DONE (36000s)
+2026-11-14T13:59:54Z minicpm: still waiting for QUEUE_DONE (37800s)
+2026-11-14T14:29:54Z minicpm: still waiting for QUEUE_DONE (39600s)
+2026-11-14T14:59:54Z minicpm: still waiting for QUEUE_DONE (41400s)
+2026-11-14T15:29:54Z minicpm: still waiting for QUEUE_DONE (43200s)
+2026-11-14T15:59:54Z minicpm: still waiting for QUEUE_DONE (45000s)
+2026-11-14T16:29:55Z minicpm: still waiting for QUEUE_DONE (46800s)
+2026-11-14T16:59:55Z minicpm: still waiting for QUEUE_DONE (48600s)
+2026-11-14T17:29:55Z minicpm: still waiting for QUEUE_DONE (50400s)
+2026-11-14T17:59:55Z minicpm: still waiting for QUEUE_DONE (52200s)
+2026-11-14T18:29:55Z minicpm: still waiting for QUEUE_DONE (54000s)
+2026-11-14T18:59:55Z minicpm: still waiting for QUEUE_DONE (55800s)
+2026-11-14T19:29:55Z minicpm: still waiting for QUEUE_DONE (57600s)
+2026-11-14T19:59:55Z minicpm: still waiting for QUEUE_DONE (59400s)
+2026-11-14T20:29:55Z minicpm: still waiting for QUEUE_DONE (61200s)
+2026-11-14T20:59:55Z minicpm: still waiting for QUEUE_DONE (63000s)
+2026-11-14T21:03:55Z minicpm: QUEUE_DONE found: OK 
+2026-11-14T21:03:55Z minicpm: run_all_overnight.sh is still running; waiting for it to end
+2026-11-15T01:34:14Z minicpm: interrupted by signal; no MINICPM_DONE written, rerun the script to resume
+2026-11-15T01:34:17Z minicpm: queue_minicpm started; waiting for /workspace/QUEUE_DONE
+2026-11-15T01:34:17Z minicpm: QUEUE_DONE found: OK 
+2026-11-15T01:34:38Z minicpm: network check (15s range request): huggingface.co 76.8 MB/s, download.pytorch.org 14.3 MB/s (torch download needed: yes); minimum 20 MB/s
+2026-11-15T01:34:38Z minicpm: STOP: network too slow or unreachable (need >= 20 MB/s). Nothing was downloaded. Use another instance, or FORCE_SLOW_NET=1
+2026-11-15T01:34:38Z minicpm: packaged /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz (4.0K)
+2026-11-15T01:34:38Z minicpm: FINISHED FAILED steps: network too slow or unreachable (need >= 20 MB/s). Nothing was downloaded. Use another instance, or FORCE_SLOW_NET=1. Results: /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz
+2026-11-15T01:36:29Z minicpm: queue_minicpm started; waiting for /workspace/QUEUE_DONE
+2026-11-15T01:36:29Z minicpm: QUEUE_DONE found: OK 
+2026-11-15T01:36:50Z minicpm: network check (15s range request): huggingface.co 81.4 MB/s, download.pytorch.org 16.2 MB/s (torch download needed: yes); minimum 20 MB/s
+2026-11-15T01:36:50Z minicpm: network below 20 MB/s but FORCE_SLOW_NET=1: continuing
+2026-11-15T01:36:50Z minicpm: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 78 GB free
+2026-11-15T01:36:50Z minicpm: step setup started (limit 90 min)
+2026-11-15T01:47:23Z minicpm: step setup ok
+2026-11-15T01:47:23Z minicpm: step model started (limit 120 min)
+2026-11-15T01:59:08Z minicpm: step model FAILED (exit 1), see /workspace/queue_results/minicpm/logs/model.log
+2026-11-15T01:59:09Z minicpm: packaged /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz (12K)
+2026-11-15T01:59:09Z minicpm: model cache KEPT (not finished; free 55 GB >= 52 GB). A rerun resumes without downloading.
+2026-11-15T01:59:09Z minicpm: FINISHED FAILED steps: model. Results: /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz
+2026-11-15T02:24:26Z minicpm: queue_minicpm started; waiting for /workspace/QUEUE_DONE
+2026-11-15T02:24:26Z minicpm: QUEUE_DONE found: OK 
+2026-11-15T02:24:47Z minicpm: network check (15s range request): huggingface.co 79.1 MB/s, download.pytorch.org 15.5 MB/s (torch download needed: no); minimum 20 MB/s
+2026-11-15T02:24:47Z minicpm: STOP: only 38 GB free in /workspace (need 40+)
+2026-11-15T02:24:47Z minicpm: packaged /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz (12K)
+2026-11-15T02:24:49Z minicpm: model cache deleted (not finished; free 38 GB < 52 GB needed by the next queue)
+2026-11-15T02:24:49Z minicpm: FINISHED FAILED steps: only 38 GB free in /workspace (need 40+). Results: /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz
+2026-11-15T03:06:16Z minicpm: queue_minicpm started; waiting for /workspace/QUEUE_DONE
+2026-11-15T03:06:16Z minicpm: QUEUE_DONE found: OK 
+2026-11-15T03:06:36Z minicpm: network check (15s range request): huggingface.co 87.4 MB/s, download.pytorch.org 15.2 MB/s (torch download needed: no); minimum 20 MB/s
+2026-11-15T03:06:36Z minicpm: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 69 GB free
+2026-11-15T03:06:36Z minicpm: step setup started (limit 90 min)
+2026-11-15T03:06:43Z minicpm: step setup ok
+2026-11-15T03:06:43Z minicpm: step model started (limit 120 min)
+2026-11-15T03:09:22Z minicpm: step model ok
+2026-11-15T03:09:22Z minicpm: step smoke_rel started (limit 40 min)
+2026-11-15T03:10:37Z minicpm: step smoke_rel ok
+2026-11-15T03:10:37Z minicpm: step smoke_expa started (limit 40 min)
+2026-11-15T03:10:37Z minicpm: step smoke_expa FAILED (exit 1), see /workspace/queue_results/minicpm/logs/smoke_expa.log
+2026-11-15T03:10:37Z minicpm: smoke failed: rel: acc 0.7875 ETA full 2.7 h | see /workspace/queue_results/minicpm/logs/smoke_rel.log and /workspace/queue_results/minicpm/logs/smoke_expa.log
+2026-11-15T03:10:38Z minicpm: packaged /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz (64K)
+2026-11-15T03:10:38Z minicpm: model cache KEPT (not finished; free 53 GB >= 52 GB). A rerun resumes without downloading.
+2026-11-15T03:10:38Z minicpm: FINISHED FAILED steps: smoke_expa. Results: /workspace/queue_results/minicpm/minicpm_results_20261115.tar.gz
+2026-11-16T02:11:41Z minicpm: queue_minicpm started; waiting for /workspace/QUEUE_DONE
+2026-11-16T02:11:41Z minicpm: QUEUE_DONE found: OK 
+2026-11-16T02:11:50Z minicpm: network check (15s range request): huggingface.co 87.6 MB/s, download.pytorch.org 110.8 MB/s (torch download needed: no); minimum 20 MB/s
+2026-11-16T02:11:50Z minicpm: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 52 GB free
+2026-11-16T02:11:50Z minicpm: step setup started (limit 90 min)
+2026-11-16T02:11:56Z minicpm: step setup ok
+2026-11-16T02:11:56Z minicpm: step model started (limit 120 min)
+2026-11-16T02:12:03Z minicpm: step model ok
+2026-11-16T02:12:03Z minicpm: step smoke_rel started (limit 40 min)
+2026-11-16T02:12:19Z minicpm: step smoke_rel ok
+2026-11-16T02:12:19Z minicpm: step smoke_expa started (limit 40 min)
+2026-11-16T02:13:49Z minicpm: step smoke_expa ok
+2026-11-16T02:13:50Z minicpm: smoke gates: rel: acc 0.7875 ETA full 2.7 h | expa: acc 0.8148 ETA full 0.82 h | 
+2026-11-16T02:13:50Z minicpm: step full_rel ETA check: ETA 2.7 h (smoke median x 18432 remaining inferences) vs step limit 6.0 h
+2026-11-16T02:13:50Z minicpm: step full_rel started (limit 360 min)
+2026-11-16T04:51:52Z minicpm: step full_rel ok
+2026-11-16T04:51:52Z minicpm: step full_expa ETA check: ETA 0.8 h (smoke median x 5688 remaining inferences) vs step limit 3.0 h
+2026-11-16T04:51:52Z minicpm: step full_expa started (limit 180 min)
+2026-11-16T05:40:10Z minicpm: step full_expa ok
+2026-11-16T05:40:12Z minicpm: packaged /workspace/queue_results/minicpm/minicpm_results_20261116.tar.gz (12M)
+2026-11-16T05:40:15Z minicpm: model cache deleted (run finished); free disk: 68G
+2026-11-16T05:40:15Z minicpm: FINISHED OK. Results: /workspace/queue_results/minicpm/minicpm_results_20261116.tar.gz

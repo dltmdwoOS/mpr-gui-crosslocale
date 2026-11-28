@@ -1,0 +1,7 @@
+2026-11-18T09:45:27Z [rstem6 minicpm_v45] preflight passed
+2026-11-18T09:45:27Z [rstem6 minicpm_v45] smoke started (--max-items 2 = 240 inferences)
+2026-11-18T09:48:08Z [rstem6 minicpm_v45] smoke passed
+2026-11-18T09:48:14Z [rstem6 minicpm_v45] preflight passed
+2026-11-18T09:48:14Z [rstem6 minicpm_v45] ETA check ok: ETA 2.9 h (smoke median x 18960 remaining inferences) vs step timeout 6.0 h
+2026-11-18T09:48:14Z [rstem6 minicpm_v45] full started (18,960 inferences)
+2026-11-18T12:36:28Z [rstem6 minicpm_v45] full done

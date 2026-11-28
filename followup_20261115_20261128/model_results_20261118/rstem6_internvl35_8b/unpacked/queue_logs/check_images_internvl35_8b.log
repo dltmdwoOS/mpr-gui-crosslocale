@@ -1,0 +1,22 @@
+Traceback (most recent call last):
+  File "/workspace/mpr-ivl/followup_rel_6lang/rstem6/run_rstem6.py", line 349, in <module>
+    main()
+  File "/workspace/mpr-ivl/followup_rel_6lang/rstem6/run_rstem6.py", line 338, in main
+    print(json.dumps(check_images_only(args), ensure_ascii=False, indent=2))
+                     ^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mpr-ivl/followup_rel_6lang/rstem6/run_rstem6.py", line 199, in check_images_only
+    rows, audit = load_rows(args.inputs.resolve(), args.lock.resolve(), args.frozen_conditions.resolve(), args.data_root.resolve(), None, True, args.or_source)
+                  ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mpr-ivl/followup_rel_6lang/rstem6/run_rstem6.py", line 160, in load_rows
+    sha_cache[image] = sha256_file(data_root / image)
+                       ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/workspace/mpr-ivl/followup_rel_6lang/rstem6/run_rstem6.py", line 72, in sha256_file
+    return hashlib.sha256(path.read_bytes()).hexdigest()
+                          ^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1021, in read_bytes
+    with self.open(mode='rb') as f:
+         ^^^^^^^^^^^^^^^^^^^^
+  File "/usr/lib/python3.12/pathlib.py", line 1015, in open
+    return io.open(self, mode, buffering, encoding, errors, newline)
+           ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+FileNotFoundError: [Errno 2] No such file or directory: '/workspace/mpr-ivl/followup_rel_6lang/assets/images/1/fr/booking_fr_8.jpg'

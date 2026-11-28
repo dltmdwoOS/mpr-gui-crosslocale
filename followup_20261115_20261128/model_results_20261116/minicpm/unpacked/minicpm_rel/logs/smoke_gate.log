@@ -1,0 +1,116 @@
+{
+  "kind": "rel",
+  "mode": "smoke",
+  "planned_inferences": 80,
+  "predictions": 80,
+  "statuses": {
+    "success": 80
+  },
+  "parse_failures": 0,
+  "unparsed_fraction": 0.0,
+  "visual_token_count": {
+    "min": 576,
+    "mean": 576,
+    "max": 576
+  },
+  "prompt_token_count_max": 747,
+  "label_scoring_methods": {
+    "next_token_single_label": 80
+  },
+  "generation_scoring_disagreement_rate": 0.0,
+  "median_inference_ms": 527.521,
+  "eta_hours_full_rel_at_median": 2.7,
+  "eta_hours_full_expA_at_median": 0.83,
+  "eta_full_seconds": 9723.27,
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 41,
+      "B": 35,
+      "D": 3,
+      "C": 1
+    },
+    "median_abcd_mass": 0.9998,
+    "visual_token_count": {
+      "min": 576,
+      "max": 576,
+      "n": 80
+    },
+    "prompt_token_count": {
+      "min": 705,
+      "max": 747,
+      "n": 80
+    },
+    "accuracy": 0.7875
+  },
+  "warnings": [],
+  "primary_descriptive_summary": {
+    "dependent": {
+      "complete_unflagged_mismatch_quartets": 12,
+      "items": 1,
+      "generation_accuracy": {
+        "O": 0.8333333333333334,
+        "R": 0.5833333333333334,
+        "C": 0.8333333333333334,
+        "F": 0.5
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": -25.0,
+          "errors_corrected": 1,
+          "errors_introduced": 4
+        },
+        "F-C": {
+          "difference_pp": -33.333333333333336,
+          "errors_corrected": 2,
+          "errors_introduced": 6
+        },
+        "C-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 2,
+          "errors_introduced": 2
+        },
+        "F-R": {
+          "difference_pp": -8.333333333333334,
+          "errors_corrected": 2,
+          "errors_introduced": 3
+        }
+      },
+      "interaction_pp": -8.333333333333337
+    },
+    "independent": {
+      "complete_unflagged_mismatch_quartets": 12,
+      "items": 1,
+      "generation_accuracy": {
+        "O": 1.0,
+        "R": 1.0,
+        "C": 1.0,
+        "F": 1.0
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "F-C": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "C-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "F-R": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        }
+      },
+      "interaction_pp": 0.0
+    }
+  },
+  "problems": [],
+  "status": "passed"
+}

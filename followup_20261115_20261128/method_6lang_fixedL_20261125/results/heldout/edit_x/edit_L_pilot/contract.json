@@ -1,0 +1,28 @@
+{
+ "inputs_sha256": "d8fc94786a77b9e647dc9a978db7364963b0548a137e043ef44306ce1d658945",
+ "inventories_sha256": "7ca52f142e7f43f7c96a9419b800f6a4a1ffe2e4e1fe70649c741acf57e29c92",
+ "rows": 120,
+ "pairs_file_sha256": "316e6c6695e35abc47d97a8279299a209e6dbfc5a28cc6c0fa719974fbdd40e4",
+ "model": "fixed_qwen3_8b",
+ "editor": {
+  "model_id": "Qwen/Qwen3-8B",
+  "revision": "47719a242beab8f9aecc40ce3928b034dd5dd559",
+  "family": "text"
+ },
+ "cells": [
+  "L-D-S",
+  "L-D-H"
+ ],
+ "method_code_sha256": {
+  "followup_rel_4lang/method_dev/editor_matrix.py": "e54b418d763ba1c362069604689cdec322dd48a96394c027d5ef07109c8b7612",
+  "followup_rel_4lang/method_dev/stem_refinement_2x2.py": "ca43ae8b5bfeb64edaf52ad7178816531dfdb1d5d24517321496cf9debc6d2d7",
+  "followup_rel_4lang/method_dev/editor_matrix_backend.py": "013d06154dc79142ea6498b1ff288ac84ff4bf863d80faf2cfe894aaf485d77a",
+  "followup_rel_4lang/method_dev/two_stage_v2/pipeline.py": "c712136315b7629325b3307ea92035dc49bba2e230d395800f4ff59fdfa1e50b",
+  "followup_rel_4lang/method_dev/two_stage_v2/prompts.py": "e8bb96278ea87cc0eea27e97e3b874106f3e5e84458e7107fbdbc0e0a1a9d482",
+  "followup_rel_4lang/method_dev/two_stage_v2/legacy.py": "1bfa3c156cdd5a236d9020faacf9b4a24b71393cce4ceed63b50368cd2e11627",
+  "followup_rel_4lang/method_dev/two_stage_v2/backend.py": "e3d3e5f4c73b6a4e3d72e3e83b72682304d25282e9f3235171a7b34556e9ffce",
+  "01_code/src/mpr_crosslocale/methods/selective_alignment/schemas.py": "7ad47d91e16f2a117d90e8fddfe9d8404779172f755a9ec8aedc7dd89823cd94"
+ },
+ "runner_sha256": "759dcdd047327e4e9761c38f662412e8627c6f861bf7533d1122584c9c352f0c",
+ "mock": false
+}

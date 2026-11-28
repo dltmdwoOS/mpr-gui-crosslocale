@@ -1,0 +1,34 @@
+Fetching 14 files:   0%|          | 0/14 [00:00<?, ?it/s]Downloading 'chat_template.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/e49e75bdda104c8de941eb20e0b3765184fb27bc.incomplete'
+Downloading '.gitattributes' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/a6344aac8c09253b3b630fb776ae94478aa0275b.incomplete'
+Downloading 'model-00002-of-00002.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6.incomplete'
+Downloading 'model-00001-of-00002.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9.incomplete'
+Downloading 'config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/22be8bb79043d39840ca5e70d7a2dab80311602c.incomplete'
+Downloading 'README.md' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/542417095b66d3fc13be22bbf6722928787b8ef4.incomplete'
+Downloading 'merges.txt' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0.incomplete'
+Downloading 'generation_config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/e116347d7ef42621c7a5957f82c015c38d939c1f.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/e49e75bdda104c8de941eb20e0b3765184fb27bc
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/a6344aac8c09253b3b630fb776ae94478aa0275b
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/22be8bb79043d39840ca5e70d7a2dab80311602c
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/542417095b66d3fc13be22bbf6722928787b8ef4
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/e116347d7ef42621c7a5957f82c015c38d939c1f
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0
+Downloading 'preprocessor_config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/2ea84a437d448ff71b08df68fdd949d5cc4ebb64.incomplete'
+Downloading 'model.safetensors.index.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/3b52de97496e2f4501dfa92a87642f60db3e22a1.incomplete'
+Downloading 'tokenizer.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/c6cc1014128b19d1fc46b1d30a23e3b1d35db421.incomplete'
+Downloading 'video_preprocessor_config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe.incomplete'
+Downloading 'tokenizer_config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/d3d3763207692c78780f4bf42d4dadf49a5c8012.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/2ea84a437d448ff71b08df68fdd949d5cc4ebb64
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/3b52de97496e2f4501dfa92a87642f60db3e22a1
+Fetching 14 files:  57%|█████▋    | 8/14 [00:00<00:00,  8.96it/s]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/d3d3763207692c78780f4bf42d4dadf49a5c8012
+Downloading 'vocab.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/c6cc1014128b19d1fc46b1d30a23e3b1d35db421
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/4783fe10ac3adce15ac8f358ef5462739852c569
+Fetching 14 files:  86%|████████▌ | 12/14 [00:20<00:03,  1.67s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6
+Fetching 14 files:  93%|█████████▎| 13/14 [01:12<00:05,  5.60s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/blobs/30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9
+Fetching 14 files: 100%|██████████| 14/14 [01:22<00:00,  5.91s/it]Fetching 14 files: 100%|██████████| 14/14 [01:22<00:00,  5.91s/it]
+/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/snapshots/ebb281ec70b05090aa6165b016eac8ec08e71b17
+snapshot /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct/snapshots/ebb281ec70b05090aa6165b016eac8ec08e71b17 safetensors files 2 bytes 8875719344
+architectures ['Qwen3VLForConditionalGeneration'] | llm None | template None
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+8.3G	/workspace/mpr-gui-crosslocale/.cache/huggingface

@@ -1,0 +1,67 @@
+<h3>예시 1. 같은 문항을 다섯 가지로 묻기 (영어 질문 × 태국어 화면)</h3>
+<div class="figrow">
+  <figure><img src="clock_th_5.jpg"><figcaption>태국어 알람 화면<br>정답: B</figcaption></figure>
+  <div class="figtext">
+    <p>앞에서 본 알람 화면의 태국어판입니다. 질문은 “Ringtone 바로 아래에 있는 요소는?”이고, 화면에는 Ringtone이 <b>เสียงเรียกเข้า</b>로, 정답인 Once가 <b>ครั้งเดียว</b>로 적혀 있습니다. 화면 글자로 기준을 찾아야 하는 의존 문항입니다.</p>
+    <p class="small">문항 rel::3/clock_5.jpg. 조건 문구: followup_rel_6lang/data/rel_all_366/conditions_6lang.jsonl 19981–19984행, T: expA_translation_20261112/.../T_conditions.jsonl 630행.</p>
+  </div>
+</div>
+<table class="t">
+<tr><th style="width:40px">조건</th><th>모델이 받은 질문과 보기 (원문 그대로)</th><th style="width:74px">Qwen3-VL-8B</th><th style="width:74px">InternVL3.5-8B</th></tr>
+<tr><td><b>O</b></td><td class="mono">In relation to the 'Ringtone' element visible on this interface, which element is positioned directly below it?<br>A: Mon to Fri B: Once C: Custom D: Default ringtone</td><td class="no">A ✕</td><td class="no">D ✕</td></tr>
+<tr><td><b>R</b></td><td class="mono">In relation to the '<span class="hl">เสียงเรียกเข้า</span>' element visible on this interface, which element is positioned directly below it?<br>A: จันทร์ถึงศุกร์ B: ครั้งเดียว C: ปรับแต่ง D: เสียงเริ่มต้น</td><td class="ok">B ✓</td><td class="ok">B ✓</td></tr>
+<tr><td><b>C</b></td><td class="mono">ในส่วนที่เกี่ยวข้องกับองค์ประกอบ '<span class="hl">Ringtone</span>' ที่ปรากฏบนอินเทอร์เฟซนี้ องค์ประกอบใดอยู่ด้านล่างโดยตรง?<br>A: Mon to Fri B: Once C: Custom D: Default ringtone</td><td class="no">A ✕</td><td class="no">D ✕</td></tr>
+<tr><td><b>F</b></td><td class="mono">ในส่วนที่เกี่ยวข้องกับองค์ประกอบ 'เสียงเรียกเข้า' ที่ปรากฏบนอินเทอร์เฟซนี้ องค์ประกอบใดอยู่ด้านล่างโดยตรง?<br>A: จันทร์ถึงศุกร์ B: ครั้งเดียว C: ปรับแต่ง D: เสียงเริ่มต้น</td><td class="ok">B ✓</td><td class="no">C ✕</td></tr>
+<tr><td><b>T</b></td><td class="mono">In relation to the '<span class="hl">ริงโทน</span>' element visible on this interface, which element is positioned directly below it?<br>A: จันทร์ถึงศุกร์ B: <span class="hl">ครั้ง</span> C: ปรับแต่ง D: ริงโทนเริ่มต้น</td><td class="no">A ✕</td><td class="no">A ✕</td></tr>
+</table>
+<div class="lesson"><b>이 예시에서 볼 것.</b> 문장을 태국어로 바꾼 C는 원래 질문과 똑같이 틀렸고, 이름을 화면 글자로 바꾼 R은 두 모델 모두 맞혔습니다(5.2절의 결론). 번역 T는 Ringtone을 화면 글자가 아니라 영어 발음을 태국어로 옮긴 <b>ริงโทน</b>(“링톤”)으로 바꿨고, 정답 보기도 ครั้งเดียว(한 번만)가 아니라 ครั้ง(번)으로 줄였습니다. 뜻은 비슷하지만 화면에는 없는 글자라 두 모델 모두 틀렸습니다(5.3절). 다만 한 문항의 결과이고, 번역이 틀린 이유가 단어 차이라는 것은 해석입니다.</div>
+<p class="small">답 출처: Qwen3-VL-8B analysis_qwen3_20261108/raw/full_rel_predictions.jsonl 5966–5969행, expA_results_20261114/qwen3/.../predictions.jsonl 1840–1842행. InternVL3.5-8B internvl35_prep/results_internvl35_20261109/full_rel/predictions.jsonl 5966–5969행, expA_results_20261114/internvl35/.../predictions.jsonl 1840–1842행. 4개 언어 실행 결과에서 옮겼습니다.</p>
+
+<h3>예시 2. 같은 문항, 중국어 화면에서는 번역 보기 하나가 갈랐다</h3>
+<p>같은 문항을 중국어 화면에 물으면 번역 T는 Ringtone을 화면과 같은 <b>铃声</b>으로 옮겼지만, 정답 보기 Once를 화면의 <b>只响一次</b>(한 번만 울림)가 아니라 <b>一次</b>(한 번)로 옮겼습니다.</p>
+<table class="t compact">
+<tr><th>조건</th><th>보기 (원문)</th><th>InternVL2.5-8B</th><th>InternVL3.5-4B</th><th>Qwen3-VL-8B · InternVL3.5-8B</th></tr>
+<tr><td>R 화면 글자</td><td class="mono">A: 周一至周五 B: <span class="hl">只响一次</span> C: 自定义 D: 默认铃声</td><td class="ok">B ✓</td><td class="ok">B ✓</td><td class="ok">B ✓</td></tr>
+<tr><td>T 번역</td><td class="mono">A: 周一至周五 B: <span class="hl">一次</span> C: 自定义 D: 默认铃声</td><td class="no">D ✕</td><td class="no">D ✕</td><td class="ok">B ✓</td></tr>
+</table>
+<p>나머지 보기와 질문은 R과 T가 완전히 같고 보기 B 한 단어만 다릅니다. 두 모델은 R에서 맞히고 T에서 틀렸습니다. 반면 Qwen3-VL-8B와 InternVL3.5-8B는 둘 다 맞혀서, 이 차이가 모든 모델에 영향을 주지는 않았습니다.</p>
+<p class="small">출처: T_conditions.jsonl 631행, conditions_6lang.jsonl 19978행. 답: model_results_20261116/internvl25_expA6/..., model_results_20261114/internvl35_4b/.../expa_full/predictions.jsonl.</p>
+
+<h3>예시 3. 태국어 화면에서 이름을 맞춰도 못 찾는 모델</h3>
+<div class="figrow">
+  <figure style="flex:0 0 230px"><img src="clock2_th_5.png" style="width:230px"><figcaption>태국어 타이머 화면<br>정답: B</figcaption></figure>
+  <div class="figtext">
+    <p>“When Timer Ends 옵션 바로 오른쪽에 있는 요소는?” 화면에는 When Timer Ends가 <b>เมื่อหมดเวลา</b>로 적혀 있습니다.</p>
+    <table class="t compact">
+    <tr><th>조건</th><th>질문 속 이름</th><th>Qwen3-VL-8B</th><th>InternVL3.5-8B</th></tr>
+    <tr><td>O</td><td class="mono">'When Timer Ends'</td><td class="no">A ✕</td><td class="no">D ✕</td></tr>
+    <tr><td>R</td><td class="mono">'เมื่อหมดเวลา'</td><td class="ok">B ✓</td><td class="no">D ✕</td></tr>
+    <tr><td>F</td><td class="mono">'เมื่อหมดเวลา' (문장도 태국어)</td><td class="ok">B ✓</td><td class="no">D ✕</td></tr>
+    </table>
+    <p>Qwen3-VL-8B는 이름을 화면 글자로 바꾸자 맞혔지만, InternVL3.5-8B는 다섯 조건 모두 D(Done button)를 골랐습니다. 태국어 화면 성적이 낮은 모델(0.60)에서 정답 이름을 줘도 오르지 않은 5.4절의 모습과 같습니다.</p>
+    <p class="small">문항 rel::2/clock_5.png. 조건 conditions_6lang.jsonl 39909–39912행. 답: full_rel_predictions.jsonl(Qwen3), internvl35_prep/.../full_rel/predictions.jsonl(InternVL3.5) 1566–1569행.</p>
+  </div>
+</div>
+
+<h3>예시 4. 메소드가 성공한 경우 (Qwen3-VL-8B, 예시 1과 같은 태국어 문항)</h3>
+<div class="chat">
+  <div class="msg sys"><div class="who">1. OCR이 만든 화면 글자 목록 (PP-OCRv5, 그대로)</div><div class="txt">["00","01","15:40","20","21","59","V","X","ครั้งเดียว","จันทร์ถึงศุกร์","ปรับแต่ง","ปลุกในอีก 4 ชั่วโมง 19 นาที","รายวัน","เพิ่มการปลุก","เสียงเริ่มต้น >","เสียงเรียกเข้า"]</div></div>
+  <div class="msg user"><div class="who">2. 편집 지시 (요지) — 이미지와 정답은 주지 않음</div><div class="txt">Localize GUI names in question_stem using the supplied target GUI lexical evidence. Never solve the question.</div></div>
+  <div class="msg ai"><div class="who">3. 모델(Qwen3-VL-8B 자신)이 낸 편집 (M_H)</div><div class="txt">{"translations": {"question_stem:20:28": "<span class="hl">เสียงเรียกเข้า</span>"}, "options": {"A": "จันทร์ถึงศุกร์", "B": "ครั้งเดียว", "C": "ปรับแต่ง", "D": "เสียงเริ่มต้น &gt;"}}<br><span class="ko">→ 질문의 20~28번째 글자(Ringtone)를 목록의 เสียงเรียกเข้า로, 보기 넷을 목록의 글자로 바꿈</span></div></div>
+  <div class="msg res"><div class="who">4. 고친 질문으로 다시 풀기</div><div class="txt">In relation to the 'เสียงเรียกเข้า' element visible on this interface, which element is positioned directly below it? A: จันทร์ถึงศุกร์ B: ครั้งเดียว C: ปรับแต่ง D: เสียงเริ่มต้น &gt;</div></div>
+</div>
+<table class="t compact">
+<tr><th></th><th>O 원래 질문</th><th>M_S 본문 이름만 고침</th><th>M_H 본문 + 보기</th><th>참고: R 정답 이름</th></tr>
+<tr><td>Qwen3-VL-8B</td><td class="no">A ✕</td><td class="no">D ✕</td><td class="ok">B ✓</td><td class="ok">B ✓</td></tr>
+<tr><td>InternVL3.5-8B</td><td class="no">D ✕</td><td class="no">D ✕</td><td class="ok">B ✓</td><td class="ok">B ✓</td></tr>
+</table>
+<div class="lesson"><b>이 예시에서 볼 것.</b> 정답 정보 없이 OCR 목록만 보고 모델이 Ringtone에 해당하는 태국어를 정확히 골랐습니다. 이름만 고친 M_S로는 여전히 틀렸고, 보기까지 화면 글자로 맞춘 M_H에서 맞혔습니다. 5.4절에서 본문 이름과 보기가 모두 기여한다고 한 결과와 맞는 사례입니다. OCR이 화면의 화살표를 글자 “&gt;”로 읽어 보기 D에 그대로 붙은 것처럼, 목록에는 잡음도 섞입니다.</div>
+<p class="small">흥미롭게도 이 문항에서는 InternVL3.5-8B도 M_H로 맞혔습니다. 평균적으로 InternVL3.5-8B는 태국어 화면에서 떨어졌으므로(−5.1%p), 이 문항은 예외입니다. 출처: method_6lang_20261119/results/edit_qwen3_vl_8b_full/...tar.gz 안 rewrite_V-D-H.jsonl, 답 method6_qwen3_vl_8b/full/predictions.jsonl 3067–3068행, InternVL3.5-8B는 server_archive_20261121/C_vast4090c/method6_work/edit_internvl35_8b/rewrite_V-D-H.jsonl 1534행.</p>
+
+<h3>예시 5. 메소드가 실패한 경우 (UI-TARS-1.5-7B, 예시 3과 같은 문항)</h3>
+<div class="chat">
+  <div class="msg ai"><div class="who">M_S: 고칠 이름을 뽑는 단계에서 실패</div><div class="txt">status: "fallback_original", errors: ["source_extraction_failed"]<br><span class="ko">→ 질문이 원래대로 남음 → 답 A ✕</span></div></div>
+  <div class="msg ai"><div class="who">M_H: 지시한 형식을 지키지 않음 (모델 출력 그대로)</div><div class="txt">{"translations": {"<span class="hl">Which element is located directly to the right of the 'When Timer Ends' option?</span>": "Which element is located directly to the right of the 'เมื่อหมดเวลา' option?"}, "options": {"A": "Start button", "B": "Radar option", "C": "นาพิกาจับเวลา", "D": "Done button"}}<br><span class="ko">→ 바꿀 위치 번호 대신 문장 전체를 써서 코드가 편집을 적용하지 못함. 보기 C만 태국어로 바뀜 → 답 C ✕</span></div></div>
+</div>
+<div class="lesson"><b>이 예시에서 볼 것.</b> UI-TARS는 무엇을 바꿔야 하는지는 어느 정도 알았지만(When Timer Ends → เมื่อหมดเวลา), 정해진 형식으로 답하지 못해 편집이 적용되지 않았습니다. 같은 문항에서 Qwen3-VL-8B는 M_S와 M_H 모두 맞혔습니다. 6장에서 UI-TARS가 “고쳐 쓰는 단계”에서 막힌다고 한 것의 실제 모습입니다. 4,740쌍 중 M_H 편집이 적용된 쌍은 633쌍이었지만, 실패가 모두 이런 형식인지는 세지 않았습니다(확인 필요).</div>
+<p class="small">출처: method_6lang_20261119/results의 UI-TARS 편집 묶음 안 rewrite_V-D-S.jsonl, rewrite_V-D-H.jsonl 304행, 답 method6_uitars_15_7b/full/predictions.jsonl 607–608행.</p>

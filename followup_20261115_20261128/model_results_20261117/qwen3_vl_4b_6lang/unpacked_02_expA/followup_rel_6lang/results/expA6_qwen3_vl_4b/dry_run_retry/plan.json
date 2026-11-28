@@ -1,0 +1,22 @@
+{
+  "model": "qwen3_vl_4b",
+  "scope": "new",
+  "variant": "retry",
+  "pairs": 148,
+  "items": 51,
+  "inferences": 444,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 148,
+    "T_retry": 148,
+    "R": 148
+  },
+  "by_split": {
+    "main": 148
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 3,
+  "T_condition": "T_retry",
+  "retry_unchanged_pairs_skipped": 2901,
+  "experiment_fingerprint": "fecf43cb7b108f885dc0dbfe74e20dea5822239aa7232699b8748ac50de814ba"
+}

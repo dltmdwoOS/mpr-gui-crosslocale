@@ -1,0 +1,265 @@
+{
+  "pair_count": 10839,
+  "en_zh_sample_count": 302,
+  "counts_are": "text reference occurrences; repeated mentions counted; unique text count is NOT semantic object count",
+  "en_zh_flags": {
+    "known_source_issue": 3,
+    "raw_quote_count_difference": 13,
+    "unique_text_count_difference": 3
+  },
+  "language_pairs": {
+    "en->en": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 0,
+      "aligned_mismatch_samples": 0
+    },
+    "en->fr": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 19,
+      "aligned_mismatch_samples": 0
+    },
+    "en->ja": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 54,
+      "aligned_mismatch_samples": 0
+    },
+    "en->ru": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 30,
+      "aligned_mismatch_samples": 0
+    },
+    "en->th": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 16,
+      "aligned_mismatch_samples": 0
+    },
+    "en->zh": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 13,
+      "aligned_mismatch_samples": 0
+    },
+    "fr->en": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 19,
+      "aligned_mismatch_samples": 0
+    },
+    "fr->fr": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 0,
+      "aligned_mismatch_samples": 0
+    },
+    "fr->ja": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 57,
+      "aligned_mismatch_samples": 0
+    },
+    "fr->ru": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 28,
+      "aligned_mismatch_samples": 0
+    },
+    "fr->th": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 22,
+      "aligned_mismatch_samples": 0
+    },
+    "fr->zh": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 24,
+      "aligned_mismatch_samples": 0
+    },
+    "ja->en": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 54,
+      "aligned_mismatch_samples": 0
+    },
+    "ja->fr": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 57,
+      "aligned_mismatch_samples": 0
+    },
+    "ja->ja": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 0,
+      "aligned_mismatch_samples": 0
+    },
+    "ja->ru": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 58,
+      "aligned_mismatch_samples": 0
+    },
+    "ja->th": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 47,
+      "aligned_mismatch_samples": 0
+    },
+    "ja->zh": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 50,
+      "aligned_mismatch_samples": 0
+    },
+    "ru->en": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 30,
+      "aligned_mismatch_samples": 0
+    },
+    "ru->fr": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 28,
+      "aligned_mismatch_samples": 0
+    },
+    "ru->ja": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 58,
+      "aligned_mismatch_samples": 0
+    },
+    "ru->ru": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 0,
+      "aligned_mismatch_samples": 0
+    },
+    "ru->th": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 23,
+      "aligned_mismatch_samples": 0
+    },
+    "ru->zh": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 30,
+      "aligned_mismatch_samples": 0
+    },
+    "th->en": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 16,
+      "aligned_mismatch_samples": 0
+    },
+    "th->fr": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 22,
+      "aligned_mismatch_samples": 0
+    },
+    "th->ja": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 47,
+      "aligned_mismatch_samples": 0
+    },
+    "th->ru": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 23,
+      "aligned_mismatch_samples": 0
+    },
+    "th->th": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 0,
+      "aligned_mismatch_samples": 0
+    },
+    "th->zh": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 20,
+      "aligned_mismatch_samples": 0
+    },
+    "zh->en": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 13,
+      "aligned_mismatch_samples": 0
+    },
+    "zh->fr": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 24,
+      "aligned_mismatch_samples": 0
+    },
+    "zh->ja": {
+      "samples": 299,
+      "query_reference_occurrences": 1272,
+      "gui_reference_occurrences": 1272,
+      "raw_quote_count_difference_samples": 50,
+      "aligned_mismatch_samples": 0
+    },
+    "zh->ru": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 30,
+      "aligned_mismatch_samples": 0
+    },
+    "zh->th": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 20,
+      "aligned_mismatch_samples": 0
+    },
+    "zh->zh": {
+      "samples": 302,
+      "query_reference_occurrences": 1287,
+      "gui_reference_occurrences": 1287,
+      "raw_quote_count_difference_samples": 0,
+      "aligned_mismatch_samples": 0
+    }
+  },
+  "caution": "Equal counts do not prove semantic alignment. English-Chinese review does not verify Thai or Russian."
+}

@@ -1,0 +1,2525 @@
+{
+ "dep:11:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:14:B": {
+  "reason": "override",
+  "en": [
+   "My Files"
+  ],
+  "fr": [
+   "Mes fichiers"
+  ],
+  "ja": [
+   "マイファイル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:27:question_stem": {
+  "reason": "override",
+  "en": [
+   "London"
+  ],
+  "fr": [
+   "Londres"
+  ],
+  "ja": [
+   "ロンドン"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:34:question_stem": {
+  "reason": "override",
+  "en": [
+   "Notifications"
+  ],
+  "fr": [
+   "Notifications"
+  ],
+  "ja": [
+   "通知"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:50:question_stem": {
+  "reason": "override",
+  "en": [
+   "Clear 202 MB",
+   "Cache Junk"
+  ],
+  "fr": [
+   "Effacer 202 Mo",
+   "cache indésirable"
+  ],
+  "ja": [
+   "202 MB 個消去",
+   "キャッシュのゴミ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:50:A": {
+  "reason": "override",
+  "en": [
+   "Cache Junk"
+  ],
+  "fr": [
+   "cache indésirable"
+  ],
+  "ja": [
+   "キャッシュのゴミ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:50:B": {
+  "reason": "override",
+  "en": [
+   "Cache Junk"
+  ],
+  "fr": [
+   "cache indésirable"
+  ],
+  "ja": [
+   "キャッシュのゴミ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:50:C": {
+  "reason": "override",
+  "en": [
+   "Cache Junk"
+  ],
+  "fr": [
+   "cache indésirable"
+  ],
+  "ja": [
+   "キャッシュのゴミ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:50:D": {
+  "reason": "override",
+  "en": [
+   "Cache Junk"
+  ],
+  "fr": [
+   "cache indésirable"
+  ],
+  "ja": [
+   "キャッシュのゴミ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:53:A": {
+  "reason": "quote_count_mismatch",
+  "en": [
+   "Travel restrictions"
+  ],
+  "fr": [
+   "Restrictions de voyage"
+  ],
+  "ja": [
+   "移動制限"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR/JA text is longer ('...et recommandations pour l'Afrique' / '...および勧告'); took the corresponding label part only",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:53:B": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:53:C": {
+  "reason": "quote_count_mismatch",
+  "en": [
+   "Europe"
+  ],
+  "fr": [
+   "Europe"
+  ],
+  "ja": [
+   "ヨーロッパ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA text is 'Europe における移動制限および勧告' (longer text)",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:53:D": {
+  "reason": "quote_count_mismatch",
+  "en": [
+   "Government travel restrictions and advisories"
+  ],
+  "fr": [
+   "Restrictions de voyage et recommandations gouvernementales"
+  ],
+  "ja": [
+   "政府による移動制限および勧告"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:65:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:70:question_stem": {
+  "reason": "override",
+  "en": [
+   "Cancel"
+  ],
+  "fr": [
+   "Annuler"
+  ],
+  "ja": [
+   "キャンセル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:70:A": {
+  "reason": "override",
+  "en": [
+   "Cancel"
+  ],
+  "fr": [
+   "Annuler"
+  ],
+  "ja": [
+   "キャンセル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:70:B": {
+  "reason": "override",
+  "en": [
+   "Cancel"
+  ],
+  "fr": [
+   "Annuler"
+  ],
+  "ja": [
+   "キャンセル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:70:C": {
+  "reason": "override",
+  "en": [
+   "Cancel"
+  ],
+  "fr": [
+   "Annuler"
+  ],
+  "ja": [
+   "キャンセル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:70:D": {
+  "reason": "override",
+  "en": [
+   "Cancel"
+  ],
+  "fr": [
+   "Annuler"
+  ],
+  "ja": [
+   "キャンセル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:80:C": {
+  "reason": "override",
+  "en": [
+   "Files"
+  ],
+  "fr": [
+   "Fichiers"
+  ],
+  "ja": [
+   "ファイル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:81:D": {
+  "reason": "override",
+  "en": [
+   "10-day forecast"
+  ],
+  "fr": [
+   "Prévisions sur 10 jours"
+  ],
+  "ja": [
+   "10日間天気予報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:87:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:87:D": {
+  "reason": "override",
+  "en": [
+   "Do Not Disturb"
+  ],
+  "fr": [
+   "Ne pas déranger"
+  ],
+  "ja": [
+   "再生停止中"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": true
+  },
+  "note": "JA label '再生停止中' (playback stopped) differs from Do Not Disturb",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:93:B": {
+  "reason": "override",
+  "en": [
+   "Year"
+  ],
+  "fr": [
+   "année"
+  ],
+  "ja": [
+   "年"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA text says 年間選択; took 年",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:99:B": {
+  "reason": "override",
+  "en": [
+   "Home"
+  ],
+  "fr": [
+   "accueil"
+  ],
+  "ja": [
+   "自宅"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA 自宅 = (one's) home/residence; may differ from Home button; 확인 필요",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:99:C": {
+  "reason": "override",
+  "en": [
+   "Default"
+  ],
+  "fr": [
+   "Par défaut"
+  ],
+  "ja": [
+   "デフォルト"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:99:D": {
+  "reason": "override",
+  "en": [
+   "Transit"
+  ],
+  "fr": [
+   "Transports"
+  ],
+  "ja": [
+   "交通状況"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": true
+  },
+  "note": "JA 交通状況 = traffic conditions, not transit",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:103:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:108:A": {
+  "reason": "override",
+  "en": [
+   "10-DAY FORECAST"
+  ],
+  "fr": [
+   "PRÉVISIONS SUR 10 JOURS"
+  ],
+  "ja": [
+   "10日間予報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:108:B": {
+  "reason": "override",
+  "en": [
+   "AIR QUALITY"
+  ],
+  "fr": [
+   "QUALITÉ DE L'AIR"
+  ],
+  "ja": [
+   "空気質"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:117:question_stem": {
+  "reason": "override",
+  "en": [
+   "Text Size",
+   "Display & Brightness"
+  ],
+  "fr": [
+   "Taille du texte",
+   "Luminosité et affichage"
+  ],
+  "ja": null,
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA lacks Display & Brightness menu name; only テキストサイズを変更 present",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:119:A": {
+  "reason": "override",
+  "en": [
+   "Tap to capture"
+  ],
+  "fr": [
+   "Appuyer pour capturer"
+  ],
+  "ja": [
+   "タップして撮影"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:119:B": {
+  "reason": "override",
+  "en": [
+   "Shooting methods"
+  ],
+  "fr": [
+   "Méthodes de prise de vue"
+  ],
+  "ja": [
+   "撮影方法"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:119:C": {
+  "reason": "override",
+  "en": [
+   "Tap anywhere in the viewfinder"
+  ],
+  "fr": [
+   "Appuyez n'importe où sur le viseur"
+  ],
+  "ja": [
+   "ビューファインダー内の任意の場所をタップする"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:123:A": {
+  "reason": "override",
+  "en": [
+   "Search"
+  ],
+  "fr": [
+   "Recherche de chansons"
+  ],
+  "ja": [
+   "検索"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR text is 'Recherche de chansons' (song search), whole text taken",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:123:B": {
+  "reason": "override",
+  "en": [
+   "Recent"
+  ],
+  "fr": [
+   "Récent"
+  ],
+  "ja": [
+   "最近"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:123:C": {
+  "reason": "override",
+  "en": [
+   "Local"
+  ],
+  "fr": [
+   "Local"
+  ],
+  "ja": [
+   "ローカル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:123:D": {
+  "reason": "override",
+  "en": [
+   "Favorites"
+  ],
+  "fr": [
+   "Favoris"
+  ],
+  "ja": [
+   "お気に入り"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:125:question_stem": {
+  "reason": "override",
+  "en": [
+   "Recorder"
+  ],
+  "fr": [
+   "Magnéto"
+  ],
+  "ja": [
+   "レコーダー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:127:C": {
+  "reason": "override",
+  "en": [
+   "About Blood Oxygen"
+  ],
+  "fr": [
+   "À propos des données d'oxygène sanguin"
+  ],
+  "ja": [
+   "酸素について"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA omits 血液/Blood: 酸素について (About oxygen)",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:127:D": {
+  "reason": "override",
+  "en": [
+   "Education"
+  ],
+  "fr": [
+   "Éducation"
+  ],
+  "ja": [
+   "教育"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:130:A": {
+  "reason": "override",
+  "en": [
+   "10-day forecast"
+  ],
+  "fr": [
+   "Prévisions sur 10 jours"
+  ],
+  "ja": [
+   "10日間天気予報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:130:B": {
+  "reason": "override",
+  "en": [
+   "air quality map"
+  ],
+  "fr": [
+   "Qualité de l'air"
+  ],
+  "ja": [
+   "空気質マップ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR lacks 'map'",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:130:C": {
+  "reason": "override",
+  "en": [
+   "daily summary"
+  ],
+  "fr": [
+   "Résumé quotidien"
+  ],
+  "ja": [
+   "日別の概要"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:130:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:133:D": {
+  "reason": "override",
+  "en": [
+   "Phone Manager"
+  ],
+  "fr": [
+   "Gestionnaire de téléphone"
+  ],
+  "ja": [
+   "フォンマネージャー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:135:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:144:question_stem": {
+  "reason": "override",
+  "en": [
+   "PHOTO"
+  ],
+  "fr": [
+   "PHOTO"
+  ],
+  "ja": [
+   "写真"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:145:B": {
+  "reason": "override",
+  "en": [
+   "Recorder"
+  ],
+  "fr": [
+   "Enregistreur"
+  ],
+  "ja": [
+   "レコーダー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:154:D": {
+  "reason": "override",
+  "en": [
+   "Share"
+  ],
+  "fr": [
+   "partage"
+  ],
+  "ja": [
+   "共有"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:155:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:155:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:159:A": {
+  "reason": "override",
+  "en": [
+   "Sun 8"
+  ],
+  "fr": [
+   "dim. 8"
+  ],
+  "ja": [
+   "8日(日)"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:159:B": {
+  "reason": "override",
+  "en": [
+   "Wed 11"
+  ],
+  "fr": [
+   "mer. 11"
+  ],
+  "ja": [
+   "11日(水)"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:159:C": {
+  "reason": "override",
+  "en": [
+   "Fri 13"
+  ],
+  "fr": [
+   "ven. 13"
+  ],
+  "ja": [
+   "13日(金)"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:159:D": {
+  "reason": "override",
+  "en": [
+   "Tue 10"
+  ],
+  "fr": [
+   "mar. 10"
+  ],
+  "ja": [
+   "10日(火)"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:164:A": {
+  "reason": "override",
+  "en": [
+   "D"
+  ],
+  "fr": [
+   "D"
+  ],
+  "ja": [
+   "日"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR 'D' (letter) and JA 日 (Day)",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:164:B": {
+  "reason": "override",
+  "en": [
+   "W"
+  ],
+  "fr": [
+   "W"
+  ],
+  "ja": [
+   "週"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR 'W' letter; JA 週 (Week)",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:164:C": {
+  "reason": "override",
+  "en": [
+   "M"
+  ],
+  "fr": [
+   "M"
+  ],
+  "ja": [
+   "月"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR 'M' letter; JA 月 (Month)",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:164:D": {
+  "reason": "override",
+  "en": [
+   "Y"
+  ],
+  "fr": [
+   "Y"
+  ],
+  "ja": [
+   "年"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "FR 'Y' letter; JA 年 (Year)",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:165:D": {
+  "reason": "override",
+  "en": [
+   "Recents"
+  ],
+  "fr": [
+   "Récents"
+  ],
+  "ja": [
+   "最近のファイル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:172:question_stem": {
+  "reason": "override",
+  "en": [
+   "Repeat",
+   "Set reminder"
+  ],
+  "fr": [
+   "Répéter",
+   "Définir un rappel"
+  ],
+  "ja": null,
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA lacks 'Set reminder' interface name; only 繰り返し present",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:176:A": {
+  "reason": "override",
+  "en": [
+   "Create Channel"
+  ],
+  "fr": [
+   "CRÉER UNE CHAÎNE"
+  ],
+  "ja": [
+   "チャンネルを作成"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:182:B": {
+  "reason": "override",
+  "en": [
+   "Maps"
+  ],
+  "fr": [
+   "Plans"
+  ],
+  "ja": [
+   "マップ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:193:B": {
+  "reason": "override",
+  "en": [
+   "No harmful apps found"
+  ],
+  "fr": [
+   "Aucune appli dangereuse détectée"
+  ],
+  "ja": [
+   "有害なアプリは見つかりませんでした"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:193:C": {
+  "reason": "override",
+  "en": [
+   "Learn more"
+  ],
+  "fr": [
+   "en savoir plus"
+  ],
+  "ja": [
+   "詳細"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:210:A": {
+  "reason": "override",
+  "en": [
+   "Back"
+  ],
+  "fr": [
+   "Retour"
+  ],
+  "ja": [
+   "戻る"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:210:B": {
+  "reason": "override",
+  "en": [
+   "Edit"
+  ],
+  "fr": [
+   "Modifier"
+  ],
+  "ja": [
+   "編集"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:210:C": {
+  "reason": "override",
+  "en": [
+   "Ringtones"
+  ],
+  "fr": [
+   "Sonneries"
+  ],
+  "ja": [
+   "着信音"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:210:D": {
+  "reason": "override",
+  "en": [
+   "Pick a song"
+  ],
+  "fr": [
+   "Choisir un morceau"
+  ],
+  "ja": [
+   "曲を選択"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:211:B": {
+  "reason": "override",
+  "en": [
+   "Tomorrow 20:00"
+  ],
+  "fr": [
+   "Demain 20:00"
+  ],
+  "ja": [
+   "明日 20:00"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:211:C": {
+  "reason": "override",
+  "en": [
+   "Search for tasks"
+  ],
+  "fr": [
+   "Rechercher des tâches"
+  ],
+  "ja": [
+   "タスクを検索"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:216:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:218:C": {
+  "reason": "override",
+  "en": [
+   "History"
+  ],
+  "fr": [
+   "Historique"
+  ],
+  "ja": [
+   "履歴"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:218:D": {
+  "reason": "override",
+  "en": [
+   "Your videos"
+  ],
+  "fr": [
+   "Vos vidéos"
+  ],
+  "ja": [
+   "作成した動画"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:221:A": {
+  "reason": "override",
+  "en": [
+   "Load events from 2027"
+  ],
+  "fr": [
+   "Actualiser les événements de 2027"
+  ],
+  "ja": [
+   "2027からイベントを読み込む"
+  ],
+  "meaning_differs": {
+   "fr": true,
+   "ja": false
+  },
+  "note": "FR says Actualiser (refresh) vs Load",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:221:B": {
+  "reason": "override",
+  "en": [
+   "Home"
+  ],
+  "fr": [
+   "Accueil"
+  ],
+  "ja": [
+   "ホーム"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:221:C": {
+  "reason": "override",
+  "en": [
+   "Day"
+  ],
+  "fr": [
+   "Jour"
+  ],
+  "ja": [
+   "日付"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA 日付 = date, approximates Day",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:223:question_stem": {
+  "reason": "override",
+  "en": [
+   "Thursday"
+  ],
+  "fr": [
+   "jeu."
+  ],
+  "ja": [
+   "木曜日"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:223:A": {
+  "reason": "override",
+  "en": [
+   "Tuesday"
+  ],
+  "fr": [
+   "mar."
+  ],
+  "ja": [
+   "火曜日"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:223:B": {
+  "reason": "override",
+  "en": [
+   "Wednesday"
+  ],
+  "fr": [
+   "mer."
+  ],
+  "ja": [
+   "水曜日"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:223:C": {
+  "reason": "override",
+  "en": [
+   "Friday"
+  ],
+  "fr": [
+   "ven."
+  ],
+  "ja": [
+   "金曜日"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:223:D": {
+  "reason": "override",
+  "en": [
+   "Sunday"
+  ],
+  "fr": [
+   "dim."
+  ],
+  "ja": [
+   "日曜日"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:239:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:244:question_stem": {
+  "reason": "quote_count_mismatch",
+  "en": [
+   "Headphone Audio Levels",
+   "EXPOSURE"
+  ],
+  "fr": [
+   "Niveaux sonores des écouteurs",
+   "EXPOSITION"
+  ],
+  "ja": null,
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "JA lacks Headphone Audio Levels; only 曝露 (EXPOSURE) present",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:247:A": {
+  "reason": "override",
+  "en": [
+   "Search",
+   "No Orders",
+   "Learn More"
+  ],
+  "fr": [
+   "Recherche",
+   "Aucune commande",
+   "En savoir plus"
+  ],
+  "ja": [
+   "検索",
+   "注文なし",
+   "詳しい情報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:247:B": {
+  "reason": "override",
+  "en": [
+   "Search",
+   "No Orders",
+   "Learn More"
+  ],
+  "fr": [
+   "Recherche",
+   "Aucune commande",
+   "En savoir plus"
+  ],
+  "ja": [
+   "検索",
+   "注文なし",
+   "詳しい情報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:247:C": {
+  "reason": "override",
+  "en": [
+   "Search",
+   "No Orders",
+   "Learn More"
+  ],
+  "fr": [
+   "Recherche",
+   "Aucune commande",
+   "En savoir plus"
+  ],
+  "ja": [
+   "検索",
+   "注文なし",
+   "詳しい情報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:247:D": {
+  "reason": "override",
+  "en": [
+   "Search",
+   "No Orders",
+   "Learn More"
+  ],
+  "fr": [
+   "Recherche",
+   "Aucune commande",
+   "En savoir plus"
+  ],
+  "ja": [
+   "検索",
+   "注文なし",
+   "詳しい情報"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:274:D": {
+  "reason": "override",
+  "en": [
+   "AI scene enhancement"
+  ],
+  "fr": [
+   "amélioration de la scène IA"
+  ],
+  "ja": [
+   "AIシーン強化"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:278:B": {
+  "reason": "override",
+  "en": [
+   "Radar"
+  ],
+  "fr": [
+   "Radar"
+  ],
+  "ja": [
+   "レーダー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:283:C": {
+  "reason": "override",
+  "en": [
+   "Maps"
+  ],
+  "fr": [
+   "Plans"
+  ],
+  "ja": [
+   "マップ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:287:question_stem": {
+  "reason": "override",
+  "en": [
+   "1x",
+   "Natural Light"
+  ],
+  "fr": [
+   "1x",
+   "ÉCLAIRAGE NATUREL"
+  ],
+  "ja": [
+   "1x",
+   "自然光"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:291:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:292:A": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:292:B": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:292:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:292:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:296:question_stem": {
+  "reason": "override",
+  "en": [
+   "Paris"
+  ],
+  "fr": [
+   "Paris"
+  ],
+  "ja": [
+   "パリ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:299:A": {
+  "reason": "override",
+  "en": [
+   "Voicemail"
+  ],
+  "fr": [
+   "Messagerie vo..."
+  ],
+  "ja": [
+   "ボイスメ…"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:299:B": {
+  "reason": "override",
+  "en": [
+   "Voicemail"
+  ],
+  "fr": [
+   "Messagerie vo..."
+  ],
+  "ja": [
+   "ボイスメ…"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:299:C": {
+  "reason": "override",
+  "en": [
+   "Voicemail"
+  ],
+  "fr": [
+   "Messagerie vo..."
+  ],
+  "ja": [
+   "ボイスメ…"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:299:D": {
+  "reason": "override",
+  "en": [
+   "Voicemail"
+  ],
+  "fr": [
+   "Messagerie vo..."
+  ],
+  "ja": [
+   "ボイスメ…"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:0:question_stem": {
+  "reason": "override",
+  "en": [
+   "Wi-Fi"
+  ],
+  "fr": [
+   "Wi-Fi"
+  ],
+  "ja": [
+   "Wi-Fi"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:13:A": {
+  "reason": "override",
+  "en": [
+   "AI"
+  ],
+  "fr": [
+   "AI"
+  ],
+  "ja": [
+   "AI"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:13:D": {
+  "reason": "override",
+  "en": [
+   "Settings"
+  ],
+  "fr": [
+   "Réglages"
+  ],
+  "ja": [
+   "設定"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:14:question_stem": {
+  "reason": "override",
+  "en": [
+   "Music",
+   "Calendar"
+  ],
+  "fr": [
+   "Musique",
+   "Agenda"
+  ],
+  "ja": [
+   "ミュージック",
+   "カレンダー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:17:question_stem": {
+  "reason": "override",
+  "en": [
+   "Aa"
+  ],
+  "fr": [
+   "Aa"
+  ],
+  "ja": [
+   "Aa"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:21:question_stem": {
+  "reason": "override",
+  "en": [
+   "09:30"
+  ],
+  "fr": [
+   "09:30"
+  ],
+  "ja": [
+   "09:30"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:22:C": {
+  "reason": "override",
+  "en": [
+   "Start planting today!"
+  ],
+  "fr": [
+   "Commencez à planter aujourd'hui !"
+  ],
+  "ja": [
+   "今すぐ植え始めましょう！"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:22:D": {
+  "reason": "override",
+  "en": [
+   "Plant"
+  ],
+  "fr": [
+   "Planter"
+  ],
+  "ja": [
+   "始める"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": true
+  },
+  "note": "JA 始める (Start) differs from Plant",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:25:A": {
+  "reason": "override",
+  "en": [
+   "Reports"
+  ],
+  "fr": [
+   "Signalements"
+  ],
+  "ja": [
+   "報告"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:27:A": {
+  "reason": "override",
+  "en": [
+   "Calendar"
+  ],
+  "fr": [
+   "Agenda"
+  ],
+  "ja": [
+   "カレンダー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:27:B": {
+  "reason": "override",
+  "en": [
+   "Via"
+  ],
+  "fr": [
+   "Via"
+  ],
+  "ja": [
+   "Via"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:27:C": {
+  "reason": "override",
+  "en": [
+   "Close all"
+  ],
+  "fr": [
+   "×"
+  ],
+  "ja": [
+   "×"
+  ],
+  "meaning_differs": {
+   "fr": true,
+   "ja": true
+  },
+  "note": "FR/JA label is '×', not 'Close all'",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:27:D": {
+  "reason": "override",
+  "en": [
+   "Deep clean"
+  ],
+  "fr": [
+   "Nettoyage en profond…"
+  ],
+  "ja": [
+   "ディープクリーン"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:33:question_stem": {
+  "reason": "override",
+  "en": [
+   "+86 (755) 2393 7079",
+   "+86 162 2450 2526"
+  ],
+  "fr": [
+   "+86 (755) 2393 7079",
+   "+86 162 2450 2526"
+  ],
+  "ja": [
+   "+86 (755) 2393 7079",
+   "+86 162 2450 2526"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:35:question_stem": {
+  "reason": "override",
+  "en": [
+   "Sinus Rhythm"
+  ],
+  "fr": [
+   "Rythme sinusal"
+  ],
+  "ja": [
+   "洞調律"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:37:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:40:question_stem": {
+  "reason": "override",
+  "en": [
+   "+86 162 6746 0018"
+  ],
+  "fr": [
+   "+86 162 6746 0018"
+  ],
+  "ja": [
+   "+86 162 6746 0018"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:41:question_stem": {
+  "reason": "override",
+  "en": [
+   "+86 184 0408 5448"
+  ],
+  "fr": [
+   "+86 184 0408 5448"
+  ],
+  "ja": [
+   "+86 184 0408 5448"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:42:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:44:question_stem": {
+  "reason": "override",
+  "en": [
+   "Calendar"
+  ],
+  "fr": [
+   "Agenda"
+  ],
+  "ja": [
+   "カレンダー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:45:question_stem": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:46:question_stem": {
+  "reason": "override",
+  "en": [
+   "0.90KM",
+   "Pool Swim",
+   "375M"
+  ],
+  "fr": [
+   "0.90KM",
+   "Nage en piscine",
+   "375M"
+  ],
+  "ja": [
+   "0.90KM",
+   "スイミング（プール）",
+   "375M"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:46:A": {
+  "reason": "override",
+  "en": [
+   "Pool Swim",
+   "375M"
+  ],
+  "fr": [
+   "Nage en piscine",
+   "375M"
+  ],
+  "ja": [
+   "スイミング（プール）",
+   "375M"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:46:B": {
+  "reason": "override",
+  "en": [
+   "Pool Swim",
+   "375M"
+  ],
+  "fr": [
+   "Nage en piscine",
+   "375M"
+  ],
+  "ja": [
+   "スイミング（プール）",
+   "375M"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:46:C": {
+  "reason": "override",
+  "en": [
+   "Pool Swim",
+   "375M"
+  ],
+  "fr": [
+   "Nage en piscine",
+   "375M"
+  ],
+  "ja": [
+   "スイミング（プール）",
+   "375M"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:46:D": {
+  "reason": "override",
+  "en": [
+   "Pool Swim",
+   "375M"
+  ],
+  "fr": [
+   "Nage en piscine",
+   "375M"
+  ],
+  "ja": [
+   "スイミング（プール）",
+   "375M"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:51:A": {
+  "reason": "override",
+  "en": [
+   "Copy"
+  ],
+  "fr": [
+   "Copier"
+  ],
+  "ja": [
+   "コピー"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:51:C": {
+  "reason": "override",
+  "en": [
+   "Messages"
+  ],
+  "fr": [
+   "Messages"
+  ],
+  "ja": [
+   "メッセージ"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:51:D": {
+  "reason": "override",
+  "en": [
+   "Mail"
+  ],
+  "fr": [
+   "Mail"
+  ],
+  "ja": [
+   "メール"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:52:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:53:question_stem": {
+  "reason": "override",
+  "en": [
+   "Calls"
+  ],
+  "fr": [
+   "Appels téléphoniques"
+  ],
+  "ja": [
+   "通話"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:54:A": {
+  "reason": "override",
+  "en": [
+   "Cancel"
+  ],
+  "fr": [
+   "Annuler"
+  ],
+  "ja": [
+   "キャンセル"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:54:B": {
+  "reason": "override",
+  "en": [
+   "To:"
+  ],
+  "fr": [
+   "À :"
+  ],
+  "ja": [
+   "宛先:"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:56:D": {
+  "reason": "override",
+  "en": [
+   "72"
+  ],
+  "fr": [
+   "77"
+  ],
+  "ja": [
+   "74"
+  ],
+  "meaning_differs": {
+   "fr": true,
+   "ja": true
+  },
+  "note": "Number differs: EN 72, FR 77, JA 74",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:59:question_stem": {
+  "reason": "override",
+  "en": [
+   "Calculator"
+  ],
+  "fr": [
+   "Calculatrice"
+  ],
+  "ja": [
+   "電卓"
+  ],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:63:question_stem": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:63:A": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:63:B": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:63:C": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "ind:63:D": {
+  "reason": "quote_count_mismatch",
+  "en": [],
+  "fr": [],
+  "ja": [],
+  "meaning_differs": {
+   "fr": false,
+   "ja": false
+  },
+  "note": "",
+  "source": "draft_by_assistant_model_checked_substring"
+ },
+ "dep:154:B": {
+  "reason": "wrapper_exception",
+  "en": [
+   "Bathtub"
+  ],
+  "fr": [
+   "Baignoire"
+  ],
+  "ja": [
+   "バスタブ"
+  ],
+  "meaning_differs": {},
+  "note": "タブ is part of the label",
+  "source": "manual"
+ },
+ "dep:163:A": {
+  "reason": "wrapper_exception",
+  "en": [
+   "Font size"
+  ],
+  "fr": [
+   "Taille du texte"
+  ],
+  "ja": [
+   "フォントサイズ"
+  ],
+  "meaning_differs": {},
+  "note": "texte is part of the label",
+  "source": "manual"
+ },
+ "dep:194:D": {
+  "reason": "wrapper_exception",
+  "en": [
+   "17 days"
+  ],
+  "fr": [
+   "17jours"
+  ],
+  "ja": [
+   "17日"
+  ],
+  "meaning_differs": {},
+  "note": "trailing description",
+  "source": "manual"
+ }
+}

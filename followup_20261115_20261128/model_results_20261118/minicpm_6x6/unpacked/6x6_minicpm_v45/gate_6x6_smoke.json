@@ -1,0 +1,71 @@
+{
+  "mode": "smoke",
+  "expected": 216,
+  "planned": 216,
+  "output_lines": 216,
+  "unreadable_lines": 0,
+  "unique_success": 216,
+  "unique_failed_last": 0,
+  "missing": 0,
+  "extra": 0,
+  "batch_sizes": {
+    "1": 216
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "parse_rate": 1.0,
+  "by_dimension(n,unparsed)": {
+    "ael": [
+      36,
+      0
+    ],
+    "ap": [
+      36,
+      0
+    ],
+    "au": [
+      36,
+      0
+    ],
+    "rel": [
+      36,
+      0
+    ],
+    "wf": [
+      36,
+      0
+    ],
+    "wi": [
+      36,
+      0
+    ]
+  },
+  "median_s_per_inference": 0.536,
+  "mean_s_per_inference": 0.555,
+  "eta_hours_full_at_median": 11.8,
+  "visual_tokens_max": 576,
+  "eta_full_seconds": 42354.72,
+  "model_key": "minicpm_v45",
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 156,
+      "C": 20,
+      "B": 40
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": {
+      "min": 576,
+      "max": 576,
+      "n": 216
+    },
+    "prompt_token_count": {
+      "min": 696,
+      "max": 925,
+      "n": 216
+    },
+    "accuracy": 0.8889
+  },
+  "warnings": [],
+  "problems": [],
+  "status": "passed"
+}

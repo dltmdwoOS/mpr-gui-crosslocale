@@ -1,0 +1,62 @@
+Fetching 28 files:   0%|          | 0/28 [00:00<?, ?it/s]Downloading '.gitattributes' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/8146268512808cfd9623536c65bf0d0ef7efdc45.incomplete'
+Downloading 'configuration_internlm2.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/282b13b1e2066ecc074ecae87b35a19d251f0ed7.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/8146268512808cfd9623536c65bf0d0ef7efdc45
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/282b13b1e2066ecc074ecae87b35a19d251f0ed7
+Downloading 'eval_llm_benchmark.log' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/bd17c0d6917dc4080f27765d7084da9e9f6857ec.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/bd17c0d6917dc4080f27765d7084da9e9f6857ec
+Downloading 'examples/image1.jpg' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/fd9891ef7e00774157a9dcd726b2ea9fa0c5ecff.incomplete'
+Downloading 'conversation.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/5a771766f21ce3aeeb99b286fb8d188b0038a547.incomplete'
+Downloading 'config.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/90be7fce58a2f69f59fb06159c8de0cfa5507888.incomplete'
+Downloading 'examples/image2.jpg' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/08487494b8dc08d44bc36491adf3ab89ff30d13a3122da86f3cd67cad89eeee8.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/5a771766f21ce3aeeb99b286fb8d188b0038a547
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/90be7fce58a2f69f59fb06159c8de0cfa5507888
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/fd9891ef7e00774157a9dcd726b2ea9fa0c5ecff
+Downloading 'README.md' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/0169bf3a24d2b0d796174f9d2b3d9072a70b2f44.incomplete'
+Downloading 'model-00001-of-00004.safetensors' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/c9815f2a1c042cb4b6db939063a7b3ea6533c2ed0ffa3b4d79ac3c7d5cb5be9c.incomplete'
+Downloading 'examples/red-panda.mp4' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/d921c07bb97224d65a37801541d246067f0d506f08723ffa1ad85c217907ccb8.incomplete'
+Downloading 'configuration_internvl_chat.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/50d3ee82772f8abb4fa1ae6a7c80899df7ddd941.incomplete'
+Downloading 'configuration_intern_vit.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/7e630c456eb9cf350e55bf850c3ff72f445a7e17.incomplete'
+Downloading 'generation_config.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/d45dc4fdf649b1096e6d30f54fa59c1366ddecfb.incomplete'
+Downloading 'added_tokens.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/35f5893c8e29d6102945a953529819a2d56c62a9.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/d45dc4fdf649b1096e6d30f54fa59c1366ddecfb
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/0169bf3a24d2b0d796174f9d2b3d9072a70b2f44
+Fetching 28 files:  29%|██▊       | 8/28 [00:00<00:00, 23.61it/s]Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/35f5893c8e29d6102945a953529819a2d56c62a9
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/50d3ee82772f8abb4fa1ae6a7c80899df7ddd941
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/7e630c456eb9cf350e55bf850c3ff72f445a7e17
+Downloading 'model-00002-of-00004.safetensors' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/fbc4b8d534056f7b700276ddc2e52a407767a7803d788144c620a357df799d6f.incomplete'
+Downloading 'model-00003-of-00004.safetensors' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/0b5544a5021413d7b7e16f3a53800806474293df5c705101926634122c6c4103.incomplete'
+Downloading 'model-00004-of-00004.safetensors' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/304352082d3656f355ccac2833ab1faef475788e1d14973c5629d5721bd09b72.incomplete'
+Downloading 'model.safetensors.index.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/8b024ee06fb58c2607a1c54a04b8ee0749d14f2c.incomplete'
+Downloading 'modeling_intern_vit.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/233b0293451a13c7b5211d65633deb73a13b240c.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/233b0293451a13c7b5211d65633deb73a13b240c
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/8b024ee06fb58c2607a1c54a04b8ee0749d14f2c
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/08487494b8dc08d44bc36491adf3ab89ff30d13a3122da86f3cd67cad89eeee8
+Downloading 'preprocessor_config.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/dfd7e50d9d4e67cd679b16b337b419a0c6cfa849.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/dfd7e50d9d4e67cd679b16b337b419a0c6cfa849
+Downloading 'modeling_internlm2.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/7c8c24d873f6ecd152d00fd65371e23ead981e1d.incomplete'
+Downloading 'modeling_internvl_chat.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/6dd05026716317d3483b2abd4a573e61cf1048c7.incomplete'
+Downloading 'runs/Nov18_19-03-50_HOST-10-140-60-23/events.out.tfevents.1731928182.HOST-10-140-60-23.129254.0' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/e3dd92f5f96eb3e07774dc14ca9cbeedc6470c897e61c303ad5a48059f90a650.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/d921c07bb97224d65a37801541d246067f0d506f08723ffa1ad85c217907ccb8
+Fetching 28 files:  57%|█████▋    | 16/28 [00:00<00:00, 23.70it/s]Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/7c8c24d873f6ecd152d00fd65371e23ead981e1d
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/6dd05026716317d3483b2abd4a573e61cf1048c7
+Downloading 'special_tokens_map.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/cbf34a50d27c43ed8d1e2823b800b4e6f66e637a.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/cbf34a50d27c43ed8d1e2823b800b4e6f66e637a
+Downloading 'tokenization_internlm2.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/1be581da37ef678de65f2737493fc0ed7160446e.incomplete'
+Downloading 'tokenizer.model' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/f868398fc4e05ee1e8aeba95ddf18ddcc45b8bce55d5093bead5bbf80429b48b.incomplete'
+Downloading 'tokenization_internlm2_fast.py' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/aa0fccbd0f1d029d79e19821f2edcb01b594537c.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/1be581da37ef678de65f2737493fc0ed7160446e
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/aa0fccbd0f1d029d79e19821f2edcb01b594537c
+Downloading 'tokenizer_config.json' to '/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/c8e0cbeffaa659a63b960b3649d6a3360239b697.incomplete'
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/f868398fc4e05ee1e8aeba95ddf18ddcc45b8bce55d5093bead5bbf80429b48b
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/c8e0cbeffaa659a63b960b3649d6a3360239b697
+Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/e3dd92f5f96eb3e07774dc14ca9cbeedc6470c897e61c303ad5a48059f90a650
+Fetching 28 files:  86%|████████▌ | 24/28 [00:01<00:00, 22.27it/s]Fetching 28 files:  86%|████████▌ | 24/28 [00:20<00:03,  1.20it/s]Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/304352082d3656f355ccac2833ab1faef475788e1d14973c5629d5721bd09b72
+Fetching 28 files:  89%|████████▉ | 25/28 [00:34<00:04,  1.37s/it]Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/0b5544a5021413d7b7e16f3a53800806474293df5c705101926634122c6c4103
+Fetching 28 files:  93%|█████████▎| 26/28 [02:02<00:09,  4.69s/it]Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/c9815f2a1c042cb4b6db939063a7b3ea6533c2ed0ffa3b4d79ac3c7d5cb5be9c
+Fetching 28 files:  96%|█████████▋| 27/28 [02:09<00:04,  4.80s/it]Download complete. Moving file to /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/blobs/fbc4b8d534056f7b700276ddc2e52a407767a7803d788144c620a357df799d6f
+Fetching 28 files: 100%|██████████| 28/28 [02:21<00:00,  5.05s/it]Fetching 28 files: 100%|██████████| 28/28 [02:21<00:00,  5.05s/it]
+/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/snapshots/e9e4c0dc1db56bfab10458671519b7fa3dd29463
+snapshot /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/snapshots/e9e4c0dc1db56bfab10458671519b7fa3dd29463 safetensors files 4 bytes 16150800432
+architectures ['InternVLChatModel'] | llm ['InternLM2ForCausalLM'] | template internvl2_5
+label ids {'A': [290], 'B': [309], 'C': [289], 'D': [302]}
+16G	/workspace/mpr-ivl/.cache/huggingface

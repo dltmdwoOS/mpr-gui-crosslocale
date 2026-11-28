@@ -1,0 +1,8 @@
+#!/usr/bin/env python3
+# flock -n <fd> stand-in (macOS has no flock): lock the inherited fd; the lock lives as long as the parent shell holds the fd.
+import fcntl, sys
+a = [x for x in sys.argv[1:] if x != "-n"]
+try:
+    fcntl.flock(int(a[0]), fcntl.LOCK_EX | fcntl.LOCK_NB)
+except OSError:
+    sys.exit(1)

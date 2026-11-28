@@ -1,0 +1,134 @@
+{
+  "kind": "rel",
+  "mode": "complete",
+  "expected_rows": 44489,
+  "rows": 44489,
+  "statuses": {
+    "success": 44489
+  },
+  "batch_sizes": {
+    "1": 44489
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "by_condition(n,correct,unparsed)": {
+    "O": [
+      13143,
+      6930,
+      0
+    ],
+    "R": [
+      10208,
+      6276,
+      0
+    ],
+    "C": [
+      10932,
+      5422,
+      0
+    ],
+    "F": [
+      10206,
+      6382,
+      0
+    ]
+  },
+  "note": "REL rows are deduplicated inferences (conditions with identical prompts share one row)",
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        7390,
+        4368,
+        0
+      ],
+      "fr": [
+        7411,
+        4175,
+        0
+      ],
+      "ja": [
+        7386,
+        4229,
+        0
+      ],
+      "ru": [
+        7428,
+        4170,
+        0
+      ],
+      "th": [
+        7418,
+        3684,
+        0
+      ],
+      "zh": [
+        7456,
+        4384,
+        0
+      ]
+    },
+    "gui": {
+      "en": [
+        7390,
+        5081,
+        0
+      ],
+      "fr": [
+        7411,
+        4663,
+        0
+      ],
+      "ja": [
+        7386,
+        4129,
+        0
+      ],
+      "ru": [
+        7428,
+        3948,
+        0
+      ],
+      "th": [
+        7418,
+        2648,
+        0
+      ],
+      "zh": [
+        7456,
+        4541,
+        0
+      ]
+    }
+  },
+  "model_key": "internvl25_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 16212,
+      "C": 13712,
+      "A": 8203,
+      "D": 6362
+    },
+    "median_abcd_mass": 0.9993,
+    "visual_token_count": {
+      "min": 768,
+      "max": 1792,
+      "n": 44489
+    },
+    "prompt_token_count": {
+      "min": 858,
+      "max": 2145,
+      "n": 44489
+    },
+    "rendered_prompt_checked": 44489,
+    "accuracy": 0.5622
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.292,
+    "full_inferences": 44489,
+    "eta_full_seconds": 13005.25,
+    "eta_full_hours": 3.61
+  },
+  "problems": [],
+  "status": "passed"
+}

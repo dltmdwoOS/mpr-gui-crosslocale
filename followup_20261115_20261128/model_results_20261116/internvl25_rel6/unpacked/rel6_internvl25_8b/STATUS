@@ -1,0 +1,7 @@
+2026-11-16T05:44:26Z [internvl25_8b rel6/all] preflight passed
+2026-11-16T05:44:26Z [internvl25_8b rel6/all] smoke started (--max-items 2)
+2026-11-16T05:46:26Z [internvl25_8b rel6/all] smoke passed
+2026-11-16T05:46:58Z [internvl25_8b rel6/all] preflight passed
+2026-11-16T05:46:58Z [internvl25_8b rel6/all] ETA check ok: REL ETA 7.5 h (smoke median x 44489 remaining inferences) vs step timeout 10.0 h
+2026-11-16T05:46:58Z [internvl25_8b rel6/all] REL6 full started (44489 inferences, 52572 condition rows)
+2026-11-16T10:24:13Z [internvl25_8b rel6/all] REL6 full done

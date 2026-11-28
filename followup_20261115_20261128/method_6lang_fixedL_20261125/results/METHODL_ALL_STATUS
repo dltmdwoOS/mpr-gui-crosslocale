@@ -1,0 +1,18 @@
+2026-11-25T09:47:41Z methodL: start; uploads verified; 115 GB free
+2026-11-25T09:49:53Z methodL: Qwen repo at 6664400 + venv ok (2.9.1+cu130 4.57.6)
+2026-11-25T10:02:18Z methodL: 4-language images ready (1464 files)
+2026-11-25T10:04:34Z methodL: MiniCPM repo + venv ok
+2026-11-25T10:04:43Z methodL: method repo at 533633c, clean
+2026-11-25T10:06:30Z methodL: editor snapshot ready (Qwen/Qwen3-8B @ 47719a24, 16G)
+{"L-D-S": {"no_op_no_edits": 8, "success": 106, "fallback_original": 6}, "L-D-H": {"success": 112, "partial_fallback": 8}} cost {'wall_seconds_this_invocation': 554.03824498225, 'editor_calls': 291, 'output_limit_reached': 0}
+pilot gate ok
+2026-11-25T10:15:47Z methodL: edit pilot ok (120 pairs)
+2026-11-25T10:15:47Z methodL: edit full started (4,740 pairs x L-D-S + L-D-H; est. 3-5 h, not measured on a 4090 for Qwen3-8B)
+{"L-D-S": {"success": 4496, "fallback_original": 194, "no_op_no_edits": 50}, "L-D-H": {"success": 4433, "partial_fallback": 304, "no_op_no_edits": 3}} cost {'wall_seconds_this_invocation': 20681.06580068171, 'editor_calls': 10979, 'output_limit_reached': 0}
+2026-11-25T16:00:32Z methodL: edit full done
+2026-11-25T16:00:36Z methodL: edit outputs packaged: /workspace/queue_results/methodL/methodL_edit_20261125_1600.tar.gz (16M)
+2026-11-25T16:00:39Z methodL: editor cache deleted
+2026-11-25T16:01:09Z methodL: solve addon built: methodL_solve_addon_20261125.tar.gz (47f09a5a975265697fe4f767c29c1f4956213faf6be3e1946edd28a7b35d2562); inputs: qwen3_vl_8b 9480; qwen3_vl_4b 9480; uitars_15_7b 9480; internvl35_8b 9480; internvl25_8b 9480; internvl35_4b 9480; minicpm_v45 9480; 
+2026-11-25T16:01:09Z methodL: solve queue started: qwen3_vl_8b qwen3_vl_4b uitars_15_7b internvl35_8b internvl25_8b internvl35_4b minicpm_v45
+2026-11-26T04:18:24Z methodL: solve queue finished: 2026-11-26T04:18:24Z method6: FINISHED OK. Packages: /workspace/queue_results/methodL/<KEY>/ and /workspace/queue_results/methodL/PACKAGES_SHA256.txt; done marker: OK
+2026-11-26T04:18:24Z methodL: FINISHED OK (OK); packages in /workspace/queue_results/methodL/. Download them, check the .sha256 files, then stop the instance yourself.

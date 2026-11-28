@@ -1,0 +1,22 @@
+{
+ "schema": "method6-inputs-v1",
+ "model": "internvl25_8b",
+ "run": "heldout_20261125",
+ "input_set": "OT",
+ "condition_map": {
+  "M_S": "O",
+  "M_H": "T_gemma"
+ },
+ "created": "2026-11-26T13:50:30.618292+00:00",
+ "pairs": 6200,
+ "rows": 12400,
+ "conditions": {
+  "M_S": 6200,
+  "M_H": 6200
+ },
+ "file_sha256": "0f3348118f661220c948d23232bcbbb125e01d53e7455e57f7ae1e7f68581afe",
+ "source_lock_sha256": "03882df4b0394a06c45a9f9009752a69618061c6605ea62988238ab0c7c65905",
+ "stats": {
+  "T_equals_O": 665
+ }
+}

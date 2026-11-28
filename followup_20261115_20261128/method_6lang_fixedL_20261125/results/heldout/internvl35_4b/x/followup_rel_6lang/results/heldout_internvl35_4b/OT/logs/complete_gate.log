@@ -1,0 +1,143 @@
+{
+  "mode": "complete",
+  "model": "internvl35_4b",
+  "batch": 1,
+  "rows": 12400,
+  "statuses": {
+    "success": 12400
+  },
+  "batch_sizes": {
+    "1": 12400
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 44,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "heldout/M_H": {
+      "correct": 4064,
+      "n": 6200,
+      "rate": 0.6555
+    },
+    "heldout/M_S": {
+      "correct": 4130,
+      "n": 6200,
+      "rate": 0.6661
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      6200,
+      4130
+    ],
+    "M_H": [
+      6200,
+      4064
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        2070,
+        1467,
+        0
+      ],
+      "fr": [
+        2072,
+        1379,
+        0
+      ],
+      "ja": [
+        2046,
+        1260,
+        0
+      ],
+      "ru": [
+        2070,
+        1388,
+        0
+      ],
+      "th": [
+        2072,
+        1334,
+        0
+      ],
+      "zh": [
+        2070,
+        1366,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        2064,
+        1439,
+        0
+      ],
+      "ja": [
+        2050,
+        1393,
+        0
+      ],
+      "ru": [
+        2074,
+        1395,
+        0
+      ],
+      "th": [
+        2064,
+        1136,
+        0
+      ],
+      "zh": [
+        2074,
+        1379,
+        0
+      ],
+      "en": [
+        2074,
+        1452,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_internvl35_4b_labels.jsonl.gz",
+      "common_rows": 0,
+      "label_agreement": null,
+      "by_condition": {}
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 3980,
+      "C": 2921,
+      "D": 2035,
+      "A": 3464
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": {
+      "min": 1792,
+      "max": 2304,
+      "n": 12400
+    },
+    "prompt_token_count": {
+      "min": 1882,
+      "max": 2609,
+      "n": 12400
+    },
+    "accuracy": 0.6608
+  },
+  "warnings": [
+    "reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.68,
+    "full_inferences": 12400,
+    "eta_full_seconds": 8432.2,
+    "eta_full_hours": 2.34
+  },
+  "problems": [],
+  "status": "passed"
+}
+WARNING: reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule

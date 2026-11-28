@@ -1,0 +1,31 @@
+2026-11-16T16:31:11Z b2_frja: queue_b2_frja started; models: internvl25_8b internvl35_8b uitars_15_7b
+2026-11-16T16:31:11Z b2_frja: GPU idle (0 MiB, no compute process)
+2026-11-16T16:31:16Z b2_frja: network check (15s): huggingface.co 88.8 MB/s; minimum 20 MB/s
+2026-11-16T16:31:16Z b2_frja: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 66 GB free; image tar: 1
+2026-11-16T16:31:16Z b2_frja: === internvl25_8b: OpenGVLab/InternVL2_5-8B @ e9e4c0dc1db56bfab10458671519b7fa3dd29463 (repo mpr-ivl, Exp A scope all6, batch 1) ===
+2026-11-16T16:31:16Z b2_frja: step setup_internvl25_8b started (limit 60 min)
+2026-11-16T16:31:22Z b2_frja: step setup_internvl25_8b ok
+2026-11-16T16:31:22Z b2_frja: step model_internvl25_8b started (limit 150 min)
+2026-11-16T16:34:10Z b2_frja: step model_internvl25_8b ok
+2026-11-16T16:34:10Z b2_frja: step smoke_expa_internvl25_8b started (limit 40 min)
+2026-11-16T16:36:40Z b2_frja: step smoke_expa_internvl25_8b ok
+2026-11-16T16:36:40Z b2_frja: smoke gate: internvl25_8b expA all6: acc 0.6222 unparsed 0 median 0.326 s/inf ETA full 1.29 h visual tokens {'min': 768, 'max': 1792, 'n': 270} prompt tokens {'min': 884, 'max': 2001, 'n': 270} | 
+2026-11-16T16:36:40Z b2_frja: step full_expa_internvl25_8b started (limit 180 min)
+2026-11-16T18:06:59Z b2_frja: step full_expa_internvl25_8b ok
+2026-11-16T18:06:59Z b2_frja: step retry_expa_internvl25_8b started (limit 60 min)
+2026-11-16T18:12:01Z b2_frja: step retry_expa_internvl25_8b ok
+2026-11-16T18:12:03Z b2_frja: internvl25_8b packaged: /workspace/queue_results/b2_frja/internvl25_8b/b2_internvl25_8b_results_20261116.tar.gz (4.0M); sha256 e9f78d348264c7363f17aaa43b75ad7702d620972a638804ab79c63b31a4d2d6
+2026-11-16T18:12:05Z b2_frja: internvl25_8b cache deleted (model finished); free disk: 66 GB
+2026-11-16T18:12:05Z b2_frja: === internvl35_8b: OpenGVLab/InternVL3_5-8B @ 9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79 (repo mpr-ivl, Exp A scope new, batch 1) ===
+2026-11-16T18:12:05Z b2_frja: step setup_internvl35_8b started (limit 60 min)
+2026-11-16T18:12:10Z b2_frja: step setup_internvl35_8b ok
+2026-11-16T18:12:10Z b2_frja: step model_internvl35_8b started (limit 150 min)
+2026-11-16T18:14:54Z b2_frja: step model_internvl35_8b ok
+2026-11-16T18:14:54Z b2_frja: internvl35_8b REL fr/ja already complete (gate passed earlier); REL steps skipped
+2026-11-16T18:14:54Z b2_frja: step smoke_expa_internvl35_8b started (limit 40 min)
+2026-11-16T18:17:33Z b2_frja: step smoke_expa_internvl35_8b ok
+2026-11-16T18:17:33Z b2_frja: smoke gate: internvl35_8b expA new: acc 0.6728 unparsed 0 median 0.783 s/inf ETA full 1.86 h visual tokens {'min': 1792, 'max': 2304, 'n': 162} prompt tokens {'min': 1886, 'max': 2506, 'n': 162} | 
+2026-11-16T18:17:33Z b2_frja: step full_expa_internvl35_8b started (limit 240 min)
+2026-11-16T20:03:58Z b2_frja: step full_expa_internvl35_8b ok
+2026-11-16T20:03:58Z b2_frja: step retry_expa_internvl35_8b started (limit 60 min)
+2026-11-16T20:10:09Z b2_frja: step retry_expa_internvl35_8b ok

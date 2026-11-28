@@ -1,0 +1,47 @@
+[
+ {
+  "case": "synthetic merged 6-lang (old+new)",
+  "ok": true,
+  "flags": true,
+  "no_expa_outputs": true,
+  "provenance_csv_identical": true,
+  "n_differences": 0,
+  "first": [],
+  "rel_checks": 41
+ },
+ {
+  "case": "synthetic full 6-lang single run (InternVL2.5 layout)",
+  "ok": true,
+  "flags": true,
+  "no_expa_outputs": true,
+  "provenance_csv_identical": true,
+  "n_differences": 0,
+  "first": [],
+  "rel_checks": 33
+ },
+ {
+  "case": "MiniCPM-V-4.5 (4-lang)",
+  "ok": true,
+  "flags": true,
+  "no_expa_outputs": true,
+  "provenance_csv_identical": true,
+  "n_differences": 0,
+  "first": [],
+  "rel_checks": 21
+ },
+ {
+  "case": "Qwen3-VL-8B (4-lang)",
+  "ok": true,
+  "flags": true,
+  "no_expa_outputs": true,
+  "provenance_csv_identical": true,
+  "n_differences": 0,
+  "first": [],
+  "rel_checks": 21
+ },
+ {
+  "case": "REL-only: broken eligible flag rejected",
+  "ok": true,
+  "exit": 3
+ }
+]

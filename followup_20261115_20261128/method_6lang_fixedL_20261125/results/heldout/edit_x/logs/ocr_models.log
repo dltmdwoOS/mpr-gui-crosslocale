@@ -1,0 +1,24 @@
+DOWNLOADED ch_PP-OCRv5_det_mobile/inference.pdiparams
+DOWNLOADED ch_PP-OCRv5_det_mobile/inference.json
+DOWNLOADED ch_PP-OCRv5_det_mobile/inference.yml
+DOWNLOADED ch_PP-OCRv5_rec_mobile/inference.pdiparams
+DOWNLOADED ch_PP-OCRv5_rec_mobile/inference.json
+DOWNLOADED ch_PP-OCRv5_rec_mobile/inference.yml
+DOWNLOADED ppocrv5_dict.txt
+DOWNLOADED en_PP-OCRv5_rec_mobile/inference.pdiparams
+DOWNLOADED en_PP-OCRv5_rec_mobile/inference.json
+DOWNLOADED en_PP-OCRv5_rec_mobile/inference.yml
+DOWNLOADED ppocrv5_en_dict.txt
+DOWNLOADED th_PP-OCRv5_rec_mobile/inference.pdiparams
+DOWNLOADED th_PP-OCRv5_rec_mobile/inference.json
+DOWNLOADED th_PP-OCRv5_rec_mobile/inference.yml
+DOWNLOADED ppocrv5_th_dict.txt
+DOWNLOADED eslav_PP-OCRv5_rec_mobile/inference.pdiparams
+DOWNLOADED eslav_PP-OCRv5_rec_mobile/inference.json
+DOWNLOADED eslav_PP-OCRv5_rec_mobile/inference.yml
+DOWNLOADED ppocrv5_eslav_dict.txt
+DOWNLOADED latin_PP-OCRv5_rec_mobile/inference.pdiparams
+DOWNLOADED latin_PP-OCRv5_rec_mobile/inference.json
+DOWNLOADED latin_PP-OCRv5_rec_mobile/inference.yml
+DOWNLOADED ppocrv5_latin_dict.txt
+PP-OCRv5 files verified: 23

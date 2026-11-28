@@ -1,0 +1,3 @@
+723b80e Add MiniCPM-V-4.5 adapter (minicpmv model family)
+6664400 Prepare single RTX 4090 Qwen3 full runs with ORCF grounding
+03cd236 Fix Qwen3 patch Conv3D performance and archive RTX 4090 study

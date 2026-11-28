@@ -1,0 +1,3 @@
+text_dependency,adjusted_matched_probability,adjusted_counterfactual_mismatch_probability,adjusted_concordance_bonus,bonus_conf_low,bonus_conf_high,nsim,estimand
+independent,0.6975876677643804,0.6848146770208077,0.012772990743572743,-0.028951566151176552,0.05353677009771927,2000,equal-language item-marginal diagonal matched-vs-matched-off counterfactual probability difference
+dependent,0.722430616715932,0.607280891689924,0.11514972502600801,0.09745038420087648,0.13182769886333517,2000,equal-language item-marginal diagonal matched-vs-matched-off counterfactual probability difference

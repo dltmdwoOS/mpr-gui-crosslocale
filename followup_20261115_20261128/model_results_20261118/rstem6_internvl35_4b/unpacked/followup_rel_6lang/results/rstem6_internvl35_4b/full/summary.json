@@ -1,0 +1,30 @@
+{
+  "rows": 18960,
+  "statuses": {
+    "success": 18960
+  },
+  "parse_failures": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 3075,
+      "n": 4740,
+      "rate": 0.6487
+    },
+    "main/R": {
+      "correct": 3582,
+      "n": 4740,
+      "rate": 0.7557
+    },
+    "main/R_opts": {
+      "correct": 3255,
+      "n": 4740,
+      "rate": 0.6867
+    },
+    "main/R_stem": {
+      "correct": 3377,
+      "n": 4740,
+      "rate": 0.7124
+    }
+  },
+  "complete": true
+}

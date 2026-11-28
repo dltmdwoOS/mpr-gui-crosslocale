@@ -1,0 +1,48 @@
+Loading checkpoint shards:   0%|          | 0/2 [00:00<?, ?it/s]Loading checkpoint shards:  50%|█████     | 1/2 [00:01<00:01,  1.54s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.40s/it]Loading checkpoint shards: 100%|██████████| 2/2 [00:02<00:00,  1.42s/it]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+{
+  "run_id": "cross-locale-14bc8109da5a",
+  "language_pairs": [
+    "en:en",
+    "en:zh",
+    "en:fr",
+    "en:ru",
+    "en:ja",
+    "en:th",
+    "zh:en",
+    "zh:zh",
+    "zh:fr",
+    "zh:ru",
+    "zh:ja",
+    "zh:th",
+    "fr:en",
+    "fr:zh",
+    "fr:fr",
+    "fr:ru",
+    "fr:ja",
+    "fr:th",
+    "ru:en",
+    "ru:zh",
+    "ru:fr",
+    "ru:ru",
+    "ru:ja",
+    "ru:th",
+    "ja:en",
+    "ja:zh",
+    "ja:fr",
+    "ja:ru",
+    "ja:ja",
+    "ja:th",
+    "th:en",
+    "th:zh",
+    "th:fr",
+    "th:ru",
+    "th:ja",
+    "th:th"
+  ],
+  "n_semantic_items": 2195,
+  "n_evaluations": 79020,
+  "missing": 0,
+  "sample_unit": "semantic_items",
+  "sample_size": null
+}

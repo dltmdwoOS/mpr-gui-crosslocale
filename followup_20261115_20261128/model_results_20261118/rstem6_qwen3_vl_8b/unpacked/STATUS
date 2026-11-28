@@ -1,0 +1,16 @@
+2026-11-18T06:21:14Z rstem6: queue_rstem6_c started; models: qwen3_vl_8b minicpm_v45 uitars_15_7b internvl35_8b internvl25_8b
+2026-11-18T06:21:14Z rstem6: GPU idle (1 MiB, no compute process)
+2026-11-18T06:21:18Z rstem6: network check (15s): huggingface.co 110.8 MB/s; minimum 20 MB/s
+2026-11-18T06:21:22Z rstem6: network check (mpr-ivl needs a new venv): download.pytorch.org 112.3 MB/s
+2026-11-18T06:21:24Z rstem6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 29 GB free; image tar: 1
+2026-11-18T06:21:24Z rstem6: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-18T06:21:24Z rstem6: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-18T06:21:31Z rstem6: step setup_qwen3_vl_8b ok
+2026-11-18T06:21:31Z rstem6: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-18T06:24:10Z rstem6: step model_qwen3_vl_8b ok
+2026-11-18T06:24:10Z rstem6: step smoke_qwen3_vl_8b started (limit 40 min)
+2026-11-18T06:27:05Z rstem6: step smoke_qwen3_vl_8b ok
+2026-11-18T06:27:05Z rstem6: smoke gate: qwen3_vl_8b rstem6 smoke: acc by condition {'O': 0.517, 'R_stem': 0.5, 'R_opts': 0.517, 'R': 0.517} unparsed 0 median 0.638 s/inf ETA full 3.36 h visual tokens not recorded prompt tokens {'min': 2127, 'max': 2211, 'n': 240} | reference rstem4lang: label agreement 1.0 on 96 rows, acc now {'O': 0.5, 'R': 0.5, 'R_opts': 0.5, 'R_stem': 0.5} earlier {'O': 0.5, 'R': 0.5, 'R_opts': 0.5, 'R_stem': 0.5} | reference rel_OR: label agreement 0.9861 on 72 rows, acc now {'O': 0.5278, 'R': 0.5278} earlier {'O': 0.5278, 'R': 0.5278} | 
+2026-11-18T06:27:05Z rstem6: step full_qwen3_vl_8b started (limit 480 min)
+2026-11-18T09:45:04Z rstem6: step full_qwen3_vl_8b ok
+2026-11-18T09:45:04Z rstem6: complete gate: qwen3_vl_8b rstem6 full: acc by condition {'O': 0.727, 'R_stem': 0.792, 'R_opts': 0.757, 'R': 0.845} unparsed 2 median 0.595 s/inf ETA full 3.13 h visual tokens not recorded prompt tokens {'min': 1714, 'max': 2219, 'n': 18960} | reference rstem4lang: label agreement 1.0 on 7584 rows, acc now {'O': 0.7015, 'R': 0.8397, 'R_opts': 0.7321, 'R_stem': 0.7769} earlier {'O': 0.7015, 'R': 0.8397, 'R_opts': 0.7321, 'R_stem': 0.7769} | reference rel_OR: label agreement 0.9967 on 5682 rows, acc now {'O': 0.7447, 'R': 0.8481} earlier {'O': 0.7461, 'R': 0.8481} | 

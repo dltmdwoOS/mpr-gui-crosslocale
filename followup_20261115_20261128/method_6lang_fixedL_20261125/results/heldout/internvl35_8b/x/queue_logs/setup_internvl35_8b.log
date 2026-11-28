@@ -1,0 +1,80 @@
+check_6x6_gate.py: OK
+configs/internvl3_5_1b_4090.yaml: OK
+configs/internvl3_5_2b_4090.yaml: OK
+configs/internvl3_5_4b_4090.yaml: OK
+configs/qwen3_vl_2b_4090_channels_last.yaml: OK
+configs/qwen3_vl_4b_4090_channels_last.yaml: OK
+configs/uitars_1_5_7b_4090.yaml: OK
+internvl35_constraints_20261109.txt: OK
+ivl_patches/0001-Add-InternVL3.5-8B-single-4090-run-path-config-adapt.patch: OK
+ivl_patches/0002-Apply-review-fixes-measure-attention-eos-set-repo-lo.patch: OK
+ivl_patches/0003-InternVL3.5-max_num-8-2-304-visual-tokens-to-match-Q.patch: OK
+ivl_patches/0004-Unattended-all-stage-preflight-ETA-smoke-gate-full-r.patch: OK
+ivl_patches/0005-Runbook-time-estimate-anchored-on-Qwen3-measured-run.patch: OK
+minicpm_patches/0001-Add-MiniCPM-V-4.5-adapter-minicpmv-model-family.patch: OK
+/workspace/sixbysix_addon/internvl35_constraints_20261109.txt: OK
+build_heldout_conditions.py: OK
+check_method6_gate.py: OK
+check_sanity_shared.py: OK
+contracts/ref_internvl25_expA_20261114.json: OK
+contracts/ref_internvl35_4b_expA_20261117.json: OK
+contracts/ref_internvl35_rel_20261109.json: OK
+contracts/ref_minicpm_rel_20261116.json: OK
+contracts/ref_qwen3_4b_expA_20261117.json: OK
+contracts/ref_qwen3_rel_20261107.json: OK
+contracts/ref_uitars_rel_20261114.json: OK
+env_check_method6.py: OK
+inputs/internvl25_8b/L/method6_conditions.jsonl: OK
+inputs/internvl25_8b/L/method6_lock.json: OK
+inputs/internvl25_8b/OT/method6_conditions.jsonl: OK
+inputs/internvl25_8b/OT/method6_lock.json: OK
+inputs/internvl35_4b/L/method6_conditions.jsonl: OK
+inputs/internvl35_4b/L/method6_lock.json: OK
+inputs/internvl35_4b/OT/method6_conditions.jsonl: OK
+inputs/internvl35_4b/OT/method6_lock.json: OK
+inputs/internvl35_8b/L/method6_conditions.jsonl: OK
+inputs/internvl35_8b/L/method6_lock.json: OK
+inputs/internvl35_8b/OT/method6_conditions.jsonl: OK
+inputs/internvl35_8b/OT/method6_lock.json: OK
+inputs/minicpm_v45/L/method6_conditions.jsonl: OK
+inputs/minicpm_v45/L/method6_lock.json: OK
+inputs/minicpm_v45/OT/method6_conditions.jsonl: OK
+inputs/minicpm_v45/OT/method6_lock.json: OK
+inputs/qwen3_vl_4b/L/method6_conditions.jsonl: OK
+inputs/qwen3_vl_4b/L/method6_lock.json: OK
+inputs/qwen3_vl_4b/OT/method6_conditions.jsonl: OK
+inputs/qwen3_vl_4b/OT/method6_lock.json: OK
+inputs/qwen3_vl_8b/L/method6_conditions.jsonl: OK
+inputs/qwen3_vl_8b/L/method6_lock.json: OK
+inputs/qwen3_vl_8b/OT/method6_conditions.jsonl: OK
+inputs/qwen3_vl_8b/OT/method6_lock.json: OK
+inputs/uitars_15_7b/L/method6_conditions.jsonl: OK
+inputs/uitars_15_7b/L/method6_lock.json: OK
+inputs/uitars_15_7b/OT/method6_conditions.jsonl: OK
+inputs/uitars_15_7b/OT/method6_lock.json: OK
+models/internvl2_5_8b.yaml: OK
+models/internvl3_5_4b_4090.yaml: OK
+models/internvl3_5_8b_4090.yaml: OK
+models/minicpm_v4_5_8b_4090.yaml: OK
+models/qwen3_vl_4b_4090_channels_last.yaml: OK
+models/qwen3_vl_8b_4090_channels_last.yaml: OK
+models/uitars_1_5_7b_4090.yaml: OK
+reference/rstem6_internvl25_8b_labels.jsonl.gz: OK
+reference/rstem6_internvl35_4b_labels.jsonl.gz: OK
+reference/rstem6_internvl35_8b_labels.jsonl.gz: OK
+reference/rstem6_minicpm_v45_labels.jsonl.gz: OK
+reference/rstem6_qwen3_vl_4b_labels.jsonl.gz: OK
+reference/rstem6_qwen3_vl_8b_labels.jsonl.gz: OK
+reference/rstem6_uitars_15_7b_labels.jsonl.gz: OK
+run_method6.py: OK
+run_method6.sh: OK
+source/heldout_O.jsonl: OK
+source/heldout_T.jsonl: OK
+source/heldout_source_lock.json: OK
+  "rows": 12400,
+  "images_checked": 1243,
+  "status": "ok"
+  "rows": 12400,
+  "images_checked": 1243,
+  "status": "ok"
+model config, system prompt, inference-code hashes and package versions equal the earlier run of internvl35_8b

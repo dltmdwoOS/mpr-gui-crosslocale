@@ -1,0 +1,7 @@
+2026-11-26T21:43:39Z [heldout OT uitars_15_7b] preflight passed
+2026-11-26T21:43:39Z [heldout OT uitars_15_7b] smoke started (--max-items 2 = 120 inferences)
+2026-11-26T21:46:09Z [heldout OT uitars_15_7b] smoke passed
+2026-11-26T21:48:52Z [heldout OT uitars_15_7b] preflight passed
+2026-11-26T21:48:52Z [heldout OT uitars_15_7b] ETA check ok: ETA 3.7 h (smoke median x 12400 remaining inferences) vs step timeout 30.0 h
+2026-11-26T21:48:52Z [heldout OT uitars_15_7b] full started (12400 inferences)
+2026-11-27T01:24:11Z [heldout OT uitars_15_7b] full done

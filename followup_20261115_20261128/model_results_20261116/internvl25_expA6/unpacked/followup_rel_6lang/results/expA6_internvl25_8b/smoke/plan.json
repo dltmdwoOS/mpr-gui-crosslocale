@@ -1,0 +1,22 @@
+{
+  "model": "internvl25_8b",
+  "scope": "all6",
+  "variant": "main",
+  "pairs": 90,
+  "items": 3,
+  "inferences": 270,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 90,
+    "T": 90,
+    "R": 90
+  },
+  "by_split": {
+    "main": 90
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 25,
+  "T_condition": "T",
+  "retry_unchanged_pairs_skipped": 0,
+  "experiment_fingerprint": "ed8244c87eb57cb8303368e5ec2486bfedc019128272ee0890db3148de0a2ccd"
+}

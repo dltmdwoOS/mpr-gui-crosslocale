@@ -1,0 +1,7 @@
+2026-11-19T07:44:42Z [rstem6 internvl35_4b] preflight passed
+2026-11-19T07:44:42Z [rstem6 internvl35_4b] smoke started (--max-items 2 = 240 inferences)
+2026-11-19T07:47:43Z [rstem6 internvl35_4b] smoke passed
+2026-11-19T07:47:49Z [rstem6 internvl35_4b] preflight passed
+2026-11-19T07:47:49Z [rstem6 internvl35_4b] ETA check ok: ETA 3.6 h (smoke median x 18960 remaining inferences) vs step timeout 8.0 h
+2026-11-19T07:47:49Z [rstem6 internvl35_4b] full started (18,960 inferences)
+2026-11-19T11:12:56Z [rstem6 internvl35_4b] full done

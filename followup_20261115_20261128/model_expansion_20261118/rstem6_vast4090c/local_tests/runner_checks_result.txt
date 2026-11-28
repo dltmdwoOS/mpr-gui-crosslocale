@@ -1,0 +1,14 @@
+PASS(exit 0 expected) images_all_sha_ok
+PASS(failed as expected: ValueError: bad_inputs.jsonl differs from the lock rstem6_lock.json) tampered_input_sha
+PASS(failed as expected: ValueError: R_stem is not R stem + O options: rel::1/booking_8.jpg::en::ru) recombination_check
+PASS(failed as expected: ValueError: rstem6_lock.json does not carry the expected input sha256) lock_constant_guard
+PASS(failed as expected: ValueError: Use batch size 4 for qwen3_vl_8b (as in its earlier run)) wrong_batch
+PASS(failed as expected: ValueError: Model config differs from the earlier qwen3_vl_8b run contract) wrong_config
+PASS(exit 0 expected) resume_completes
+PASS resume: 360 rows, every pair complete
+PASS(failed as expected: ValueError: Output already exists; use --resume or a new output directory) resume_without_flag
+PASS(failed as expected: WARNING: --mock: reference 'rel_OR' agreement 0.2917 on 72 common rows is not a gate rule (mock labels)) gate_wrong_batch
+PASS(failed as expected: WARNING: --mock: reference 'rel_OR' agreement 0.2917 on 72 common rows is not a gate rule (mock labels)) gate_full_n_rows
+PASS(exit 0 expected) gate_ok_smoke
+PASS(failed as expected: WARNING: --mock: reference 'rel_OR' agreement 0.2958 on 71 common rows is not a gate rule (mock labels)) gate_missing_row
+PASS(exit 0 expected) reference_agreement_unit

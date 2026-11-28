@@ -1,0 +1,73 @@
+{
+  "mode": "smoke",
+  "expected": 216,
+  "planned": 216,
+  "output_lines": 216,
+  "unreadable_lines": 0,
+  "unique_success": 216,
+  "unique_failed_last": 0,
+  "missing": 0,
+  "extra": 0,
+  "batch_sizes": {
+    "1": 216
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "parse_rate": 1.0,
+  "by_dimension(n,unparsed)": {
+    "ael": [
+      36,
+      0
+    ],
+    "ap": [
+      36,
+      0
+    ],
+    "au": [
+      36,
+      0
+    ],
+    "rel": [
+      36,
+      0
+    ],
+    "wf": [
+      36,
+      0
+    ],
+    "wi": [
+      36,
+      0
+    ]
+  },
+  "median_s_per_inference": 0.674,
+  "mean_s_per_inference": 0.647,
+  "eta_hours_full_at_median": 14.8,
+  "visual_tokens_max": 2304,
+  "eta_full_seconds": 53259.48,
+  "model_key": "internvl35_4b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 143,
+      "C": 30,
+      "B": 41,
+      "D": 2
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": {
+      "min": 1792,
+      "max": 2304,
+      "n": 216
+    },
+    "prompt_token_count": {
+      "min": 1888,
+      "max": 2627,
+      "n": 216
+    },
+    "accuracy": 0.8102
+  },
+  "warnings": [],
+  "problems": [],
+  "status": "passed"
+}
+GATE passed unique_success=216/216 parse_rate=1.0 unparsed=0 median_s=0.674 eta_full_h=14.8 acc=0.8102

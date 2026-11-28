@@ -1,0 +1,12 @@
+Lokale Pruefungen gegen die echten Datendateien (2026-11-17, Mac, Python 3.12, torch 2.9.1, transformers 4.57.6, --mock-model, kein GPU). Schablone = Kopie von scratchpad/mc/repo
+(Commit 6664400 + MiniCPM-Patch) + dieses Addon + fr/ja-Bilder. Ausgabe der Laeufe von run_rel6_mc.sh / run_expA6_mc.sh / run_consistency_mc.sh (LOCAL_MOCK=1):
+  REL new_only dry-run:        actual_inferences 26057, condition_rows 29148, batch 1, items 366           (Gate complete: passed, rows 26057)
+  REL selected_input_ids_sha256 == InternVL3.5 rel6new run_contract == Qwen3 rel6new run_contract; dataset_sha256 und bundle_manifest_sha256 gleich
+  Exp A main: 8532 Inferenzen / 2844 Paare (O/T/R je 2844), Gate passed; retry: 444 / 148, Gate passed
+  Exp A selected_input_ids_sha256 und inputs_sha256 == InternVL3.5 expA6 full/retry run_contract; strict_batch_size false, batch 1
+  REL smoke (--max-items 2): 112 Inferenzen; Exp A smoke (--max-items 3): 162
+  Konsistenz: 600 Inferenzen (Mock: Uebereinstimmung ~0.24, bedeutungslos), Ausgabe-Schluessel == Qwen3-consistency_agreement.json, 0 Prompt-Abweichungen; 600 ids == Qwen3-Teilmenge
+  env_check: 13 Code-Hashes des Repos == Vertrag des fruehen MiniCPM-REL-Laufs (Paketversionen im Mac-venv abweichend, per EXPECT_SKIP uebergangen)
+  6x6: run_cross_locale.py --dry-run mit 6x6-Manifest (sha 4dd919fc...): 79020 eindeutige IDs, 2195 Items, ID-Listen-sha 22ac60aa9b02a10ddc840e8e1a2d44c0bac4c3015678e9ff42b0a072ecd7b4c8 (== PLAN_IDS_SHA in queue_6x6.sh)
+  Visual-Tokens (echter MiniCPM-Prozessor, max_slice_nums 9): fr/ja-Bilder: 732 lokale Dateien gemessen (576..640; 722x9 Crops, 10x10). Richtig fuer die Daten ist 729 (bundle_manifest: 729 'own' Bilder = 366 fr + 363 ja; die 3 ja-Items rel::2/setting_8, rel::3/note_8, rel::6/health_9 sind ausgeschlossen); die 3 uebrigen lokalen Dateien (images/2/ja/setting_ja_8.png, images/3/ja/note_ja_8.jpg, images/6/ja/health_ja_9.jpg) sind in keiner Bedingung und nicht im Tar (Tar = 729 Dateien), die Messung ist eine Obermenge; 6x6-Bilder 3644 Dateien 576..640 (3614x9, 30x10) -> Gate-Bereich 576..640 passt
+  Patch-id des MiniCPM-Patches in minicpm_addon_20261115 == sixbysix_addon (f3003359...), Konfig-sha 298953fe == fruehere Laeufe

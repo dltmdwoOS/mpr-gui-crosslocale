@@ -1,0 +1,23 @@
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards:  25%|██▌       | 1/4 [00:01<00:04,  1.36s/it]Loading checkpoint shards:  50%|█████     | 2/4 [00:02<00:02,  1.36s/it]Loading checkpoint shards:  75%|███████▌  | 3/4 [00:04<00:01,  1.38s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.16s/it]Loading checkpoint shards: 100%|██████████| 4/4 [00:04<00:00,  1.23s/it]
+REL method6 qwen3_vl_8b (gpu, batch=4):   0%|          | 0/120 [00:00<?, ?it/s]The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+REL method6 qwen3_vl_8b (gpu, batch=4):   1%|          | 1/120 [00:03<06:14,  3.15s/it]REL method6 qwen3_vl_8b (gpu, batch=4):   4%|▍         | 5/120 [00:05<01:56,  1.01s/it]REL method6 qwen3_vl_8b (gpu, batch=4):   8%|▊         | 9/120 [00:08<01:29,  1.24it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  11%|█         | 13/120 [00:10<01:18,  1.37it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  14%|█▍        | 17/120 [00:13<01:11,  1.44it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  18%|█▊        | 21/120 [00:15<01:06,  1.49it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  21%|██        | 25/120 [00:18<01:02,  1.52it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  24%|██▍       | 29/120 [00:20<00:59,  1.54it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  28%|██▊       | 33/120 [00:23<00:56,  1.55it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  31%|███       | 37/120 [00:26<00:53,  1.56it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  34%|███▍      | 41/120 [00:28<00:50,  1.56it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  38%|███▊      | 45/120 [00:31<00:48,  1.56it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  41%|████      | 49/120 [00:33<00:45,  1.56it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  44%|████▍     | 53/120 [00:36<00:42,  1.57it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  48%|████▊     | 57/120 [00:38<00:40,  1.57it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  51%|█████     | 61/120 [00:41<00:37,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  54%|█████▍    | 65/120 [00:43<00:34,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  57%|█████▊    | 69/120 [00:46<00:32,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  61%|██████    | 73/120 [00:48<00:29,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  64%|██████▍   | 77/120 [00:51<00:27,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  68%|██████▊   | 81/120 [00:53<00:24,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  71%|███████   | 85/120 [00:56<00:22,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  74%|███████▍  | 89/120 [00:58<00:19,  1.59it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  78%|███████▊  | 93/120 [01:01<00:17,  1.59it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  81%|████████  | 97/120 [01:03<00:14,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  84%|████████▍ | 101/120 [01:06<00:11,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  88%|████████▊ | 105/120 [01:09<00:09,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  91%|█████████ | 109/120 [01:11<00:06,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  94%|█████████▍| 113/120 [01:14<00:04,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4):  98%|█████████▊| 117/120 [01:16<00:01,  1.58it/s]REL method6 qwen3_vl_8b (gpu, batch=4): 100%|██████████| 120/120 [01:16<00:00,  1.57it/s]
+{
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "parse_failures": 0,
+  "accuracy": {
+    "heldout/M_H": {
+      "correct": 27,
+      "n": 60,
+      "rate": 0.45
+    },
+    "heldout/M_S": {
+      "correct": 26,
+      "n": 60,
+      "rate": 0.4333
+    }
+  },
+  "complete": true
+}

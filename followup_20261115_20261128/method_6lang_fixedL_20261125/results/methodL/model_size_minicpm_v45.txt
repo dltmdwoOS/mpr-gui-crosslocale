@@ -1,0 +1,3 @@
+/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/snapshots/14a2004908140699317e2109e90573c1e6323c36
+safetensors_bytes=17391890184
+architectures=['MiniCPMV'] llm=None

@@ -1,0 +1,169 @@
+{
+  "mode": "complete",
+  "model": "uitars_15_7b",
+  "batch": 1,
+  "rows": 18960,
+  "statuses": {
+    "success": 18960
+  },
+  "batch_sizes": {
+    "1": 18960
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 67,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 2959,
+      "n": 4740,
+      "rate": 0.6243
+    },
+    "main/R": {
+      "correct": 3655,
+      "n": 4740,
+      "rate": 0.7711
+    },
+    "main/R_opts": {
+      "correct": 3213,
+      "n": 4740,
+      "rate": 0.6778
+    },
+    "main/R_stem": {
+      "correct": 3318,
+      "n": 4740,
+      "rate": 0.7
+    }
+  },
+  "by_condition(n,correct)": {
+    "O": [
+      4740,
+      2959
+    ],
+    "R_stem": [
+      4740,
+      3318
+    ],
+    "R_opts": [
+      4740,
+      3213
+    ],
+    "R": [
+      4740,
+      3655
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        3160,
+        2405,
+        0
+      ],
+      "fr": [
+        3160,
+        2262,
+        0
+      ],
+      "ja": [
+        3160,
+        2023,
+        0
+      ],
+      "ru": [
+        3160,
+        2233,
+        0
+      ],
+      "th": [
+        3160,
+        1935,
+        0
+      ],
+      "zh": [
+        3160,
+        2287,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        3160,
+        2263,
+        0
+      ],
+      "ja": [
+        3160,
+        2260,
+        0
+      ],
+      "ru": [
+        3160,
+        2270,
+        0
+      ],
+      "th": [
+        3160,
+        1865,
+        0
+      ],
+      "zh": [
+        3160,
+        2151,
+        0
+      ],
+      "en": [
+        3160,
+        2336,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rel_OR": {
+      "file": "rel_OR_uitars_15_7b_labels.jsonl.gz",
+      "common_rows": 9474,
+      "label_agreement": 0.9999,
+      "by_condition": {
+        "O/diff": 1,
+        "O/same": 4739,
+        "R/same": 4734
+      },
+      "accuracy_now": {
+        "O": 0.6243,
+        "R": 0.771
+      },
+      "accuracy_earlier_run": {
+        "O": 0.6245,
+        "R": 0.771
+      }
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 5952,
+      "A": 6136,
+      "C": 5273,
+      "D": 1599
+    },
+    "median_abcd_mass": 0.9991,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2233,
+      "max": 2861,
+      "n": 18960
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.6933
+  },
+  "warnings": [
+    "no reference file rstem4lang_uitars_15_7b_labels.jsonl.gz: 'rstem4lang' comparison not evaluated"
+  ],
+  "timing": {
+    "median_s_per_inference": 1.027,
+    "full_inferences": 18960,
+    "eta_full_seconds": 19478.94,
+    "eta_full_hours": 5.41
+  },
+  "problems": [],
+  "status": "passed"
+}

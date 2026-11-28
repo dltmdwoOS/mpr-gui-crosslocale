@@ -1,0 +1,22 @@
+{
+  "model": "minicpm_v45",
+  "scope": "new",
+  "variant": "retry",
+  "pairs": 148,
+  "items": 51,
+  "inferences": 444,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 148,
+    "T_retry": 148,
+    "R": 148
+  },
+  "by_split": {
+    "main": 148
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 3,
+  "T_condition": "T_retry",
+  "retry_unchanged_pairs_skipped": 2901,
+  "experiment_fingerprint": "3068e9ef52e80c2908cfa2ba5d0c0ecb9d9c99dc7b15c97374338306b325e5cf"
+}

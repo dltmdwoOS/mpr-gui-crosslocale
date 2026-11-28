@@ -1,0 +1,8 @@
+#!/bin/bash
+# fake nvidia-smi: FAKE_GPU_USED (MiB), FAKE_GPU_APPS (one line per compute process), FAKE_GPU_NAME; a file $FAKE_STATE/busy makes memory.used 20000 (a step that "leaves the GPU busy")
+case "$*" in
+  *query-gpu=name*) echo "${FAKE_GPU_NAME:-NVIDIA GeForce RTX 4090}, 24564 MiB";;
+  *memory.used*) if [ -f "${FAKE_STATE:-/nonexistent}/busy" ]; then echo 20000; else echo "${FAKE_GPU_USED:-10}"; fi;;
+  *query-compute-apps*) [ -n "${FAKE_GPU_APPS:-}" ] && echo "$FAKE_GPU_APPS";;
+  *) echo "fake nvidia-smi";;
+esac

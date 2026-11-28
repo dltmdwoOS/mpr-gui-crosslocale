@@ -1,0 +1,159 @@
+{
+  "variant": "main",
+  "mode": "complete",
+  "batch": 3,
+  "rows": 8532,
+  "statuses": {
+    "success": 8532
+  },
+  "batch_sizes": {
+    "3": 8532
+  },
+  "parse_failures": 1,
+  "parse_failure_limit": 30,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 2124,
+      "n": 2844,
+      "rate": 0.7468
+    },
+    "main/R": {
+      "correct": 2412,
+      "n": 2844,
+      "rate": 0.8481
+    },
+    "main/T": {
+      "correct": 2033,
+      "n": 2844,
+      "rate": 0.7148
+    }
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        948,
+        789,
+        0
+      ],
+      "fr": [
+        2370,
+        1822,
+        0
+      ],
+      "ja": [
+        2370,
+        1817,
+        1
+      ],
+      "ru": [
+        948,
+        755,
+        0
+      ],
+      "th": [
+        948,
+        662,
+        0
+      ],
+      "zh": [
+        948,
+        724,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        2370,
+        1844,
+        0
+      ],
+      "ja": [
+        2370,
+        1838,
+        0
+      ],
+      "en": [
+        948,
+        798,
+        1
+      ],
+      "ru": [
+        948,
+        754,
+        0
+      ],
+      "th": [
+        948,
+        592,
+        0
+      ],
+      "zh": [
+        948,
+        743,
+        0
+      ]
+    }
+  },
+  "by_split_condition(n,correct)": {
+    "main/O": [
+      2844,
+      2124
+    ],
+    "main/T": [
+      2844,
+      2033
+    ],
+    "main/R": [
+      2844,
+      2412
+    ]
+  },
+  "anchor_vs_rel_new_only_run": {
+    "anchor_rows": 5688,
+    "label_agreement": 0.993,
+    "rows_without_rel_row": 0,
+    "question_text_differs_from_rel_row": 0,
+    "by_condition": {
+      "O/diff": 28,
+      "O/same": 2816,
+      "R/diff": 12,
+      "R/same": 2832
+    }
+  },
+  "T_equals_R_same_input_check": {
+    "pairs_T_equals_R": 168,
+    "same_answer": 168
+  },
+  "model_key": "qwen3_vl_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "C": 1922,
+      "A": 3279,
+      "B": 2809,
+      "D": 521
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 1716,
+      "max": 2219,
+      "n": 8532
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "rendered_prompt_checked": 8532,
+    "accuracy": 0.7699
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.609,
+    "median_s_by_batch_size": {
+      "3": 0.609
+    },
+    "full_inferences": 8532,
+    "eta_full_seconds": 5195.63,
+    "eta_full_hours": 1.44
+  },
+  "problems": [],
+  "status": "passed"
+}

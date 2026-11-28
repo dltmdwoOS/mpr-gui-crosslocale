@@ -1,0 +1,2 @@
+#!/bin/bash
+echo "Avail"; echo "${FAKE_FREE:-80}G"

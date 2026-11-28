@@ -1,0 +1,19 @@
+#!/usr/bin/env python3
+# GNU timeout stand-in: timeout [-k N] DURATION cmd...  (exit 124 on timeout).
+# FAKE_TIMEOUT_MATCH=<substring of the command> FAKE_TIMEOUT_SECS=<s>: shorten the limit of matching commands (simulates a timeout).
+import os, signal, subprocess, sys
+a = sys.argv[1:]
+if a[0] == "-k": a = a[2:]
+d = a[0]; cmd = a[1:]
+mult = {"s": 1, "m": 60, "h": 3600}
+try:
+    secs = float(d[:-1]) * mult[d[-1]] if d[-1] in mult else float(d)
+except (ValueError, KeyError):
+    print(f"timeout: invalid time interval '{d}'", file=sys.stderr); sys.exit(125)  # like GNU timeout: only ONE unit, e.g. 270m, not 4h30m
+m = os.environ.get("FAKE_TIMEOUT_MATCH")
+if m and m in " ".join(cmd): secs = float(os.environ.get("FAKE_TIMEOUT_SECS", "1"))
+p = subprocess.Popen(cmd, start_new_session=True)
+try:
+    sys.exit(p.wait(timeout=secs))
+except subprocess.TimeoutExpired:
+    os.killpg(p.pid, signal.SIGKILL); p.wait(); sys.exit(124)

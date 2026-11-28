@@ -1,0 +1,4 @@
+[2026-11-16 11:19:31] Reading and validating analysis data: /Users/baegihyeon/Desktop/CUAI/CUAI_하계 컨퍼런스/analysis_uitars_6x6_20261116/derived/uitars_glmm_noTH_5x5.csv
+Error in prepare_glmm_data(data_path, outcome) : 
+  Every semantic item must contain exactly 36 rows.
+Execution halted

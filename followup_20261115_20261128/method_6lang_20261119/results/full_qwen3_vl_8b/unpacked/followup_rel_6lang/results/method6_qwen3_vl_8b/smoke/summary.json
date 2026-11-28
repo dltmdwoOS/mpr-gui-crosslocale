@@ -1,0 +1,20 @@
+{
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "parse_failures": 0,
+  "accuracy": {
+    "main/M_H": {
+      "correct": 29,
+      "n": 60,
+      "rate": 0.4833
+    },
+    "main/M_S": {
+      "correct": 31,
+      "n": 60,
+      "rate": 0.5167
+    }
+  },
+  "complete": true
+}

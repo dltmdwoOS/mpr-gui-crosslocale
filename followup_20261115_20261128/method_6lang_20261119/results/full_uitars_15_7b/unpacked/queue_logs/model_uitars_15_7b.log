@@ -1,0 +1,6 @@
+Fetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]Fetching 19 files: 100%|██████████| 19/19 [00:00<00:00, 3247.82it/s]
+/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/snapshots/683d002dd99d8f95104d31e70391a39348857f4e
+snapshot /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/snapshots/683d002dd99d8f95104d31e70391a39348857f4e safetensors files 7 bytes 33168747240
+architectures ['Qwen2_5_VLForConditionalGeneration'] | llm None | template None
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+31G	/workspace/mpr-gui-crosslocale/.cache/huggingface

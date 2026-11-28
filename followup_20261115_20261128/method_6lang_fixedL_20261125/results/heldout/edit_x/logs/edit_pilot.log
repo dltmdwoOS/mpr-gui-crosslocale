@@ -1,0 +1,267 @@
+Loading checkpoint shards:   0%|          | 0/5 [00:00<?, ?it/s]Loading checkpoint shards:  20%|██        | 1/5 [00:00<00:03,  1.16it/s]Loading checkpoint shards:  40%|████      | 2/5 [00:01<00:02,  1.16it/s]Loading checkpoint shards:  60%|██████    | 3/5 [00:02<00:01,  1.17it/s]Loading checkpoint shards:  80%|████████  | 4/5 [00:03<00:00,  1.26it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.65it/s]Loading checkpoint shards: 100%|██████████| 5/5 [00:03<00:00,  1.41it/s]
+The following generation flags are not valid and may be ignored: ['temperature', 'top_p', 'top_k']. Set `TRANSFORMERS_VERBOSITY=info` for more details.
+EXTRACT 1/24 failed
+EXTRACT 2/24 success
+EXTRACT 3/24 success
+EXTRACT 4/24 failed
+EXTRACT 5/24 success
+EXTRACT 6/24 success
+EXTRACT 7/24 success
+EXTRACT 8/24 success
+EXTRACT 9/24 success
+EXTRACT 10/24 failed
+EXTRACT 11/24 success
+EXTRACT 12/24 success
+EXTRACT 13/24 success
+EXTRACT 14/24 success
+EXTRACT 15/24 success
+EXTRACT 16/24 success
+EXTRACT 17/24 success
+EXTRACT 18/24 success
+EXTRACT 19/24 success
+EXTRACT 20/24 success
+EXTRACT 21/24 failed
+EXTRACT 22/24 failed
+EXTRACT 23/24 success
+EXTRACT 24/24 success
+REWRITE L-D-S 1/120 fallback_original
+REWRITE L-D-S 2/120 fallback_original
+REWRITE L-D-S 3/120 fallback_original
+REWRITE L-D-S 4/120 fallback_original
+REWRITE L-D-S 5/120 fallback_original
+REWRITE L-D-S 6/120 success
+REWRITE L-D-S 7/120 success
+REWRITE L-D-S 8/120 success
+REWRITE L-D-S 9/120 success
+REWRITE L-D-S 10/120 success
+REWRITE L-D-S 11/120 fallback_original
+REWRITE L-D-S 12/120 fallback_original
+REWRITE L-D-S 13/120 fallback_original
+REWRITE L-D-S 14/120 fallback_original
+REWRITE L-D-S 15/120 fallback_original
+REWRITE L-D-S 16/120 fallback_original
+REWRITE L-D-S 17/120 fallback_original
+REWRITE L-D-S 18/120 fallback_original
+REWRITE L-D-S 19/120 fallback_original
+REWRITE L-D-S 20/120 fallback_original
+REWRITE L-D-S 21/120 fallback_original
+REWRITE L-D-S 22/120 fallback_original
+REWRITE L-D-S 23/120 fallback_original
+REWRITE L-D-S 24/120 fallback_original
+REWRITE L-D-S 25/120 fallback_original
+REWRITE L-D-S 26/120 fallback_original
+REWRITE L-D-S 27/120 fallback_original
+REWRITE L-D-S 28/120 fallback_original
+REWRITE L-D-S 29/120 fallback_original
+REWRITE L-D-S 30/120 fallback_original
+REWRITE L-D-S 31/120 no_op_no_edits
+REWRITE L-D-S 32/120 no_op_no_edits
+REWRITE L-D-S 33/120 no_op_no_edits
+REWRITE L-D-S 34/120 fallback_original
+REWRITE L-D-S 35/120 fallback_original
+REWRITE L-D-S 36/120 no_op_no_edits
+REWRITE L-D-S 37/120 success
+REWRITE L-D-S 38/120 no_op_no_edits
+REWRITE L-D-S 39/120 no_op_no_edits
+REWRITE L-D-S 40/120 success
+REWRITE L-D-S 41/120 no_op_no_edits
+REWRITE L-D-S 42/120 no_op_no_edits
+REWRITE L-D-S 43/120 no_op_no_edits
+REWRITE L-D-S 44/120 no_op_no_edits
+REWRITE L-D-S 45/120 no_op_no_edits
+REWRITE L-D-S 46/120 fallback_original
+REWRITE L-D-S 47/120 fallback_original
+REWRITE L-D-S 48/120 fallback_original
+REWRITE L-D-S 49/120 fallback_original
+REWRITE L-D-S 50/120 fallback_original
+REWRITE L-D-S 51/120 no_op_no_edits
+REWRITE L-D-S 52/120 no_op_no_edits
+REWRITE L-D-S 53/120 success
+REWRITE L-D-S 54/120 no_op_no_edits
+REWRITE L-D-S 55/120 no_op_no_edits
+REWRITE L-D-S 56/120 no_op_no_edits
+REWRITE L-D-S 57/120 no_op_no_edits
+REWRITE L-D-S 58/120 fallback_original
+REWRITE L-D-S 59/120 no_op_no_edits
+REWRITE L-D-S 60/120 fallback_original
+REWRITE L-D-S 61/120 success
+REWRITE L-D-S 62/120 success
+REWRITE L-D-S 63/120 success
+REWRITE L-D-S 64/120 success
+REWRITE L-D-S 65/120 success
+REWRITE L-D-S 66/120 success
+REWRITE L-D-S 67/120 success
+REWRITE L-D-S 68/120 success
+REWRITE L-D-S 69/120 success
+REWRITE L-D-S 70/120 success
+REWRITE L-D-S 71/120 success
+REWRITE L-D-S 72/120 success
+REWRITE L-D-S 73/120 success
+REWRITE L-D-S 74/120 success
+REWRITE L-D-S 75/120 success
+REWRITE L-D-S 76/120 success
+REWRITE L-D-S 77/120 success
+REWRITE L-D-S 78/120 success
+REWRITE L-D-S 79/120 success
+REWRITE L-D-S 80/120 success
+REWRITE L-D-S 81/120 success
+REWRITE L-D-S 82/120 success
+REWRITE L-D-S 83/120 success
+REWRITE L-D-S 84/120 success
+REWRITE L-D-S 85/120 success
+REWRITE L-D-S 86/120 success
+REWRITE L-D-S 87/120 success
+REWRITE L-D-S 88/120 success
+REWRITE L-D-S 89/120 success
+REWRITE L-D-S 90/120 success
+REWRITE L-D-S 91/120 success
+REWRITE L-D-S 92/120 success
+REWRITE L-D-S 93/120 success
+REWRITE L-D-S 94/120 success
+REWRITE L-D-S 95/120 success
+REWRITE L-D-S 96/120 success
+REWRITE L-D-S 97/120 success
+REWRITE L-D-S 98/120 success
+REWRITE L-D-S 99/120 success
+REWRITE L-D-S 100/120 success
+REWRITE L-D-S 101/120 success
+REWRITE L-D-S 102/120 success
+REWRITE L-D-S 103/120 success
+REWRITE L-D-S 104/120 success
+REWRITE L-D-S 105/120 success
+REWRITE L-D-S 106/120 success
+REWRITE L-D-S 107/120 success
+REWRITE L-D-S 108/120 success
+REWRITE L-D-S 109/120 success
+REWRITE L-D-S 110/120 success
+REWRITE L-D-S 111/120 success
+REWRITE L-D-S 112/120 success
+REWRITE L-D-S 113/120 success
+REWRITE L-D-S 114/120 success
+REWRITE L-D-S 115/120 success
+REWRITE L-D-S 116/120 success
+REWRITE L-D-S 117/120 success
+REWRITE L-D-S 118/120 success
+REWRITE L-D-S 119/120 success
+REWRITE L-D-S 120/120 success
+REWRITE L-D-H 1/120 partial_fallback
+REWRITE L-D-H 2/120 partial_fallback
+REWRITE L-D-H 3/120 partial_fallback
+REWRITE L-D-H 4/120 partial_fallback
+REWRITE L-D-H 5/120 partial_fallback
+REWRITE L-D-H 6/120 success
+REWRITE L-D-H 7/120 success
+REWRITE L-D-H 8/120 success
+REWRITE L-D-H 9/120 success
+REWRITE L-D-H 10/120 success
+REWRITE L-D-H 11/120 partial_fallback
+REWRITE L-D-H 12/120 partial_fallback
+REWRITE L-D-H 13/120 partial_fallback
+REWRITE L-D-H 14/120 partial_fallback
+REWRITE L-D-H 15/120 partial_fallback
+REWRITE L-D-H 16/120 partial_fallback
+REWRITE L-D-H 17/120 partial_fallback
+REWRITE L-D-H 18/120 partial_fallback
+REWRITE L-D-H 19/120 partial_fallback
+REWRITE L-D-H 20/120 partial_fallback
+REWRITE L-D-H 21/120 partial_fallback
+REWRITE L-D-H 22/120 partial_fallback
+REWRITE L-D-H 23/120 partial_fallback
+REWRITE L-D-H 24/120 partial_fallback
+REWRITE L-D-H 25/120 partial_fallback
+REWRITE L-D-H 26/120 partial_fallback
+REWRITE L-D-H 27/120 partial_fallback
+REWRITE L-D-H 28/120 partial_fallback
+REWRITE L-D-H 29/120 partial_fallback
+REWRITE L-D-H 30/120 partial_fallback
+REWRITE L-D-H 31/120 success
+REWRITE L-D-H 32/120 success
+REWRITE L-D-H 33/120 success
+REWRITE L-D-H 34/120 success
+REWRITE L-D-H 35/120 success
+REWRITE L-D-H 36/120 success
+REWRITE L-D-H 37/120 success
+REWRITE L-D-H 38/120 success
+REWRITE L-D-H 39/120 success
+REWRITE L-D-H 40/120 success
+REWRITE L-D-H 41/120 success
+REWRITE L-D-H 42/120 success
+REWRITE L-D-H 43/120 success
+REWRITE L-D-H 44/120 success
+REWRITE L-D-H 45/120 partial_fallback
+REWRITE L-D-H 46/120 partial_fallback
+REWRITE L-D-H 47/120 partial_fallback
+REWRITE L-D-H 48/120 partial_fallback
+REWRITE L-D-H 49/120 partial_fallback
+REWRITE L-D-H 50/120 partial_fallback
+REWRITE L-D-H 51/120 success
+REWRITE L-D-H 52/120 success
+REWRITE L-D-H 53/120 success
+REWRITE L-D-H 54/120 success
+REWRITE L-D-H 55/120 success
+REWRITE L-D-H 56/120 success
+REWRITE L-D-H 57/120 success
+REWRITE L-D-H 58/120 success
+REWRITE L-D-H 59/120 partial_fallback
+REWRITE L-D-H 60/120 success
+REWRITE L-D-H 61/120 partial_fallback
+REWRITE L-D-H 62/120 success
+REWRITE L-D-H 63/120 success
+REWRITE L-D-H 64/120 success
+REWRITE L-D-H 65/120 success
+REWRITE L-D-H 66/120 success
+REWRITE L-D-H 67/120 success
+REWRITE L-D-H 68/120 success
+REWRITE L-D-H 69/120 success
+REWRITE L-D-H 70/120 success
+REWRITE L-D-H 71/120 success
+REWRITE L-D-H 72/120 success
+REWRITE L-D-H 73/120 success
+REWRITE L-D-H 74/120 success
+REWRITE L-D-H 75/120 success
+REWRITE L-D-H 76/120 success
+REWRITE L-D-H 77/120 partial_fallback
+REWRITE L-D-H 78/120 success
+REWRITE L-D-H 79/120 success
+REWRITE L-D-H 80/120 success
+REWRITE L-D-H 81/120 success
+REWRITE L-D-H 82/120 partial_fallback
+REWRITE L-D-H 83/120 success
+REWRITE L-D-H 84/120 success
+REWRITE L-D-H 85/120 success
+REWRITE L-D-H 86/120 success
+REWRITE L-D-H 87/120 success
+REWRITE L-D-H 88/120 success
+REWRITE L-D-H 89/120 success
+REWRITE L-D-H 90/120 success
+REWRITE L-D-H 91/120 success
+REWRITE L-D-H 92/120 success
+REWRITE L-D-H 93/120 success
+REWRITE L-D-H 94/120 success
+REWRITE L-D-H 95/120 success
+REWRITE L-D-H 96/120 success
+REWRITE L-D-H 97/120 success
+REWRITE L-D-H 98/120 success
+REWRITE L-D-H 99/120 success
+REWRITE L-D-H 100/120 success
+REWRITE L-D-H 101/120 success
+REWRITE L-D-H 102/120 success
+REWRITE L-D-H 103/120 success
+REWRITE L-D-H 104/120 success
+REWRITE L-D-H 105/120 success
+REWRITE L-D-H 106/120 success
+REWRITE L-D-H 107/120 success
+REWRITE L-D-H 108/120 success
+REWRITE L-D-H 109/120 success
+REWRITE L-D-H 110/120 success
+REWRITE L-D-H 111/120 success
+REWRITE L-D-H 112/120 success
+REWRITE L-D-H 113/120 success
+REWRITE L-D-H 114/120 success
+REWRITE L-D-H 115/120 success
+REWRITE L-D-H 116/120 success
+REWRITE L-D-H 117/120 success
+REWRITE L-D-H 118/120 success
+REWRITE L-D-H 119/120 success
+REWRITE L-D-H 120/120 success
+COMPLETE /workspace/heldout_work/edit_L_pilot

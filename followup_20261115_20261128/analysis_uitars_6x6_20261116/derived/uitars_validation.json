@@ -1,0 +1,61 @@
+{
+  "raw_rows": 79020,
+  "status_counts": {
+    "success": 79020
+  },
+  "analysis_rows": 79020,
+  "semantic_items": 2195,
+  "expected_rows": 79020,
+  "dimension_item_counts": {
+    "ael": 366,
+    "ap": 366,
+    "au": 366,
+    "rel": 366,
+    "wf": 365,
+    "wi": 366
+  },
+  "parse_failures": 0,
+  "generation_scoring_disagreements": 0,
+  "generation_scoring_disagreement_rate": 0.0,
+  "top_label_ties": 1447,
+  "top_label_tie_rate": 0.018311819792457606,
+  "generation_token_tiebreak_disagreements": 0,
+  "generation_token_tiebreak_disagreement_rate": 0.0,
+  "stored_disagreement_mismatches": 0,
+  "stored_correct_vs_scoring_mismatches": 0,
+  "configuration_values": {
+    "attn_implementation": [
+      "sdpa"
+    ],
+    "code_commit": [
+      "666440011f538cd9336794c9965429de640843c3"
+    ],
+    "model_id": [
+      "ByteDance-Seed/UI-TARS-1.5-7B"
+    ],
+    "model_revision": [
+      "683d002dd99d8f95104d31e70391a39348857f4e"
+    ],
+    "precision": [
+      "bfloat16"
+    ],
+    "processor_profile": [
+      "qwen_4090_2mp"
+    ],
+    "processor_revision": [
+      "683d002dd99d8f95104d31e70391a39348857f4e"
+    ],
+    "prompt_profile": [
+      "mpr_label_only_v1"
+    ],
+    "prompt_template_version": [
+      "cross_locale_system_v1"
+    ],
+    "run_id": [
+      "cross-locale-392efa4a2b25"
+    ],
+    "system_prompt_mode": [
+      "english_fixed"
+    ]
+  }
+}

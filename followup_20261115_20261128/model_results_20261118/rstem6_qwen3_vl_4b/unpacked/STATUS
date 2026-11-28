@@ -1,0 +1,15 @@
+2026-11-19T05:02:52Z rstem6: queue_rstem6_c started; models: qwen3_vl_4b internvl35_4b
+2026-11-19T05:02:52Z rstem6: GPU idle (0 MiB, no compute process)
+2026-11-19T05:02:57Z rstem6: network check (15s): huggingface.co 85.9 MB/s; minimum 5 MB/s
+2026-11-19T05:02:57Z rstem6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 64 GB free; image tar: 1
+2026-11-19T05:02:57Z rstem6: === qwen3_vl_4b: Qwen/Qwen3-VL-4B-Instruct @ ebb281ec70b05090aa6165b016eac8ec08e71b17 (repo mpr-gui-crosslocale, batch 1) ===
+2026-11-19T05:02:57Z rstem6: step setup_qwen3_vl_4b started (limit 90 min)
+2026-11-19T05:03:02Z rstem6: step setup_qwen3_vl_4b ok
+2026-11-19T05:03:02Z rstem6: step model_qwen3_vl_4b started (limit 150 min)
+2026-11-19T05:04:26Z rstem6: step model_qwen3_vl_4b ok
+2026-11-19T05:04:26Z rstem6: step smoke_qwen3_vl_4b started (limit 40 min)
+2026-11-19T05:06:45Z rstem6: step smoke_qwen3_vl_4b ok
+2026-11-19T05:06:45Z rstem6: smoke gate: qwen3_vl_4b rstem6 smoke: acc by condition {'O': 0.5, 'R_stem': 0.6, 'R_opts': 0.517, 'R': 0.617} unparsed 0 median 0.477 s/inf ETA full 2.51 h visual tokens not recorded prompt tokens {'min': 2127, 'max': 2211, 'n': 240} | reference rel_OR: label agreement 0.9861 on 72 rows, acc now {'O': 0.5278, 'R': 0.6667} earlier {'O': 0.5278, 'R': 0.6667} WARN no reference file rstem4lang_qwen3_vl_4b_labels.jsonl.gz: 'rstem4lang' comparison not evaluated | 
+2026-11-19T05:06:45Z rstem6: step full_qwen3_vl_4b started (limit 480 min)
+2026-11-19T07:43:00Z rstem6: step full_qwen3_vl_4b ok
+2026-11-19T07:43:00Z rstem6: complete gate: qwen3_vl_4b rstem6 full: acc by condition {'O': 0.71, 'R_stem': 0.782, 'R_opts': 0.738, 'R': 0.831} unparsed 0 median 0.457 s/inf ETA full 2.4 h visual tokens not recorded prompt tokens {'min': 1714, 'max': 2219, 'n': 18960} | reference rel_OR: label agreement 1.0 on 5682 rows, acc now {'O': 0.7222, 'R': 0.8376} earlier {'O': 0.7222, 'R': 0.8376} WARN no reference file rstem4lang_qwen3_vl_4b_labels.jsonl.gz: 'rstem4lang' comparison not evaluated | 

@@ -1,0 +1,7 @@
+build exit 0
+rq1 exit 0
+core5 exit 0
+boot exit 0
+textdep exit 0
+rq2 exit 0
+ALL_DONE

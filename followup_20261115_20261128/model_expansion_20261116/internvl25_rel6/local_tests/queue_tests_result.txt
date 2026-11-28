@@ -1,0 +1,131 @@
+### plan: --plan prints and changes nothing
+  PASS plan mentions MINICPM_DONE and WAIT_AFTER
+  PASS plan mentions the image tar or the HF fetch
+  PASS plan creates no status/done/result files
+### real: MINICPM_DONE present; real setup (addon + image tar)/model(offline fake cache)/smoke/full with --mock-model
+  PASS QUEUE8_DONE = OK
+  PASS network line with MB/s
+  PASS setup ok
+  PASS model ok (real checks: bytes, InternLM2 arch, A-D single tokens 290/309/289/302)
+  PASS model log shows label ids
+  PASS image tar unpacked (729 fr/ja images)
+  PASS 6-language modules import
+  PASS setup log: 6-language verify passed (conditions sha256 locked)
+  PASS preflight: model config and system prompt equal the 2026-10-05 contract
+  PASS preflight: 4-language rows equal the 4-language file on the server (checked in the run script)
+  PASS preflight: legacy_subset_check ran on the real 4-language file (not skipped)
+  PASS smoke gate line in status
+  PASS smoke plan: --max-items 2 -> 288 rows / 192 inferences
+  PASS full done
+  PASS full gate passed with 44,489 rows
+  PASS full summary: 52,572 condition rows, all success
+  PASS gate reports per-language rows (fr and ja present)
+  PASS addon files unpacked in repo
+  PASS results tar + sha256
+  PASS model cache of this model deleted after success
+  PASS rest of the HF cache dir untouched
+  PASS 4-language folder: same file list as before (no result written there)
+  PASS original runner/data module byte-identical after the run
+  PASS rerun resumes: still OK (full already done)
+  PASS rerun says full already done
+### subset: SUBSET=new_only -> 29,148 rows / 26,057 inferences in its own folder
+  PASS QUEUE8_DONE = OK
+  PASS new_only output folder rel6new_internvl25_8b with 26,057 inferences
+  PASS the all-rows folder was not created
+### wait: no fresh MINICPM_DONE -> waits; proceeds when it appears; stale marker ignored; bounded wait aborts; other markers do not start it
+  PASS proceeded after MINICPM_DONE appeared
+  PASS bounded wait: FAILED steps: wait
+  PASS status mentions the bound
+  PASS QUEUE_DONE / QUEUE6_DONE / QUEUE7_DONE are not the marker
+  PASS WAIT_FOR override works
+  PASS WAIT_FOR=QUEUE7_DONE (expA queue marker) works as an override
+  PASS stale marker (mtime 2020) older than WAIT_AFTER counts as absent
+  PASS status says an older marker is ignored
+  PASS fresh marker (mtime now) newer than WAIT_AFTER passes
+  PASS found line logs the marker mtime and WAIT_AFTER
+  PASS start line logs WAIT_AFTER and the marker state
+  PASS invalid WAIT_AFTER: STOP
+  PASS default WAIT_AFTER is 2026-11-16T02:11:00Z
+  PASS default max wait is 168 h
+### minicpm: the running MiniCPM r2 queue (queue_minicpm_r2.sh) must hold this queue back
+  PASS (a) stale MINICPM_DONE (2026-11-15) + running queue_minicpm_r2.sh: keeps waiting, does not start
+  PASS (a) no smoke/full/model step ran
+  PASS (b) fresh marker but queue_minicpm_r2.sh still running: said it waits
+  PASS (b) waited for the process (>= 6 s) and then ran
+  PASS (b) finished OK after it ended
+  PASS (c) fresh marker, no process, GPU idle: proceeds
+  PASS (c) did not announce waiting for another queue
+  PASS (d) fresh marker, no process, GPU busy: STOP (gpu)
+  PASS default OTHERS pattern read from the script: run_all_overnight\.sh|queue_[A-Za-z0-9_]+\.sh
+  PASS default pattern matches: bash /workspace/queue_minicpm_r2.sh
+  PASS default pattern matches: bash queue_minicpm.sh
+  PASS default pattern matches: bash /workspace/queue_6x6.sh
+  PASS default pattern matches: bash run_all_overnight.sh
+  PASS default pattern matches: sh queue_sizes_uitars.sh
+  PASS default pattern matches: bash queue_internvl25_expA.sh
+  PASS default pattern matches: bash queue_whatever_v3.sh
+  PASS default pattern ignores a tmux server line
+  PASS renamed copy queue_internvl25_rel6_v2.sh does not wait for itself (pattern matches its own name)
+  PASS a second copy named queue_internvl25_rel6_other.sh is also excluded by the suffix rule
+  PASS control: a different queue name matching the pattern does block
+### stop7: the expA queue STOPped early (no MINICPM_DONE, not running) -> continue after 2 checks; a waiting line does not count
+  (WAIT_PROC is set to a fake process name: stale fake expA queue processes of 2026-11-14 still run on this Mac)
+  PASS proceeded after early STOP
+  PASS status says continuing without MINICPM_DONE
+  PASS waiting line does not release
+  PASS a running expA-type queue blocks release
+  PASS no WAIT_STATUS given: the early-stop fallback is off
+### others: marker present but another queue still runs -> keep waiting
+  PASS queue_6x6.sh: waited for it
+  PASS queue_6x6.sh: ran after it ended
+  PASS queue_6x6.sh: waited at least 6 s
+  PASS run_all_overnight.sh: waited for it
+  PASS run_all_overnight.sh: ran after it ended
+  PASS run_all_overnight.sh: waited at least 6 s
+  PASS GPU busy -> FAILED steps: GPU
+  PASS a tmux-style process that merely contains a queue script name does not block (r2)
+### net: slow -> STOP; FORCE_SLOW_NET=1 continues; HTTP 404 -> warning only; unreachable -> STOP
+  PASS slow: FAILED steps: network
+  PASS MB/s in status
+  PASS nothing downloaded or set up
+  PASS FORCE_SLOW_NET=1 continues
+  PASS 404: warning, continues
+  PASS unreachable: STOP
+### fail: retries, failed smoke/full, timeout, ETA exit 3, cache rule
+  PASS 2 transient download failures, then ok (retry x3)
+  PASS 3 failures: model step FAILED
+  PASS partial cache kept
+  PASS smoke/full not run after model failure
+  PASS FAILED steps: full_rel6
+  PASS cache kept after failure
+  PASS status says kept
+  PASS smoke failure: full not run
+  PASS smoke failure reported
+  PASS timeout reported
+  PASS ETA stop (exit 3) -> FAILED steps: full_rel6_eta
+  PASS ETA stop message
+  PASS KEEP_MODEL_CACHE=1 keeps cache on success
+  PASS success: this model's cache deleted
+  PASS static: model() uses retry 3 hf download
+### setup: real setup() must refuse a wrong repo / config / venv (negative cases)
+  PASS repo without InternVL patch marker: setup FAILED
+  PASS repo config differs from the addon config: setup FAILED
+  PASS wrong torch version: venv check fails (would pip install; stubbed out here -> setup FAILED)
+  PASS no mpr-ivl: STOP before any step
+  PASS addon sha mismatch: STOP
+  PASS 10 GB free and no cache: STOP (need 30)
+  PASS wrong safetensors size: model step FAILED
+  PASS a 4-language image missing: setup does not silently continue (verify/fetch fails offline)
+  PASS control: images pre-placed (no tar) -> OK
+  PASS control: status says images will be downloaded when no tar is present
+### imgtar: bad image tar / addon with a path outside its own files
+  PASS image tar sha mismatch: STOP
+  PASS addon with a file outside its own paths: setup FAILED
+  PASS the existing 4-language runner was NOT overwritten
+  PASS image tar with a non fr/ja path: setup FAILED
+### sigint: TERM while waiting -> no QUEUE8_DONE
+  PASS no QUEUE8_DONE
+  PASS status says interrupted
+### dup: second copy refuses (flock)
+  PASS second run says already running
+failed checks: 0

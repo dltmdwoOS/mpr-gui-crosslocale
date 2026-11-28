@@ -1,0 +1,6 @@
+Fetching 24 files:   0%|          | 0/24 [00:00<?, ?it/s]Fetching 24 files: 100%|██████████| 24/24 [00:00<00:00, 4394.05it/s]
+/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL3_5-8B/snapshots/9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79
+snapshot /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL3_5-8B/snapshots/9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79 safetensors files 4 bytes 17056729432
+architectures ['InternVLChatModel'] | llm ['Qwen3ForCausalLM'] | template internvl2_5
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+16G	/workspace/mpr-ivl/.cache/huggingface

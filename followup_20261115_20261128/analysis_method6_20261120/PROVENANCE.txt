@@ -1,0 +1,18 @@
+compare_method6.py: descriptive comparison, no pre-registered method analysis plan yet (preliminary). Item-cluster bootstrap over parallel_id, seed 20261109, B 10,000.
+qwen3_vl_8b (2026-11-20): method package method_6lang_20261119/results/full_qwen3_vl_8b/method6_qwen3_vl_8b_results_20261119.tar.gz sha256 0ca88722472da1ebabbafa358307082214136ff4ee4e8c10315ab30d12d76eab (matches server B); inner results_files.sha256 all OK
+  rstem6 predictions: model_results_20261118/rstem6_qwen3_vl_8b/unpacked/.../rstem6_qwen3_vl_8b/full/predictions.jsonl (package 1d209d00...)
+  4740 pairs (158 items x 30 mismatched query/GUI pairs), 0 missing; unparsed O 1, R_stem 1, M_S 1. Server gate: label agreement 0.9952 on 4814 rows with question identical to rstem6.
+  output out_qwen3_vl_8b/
+internvl35_8b (2026-11-20): method package method_6lang_20261119/results/full_internvl35_8b/method6_internvl35_8b_results_20261119.tar.gz sha256 094b3f02689c4b407d936a61ae860cca2e92cefbd0eb3b266ede90b378a5842f (matches server C); inner sha all OK
+  rstem6 predictions: model_results_20261118/rstem6_internvl35_8b/unpacked/.../rstem6_internvl35_8b/full/predictions.jsonl (package ee438c82...)
+  4740 pairs, 0 missing, unparsed 0. Server gate: label agreement 1.0 on 3717 rows. Edit: M_S success 4246, fallback 375, no_op 119, equals_O 494; M_H success 4278, partial_fallback 443, fallback 18, equals_O 19.
+  output out_internvl35_8b/
+uitars_15_7b (2026-11-20): method package method_6lang_20261119/results/full_uitars_15_7b/method6_uitars_15_7b_results_20261120.tar.gz sha256 f64051568ae9bf610c8ae9171ac2a24d100f217180cd12c676d7493ac92e7c6e (matches server B); inner sha all OK
+  edit outputs: method_6lang_20261119/results/edit_uitars_15_7b_full/method6_chain_full_20261120_0529.tar.gz sha256 d58a8ded... (matches server B)
+  rstem6 predictions: model_results_20261118/rstem6_uitars_15_7b/... (package a117de34...)
+  4740 pairs, 0 missing, unparsed 0. Server gate: label agreement 1.0 on 5281 rows. Edit: M_S success 1311, fallback 3425, no_op 4, equals_O 3429; M_H success 633, partial_fallback 3250, fallback 857, equals_O 857.
+  output out_uitars_15_7b/
+qwen3_vl_4b (2026-11-20): method package method_6lang_20261119/results/full_qwen3_vl_4b/method6_qwen3_vl_4b_results_20261120.tar.gz sha256 896343c67bf7e2e7c95edb21e2bbf6c0fefbcb840cdf054ef183609df174621b (matches server C); inner sha all OK
+  edit outputs: method_6lang_20261119/results/edit_qwen3_vl_4b_full/method6_chain_full_20261120_0532.tar.gz sha256 be95c8ec... (matches server C)
+  4740 pairs, 0 missing, unparsed 0. Server gate: label agreement 1.0 on 4295 rows. Edit: M_S success 3922, fallback 517, no_op 291, no_referents 10; M_H success 4241, partial_fallback 425, fallback 18, no_op 56.
+  output out_qwen3_vl_4b/

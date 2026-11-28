@@ -1,0 +1,5 @@
+core5 exit 0
+boot exit 0
+textdep exit 0
+rq2 exit 0
+ALL_DONE

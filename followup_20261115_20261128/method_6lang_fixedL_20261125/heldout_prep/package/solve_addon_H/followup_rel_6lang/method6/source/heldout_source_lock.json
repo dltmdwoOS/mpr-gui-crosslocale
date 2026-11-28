@@ -1,0 +1,15 @@
+{
+ "schema": "heldout-source-v1",
+ "pairs": 6200,
+ "files_sha256": {
+  "heldout_O.jsonl": "b34f9acb8bf3f70b2512807760d1cb33fb3fa24d1e22ded6eb06eaee2c3f0729",
+  "heldout_T.jsonl": "85ab5712001d547c486e5888e2a74bbbdf52dd0b7ff0bdf0b45beb01fc3aab01"
+ },
+ "from": {
+  "OR_gemma_conditions.jsonl": "70da0dfeeec04384895c01396f38bad8f2360df3c4fe5658689c6b85073b9367",
+  "T_gemma_conditions.jsonl": "85ab5712001d547c486e5888e2a74bbbdf52dd0b7ff0bdf0b45beb01fc3aab01",
+  "translations_gemma.jsonl": "57e7705705e782cc8ee8cbf9cfe555f13a3587e85e48869a96e64859603985e8",
+  "pairs_new.jsonl": "7f4705e555d790b8c70a68209efc6a5392c07fb158cf3c8b4b896d9bde8698d0"
+ },
+ "T": "Gemma 3 12B (mlx-community/gemma-3-12b-it-4bit @86cc6a8d, greedy) names + options translation without the screen, as Exp A"
+}

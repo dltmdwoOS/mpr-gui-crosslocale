@@ -1,0 +1,6 @@
+Fetching 16 files:   0%|          | 0/16 [00:00<?, ?it/s]Fetching 16 files: 100%|██████████| 16/16 [00:00<00:00, 2900.37it/s]
+/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+snapshot /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b safetensors files 4 bytes 17534339512
+architectures ['Qwen3VLForConditionalGeneration'] | llm None | template None
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+17G	/workspace/mpr-gui-crosslocale/.cache/huggingface

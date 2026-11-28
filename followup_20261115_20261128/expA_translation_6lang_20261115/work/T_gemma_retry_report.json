@@ -1,0 +1,60 @@
+{
+ "pairs_written": 3060,
+ "pairs_skipped": 0,
+ "R_self_check": "all pairs reproduced",
+ "main_span_uses": 12852,
+ "match_main_all": {
+  "exact": 4791,
+  "different": 7667,
+  "normalized": 394
+ },
+ "match_main_stem": {
+  "exact": 882,
+  "different": 1884,
+  "normalized": 78
+ },
+ "untranslated_main": 119,
+ "match_main_by_gui": {
+  "en": {
+   "exact": 621,
+   "different": 579,
+   "normalized": 228
+  },
+  "ru": {
+   "different": 940,
+   "exact": 460,
+   "normalized": 28
+  },
+  "th": {
+   "exact": 521,
+   "different": 904,
+   "normalized": 3
+  },
+  "zh": {
+   "different": 877,
+   "exact": 550,
+   "normalized": 1
+  },
+  "fr": {
+   "exact": 1294,
+   "different": 2143,
+   "normalized": 133
+  },
+  "ja": {
+   "different": 2224,
+   "exact": 1345,
+   "normalized": 1
+  }
+ },
+ "reverted_collisions": [],
+ "pairs_T_options_not_distinct_while_O_distinct": [
+  "rel::2/calendar_6.png::fr::zh",
+  "rel::2/clock_10.png::fr::en",
+  "rel::3/clock_9.jpg::th::ja",
+  "rel::6/phone_5.jpg::fr::ru"
+ ],
+ "translations_sha256": {
+  "work/translations_gemma.jsonl": "5e8ec43c7b42834e37bfbecd9efcf5606b14cbc039023a3b8d3b57ead6383bc3",
+  "work/translations_gemma_untranslated.jsonl": "20d9a096f886f224b76f07ebdd538cd54ceb8669ed77fe3a1f7b27ad1eaf110c"
+ }
+}

@@ -1,0 +1,142 @@
+{
+  "mode": "smoke",
+  "model": "uitars_15_7b",
+  "batch": 1,
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "batch_sizes": {
+    "1": 120
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/M_H": {
+      "correct": 40,
+      "n": 60,
+      "rate": 0.6667
+    },
+    "main/M_S": {
+      "correct": 43,
+      "n": 60,
+      "rate": 0.7167
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      60,
+      43
+    ],
+    "M_H": [
+      60,
+      40
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        20,
+        15,
+        0
+      ],
+      "fr": [
+        20,
+        15,
+        0
+      ],
+      "ja": [
+        20,
+        11,
+        0
+      ],
+      "ru": [
+        20,
+        10,
+        0
+      ],
+      "th": [
+        20,
+        19,
+        0
+      ],
+      "zh": [
+        20,
+        13,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        20,
+        16,
+        0
+      ],
+      "ja": [
+        20,
+        13,
+        0
+      ],
+      "ru": [
+        20,
+        14,
+        0
+      ],
+      "th": [
+        20,
+        12,
+        0
+      ],
+      "zh": [
+        20,
+        17,
+        0
+      ],
+      "en": [
+        20,
+        11,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_uitars_15_7b_labels.jsonl.gz",
+      "common_rows": 61,
+      "label_agreement": 1.0,
+      "by_condition": {
+        "M_H==O/same": 10,
+        "M_H==R_stem/same": 1,
+        "M_S==O/same": 48,
+        "M_S==R_stem/same": 2
+      }
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 31,
+      "A": 26,
+      "C": 59,
+      "D": 4
+    },
+    "median_abcd_mass": 0.9985,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2777,
+      "max": 2876,
+      "n": 120
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.6917
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 1.059,
+    "full_inferences": 9480,
+    "eta_full_seconds": 10035.63,
+    "eta_full_hours": 2.79
+  },
+  "problems": [],
+  "status": "passed"
+}

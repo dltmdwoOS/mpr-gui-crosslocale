@@ -1,0 +1,54 @@
+[
+  {
+    "parallel_id": "rel::5/forest_10.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Coin label differs: 569 in Chinese vs 589 in other source locales; verify screen correspondence."
+  },
+  {
+    "parallel_id": "rel::3/backend_3.jpg",
+    "languages": [
+      "ru",
+      "th"
+    ],
+    "reason": "Close all vs × and Deep clean vs cleaner are heterogeneous label/icon descriptions."
+  },
+  {
+    "parallel_id": "rel::3/music_6.jpg",
+    "languages": [
+      "ru"
+    ],
+    "reason": "Russian specifies 02:00...04:11 whereas other locales refer generically to the progress bar; preserved as context, no invented reference alignment."
+  },
+  {
+    "parallel_id": "rel::2/map_10.png",
+    "languages": [
+      "th"
+    ],
+    "reason": "Messages option has Thai source label จัดความ; possible source typo, kept verbatim."
+  },
+  {
+    "parallel_id": "rel::5/phone_14.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Chinese digit and search phrase differ (9 / 拼音9键搜索 vs 2 / Supports smart search)."
+  },
+  {
+    "parallel_id": "rel::2/note_7.png",
+    "languages": [
+      "th",
+      "ru",
+      "zh"
+    ],
+    "reason": "Thai B/C have empty quoted labels; other locales mix visual descriptions and labels. No fabricated replacement spans."
+  },
+  {
+    "parallel_id": "rel::3/note_2.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Chinese question reverses target/reference (three-dot relative to share), while options retain the original referent; requires adjudication."
+  }
+]

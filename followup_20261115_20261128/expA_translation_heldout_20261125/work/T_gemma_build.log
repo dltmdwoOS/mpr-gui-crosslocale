@@ -1,0 +1,63 @@
+{
+ "pairs_written": 6200,
+ "pairs_skipped": 0,
+ "R_self_check": "all pairs reproduced",
+ "main_span_uses": 23005,
+ "match_main_all": {
+  "different": 11751,
+  "exact": 10585,
+  "normalized": 669
+ },
+ "match_main_stem": {
+  "different": 4053,
+  "exact": 3360,
+  "normalized": 247
+ },
+ "untranslated_main": 1335,
+ "match_main_by_gui": {
+  "en": {
+   "exact": 2053,
+   "different": 1399,
+   "normalized": 403
+  },
+  "ru": {
+   "different": 2130,
+   "exact": 1627,
+   "normalized": 98
+  },
+  "th": {
+   "exact": 1718,
+   "different": 2113,
+   "normalized": 14
+  },
+  "zh": {
+   "exact": 1662,
+   "different": 2186,
+   "normalized": 7
+  },
+  "fr": {
+   "different": 1912,
+   "exact": 1751,
+   "normalized": 137
+  },
+  "ja": {
+   "exact": 1774,
+   "different": 2011,
+   "normalized": 10
+  }
+ },
+ "reverted_collisions": [],
+ "pairs_T_options_not_distinct_while_O_distinct": [
+  "rel::1/podcast_3.jpg::th::ja",
+  "rel::1/podcast_3.jpg::th::ru",
+  "rel::2/clock_10.png::fr::en",
+  "rel::2/weather_2.png::ja::fr",
+  "rel::2/weather_2.png::ja::ru",
+  "rel::2/weather_2.png::ja::th",
+  "rel::5/forest_13.jpg::th::zh",
+  "rel::6/health_3.jpg::fr::ru"
+ ],
+ "translations_sha256": {
+  "work/translations_gemma.jsonl": "57e7705705e782cc8ee8cbf9cfe555f13a3587e85e48869a96e64859603985e8"
+ }
+}

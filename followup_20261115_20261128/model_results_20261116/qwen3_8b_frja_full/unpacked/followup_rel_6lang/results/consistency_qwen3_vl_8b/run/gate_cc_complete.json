@@ -1,0 +1,116 @@
+{
+  "kind": "cc",
+  "mode": "complete",
+  "expected_rows": 600,
+  "rows": 600,
+  "statuses": {
+    "success": 600
+  },
+  "batch_sizes": {
+    "4": 600
+  },
+  "expected_batch_size": 4,
+  "rows_in_smaller_tail_batches": 0,
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "by_condition(n,correct,unparsed)": {
+    "C": [
+      136,
+      97,
+      0
+    ],
+    "F": [
+      140,
+      115,
+      0
+    ],
+    "R": [
+      139,
+      116,
+      0
+    ],
+    "O": [
+      185,
+      143,
+      0
+    ]
+  },
+  "note": "REL rows are deduplicated inferences (conditions with identical prompts share one row)",
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        153,
+        114,
+        0
+      ],
+      "zh": [
+        149,
+        120,
+        0
+      ],
+      "ru": [
+        148,
+        115,
+        0
+      ],
+      "th": [
+        150,
+        122,
+        0
+      ]
+    },
+    "gui": {
+      "zh": [
+        150,
+        124,
+        0
+      ],
+      "en": [
+        149,
+        127,
+        0
+      ],
+      "ru": [
+        151,
+        116,
+        0
+      ],
+      "th": [
+        150,
+        104,
+        0
+      ]
+    }
+  },
+  "model_key": "qwen3_vl_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "D": 48,
+      "B": 194,
+      "A": 221,
+      "C": 137
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 1715,
+      "max": 2258,
+      "n": 600
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "rendered_prompt_checked": 600,
+    "accuracy": 0.785
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.603,
+    "median_s_by_batch_size": {
+      "4": 0.603
+    },
+    "full_inferences": 600,
+    "eta_full_seconds": 361.98,
+    "eta_full_hours": 0.1
+  },
+  "problems": [],
+  "status": "passed"
+}

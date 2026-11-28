@@ -1,0 +1,29 @@
+2026-11-25T16:01:09Z method6: queue_method6 started; models: qwen3_vl_8b qwen3_vl_4b uitars_15_7b internvl35_8b internvl25_8b internvl35_4b minicpm_v45
+2026-11-25T16:01:09Z method6: GPU idle (0 MiB, no compute process)
+2026-11-25T16:01:15Z method6: network check (15s): huggingface.co 72.2 MB/s; minimum 20 MB/s
+2026-11-25T16:01:20Z method6: network check (mpr-ivl needs a new venv): download.pytorch.org 96.3 MB/s
+2026-11-25T16:01:21Z method6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 102 GB free; image tar: 1
+2026-11-25T16:01:21Z method6: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-25T16:01:21Z method6: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-25T16:01:30Z method6: step setup_qwen3_vl_8b ok
+2026-11-25T16:01:30Z method6: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-25T16:03:02Z method6: step model_qwen3_vl_8b ok
+2026-11-25T16:03:02Z method6: step smoke_qwen3_vl_8b started (limit 40 min)
+2026-11-25T16:04:43Z method6: step smoke_qwen3_vl_8b ok
+2026-11-25T16:04:43Z method6: smoke gate: qwen3_vl_8b method6 smoke: acc by condition {'M_S': 0.483, 'M_H': 0.417} unparsed 0 median 0.643 s/inf ETA full 1.69 h visual tokens not recorded prompt tokens {'min': 2118, 'max': 2209, 'n': 120} | reference rstem6_same_question: label agreement 0.9375 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 0.9375 not evaluated as a rule | 
+2026-11-25T16:04:43Z method6: step full_qwen3_vl_8b started (limit 480 min)
+2026-11-25T17:43:59Z method6: step full_qwen3_vl_8b ok
+2026-11-25T17:43:59Z method6: complete gate: qwen3_vl_8b method6 full: acc by condition {'M_S': 0.752, 'M_H': 0.753} unparsed 1 median 0.602 s/inf ETA full 1.58 h visual tokens not recorded prompt tokens {'min': 1716, 'max': 2229, 'n': 9480} | reference rstem6_same_question: label agreement 0.9941 on 4240 rows, acc now None earlier None | 
+2026-11-25T17:44:00Z method6: qwen3_vl_8b packaged: /workspace/queue_results/methodL/qwen3_vl_8b/method6L_qwen3_vl_8b_results_20261125.tar.gz (2.0M); sha256 89dc75f5652a26e2df2cab6f95fc61fb4586ea1d661827b565b976ddac4db41f
+2026-11-25T17:44:03Z method6: qwen3_vl_8b model cache deleted: /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct (free disk 96 GB)
+2026-11-25T17:44:03Z method6: === qwen3_vl_4b: Qwen/Qwen3-VL-4B-Instruct @ ebb281ec70b05090aa6165b016eac8ec08e71b17 (repo mpr-gui-crosslocale, batch 1) ===
+2026-11-25T17:44:03Z method6: step setup_qwen3_vl_4b started (limit 90 min)
+2026-11-25T17:44:07Z method6: step setup_qwen3_vl_4b ok
+2026-11-25T17:44:07Z method6: step model_qwen3_vl_4b started (limit 150 min)
+2026-11-25T17:45:26Z method6: step model_qwen3_vl_4b ok
+2026-11-25T17:45:26Z method6: step smoke_qwen3_vl_4b started (limit 40 min)
+2026-11-25T17:46:48Z method6: step smoke_qwen3_vl_4b ok
+2026-11-25T17:46:48Z method6: smoke gate: qwen3_vl_4b method6 smoke: acc by condition {'M_S': 0.467, 'M_H': 0.55} unparsed 0 median 0.511 s/inf ETA full 1.35 h visual tokens not recorded prompt tokens {'min': 2118, 'max': 2209, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-25T17:46:48Z method6: step full_qwen3_vl_4b started (limit 480 min)
+2026-11-25T19:04:53Z method6: step full_qwen3_vl_4b ok
+2026-11-25T19:04:53Z method6: complete gate: qwen3_vl_4b method6 full: acc by condition {'M_S': 0.742, 'M_H': 0.748} unparsed 0 median 0.464 s/inf ETA full 1.22 h visual tokens not recorded prompt tokens {'min': 1716, 'max': 2229, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 4240 rows, acc now None earlier None | 

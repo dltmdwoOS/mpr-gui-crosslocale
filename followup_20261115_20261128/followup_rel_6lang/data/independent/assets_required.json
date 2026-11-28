@@ -1,0 +1,1922 @@
+[
+  {
+    "asset": "3/en/homescreen_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/homescreen_en_4.jpg"
+  },
+  {
+    "asset": "3/zh/homescreen_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/homescreen_zh_4.jpg"
+  },
+  {
+    "asset": "3/th/homescreen_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/homescreen_th_4.jpg"
+  },
+  {
+    "asset": "3/ru/homescreen_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/homescreen_ru_4.jpg"
+  },
+  {
+    "asset": "3/fr/homescreen_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/homescreen_fr_4.jpg"
+  },
+  {
+    "asset": "3/ja/homescreen_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/homescreen_ja_4.jpg"
+  },
+  {
+    "asset": "1/en/booking_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/1/en/booking_en_4.jpg"
+  },
+  {
+    "asset": "1/zh/booking_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/1/zh/booking_zh_4.jpg"
+  },
+  {
+    "asset": "1/th/booking_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/1/th/booking_th_4.jpg"
+  },
+  {
+    "asset": "1/ru/booking_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/1/ru/booking_ru_4.jpg"
+  },
+  {
+    "asset": "1/fr/booking_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/1/fr/booking_fr_4.jpg"
+  },
+  {
+    "asset": "1/ja/booking_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/1/ja/booking_ja_4.jpg"
+  },
+  {
+    "asset": "5/en/manager_en_5.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/manager_en_5.jpg"
+  },
+  {
+    "asset": "5/zh/manager_zh_5.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/manager_zh_5.jpg"
+  },
+  {
+    "asset": "5/th/manager_th_5.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/manager_th_5.jpg"
+  },
+  {
+    "asset": "5/ru/manager_ru_5.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/manager_ru_5.jpg"
+  },
+  {
+    "asset": "5/fr/manager_fr_5.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/manager_fr_5.jpg"
+  },
+  {
+    "asset": "5/ja/manager_ja_5.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/manager_ja_5.jpg"
+  },
+  {
+    "asset": "5/en/message_en_5.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/message_en_5.jpg"
+  },
+  {
+    "asset": "5/zh/message_zh_5.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/message_zh_5.jpg"
+  },
+  {
+    "asset": "5/th/message_th_5.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/message_th_5.jpg"
+  },
+  {
+    "asset": "5/ru/message_ru_5.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/message_ru_5.jpg"
+  },
+  {
+    "asset": "5/fr/message_fr_5.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/message_fr_5.jpg"
+  },
+  {
+    "asset": "5/ja/message_ja_5.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/message_ja_5.jpg"
+  },
+  {
+    "asset": "6/en/camera_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/camera_en_3.jpg"
+  },
+  {
+    "asset": "6/zh/camera_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/camera_zh_3.jpg"
+  },
+  {
+    "asset": "6/th/camera_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/camera_th_3.jpg"
+  },
+  {
+    "asset": "6/ru/camera_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/camera_ru_3.jpg"
+  },
+  {
+    "asset": "6/fr/camera_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/camera_fr_3.jpg"
+  },
+  {
+    "asset": "6/ja/camera_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/camera_ja_3.jpg"
+  },
+  {
+    "asset": "3/en/music_en_2.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/music_en_2.jpg"
+  },
+  {
+    "asset": "3/zh/music_zh_2.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/music_zh_2.jpg"
+  },
+  {
+    "asset": "3/th/music_th_2.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/music_th_2.jpg"
+  },
+  {
+    "asset": "3/ru/music_ru_2.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/music_ru_2.jpg"
+  },
+  {
+    "asset": "3/fr/music_fr_2.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/music_fr_2.jpg"
+  },
+  {
+    "asset": "3/ja/music_ja_2.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/music_ja_2.jpg"
+  },
+  {
+    "asset": "5/en/record_en_13.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/record_en_13.jpg"
+  },
+  {
+    "asset": "5/zh/record_zh_13.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/record_zh_13.jpg"
+  },
+  {
+    "asset": "5/th/record_th_13.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/record_th_13.jpg"
+  },
+  {
+    "asset": "5/ru/record_ru_13.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/record_ru_13.jpg"
+  },
+  {
+    "asset": "5/fr/record_fr_13.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/record_fr_13.jpg"
+  },
+  {
+    "asset": "5/ja/record_ja_13.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/record_ja_13.jpg"
+  },
+  {
+    "asset": "2/en/freeform_en_5.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/freeform_en_5.png"
+  },
+  {
+    "asset": "2/zh/freeform_zh_5.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/freeform_zh_5.png"
+  },
+  {
+    "asset": "2/th/freeform_th_5.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/freeform_th_5.png"
+  },
+  {
+    "asset": "2/ru/freeform_ru_5.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/freeform_ru_5.png"
+  },
+  {
+    "asset": "2/fr/freeform_fr_5.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/freeform_fr_5.png"
+  },
+  {
+    "asset": "2/ja/freeform_ja_5.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/freeform_ja_5.png"
+  },
+  {
+    "asset": "6/en/message_en_2.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/message_en_2.jpg"
+  },
+  {
+    "asset": "6/zh/message_zh_2.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/message_zh_2.jpg"
+  },
+  {
+    "asset": "6/th/message_th_2.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/message_th_2.jpg"
+  },
+  {
+    "asset": "6/ru/message_ru_2.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/message_ru_2.jpg"
+  },
+  {
+    "asset": "6/fr/message_fr_2.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/message_fr_2.jpg"
+  },
+  {
+    "asset": "6/ja/message_ja_2.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/message_ja_2.jpg"
+  },
+  {
+    "asset": "3/en/clock_en_8.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/clock_en_8.jpg"
+  },
+  {
+    "asset": "3/zh/clock_zh_8.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/clock_zh_8.jpg"
+  },
+  {
+    "asset": "3/th/clock_th_8.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/clock_th_8.jpg"
+  },
+  {
+    "asset": "3/ru/clock_ru_8.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/clock_ru_8.jpg"
+  },
+  {
+    "asset": "3/fr/clock_fr_8.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/clock_fr_8.jpg"
+  },
+  {
+    "asset": "3/ja/clock_ja_8.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/clock_ja_8.jpg"
+  },
+  {
+    "asset": "5/en/forest_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/forest_en_4.jpg"
+  },
+  {
+    "asset": "5/zh/forest_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/forest_zh_4.jpg"
+  },
+  {
+    "asset": "5/th/forest_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/forest_th_4.jpg"
+  },
+  {
+    "asset": "5/ru/forest_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/forest_ru_4.jpg"
+  },
+  {
+    "asset": "5/fr/forest_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/forest_fr_4.jpg"
+  },
+  {
+    "asset": "5/ja/forest_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/forest_ja_4.jpg"
+  },
+  {
+    "asset": "2/en/freeform_en_1.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/freeform_en_1.png"
+  },
+  {
+    "asset": "2/zh/freeform_zh_1.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/freeform_zh_1.png"
+  },
+  {
+    "asset": "2/th/freeform_th_1.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/freeform_th_1.png"
+  },
+  {
+    "asset": "2/ru/freeform_ru_1.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/freeform_ru_1.png"
+  },
+  {
+    "asset": "2/fr/freeform_fr_1.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/freeform_fr_1.png"
+  },
+  {
+    "asset": "2/ja/freeform_ja_1.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/freeform_ja_1.png"
+  },
+  {
+    "asset": "2/en/calendar_en_7.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/calendar_en_7.png"
+  },
+  {
+    "asset": "2/zh/calendar_zh_7.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/calendar_zh_7.png"
+  },
+  {
+    "asset": "2/th/calendar_th_7.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/calendar_th_7.png"
+  },
+  {
+    "asset": "2/ru/calendar_ru_7.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/calendar_ru_7.png"
+  },
+  {
+    "asset": "2/fr/calendar_fr_7.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/calendar_fr_7.png"
+  },
+  {
+    "asset": "2/ja/calendar_ja_7.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/calendar_ja_7.png"
+  },
+  {
+    "asset": "5/en/camera_en_8.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/camera_en_8.jpg"
+  },
+  {
+    "asset": "5/zh/camera_zh_8.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/camera_zh_8.jpg"
+  },
+  {
+    "asset": "5/th/camera_th_8.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/camera_th_8.jpg"
+  },
+  {
+    "asset": "5/ru/camera_ru_8.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/camera_ru_8.jpg"
+  },
+  {
+    "asset": "5/fr/camera_fr_8.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/camera_fr_8.jpg"
+  },
+  {
+    "asset": "5/ja/camera_ja_8.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/camera_ja_8.jpg"
+  },
+  {
+    "asset": "3/en/backend_en_5.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/backend_en_5.jpg"
+  },
+  {
+    "asset": "3/zh/backend_zh_5.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/backend_zh_5.jpg"
+  },
+  {
+    "asset": "3/th/backend_th_5.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/backend_th_5.jpg"
+  },
+  {
+    "asset": "3/ru/backend_ru_5.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/backend_ru_5.jpg"
+  },
+  {
+    "asset": "3/fr/backend_fr_5.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/backend_fr_5.jpg"
+  },
+  {
+    "asset": "3/ja/backend_ja_5.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/backend_ja_5.jpg"
+  },
+  {
+    "asset": "5/en/manager_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/manager_en_3.jpg"
+  },
+  {
+    "asset": "5/zh/manager_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/manager_zh_3.jpg"
+  },
+  {
+    "asset": "5/th/manager_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/manager_th_3.jpg"
+  },
+  {
+    "asset": "5/ru/manager_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/manager_ru_3.jpg"
+  },
+  {
+    "asset": "5/fr/manager_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/manager_fr_3.jpg"
+  },
+  {
+    "asset": "5/ja/manager_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/manager_ja_3.jpg"
+  },
+  {
+    "asset": "3/en/note_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/note_en_6.jpg"
+  },
+  {
+    "asset": "3/zh/note_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/note_zh_6.jpg"
+  },
+  {
+    "asset": "3/th/note_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/note_th_6.jpg"
+  },
+  {
+    "asset": "3/ru/note_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/note_ru_6.jpg"
+  },
+  {
+    "asset": "3/fr/note_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/note_fr_6.jpg"
+  },
+  {
+    "asset": "3/ja/note_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/note_ja_6.jpg"
+  },
+  {
+    "asset": "2/en/note_en_5.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/note_en_5.png"
+  },
+  {
+    "asset": "2/zh/note_zh_5.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/note_zh_5.png"
+  },
+  {
+    "asset": "2/th/note_th_5.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/note_th_5.png"
+  },
+  {
+    "asset": "2/ru/note_ru_5.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/note_ru_5.png"
+  },
+  {
+    "asset": "2/fr/note_fr_5.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/note_fr_5.png"
+  },
+  {
+    "asset": "2/ja/note_ja_5.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/note_ja_5.png"
+  },
+  {
+    "asset": "6/en/camera_en_2.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/camera_en_2.jpg"
+  },
+  {
+    "asset": "6/zh/camera_zh_2.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/camera_zh_2.jpg"
+  },
+  {
+    "asset": "6/th/camera_th_2.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/camera_th_2.jpg"
+  },
+  {
+    "asset": "6/ru/camera_ru_2.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/camera_ru_2.jpg"
+  },
+  {
+    "asset": "6/fr/camera_fr_2.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/camera_fr_2.jpg"
+  },
+  {
+    "asset": "6/ja/camera_ja_2.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/camera_ja_2.jpg"
+  },
+  {
+    "asset": "2/en/freeform_en_8.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/freeform_en_8.png"
+  },
+  {
+    "asset": "2/zh/freeform_zh_8.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/freeform_zh_8.png"
+  },
+  {
+    "asset": "2/th/freeform_th_8.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/freeform_th_8.png"
+  },
+  {
+    "asset": "2/ru/freeform_ru_8.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/freeform_ru_8.png"
+  },
+  {
+    "asset": "2/fr/freeform_fr_8.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/freeform_fr_8.png"
+  },
+  {
+    "asset": "2/ja/freeform_ja_8.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/freeform_ja_8.png"
+  },
+  {
+    "asset": "6/en/camera_en_10.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/camera_en_10.jpg"
+  },
+  {
+    "asset": "6/zh/camera_zh_10.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/camera_zh_10.jpg"
+  },
+  {
+    "asset": "6/th/camera_th_10.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/camera_th_10.jpg"
+  },
+  {
+    "asset": "6/ru/camera_ru_10.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/camera_ru_10.jpg"
+  },
+  {
+    "asset": "6/fr/camera_fr_10.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/camera_fr_10.jpg"
+  },
+  {
+    "asset": "6/ja/camera_ja_10.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/camera_ja_10.jpg"
+  },
+  {
+    "asset": "3/en/clock_en_1.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/clock_en_1.jpg"
+  },
+  {
+    "asset": "3/zh/clock_zh_1.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/clock_zh_1.jpg"
+  },
+  {
+    "asset": "3/th/clock_th_1.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/clock_th_1.jpg"
+  },
+  {
+    "asset": "3/ru/clock_ru_1.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/clock_ru_1.jpg"
+  },
+  {
+    "asset": "3/fr/clock_fr_1.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/clock_fr_1.jpg"
+  },
+  {
+    "asset": "3/ja/clock_ja_1.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/clock_ja_1.jpg"
+  },
+  {
+    "asset": "5/en/forest_en_10.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/forest_en_10.jpg"
+  },
+  {
+    "asset": "5/zh/forest_zh_10.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/forest_zh_10.jpg"
+  },
+  {
+    "asset": "5/th/forest_th_10.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/forest_th_10.jpg"
+  },
+  {
+    "asset": "5/ru/forest_ru_10.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/forest_ru_10.jpg"
+  },
+  {
+    "asset": "5/fr/forest_fr_10.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/forest_fr_10.jpg"
+  },
+  {
+    "asset": "5/ja/forest_ja_10.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/forest_ja_10.jpg"
+  },
+  {
+    "asset": "5/en/record_en_9.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/record_en_9.jpg"
+  },
+  {
+    "asset": "5/zh/record_zh_9.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/record_zh_9.jpg"
+  },
+  {
+    "asset": "5/th/record_th_9.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/record_th_9.jpg"
+  },
+  {
+    "asset": "5/ru/record_ru_9.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/record_ru_9.jpg"
+  },
+  {
+    "asset": "5/fr/record_fr_9.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/record_fr_9.jpg"
+  },
+  {
+    "asset": "5/ja/record_ja_9.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/record_ja_9.jpg"
+  },
+  {
+    "asset": "6/en/message_en_1.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/message_en_1.jpg"
+  },
+  {
+    "asset": "6/zh/message_zh_1.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/message_zh_1.jpg"
+  },
+  {
+    "asset": "6/th/message_th_1.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/message_th_1.jpg"
+  },
+  {
+    "asset": "6/ru/message_ru_1.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/message_ru_1.jpg"
+  },
+  {
+    "asset": "6/fr/message_fr_1.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/message_fr_1.jpg"
+  },
+  {
+    "asset": "6/ja/message_ja_1.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/message_ja_1.jpg"
+  },
+  {
+    "asset": "2/en/map_en_4.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/map_en_4.png"
+  },
+  {
+    "asset": "2/zh/map_zh_4.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/map_zh_4.png"
+  },
+  {
+    "asset": "2/th/map_th_4.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/map_th_4.png"
+  },
+  {
+    "asset": "2/ru/map_ru_4.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/map_ru_4.png"
+  },
+  {
+    "asset": "2/fr/map_fr_4.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/map_fr_4.png"
+  },
+  {
+    "asset": "2/ja/map_ja_4.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/map_ja_4.png"
+  },
+  {
+    "asset": "2/en/home_en_6.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/home_en_6.png"
+  },
+  {
+    "asset": "2/zh/home_zh_6.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/home_zh_6.png"
+  },
+  {
+    "asset": "2/th/home_th_6.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/home_th_6.png"
+  },
+  {
+    "asset": "2/ru/home_ru_6.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/home_ru_6.png"
+  },
+  {
+    "asset": "2/fr/home_fr_6.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/home_fr_6.png"
+  },
+  {
+    "asset": "2/ja/home_ja_6.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/home_ja_6.png"
+  },
+  {
+    "asset": "3/en/backend_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/backend_en_3.jpg"
+  },
+  {
+    "asset": "3/zh/backend_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/backend_zh_3.jpg"
+  },
+  {
+    "asset": "3/th/backend_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/backend_th_3.jpg"
+  },
+  {
+    "asset": "3/ru/backend_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/backend_ru_3.jpg"
+  },
+  {
+    "asset": "3/fr/backend_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/backend_fr_3.jpg"
+  },
+  {
+    "asset": "3/ja/backend_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/backend_ja_3.jpg"
+  },
+  {
+    "asset": "3/en/calendar_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/calendar_en_3.jpg"
+  },
+  {
+    "asset": "3/zh/calendar_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/calendar_zh_3.jpg"
+  },
+  {
+    "asset": "3/th/calendar_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/calendar_th_3.jpg"
+  },
+  {
+    "asset": "3/ru/calendar_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/calendar_ru_3.jpg"
+  },
+  {
+    "asset": "3/fr/calendar_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/calendar_fr_3.jpg"
+  },
+  {
+    "asset": "3/ja/calendar_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/calendar_ja_3.jpg"
+  },
+  {
+    "asset": "6/en/camera_en_7.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/camera_en_7.jpg"
+  },
+  {
+    "asset": "6/zh/camera_zh_7.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/camera_zh_7.jpg"
+  },
+  {
+    "asset": "6/th/camera_th_7.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/camera_th_7.jpg"
+  },
+  {
+    "asset": "6/ru/camera_ru_7.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/camera_ru_7.jpg"
+  },
+  {
+    "asset": "6/fr/camera_fr_7.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/camera_fr_7.jpg"
+  },
+  {
+    "asset": "6/ja/camera_ja_7.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/camera_ja_7.jpg"
+  },
+  {
+    "asset": "4/en/Youtube_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/en/Youtube_en_3.jpg"
+  },
+  {
+    "asset": "4/zh/Youtube_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/zh/Youtube_zh_3.jpg"
+  },
+  {
+    "asset": "4/th/Youtube_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/th/Youtube_th_3.jpg"
+  },
+  {
+    "asset": "4/ru/Youtube_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/ru/Youtube_ru_3.jpg"
+  },
+  {
+    "asset": "4/fr/Youtube_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/fr/Youtube_fr_3.jpg"
+  },
+  {
+    "asset": "4/ja/Youtube_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/ja/Youtube_ja_3.jpg"
+  },
+  {
+    "asset": "2/en/home_en_1.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/home_en_1.png"
+  },
+  {
+    "asset": "2/zh/home_zh_1.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/home_zh_1.png"
+  },
+  {
+    "asset": "2/th/home_th_1.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/home_th_1.png"
+  },
+  {
+    "asset": "2/ru/home_ru_1.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/home_ru_1.png"
+  },
+  {
+    "asset": "2/fr/home_fr_1.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/home_fr_1.png"
+  },
+  {
+    "asset": "2/ja/home_ja_1.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/home_ja_1.png"
+  },
+  {
+    "asset": "3/en/note_en_1.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/note_en_1.jpg"
+  },
+  {
+    "asset": "3/zh/note_zh_1.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/note_zh_1.jpg"
+  },
+  {
+    "asset": "3/th/note_th_1.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/note_th_1.jpg"
+  },
+  {
+    "asset": "3/ru/note_ru_1.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/note_ru_1.jpg"
+  },
+  {
+    "asset": "3/fr/note_fr_1.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/note_fr_1.jpg"
+  },
+  {
+    "asset": "3/ja/note_ja_1.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/note_ja_1.jpg"
+  },
+  {
+    "asset": "6/en/phone_en_1.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/phone_en_1.jpg"
+  },
+  {
+    "asset": "6/zh/phone_zh_1.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/phone_zh_1.jpg"
+  },
+  {
+    "asset": "6/th/phone_th_1.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/phone_th_1.jpg"
+  },
+  {
+    "asset": "6/ru/phone_ru_1.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/phone_ru_1.jpg"
+  },
+  {
+    "asset": "6/fr/phone_fr_1.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/phone_fr_1.jpg"
+  },
+  {
+    "asset": "6/ja/phone_ja_1.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/phone_ja_1.jpg"
+  },
+  {
+    "asset": "3/en/music_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/music_en_6.jpg"
+  },
+  {
+    "asset": "3/zh/music_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/music_zh_6.jpg"
+  },
+  {
+    "asset": "3/th/music_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/music_th_6.jpg"
+  },
+  {
+    "asset": "3/ru/music_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/music_ru_6.jpg"
+  },
+  {
+    "asset": "3/fr/music_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/music_fr_6.jpg"
+  },
+  {
+    "asset": "3/ja/music_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/music_ja_6.jpg"
+  },
+  {
+    "asset": "6/en/health_en_8.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/health_en_8.jpg"
+  },
+  {
+    "asset": "6/zh/health_zh_8.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/health_zh_8.jpg"
+  },
+  {
+    "asset": "6/th/health_th_8.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/health_th_8.jpg"
+  },
+  {
+    "asset": "6/ru/health_ru_8.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/health_ru_8.jpg"
+  },
+  {
+    "asset": "6/fr/health_fr_8.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/health_fr_8.jpg"
+  },
+  {
+    "asset": "6/ja/health_ja_8.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/health_ja_8.jpg"
+  },
+  {
+    "asset": "5/en/message_en_8.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/message_en_8.jpg"
+  },
+  {
+    "asset": "5/zh/message_zh_8.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/message_zh_8.jpg"
+  },
+  {
+    "asset": "5/th/message_th_8.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/message_th_8.jpg"
+  },
+  {
+    "asset": "5/ru/message_ru_8.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/message_ru_8.jpg"
+  },
+  {
+    "asset": "5/fr/message_fr_8.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/message_fr_8.jpg"
+  },
+  {
+    "asset": "5/ja/message_ja_8.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/message_ja_8.jpg"
+  },
+  {
+    "asset": "4/en/twitter_en_10.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/en/twitter_en_10.jpg"
+  },
+  {
+    "asset": "4/zh/twitter_zh_10.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/zh/twitter_zh_10.jpg"
+  },
+  {
+    "asset": "4/th/twitter_th_10.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/th/twitter_th_10.jpg"
+  },
+  {
+    "asset": "4/ru/twitter_ru_10.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/ru/twitter_ru_10.jpg"
+  },
+  {
+    "asset": "4/fr/twitter_fr_10.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/fr/twitter_fr_10.jpg"
+  },
+  {
+    "asset": "4/ja/twitter_ja_10.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/4/ja/twitter_ja_10.jpg"
+  },
+  {
+    "asset": "5/en/record_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/record_en_6.jpg"
+  },
+  {
+    "asset": "5/zh/record_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/record_zh_6.jpg"
+  },
+  {
+    "asset": "5/th/record_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/record_th_6.jpg"
+  },
+  {
+    "asset": "5/ru/record_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/record_ru_6.jpg"
+  },
+  {
+    "asset": "5/fr/record_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/record_fr_6.jpg"
+  },
+  {
+    "asset": "5/ja/record_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/record_ja_6.jpg"
+  },
+  {
+    "asset": "3/en/note_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/note_en_3.jpg"
+  },
+  {
+    "asset": "3/zh/note_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/note_zh_3.jpg"
+  },
+  {
+    "asset": "3/th/note_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/note_th_3.jpg"
+  },
+  {
+    "asset": "3/ru/note_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/note_ru_3.jpg"
+  },
+  {
+    "asset": "3/fr/note_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/note_fr_3.jpg"
+  },
+  {
+    "asset": "3/ja/note_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/note_ja_3.jpg"
+  },
+  {
+    "asset": "6/en/phone_en_10.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/phone_en_10.jpg"
+  },
+  {
+    "asset": "6/zh/phone_zh_10.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/phone_zh_10.jpg"
+  },
+  {
+    "asset": "6/th/phone_th_10.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/phone_th_10.jpg"
+  },
+  {
+    "asset": "6/ru/phone_ru_10.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/phone_ru_10.jpg"
+  },
+  {
+    "asset": "6/fr/phone_fr_10.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/phone_fr_10.jpg"
+  },
+  {
+    "asset": "6/ja/phone_ja_10.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/phone_ja_10.jpg"
+  },
+  {
+    "asset": "6/en/phone_en_2.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/phone_en_2.jpg"
+  },
+  {
+    "asset": "6/zh/phone_zh_2.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/phone_zh_2.jpg"
+  },
+  {
+    "asset": "6/th/phone_th_2.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/phone_th_2.jpg"
+  },
+  {
+    "asset": "6/ru/phone_ru_2.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/phone_ru_2.jpg"
+  },
+  {
+    "asset": "6/fr/phone_fr_2.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/phone_fr_2.jpg"
+  },
+  {
+    "asset": "6/ja/phone_ja_2.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/phone_ja_2.jpg"
+  },
+  {
+    "asset": "2/en/weather_en_5.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/weather_en_5.png"
+  },
+  {
+    "asset": "2/zh/weather_zh_5.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/weather_zh_5.png"
+  },
+  {
+    "asset": "2/th/weather_th_5.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/weather_th_5.png"
+  },
+  {
+    "asset": "2/ru/weather_ru_5.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/weather_ru_5.png"
+  },
+  {
+    "asset": "2/fr/weather_fr_5.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/weather_fr_5.png"
+  },
+  {
+    "asset": "2/ja/weather_ja_5.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/weather_ja_5.png"
+  },
+  {
+    "asset": "6/en/wallet_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/wallet_en_4.jpg"
+  },
+  {
+    "asset": "6/zh/wallet_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/wallet_zh_4.jpg"
+  },
+  {
+    "asset": "6/th/wallet_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/wallet_th_4.jpg"
+  },
+  {
+    "asset": "6/ru/wallet_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/wallet_ru_4.jpg"
+  },
+  {
+    "asset": "6/fr/wallet_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/wallet_fr_4.jpg"
+  },
+  {
+    "asset": "6/ja/wallet_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/wallet_ja_4.jpg"
+  },
+  {
+    "asset": "3/en/homescreen_en_2.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/homescreen_en_2.jpg"
+  },
+  {
+    "asset": "3/zh/homescreen_zh_2.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/homescreen_zh_2.jpg"
+  },
+  {
+    "asset": "3/th/homescreen_th_2.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/homescreen_th_2.jpg"
+  },
+  {
+    "asset": "3/ru/homescreen_ru_2.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/homescreen_ru_2.jpg"
+  },
+  {
+    "asset": "3/fr/homescreen_fr_2.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/homescreen_fr_2.jpg"
+  },
+  {
+    "asset": "3/ja/homescreen_ja_2.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/homescreen_ja_2.jpg"
+  },
+  {
+    "asset": "5/en/file_en_5.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/file_en_5.jpg"
+  },
+  {
+    "asset": "5/zh/file_zh_5.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/file_zh_5.jpg"
+  },
+  {
+    "asset": "5/th/file_th_5.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/file_th_5.jpg"
+  },
+  {
+    "asset": "5/ru/file_ru_5.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/file_ru_5.jpg"
+  },
+  {
+    "asset": "5/fr/file_fr_5.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/file_fr_5.jpg"
+  },
+  {
+    "asset": "5/ja/file_ja_5.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/file_ja_5.jpg"
+  },
+  {
+    "asset": "6/en/sport_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/sport_en_6.jpg"
+  },
+  {
+    "asset": "6/zh/sport_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/sport_zh_6.jpg"
+  },
+  {
+    "asset": "6/th/sport_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/sport_th_6.jpg"
+  },
+  {
+    "asset": "6/ru/sport_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/sport_ru_6.jpg"
+  },
+  {
+    "asset": "6/fr/sport_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/sport_fr_6.jpg"
+  },
+  {
+    "asset": "6/ja/sport_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/sport_ja_6.jpg"
+  },
+  {
+    "asset": "5/en/file_en_9.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/file_en_9.jpg"
+  },
+  {
+    "asset": "5/zh/file_zh_9.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/file_zh_9.jpg"
+  },
+  {
+    "asset": "5/th/file_th_9.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/file_th_9.jpg"
+  },
+  {
+    "asset": "5/ru/file_ru_9.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/file_ru_9.jpg"
+  },
+  {
+    "asset": "5/fr/file_fr_9.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/file_fr_9.jpg"
+  },
+  {
+    "asset": "5/ja/file_ja_9.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/file_ja_9.jpg"
+  },
+  {
+    "asset": "2/en/freeform_en_7.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/freeform_en_7.png"
+  },
+  {
+    "asset": "2/zh/freeform_zh_7.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/freeform_zh_7.png"
+  },
+  {
+    "asset": "2/th/freeform_th_7.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/freeform_th_7.png"
+  },
+  {
+    "asset": "2/ru/freeform_ru_7.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/freeform_ru_7.png"
+  },
+  {
+    "asset": "2/fr/freeform_fr_7.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/freeform_fr_7.png"
+  },
+  {
+    "asset": "2/ja/freeform_ja_7.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/freeform_ja_7.png"
+  },
+  {
+    "asset": "5/en/phone_en_16.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/phone_en_16.jpg"
+  },
+  {
+    "asset": "5/zh/phone_zh_16.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/phone_zh_16.jpg"
+  },
+  {
+    "asset": "5/th/phone_th_16.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/phone_th_16.jpg"
+  },
+  {
+    "asset": "5/ru/phone_ru_16.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/phone_ru_16.jpg"
+  },
+  {
+    "asset": "5/fr/phone_fr_16.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/phone_fr_16.jpg"
+  },
+  {
+    "asset": "5/ja/phone_ja_16.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/phone_ja_16.jpg"
+  },
+  {
+    "asset": "3/en/homescreen_en_1.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/homescreen_en_1.jpg"
+  },
+  {
+    "asset": "3/zh/homescreen_zh_1.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/homescreen_zh_1.jpg"
+  },
+  {
+    "asset": "3/th/homescreen_th_1.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/homescreen_th_1.jpg"
+  },
+  {
+    "asset": "3/ru/homescreen_ru_1.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/homescreen_ru_1.jpg"
+  },
+  {
+    "asset": "3/fr/homescreen_fr_1.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/homescreen_fr_1.jpg"
+  },
+  {
+    "asset": "3/ja/homescreen_ja_1.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/homescreen_ja_1.jpg"
+  },
+  {
+    "asset": "2/en/map_en_10.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/map_en_10.png"
+  },
+  {
+    "asset": "2/zh/map_zh_10.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/map_zh_10.png"
+  },
+  {
+    "asset": "2/th/map_th_10.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/map_th_10.png"
+  },
+  {
+    "asset": "2/ru/map_ru_10.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/map_ru_10.png"
+  },
+  {
+    "asset": "2/fr/map_fr_10.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/map_fr_10.png"
+  },
+  {
+    "asset": "2/ja/map_ja_10.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/map_ja_10.png"
+  },
+  {
+    "asset": "2/en/clock_en_3.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/clock_en_3.png"
+  },
+  {
+    "asset": "2/zh/clock_zh_3.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/clock_zh_3.png"
+  },
+  {
+    "asset": "2/th/clock_th_3.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/clock_th_3.png"
+  },
+  {
+    "asset": "2/ru/clock_ru_3.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/clock_ru_3.png"
+  },
+  {
+    "asset": "2/fr/clock_fr_3.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/clock_fr_3.png"
+  },
+  {
+    "asset": "2/ja/clock_ja_3.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/clock_ja_3.png"
+  },
+  {
+    "asset": "5/en/phone_en_14.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/phone_en_14.jpg"
+  },
+  {
+    "asset": "5/zh/phone_zh_14.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/phone_zh_14.jpg"
+  },
+  {
+    "asset": "5/th/phone_th_14.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/phone_th_14.jpg"
+  },
+  {
+    "asset": "5/ru/phone_ru_14.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/phone_ru_14.jpg"
+  },
+  {
+    "asset": "5/fr/phone_fr_14.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/phone_fr_14.jpg"
+  },
+  {
+    "asset": "5/ja/phone_ja_14.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/phone_ja_14.jpg"
+  },
+  {
+    "asset": "6/en/message_en_7.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/message_en_7.jpg"
+  },
+  {
+    "asset": "6/zh/message_zh_7.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/message_zh_7.jpg"
+  },
+  {
+    "asset": "6/th/message_th_7.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/message_th_7.jpg"
+  },
+  {
+    "asset": "6/ru/message_ru_7.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/message_ru_7.jpg"
+  },
+  {
+    "asset": "6/fr/message_fr_7.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/message_fr_7.jpg"
+  },
+  {
+    "asset": "6/ja/message_ja_7.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/message_ja_7.jpg"
+  },
+  {
+    "asset": "3/en/backend_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/backend_en_4.jpg"
+  },
+  {
+    "asset": "3/zh/backend_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/backend_zh_4.jpg"
+  },
+  {
+    "asset": "3/th/backend_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/backend_th_4.jpg"
+  },
+  {
+    "asset": "3/ru/backend_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/backend_ru_4.jpg"
+  },
+  {
+    "asset": "3/fr/backend_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/backend_fr_4.jpg"
+  },
+  {
+    "asset": "3/ja/backend_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/backend_ja_4.jpg"
+  },
+  {
+    "asset": "6/en/health_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/health_en_4.jpg"
+  },
+  {
+    "asset": "6/zh/health_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/health_zh_4.jpg"
+  },
+  {
+    "asset": "6/th/health_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/health_th_4.jpg"
+  },
+  {
+    "asset": "6/ru/health_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/health_ru_4.jpg"
+  },
+  {
+    "asset": "6/fr/health_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/health_fr_4.jpg"
+  },
+  {
+    "asset": "6/ja/health_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/health_ja_4.jpg"
+  },
+  {
+    "asset": "6/en/phone_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/phone_en_6.jpg"
+  },
+  {
+    "asset": "6/zh/phone_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/phone_zh_6.jpg"
+  },
+  {
+    "asset": "6/th/phone_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/phone_th_6.jpg"
+  },
+  {
+    "asset": "6/ru/phone_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/phone_ru_6.jpg"
+  },
+  {
+    "asset": "6/fr/phone_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/phone_fr_6.jpg"
+  },
+  {
+    "asset": "6/ja/phone_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/phone_ja_6.jpg"
+  },
+  {
+    "asset": "5/en/record_en_4.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/en/record_en_4.jpg"
+  },
+  {
+    "asset": "5/zh/record_zh_4.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/zh/record_zh_4.jpg"
+  },
+  {
+    "asset": "5/th/record_th_4.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/th/record_th_4.jpg"
+  },
+  {
+    "asset": "5/ru/record_ru_4.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ru/record_ru_4.jpg"
+  },
+  {
+    "asset": "5/fr/record_fr_4.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/fr/record_fr_4.jpg"
+  },
+  {
+    "asset": "5/ja/record_ja_4.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/5/ja/record_ja_4.jpg"
+  },
+  {
+    "asset": "3/en/backend_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/backend_en_6.jpg"
+  },
+  {
+    "asset": "3/zh/backend_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/backend_zh_6.jpg"
+  },
+  {
+    "asset": "3/th/backend_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/backend_th_6.jpg"
+  },
+  {
+    "asset": "3/ru/backend_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/backend_ru_6.jpg"
+  },
+  {
+    "asset": "3/fr/backend_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/backend_fr_6.jpg"
+  },
+  {
+    "asset": "3/ja/backend_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/backend_ja_6.jpg"
+  },
+  {
+    "asset": "2/en/note_en_7.png",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/en/note_en_7.png"
+  },
+  {
+    "asset": "2/zh/note_zh_7.png",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/zh/note_zh_7.png"
+  },
+  {
+    "asset": "2/th/note_th_7.png",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/th/note_th_7.png"
+  },
+  {
+    "asset": "2/ru/note_ru_7.png",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ru/note_ru_7.png"
+  },
+  {
+    "asset": "2/fr/note_fr_7.png",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/fr/note_fr_7.png"
+  },
+  {
+    "asset": "2/ja/note_ja_7.png",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/2/ja/note_ja_7.png"
+  },
+  {
+    "asset": "6/en/safari_en_6.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/safari_en_6.jpg"
+  },
+  {
+    "asset": "6/zh/safari_zh_6.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/safari_zh_6.jpg"
+  },
+  {
+    "asset": "6/th/safari_th_6.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/safari_th_6.jpg"
+  },
+  {
+    "asset": "6/ru/safari_ru_6.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/safari_ru_6.jpg"
+  },
+  {
+    "asset": "6/fr/safari_fr_6.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/safari_fr_6.jpg"
+  },
+  {
+    "asset": "6/ja/safari_ja_6.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/safari_ja_6.jpg"
+  },
+  {
+    "asset": "6/en/phone_en_3.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/en/phone_en_3.jpg"
+  },
+  {
+    "asset": "6/zh/phone_zh_3.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/zh/phone_zh_3.jpg"
+  },
+  {
+    "asset": "6/th/phone_th_3.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/th/phone_th_3.jpg"
+  },
+  {
+    "asset": "6/ru/phone_ru_3.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ru/phone_ru_3.jpg"
+  },
+  {
+    "asset": "6/fr/phone_fr_3.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/fr/phone_fr_3.jpg"
+  },
+  {
+    "asset": "6/ja/phone_ja_3.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/6/ja/phone_ja_3.jpg"
+  },
+  {
+    "asset": "3/en/note_en_2.jpg",
+    "locale": "en",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/en/note_en_2.jpg"
+  },
+  {
+    "asset": "3/zh/note_zh_2.jpg",
+    "locale": "zh",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/zh/note_zh_2.jpg"
+  },
+  {
+    "asset": "3/th/note_th_2.jpg",
+    "locale": "th",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/th/note_th_2.jpg"
+  },
+  {
+    "asset": "3/ru/note_ru_2.jpg",
+    "locale": "ru",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ru/note_ru_2.jpg"
+  },
+  {
+    "asset": "3/fr/note_fr_2.jpg",
+    "locale": "fr",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/fr/note_fr_2.jpg"
+  },
+  {
+    "asset": "3/ja/note_ja_2.jpg",
+    "locale": "ja",
+    "url": "https://huggingface.co/datasets/chenruihan/MPR-GUI-Bench/resolve/c1edb808d424a2fa7bc4a2e601d39b431b04acd5/3/ja/note_ja_2.jpg"
+  }
+]

@@ -1,0 +1,109 @@
+ D followup_rel_4lang/results/analysis_ready/glmm_rows.csv
+ D followup_rel_4lang/results/analysis_ready/preparation_report.json
+ D followup_rel_4lang/results/analysis_ready/quartet_contrasts.csv
+ D followup_rel_4lang/results/batch_benchmark/qwen2_5_vl_7b/partial_before_nvml_recovery.json
+ D followup_rel_4lang/results/batch_benchmark/qwen2_5_vl_7b/summary.json
+ D followup_rel_4lang/results/full/internvl2_5_8b/data_audit.json
+ D followup_rel_4lang/results/full/internvl2_5_8b/plan.json
+ D followup_rel_4lang/results/full/internvl2_5_8b/predictions.jsonl.gz
+ D followup_rel_4lang/results/full/internvl2_5_8b/results.jsonl.gz
+ D followup_rel_4lang/results/full/internvl2_5_8b/run_contract.json
+ D followup_rel_4lang/results/full/internvl2_5_8b/summary.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b/data_audit.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b/plan.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b/predictions.jsonl.gz
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b/results.jsonl.gz
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b/run_contract.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b/summary.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/data_audit.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/plan.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/predictions.jsonl.gz
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/results.jsonl.gz
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/run_contract.json
+ D followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/summary.json
+ D followup_rel_4lang/results/glmm/combined_contrasts.csv
+ D followup_rel_4lang/results/glmm/combined_diagnostics.csv
+ D followup_rel_4lang/results/glmm/internvl_contrasts.csv
+ D followup_rel_4lang/results/glmm/internvl_diagnostics.csv
+ D followup_rel_4lang/results/glmm/internvl_model.rds
+ D followup_rel_4lang/results/glmm/internvl_session_info.txt
+ D followup_rel_4lang/results/glmm/qwen_contrasts.csv
+ D followup_rel_4lang/results/glmm/qwen_diagnostics.csv
+ D followup_rel_4lang/results/glmm/qwen_model.rds
+ D followup_rel_4lang/results/glmm/qwen_session_info.txt
+ D followup_rel_4lang/results/glmm_smoke/combined_contrasts.csv
+ D followup_rel_4lang/results/glmm_smoke/combined_diagnostics.csv
+ D followup_rel_4lang/results/glmm_smoke/internvl_smoke_contrasts.csv
+ D followup_rel_4lang/results/glmm_smoke/internvl_smoke_diagnostics.csv
+ D followup_rel_4lang/results/glmm_smoke/internvl_smoke_model.rds
+ D followup_rel_4lang/results/glmm_smoke/internvl_smoke_session_info.txt
+ D followup_rel_4lang/results/glmm_smoke/qwen_smoke_contrasts.csv
+ D followup_rel_4lang/results/glmm_smoke/qwen_smoke_diagnostics.csv
+ D followup_rel_4lang/results/glmm_smoke/qwen_smoke_model.rds
+ D followup_rel_4lang/results/glmm_smoke/qwen_smoke_session_info.txt
+ D followup_rel_4lang/results/grounding_format_comparison_v1/analysis.json
+ D followup_rel_4lang/results/grounding_format_comparison_v1/controls.jsonl
+ D followup_rel_4lang/results/grounding_format_comparison_v1/pilot_phrase_tuple.jsonl
+ D followup_rel_4lang/results/grounding_format_comparison_v1/summary.json
+ D followup_rel_4lang/results/grounding_pilot_qwen25_relative_controls/predictions.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen25_relative_controls/summary.json
+ D followup_rel_4lang/results/grounding_pilot_qwen3_8b_orc_element_only/predictions.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen3_8b_orc_element_only/summary.json
+ D followup_rel_4lang/results/grounding_pilot_qwen3_8b_prompts/predictions.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen3_8b_prompts/summary.json
+ D followup_rel_4lang/results/grounding_pilot_qwen_phrase_v1/controls.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen_phrase_v1/pilot.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen_phrase_v1/summary.json
+ D followup_rel_4lang/results/grounding_pilot_qwen_v2/controls.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen_v2/summary.json
+ D followup_rel_4lang/results/grounding_pilot_qwen_v3/controls.jsonl
+ D followup_rel_4lang/results/grounding_pilot_qwen_v3/summary.json
+ D followup_rel_4lang/results/preflight/internvl2_5_8b/data_audit.json
+ D followup_rel_4lang/results/preflight/internvl2_5_8b/dry_run_plan.json
+ D followup_rel_4lang/results/preflight/qwen2_5_vl_7b/data_audit.json
+ D followup_rel_4lang/results/preflight/qwen2_5_vl_7b/dry_run_plan.json
+ D followup_rel_4lang/results/preflight/qwen2_5_vl_7b_batch32/data_audit.json
+ D followup_rel_4lang/results/preflight/qwen2_5_vl_7b_batch32/dry_run_plan.json
+ D followup_rel_4lang/results/setup_checks/bundle_checksum_verification.json
+ D followup_rel_4lang/results/setup_checks/current_data_audit.json
+ D followup_rel_4lang/results/setup_checks/qwen_batch_readiness.json
+ D followup_rel_4lang/results/setup_checks/qwen_full_completion.json
+ D followup_rel_4lang/results/setup_checks/qwen_readiness.json
+ D followup_rel_4lang/results/setup_checks/qwen_single_gpu.json
+ D followup_rel_4lang/results/setup_checks/stopped_qwen_full.json
+ D followup_rel_4lang/results/smoke/internvl2_5_8b/data_audit.json
+ D followup_rel_4lang/results/smoke/internvl2_5_8b/plan.json
+ D followup_rel_4lang/results/smoke/internvl2_5_8b/predictions.jsonl
+ D followup_rel_4lang/results/smoke/internvl2_5_8b/results.jsonl
+ D followup_rel_4lang/results/smoke/internvl2_5_8b/run_contract.json
+ D followup_rel_4lang/results/smoke/internvl2_5_8b/summary.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/data_audit.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/gpu_memory.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/plan.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/predictions.jsonl
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/results.jsonl
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/run_contract.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b/summary.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b_batch32/data_audit.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b_batch32/plan.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b_batch32/predictions.jsonl
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b_batch32/results.jsonl
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b_batch32/run_contract.json
+ D followup_rel_4lang/results/smoke/qwen2_5_vl_7b_batch32/summary.json
+?? 01_code/configs/models/internvl3_5_1b_4090.yaml
+?? 01_code/configs/models/internvl3_5_2b_4090.yaml
+?? 01_code/configs/models/internvl3_5_4b_4090.yaml
+?? 01_code/configs/models/qwen3_vl_2b_4090_channels_last.yaml
+?? 01_code/configs/models/qwen3_vl_4b_4090_channels_last.yaml
+?? 01_code/configs/models/uitars_1_5_7b_4090.yaml
+?? 01_code/src/mpr_crosslocale/data/rel_followup_6lang.py
+?? 01_code/src/mpr_crosslocale/inference/run_rel_followup_6lang.py
+?? followup_rel_4lang/RSTEM_ROPTS_RUNBOOK_KO.md
+?? followup_rel_4lang/check_rstem_gate.py
+?? followup_rel_4lang/expA/
+?? followup_rel_4lang/model_expansion/
+?? followup_rel_4lang/rstem_ropts_inputs/
+?? followup_rel_4lang/run_rel_mixed.py
+?? followup_rel_4lang/run_rstem_ropts.sh
+?? followup_rel_6lang/
+?? requirements.freeze_4090b_20261116.txt

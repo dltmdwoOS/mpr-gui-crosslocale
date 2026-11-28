@@ -1,0 +1,366 @@
+{"image_path": "../images/6/ja/camera_ja_1.jpg", "question": "インターフェースの下部ツールバーにあるモードオプションの中で、「写真」モードオプションはどこに位置していますか？ A: すべてのモードオプションの一番右。 B: すべてのモードオプションの一番左。 C: 「ビデオ」と「ポートレート」の間の中央。 D: 「パノラマ」モードのすぐ左。", "answer": "C"}
+{"image_path": "../images/6/ja/camera_ja_10.jpg", "question": "「0.0」は録画ボタンに対してどの位置にありますか？ A: 上で左側 B: 直接上 C: 下で右側 D: 直接下", "answer": "B"}
+{"image_path": "../images/6/ja/camera_ja_2.jpg", "question": "「RAW」アイコンは「0.0」測定値のどこにありますか？ A: すぐ左 B: すぐ右 C: 上 D: 下", "answer": "B"}
+{"image_path": "../images/6/ja/camera_ja_3.jpg", "question": "「RAW」ラベルの左にあるアイコンはどれですか？ A: 月のアイコン B: タイマーのアイコン C: 緑の点のアイコン D: 矢印のアイコン", "answer": "D"}
+{"image_path": "../images/6/ja/camera_ja_4.jpg", "question": "表示されたモバイルインターフェースで、「シネマティッ…」ラベルは「タイムラプス」ラベルに対してどこに位置していますか？ A: すぐ上 B: すぐ下 C: 右側 D: 左側", "answer": "C"}
+{"image_path": "../images/6/ja/camera_ja_5.jpg", "question": "「自然光」ラベルに対して「1x」ボタンはどこにありますか？ A: 左側 B: 上 C: 右側 D: 下", "answer": "A"}
+{"image_path": "../images/6/ja/camera_ja_6.jpg", "question": "「パノラマ」モードオプションの画面上での相対位置はどこですか？ A: 「ポートレート」モードの右側 B: 「写真」モードの左側 C: 白い撮影ボタンの下 D: ズームレベルオプション（.5, 1x, 3）の上", "answer": "A"}
+{"image_path": "../images/6/ja/camera_ja_7.jpg", "question": "モバイルUIのスクリーンショットで、「LIVE」ボタンは「RAW」ボタンに対してどこに位置していますか？ A: 「RAW」ボタンの上 B: 「RAW」ボタンの下 C: 「RAW」ボタンの左 D: 「RAW」ボタンの右", "answer": "C"}
+{"image_path": "../images/6/ja/camera_ja_9.jpg", "question": "インターフェースで「00:00:00」のタイムカウンターの真下にある要素はどれですか？ A: 「0.0」インジケーター B: カメラモードインジケーター（スロー） C: 赤い録画ボタン D: 「HD · 240」ラベル", "answer": "B"}
+{"image_path": "../images/6/ja/health_ja_1.jpg", "question": "「次のスケジュール」セクションのすぐ上にある要素は何ですか？ A: 「さらに睡眠データを表示」 B: 「編集」 C: 「睡眠」 D: 「概要」", "answer": "A"}
+{"image_path": "../images/6/ja/health_ja_10.jpg", "question": "「さらにデータを表示」オプションは「曝露」ボタンのどこにありますか？ A: 「曝露」ボタンのすぐ上。 B: 「曝露」ボタンのすぐ下。 C: 「曝露」ボタンの右側。 D: 「曝露」ボタンの左側。", "answer": "B"}
+{"image_path": "../images/6/ja/health_ja_2.jpg", "question": "「データを追加」ボタンは「水泳のストローク数」ヘッダーに対してどの位置にありますか？ A: ヘッダーのすぐ下 B: ヘッダーのすぐ上 C: ヘッダーのすぐ左 D: ヘッダーのすぐ右", "answer": "D"}
+{"image_path": "../images/6/ja/health_ja_3.jpg", "question": "グラフの上部にほぼ達しているバーがあるのはどの日ですか？ A: 月 B: 火 C: 水 D: 木", "answer": "A"}
+{"image_path": "../images/6/ja/health_ja_4.jpg", "question": "画面の右上隅に配置されている要素はどれですか？ A: 「データを追加」 B: 上った階数 C: 月アイコン D: 74 (バッテリー残量)", "answer": "D"}
+{"image_path": "../images/6/ja/health_ja_5.jpg", "question": "「昨日」のテキストは「ムーブ」円指標に対してどの位置にありますか？ A: 「ムーブ」円指標の真下 B: 「ムーブ」円指標の真上 C: 「ムーブ」円指標の左側 D: 「ムーブ」円指標の右側", "answer": "A"}
+{"image_path": "../images/6/ja/health_ja_7.jpg", "question": "「6か月」ボタンの右側に直接表示されるオプションはどれですか？ A: D B: Y C: 合計 11.5 km D: データを追加", "answer": "B"}
+{"image_path": "../images/6/ja/health_ja_9.jpg", "question": "「曝露」ラベルのすぐ右にある要素はどれですか？ A: 青い「曝露」ボタン B: 「戻る」ボタン C: 緑のチェックマーク D: 日付範囲「2025年6月7日〜13日」", "answer": "C"}
+{"image_path": "../images/6/ja/message_ja_1.jpg", "question": "「未開封メッセージ」のスクリーンショットにおける「最近削除した項目」フォルダの位置はどこですか？ A: 「未開封メッセージ」の真下。 B: 「未開封メッセージ」の左側。 C: 「未開封メッセージ」の真上。 D: 「未開封メッセージ」の右側。", "answer": "A"}
+{"image_path": "../images/6/ja/message_ja_2.jpg", "question": "「95539」連絡先のリストで直接上に配置されている要素はどれですか？ A: 「最近削除した項目」タイトル B: 「すべて削除」ボタン C: 「106918395361」連絡先 D: 「95539」のメッセージ数", "answer": "C"}
+{"image_path": "../images/6/ja/message_ja_3.jpg", "question": "「7日」ラベルが3番目の連絡先に関連して、その位置を正確に説明している文はどれですか？ A: 「削除」ボタンのすぐ上にあります。 B: 連絡先の電話番号と右側で直接整列しています。 C: 「最近削除した項目」タイトルのすぐ下にあります。 D: 「復元」ボタンの下にあります。", "answer": "B"}
+{"image_path": "../images/6/ja/message_ja_7.jpg", "question": "「新規メッセージ」のタイトルのすぐ下にある要素はどれですか？ A: 「キャンセル」ボタン B: 「宛先:」フィールド C: プラスアイコン D: マイクアイコン", "answer": "B"}
+{"image_path": "../images/6/ja/phone_ja_10.jpg", "question": "+86 162 6746 0018のすぐ上に記載されている電話番号はどれですか？ A: +86 (755) 2393 7079 B: +86 184 0408 5448 C: +86 (21) 3411 4814 D: 9523542", "answer": "A"}
+{"image_path": "../images/6/ja/phone_ja_2.jpg", "question": "「+86 184 0408 5448」のすぐ下にある留守番電話のエントリーはどれですか？ A: 9523542 B: 9522343 C: +86 (21) 3411 4814 D: +86 (21) 3986 5819", "answer": "A"}
+{"image_path": "../images/6/ja/phone_ja_3.jpg", "question": "「9522343」のすぐ下にある電話番号はどれですか？ A: +86 184 0408 5448 B: +86 10 5259 9058 C: +86 (21) 3986 5819 D: 9523542", "answer": "C"}
+{"image_path": "../images/6/ja/phone_ja_4.jpg", "question": "「キャンセル」ボタンは「保存」ボタンのどこにありますか？ A: 「保存」ボタンの真下 B: 「カスタム」オプションの真上 C: 「応答メッセージ」ラベルの右側 D: 「応答メッセージ」ラベルの左側", "answer": "D"}
+{"image_path": "../images/6/ja/phone_ja_5.jpg", "question": "「電話を追加」ボタンのすぐ上にある要素は何ですか？ A: 姓 B: 写真を追加 C: 会社 D: 名", "answer": "C"}
+{"image_path": "../images/6/ja/phone_ja_6.jpg", "question": "「よく使う項目」タブはモバイルUIのどこにありますか？ A: 画面右上の時間表示の下 B: 画面上部中央の「よく使う項目なし」テキストの横 C: 画面左下のナビゲーションバーの横 D: 画面左上のWi-Fiシンボルの真下", "answer": "C"}
+{"image_path": "../images/6/ja/phone_ja_7.jpg", "question": "「発信者を着信拒否」のすぐ上にあるオプションはどれですか？ A: 連絡先を送信 B: 緊急連絡先に追加 C: 2025年6月6日 D: 新規連絡先を作成", "answer": "B"}
+{"image_path": "../images/6/ja/phone_ja_9.jpg", "question": "「iCloud」のセクションのすぐ下にある要素はどれですか？ A: 「キャンセル」ボタン。 B: 「すべての連絡先」リスト。 C: 「iCloudのすべて」リスト。 D: 「Gmailのすべて」リスト。", "answer": "C"}
+{"image_path": "../images/6/ja/record_ja_1.jpg", "question": "「新規フォルダ」ウィンドウで「キャンセル」ボタンの相対位置はどこですか？ A: 「名前」テキストフィールドの上 B: 「保存」ボタンの右 C: 「保存」ボタンの下 D: 「保存」ボタンの左", "answer": "D"}
+{"image_path": "../images/6/ja/record_ja_5.jpg", "question": "「ボイスメモ」ヘッダーのすぐ右に配置されている要素はどれですか？ A: すべての録音 B: 最近削除した項目 C: 編集 D: フォルダーアイコン", "answer": "C"}
+{"image_path": "../images/6/ja/safari_ja_10.jpg", "question": "現在のインターフェースで、「オプション」ボタンはアプリケーションアイコンに対してどこにありますか？ A: アプリケーションアイコンの右側。 B: アプリケーションアイコンの上。 C: アプリケーションアイコンの下。 D: アプリケーションアイコンの左側。", "answer": "B"}
+{"image_path": "../images/6/ja/safari_ja_2.jpg", "question": "「プライベート」タブオプションは「空の新規タブグループ」オプションに対してどの位置にありますか？ A: すぐ上 B: すぐ下 C: 右側 D: 左側", "answer": "A"}
+{"image_path": "../images/6/ja/safari_ja_3.jpg", "question": "「175個のタブ」タブグループに対して「プライベート」タブグループはどこにありますか？ A: 「175個のタブ」タブグループのすぐ下にあります。 B: 「175個のタブ」タブグループのすぐ上にあります。 C: 「175個のタブ」タブグループの右側にあります。 D: 「175個のタブ」タブグループの左側にあります。", "answer": "A"}
+{"image_path": "../images/6/ja/safari_ja_5.jpg", "question": "このスクリーンショットで「完了」ボタンはどこにありますか？ A: 左上隅 B: 下中央 C: 右上隅 D: 右下隅", "answer": "C"}
+{"image_path": "../images/6/ja/safari_ja_6.jpg", "question": "スクリーンショットで検索入力バーのすぐ左にあるアイコンはどれですか？ A: マイクアイコン B: 「👓」アイコン C: 「📖」アイコン D: 「🕒」アイコン", "answer": "C"}
+{"image_path": "../images/6/ja/safari_ja_7.jpg", "question": "「Web アーカイブ」設定のリストで、どのオプションが直接上に表示されますか？ A: 自動 B: PDF C: 完了 D: 送信形式", "answer": "B"}
+{"image_path": "../images/6/ja/sport_ja_1.jpg", "question": "「セッション」カードの上に直接配置されているセクションはどれですか？ A: バッジ B: 歩数 C: アクティビティリング D: 歩行距離", "answer": "C"}
+{"image_path": "../images/6/ja/sport_ja_10.jpg", "question": "「スケーティング（屋外）」のすぐ左にある活動タイプのボタンはどれですか？ A: バドミントン B: ランニング C: サイクリング（屋外） D: 概要", "answer": "B"}
+{"image_path": "../images/6/ja/sport_ja_2.jpg", "question": "「概要」ボタンは「共有」ボタンのどこにありますか？ A: 右側 B: 上 C: 左側 D: 下", "answer": "C"}
+{"image_path": "../images/6/ja/sport_ja_3.jpg", "question": "「距離」テキストの垂直位置は「カウント」テキストと比較してどのような位置にありますか？ A: 「カウント」の上 B: 「カウント」の下 C: 「カウント」の横 D: 「カウント」と同じレベル", "answer": "B"}
+{"image_path": "../images/6/ja/sport_ja_4.jpg", "question": "インターフェースで現在アクティブなタブはどれですか？ A: 「日」 B: 「週」 C: 「月」 D: 「年」", "answer": "C"}
+{"image_path": "../images/6/ja/sport_ja_5.jpg", "question": "「距離」ラベルのすぐ上にある要素は次のうちどれですか？ A: 月ごとの歩数を示すグラフ。 B: 「日」、「週」、「月」、「年」の切り替えオプション。 C: 緑色のアイコンが付いた「概要」ボタン。 D: 右上隅に表示されるバッテリー残量。", "answer": "A"}
+{"image_path": "../images/6/ja/sport_ja_6.jpg", "question": "「0.90KM」のアクティビティは「375M」の「スイミング（プール）」アクティビティと比較してどの位置にありますか？ A: 「375M」の「スイミング（プール）」アクティビティの上 B: 「375M」の「スイミング（プール）」アクティビティの下 C: 「375M」の「スイミング（プール）」アクティビティと同じレベル D: 「375M」の「スイミング（プール）」アクティビティの隣", "answer": "A"}
+{"image_path": "../images/6/ja/sport_ja_7.jpg", "question": "モバイルUIで、選択された「ダウンヒルスキー」タブの右側に直接配置されている要素は何ですか？ A: ウォーキング B: 概要 C: 共有 D: すべて", "answer": "A"}
+{"image_path": "../images/6/ja/sport_ja_8.jpg", "question": "下部ナビゲーションバーの「共有」アイコンのすぐ左にある要素は何ですか？ A: ムーブグラフ B: 「概要」アイコン C: 「カレンダー」アイコン D: エクササイズグラフ", "answer": "B"}
+{"image_path": "../images/6/ja/sport_ja_9.jpg", "question": "モバイルUIのスクリーンショットで、「セッション」ヘッダーのすぐ右にある要素はどれですか？ A: 概要ボタン B: バドミントンタブ C: 2024年11月のテキスト D: 右に要素はない", "answer": "D"}
+{"image_path": "../images/6/ja/wallet_ja_1.jpg", "question": "提供されたスクリーンショットで、「入手」ボタンは「アプリを検索してパスを集めます。」のテキストに対してどこに位置していますか？ A: テキストの左側 B: テキストの真上 C: テキストの右側 D: テキストの下", "answer": "C"}
+{"image_path": "../images/6/ja/wallet_ja_2.jpg", "question": "「事前に承認した支払い」オプションはメニュー内で「設定」オプションのどこにありますか？ A: 上で右側 B: 直接上 C: 直接下 D: 左で上", "answer": "B"}
+{"image_path": "../images/6/ja/wallet_ja_3.jpg", "question": "「注文」タイトルの後、画面上で上から下への要素の直接の順序は何ですか？ A: 検索バー、「注文なし」テキスト、「詳しい情報」リンク B: 検索バー、「注文なし」テキスト、ボックスアイコン、「詳しい情報」リンク C: ボックスアイコン、「注文なし」テキスト、検索バー、「詳しい情報」リンク D: 検索バー、ボックスアイコン、「注文なし」テキスト、「詳しい情報」リンク", "answer": "D"}
+{"image_path": "../images/6/ja/wallet_ja_4.jpg", "question": "「カードを削除」オプションは表示カードのどこにありますか？ A: 表示カードのすぐ下。 B: 表示カードの上。 C: 表示カードの右側。 D: 表示カードの左側。", "answer": "A"}
+{"image_path": "../images/6/ja/wallet_ja_6.jpg", "question": "「この周辺」ラベルのすぐ下にある要素は何ですか？ A: 検索フィールド B: 吉林交通系カード C: 北京T-Union交通系カード D: 中国本土ラベル", "answer": "B"}
+{"image_path": "../images/6/ja/wallet_ja_7.jpg", "question": "「事前に承認した支払いなし」テキストに対して「詳しい情報」リンクはどこに位置していますか？ A: 上で右側 B: すぐ下 C: ドル記号の横 D: 「完了」ボタンの上", "answer": "B"}
+{"image_path": "../images/6/ja/wallet_ja_8.jpg", "question": "「ウォレット用のアプリを検索」テキストのすぐ上にあるのは何ですか？ A: バッテリーインジケーター B: 「入手」ボタン C: 「搭乗券やチケット」テキスト D: 時刻表示", "answer": "C"}
+{"image_path": "../images/6/ja/camera_ja_8.jpg", "question": "このユーザーインターフェースで「写真」モードの左にあるモードはどれですか？ A: ビデオ B: ポートレート C: シネマティック D: パノラマ", "answer": "A"}
+{"image_path": "../images/6/ja/health_ja_8.jpg", "question": "どの洞調律レポートが最も低い記録されたBPMを持っていますか？ A: 最初のレポート B: 2番目のレポート C: 3番目のレポート D: 未定義のレポート", "answer": "C"}
+{"image_path": "../images/6/ja/message_ja_10.jpg", "question": "「検索」バーと「キャンセル」テキストに対してマイクのアイコンはどこにありますか？ A: 「検索」バーと「キャンセル」テキストの両方の右側 B: 「検索」バーの左側、「キャンセル」テキストの右側 C: 「検索」バーの右側、「キャンセル」テキストの左側 D: 「検索」バーと「キャンセル」テキストの両方の左側", "answer": "C"}
+{"image_path": "../images/6/ja/phone_ja_1.jpg", "question": "+86 (755) 2393 7079の留守番電話は+86 162 2450 2526の留守番電話に対してどの位置にありますか？ A: 上にある B: 下にある C: 2つ上にある D: 2つ下にある", "answer": "B"}
+{"image_path": "../images/6/ja/health_ja_6.jpg", "question": "「さらに取り込まれた酸素のレベルデータを表示」ボタンのすぐ上にあるのは何ですか？ A: 酸素データの概要 B: 「最新: 昨日」情報 C: 酸素についてのセクション D: 教育セクション", "answer": "B"}
+{"image_path": "../images/3/ja/calendar_ja_1.jpg", "question": "「終了日時」セクションのすぐ下にある要素はどれですか？ A: 繰り返し B: All day C: リマインダー D: タイムゾーン", "answer": "A"}
+{"image_path": "../images/3/ja/clock_ja_1.jpg", "question": "「09:30」のすぐ上に表示されている時間は次のうちどれですか？ A: 08:00 B: 14:00 C: 07:55 D: 07:50", "answer": "A"}
+{"image_path": "../images/3/ja/homescreen_ja_1.jpg", "question": "「Play ストア」アイコンは「Chrome」アイコンに対してどの位置にありますか？ A: すぐ上 B: すぐ左 C: すぐ下 D: すぐ右", "answer": "A"}
+{"image_path": "../images/3/ja/map_ja_1.jpg", "question": "検索バーのすぐ下にある要素はどれですか？ A: 音声検索アイコン B: 「自宅」ボタン C: 「デフォルト」地図の種類オプション D: 「交通状況」地図の詳細", "answer": "C"}
+{"image_path": "../images/3/ja/music_ja_1.jpg", "question": "「お気に入り」アイコンはインターフェース内で「最近」アイコンと比べてどの位置にありますか？ A: すぐ下 B: 右側 C: 左側 D: すぐ上", "answer": "B"}
+{"image_path": "../images/3/ja/note_ja_1.jpg", "question": "「#5」のラベルが付いたメモカードの真下にあるメモカードはどれですか？ A: #1 B: #4 C: #3 D: 678", "answer": "C"}
+{"image_path": "../images/3/ja/settings_ja_1.jpg", "question": "「位置情報」の設定リストで直接上に配置されている要素はどれですか？ A: プライバシー B: 「Google」 C: 「Digital Wellbeing と保護者による使用制限」 D: 「特別な機能」", "answer": "A"}
+{"image_path": "../images/3/ja/backend_ja_2.jpg", "question": "「シャッフル再生」オプションは「最近」タブのどこにありますか？ A: すぐ下 B: 上 C: 左 D: 右", "answer": "A"}
+{"image_path": "../images/3/ja/calendar_ja_2.jpg", "question": "「誕生日」タイトルのすぐ右に配置されているアイコンはどれですか？ A: チェックマークアイコン B: バッテリーアイコン C: 星アイコン D: WiFiアイコン", "answer": "A"}
+{"image_path": "../images/3/ja/clock_ja_2.jpg", "question": "「追加設定」ボタンのすぐ上にある要素はどれですか？ A: 数字07 B: 「月曜日から金曜日」のトグルスイッチ C: 数字50 D: 上部の時計アイコン", "answer": "A"}
+{"image_path": "../images/3/ja/homescreen_ja_2.jpg", "question": "モバイルインターフェースで「カレンダー」アイコンのすぐ左にあるアプリケーションアイコンはどれですか？ A: Mi Community B: メモ C: 天気 D: Mi Store", "answer": "B"}
+{"image_path": "../images/3/ja/map_ja_2.jpg", "question": "「このデバイスのアカウントを管理」のすぐ下にあるオプションはどれですか？ A: プロフィール B: 別のアカウントを追加 C: タイムライン D: 現在地の共有", "answer": "A"}
+{"image_path": "../images/3/ja/music_ja_2.jpg", "question": "画面上の要素の階層で、現在再生中の曲のタイトルのすぐ上にある曲のタイトルはどれですか？ A: 4 B: 5 C: 3 D: 0", "answer": "A"}
+{"image_path": "../images/3/ja/settings_ja_2.jpg", "question": "「証明書のインストール」のすぐ下にある要素はどれですか？ A: Wi-Fi Direct B: 保存したネットワークを管理 C: MAC アドレス D: IP アドレス", "answer": "A"}
+{"image_path": "../images/3/ja/calendar_ja_3.jpg", "question": "インターフェースの上部付近にあるキャンドル型アイコンのすぐ右にあるアイコンはどれですか？ A: 四角の中にチェックマーク B: 星アイコン C: 「ブックマーク」アイコン D: ベルアイコン", "answer": "C"}
+{"image_path": "../images/3/ja/clock_ja_3.jpg", "question": "「繰り返し」のすぐ下にある要素はどれですか？ A: アラーム音とともに振動する B: 終了後アラームを削除 C: アラーム音 D: ラベル", "answer": "A"}
+{"image_path": "../images/3/ja/homescreen_ja_3.jpg", "question": "インターフェースで「レコーダー」の右に直接表示されるアイコンはどれですか？ A: 時計 B: スクリーンレコーダー C: 電卓 D: ダウンロード", "answer": "B"}
+{"image_path": "../images/3/ja/map_ja_3.jpg", "question": "「電気自動車の設定」の直下にあるオプションはどれですか？ A: 通知 B: 距離の単位 C: 地図上にスケールを表示 D: マップの履歴", "answer": "A"}
+{"image_path": "../images/3/ja/music_ja_3.jpg", "question": "「#1 合計5曲」のすぐ上にあるプレイリストはどれですか？ A: #4 合計8曲 B: #2 合計6曲 C: #3 合計4曲 D: シャッフル再生", "answer": "C"}
+{"image_path": "../images/3/ja/settings_ja_3.jpg", "question": "「Bluetoothブロックリスト」のすぐ下に配置されている要素はどれですか？ A: 「Bluetoothをオンにするアプリ」 B: 「使用可能なデバイスとペア設定…」 C: 「名前のないBluetoothデバイスを表示」 D: 「BLUETOOTHディスプレイ設定」", "answer": "C"}
+{"image_path": "../images/3/ja/backend_ja_4.jpg", "question": "「時計」アプリの右側にあるアプリのアイコンは、タスクマネージャーのビューでどれですか？ A: 電卓 B: カメラ C: 「設定」 D: メッセージ", "answer": "B"}
+{"image_path": "../images/3/ja/calendar_ja_4.jpg", "question": "「カウントダウン」タイトルに対して星アイコンはどこにありますか？ A: タイトルの左側 B: タイトルの真下 C: タイトルの右側 D: タイトルの上", "answer": "C"}
+{"image_path": "../images/3/ja/clock_ja_4.jpg", "question": "「着信音を設定しない」オプションのすぐ下にある要素はどれですか？ A: オンラインの着信音を選択 B: ローカルの着信音を選択 C: 天気アラーム D: ネイチャーアラーム", "answer": "C"}
+{"image_path": "../images/3/ja/map_ja_4.jpg", "question": "「通勤手段」の見出しの直下にあるオプションはどれですか？ A: 「職場の住所を入力」 B: マップがロケーション履歴を使って通勤時間に関する情報の精度を向上できるようにします C: 「移動手段を選択します」 D: 「未設定です」", "answer": "C"}
+{"image_path": "../images/3/ja/music_ja_4.jpg", "question": "「シャッフル再生」ボタンはインターフェースに表示されている曲リストのどこにありますか？ A: リストの最初の曲のすぐ上。 B: プレイリスト画像の下で「削除」ボタンの上。 C: インターフェースの下部、再生コントロールの近く。 D: 「プレイリストに追加」オプションの隣。", "answer": "A"}
+{"image_path": "../images/3/ja/note_ja_4.jpg", "question": "「グリッドビュー」オプションはリスト内の「5783829」アイテムに対してどこにありますか？ A: そのすぐ上 B: そのすぐ下 C: その右側 D: その左側", "answer": "C"}
+{"image_path": "../images/3/ja/settings_ja_4.jpg", "question": "「VPN」オプションのすぐ上にある項目はどれですか？ A: キャスト B: ポータブルホットスポット C: プライベートDNS D: 印刷", "answer": "B"}
+{"image_path": "../images/3/ja/backend_ja_5.jpg", "question": "「ミュージック」アイコンはスクリーンショットの「カレンダー」アイコンに対してどこに位置していますか？ A: すぐ上 B: 右側 C: すぐ下 D: 左側", "answer": "B"}
+{"image_path": "../images/3/ja/calendar_ja_5.jpg", "question": "「イベント」タブのすぐ下にある要素はどれですか？ A: 「2027からイベントを読み込む」ボタン B: ホームボタン C: 日付オプション D: カレンダーの日付", "answer": "D"}
+{"image_path": "../images/3/ja/clock_ja_5.jpg", "question": "「アラーム音」要素に関連して、このインターフェースでその下に直接配置されている要素はどれですか？ A: 月～金 B: 1回のみ C: カスタム D: デフォルトの通知音", "answer": "B"}
+{"image_path": "../images/3/ja/homescreen_ja_5.jpg", "question": "「DND」オプションのすぐ下にある要素はどれですか？ A: バッテリーセ… B: Mi シェア C: バイブレーショ… D: フロートウィン…", "answer": "B"}
+{"image_path": "../images/3/ja/map_ja_5.jpg", "question": "「クリーナー」アイコンのすぐ下にあるアプリのサムネイルはどれですか？ A: カメラ B: マップ C: Via D: 設定", "answer": "B"}
+{"image_path": "../images/3/ja/note_ja_5.jpg", "question": "どの要素が「&513」に関連するチェックボックスのすぐ上にありますか？ A: 「456」に関連するチェックボックス B: 「明日 20:00」のテキスト C: 「789」に関連するチェックボックス D: 「1314」に関連するチェックボックス", "answer": "B"}
+{"image_path": "../images/3/ja/homescreen_ja_6.jpg", "question": "「位置情報」アイコンの真下にある要素はどれですか？ A: 向きをロック B: ダークモード C: DND D: 読書モード", "answer": "C"}
+{"image_path": "../images/3/ja/map_ja_6.jpg", "question": "「地図上で選択してください」ボタンのすぐ右には何がありますか？ A: 検索ボックス B: 「マップ」ボタン C: キーボード D: 戻る矢印アイコン", "answer": "B"}
+{"image_path": "../images/3/ja/note_ja_6.jpg", "question": "「+800」とラベル付けされたチェックボックスのすぐ上にある項目はどれですか？ A: #178 B: @246 C: (9) D: 明日 20:00", "answer": "A"}
+{"image_path": "../images/3/ja/settings_ja_6.jpg", "question": "「アプリ保管庫」トグルは画面上の「システムナビゲーション」テキストに対してどの位置にありますか？ A: 上 B: 下 C: 左 D: 右", "answer": "A"}
+{"image_path": "../images/3/ja/backend_ja_7.jpg", "question": "「クリーナー」アイコンのすぐ上にある要素は何ですか？ A: 「セキュリティスキャン」アイコン B: 「クリーナー」はインターフェースの一番上にあるため、何もありません C: ステータスアイコンを含むトップバー D: 「クリーナー」と検索バーを分ける空白のスペース", "answer": "B"}
+{"image_path": "../images/3/ja/clock_ja_7.jpg", "question": "「夏の夜」アイコンのすぐ左に位置しているアイコンはどれですか？ A: ビーチ B: 森林 C: デフォルト D: Snowflake", "answer": "B"}
+{"image_path": "../images/3/ja/map_ja_7.jpg", "question": "「タイムライン」のセクションのすぐ上にある要素はどれですか？ A: 「スター付き」 B: 「お気に入り」 C: 「行ってみたい」 D: 「新しいリスト」", "answer": "A"}
+{"image_path": "../images/3/ja/note_ja_7.jpg", "question": "スクリーンショットで、「リマインダーを設定」ボタンのすぐ上にある要素はどれですか？ A: 「Enterキーをタップしてサブタスクを作成します」テキスト B: 明日 20:00 テキスト C: 「タスクを検索」バー D: クリップボードアイコン", "answer": "A"}
+{"image_path": "../images/3/ja/settings_ja_7.jpg", "question": "「デュアルアプリ」のすぐ上にあるメニューオプションはどれですか？ A: ホーム画面ショートカットを管理 B: アンインストールしたシステムアプリ C: アクセス許可 D: システムアプリ設定", "answer": "B"}
+{"image_path": "../images/3/ja/backend_ja_8.jpg", "question": "「ディープクリーン」アイコンはモバイルインターフェースで「セキュリティスキャン」アイコンと比較してどの位置にありますか？ A: 上 B: 左 C: 右 D: 下", "answer": "C"}
+{"image_path": "../images/3/ja/clock_ja_8.jpg", "question": "「Play」ボタンはインターフェース上で「15分」ボタンに対してどの位置にありますか？ A: 「15分」ボタンの真下で中央に配置されています B: 「15分」ボタンの真上で右側に配置されています C: 「15分」ボタンの左側で少し上に配置されています D: 「15分」ボタンの右側で少し下に配置されています", "answer": "C"}
+{"image_path": "../images/3/ja/homescreen_ja_8.jpg", "question": "「アプリのアンインストール後にアイコンの位置を詰める」トグルスイッチの位置は「ホーム画面のレイアウト」オプション5x6に対してどこにありますか？ A: すぐ下と右 B: すぐ上と左 C: すぐ上と右 D: すぐ下と左", "answer": "A"}
+{"image_path": "../images/3/ja/map_ja_8.jpg", "question": "「説明」入力フィールドの直下にあるオプションはどれですか？ A: 「保存」ボタン B: 「非公開」ラジオオプション C: 「このリストの説明を入力してください」テキスト D: 「新しいリスト」タイトル", "answer": "B"}
+{"image_path": "../images/3/ja/music_ja_8.jpg", "question": "「着信音エディター」オプションの相対位置は、コンテキストメニュー内で「曲の情報を編集」オプションに対してどのようになっていますか？ A: 上で左 B: 下で右 C: 直接上 D: 直接下", "answer": "C"}
+{"image_path": "../images/3/ja/note_ja_8.jpg", "question": "「繰り返し」ラベルのすぐ上に配置されている要素はどれですか？ A: 日付と時間選択エリア B: 「キャンセル」ボタン C: タスクを検索バー D: 「OK」ボタン", "answer": "A"}
+{"image_path": "../images/3/ja/settings_ja_8.jpg", "question": "「言語と入力」オプションに対して「地域」オプションはどこにありますか？ A: そのすぐ下にあります B: そのすぐ上にあります C: その2つ下にあります D: そのすぐ隣にあります", "answer": "A"}
+{"image_path": "../images/3/ja/backend_ja_9.jpg", "question": "「リモコンを追加」ボタンの真上にあるアイコンはどれですか？ A: クリーナー B: Mi リモート C: スクリーンレコ.. D: アプリを管理", "answer": "B"}
+{"image_path": "../images/3/ja/clock_ja_9.jpg", "question": "「自動サイレント」のすぐ上にある要素はどれですか？ A: 着信音量 B: タイマー音 C: アラーム音 D: 追加のアラーム設定", "answer": "A"}
+{"image_path": "../images/3/ja/homescreen_ja_9.jpg", "question": "「クリーナー」の右にある要素は何ですか？ A: セキュリティスキャン B: ディープクリーン C: アプリを管理 D: 設定", "answer": "A"}
+{"image_path": "../images/3/ja/map_ja_9.jpg", "question": "「地図上で選択してください」テキストは青いマイクアイコンに対してどの位置にありますか？ A: 上で少し左 B: 下で右 C: 上で右 D: 直接下", "answer": "A"}
+{"image_path": "../images/3/ja/music_ja_9.jpg", "question": "UIで「シャッフル再生」オプションは「アルバム別」並べ替えオプションに対してどこにありますか？ A: すぐ下 B: すぐ上 C: 左側 D: 右側", "answer": "B"}
+{"image_path": "../images/3/ja/note_ja_9.jpg", "question": "「優先度の高いリマインダー」トグルスイッチのすぐ上にある要素はどれですか？ A: フォントサイズドロップダウン B: クイックメモ C: メモのソート方法を選択ドロップダウン D: ジェスチャーを使用して削除トグルスイッチ", "answer": "B"}
+{"image_path": "../images/3/ja/settings_ja_9.jpg", "question": "「フローティングウィンドウ」のすぐ下に表示されている機能はどれですか？ A: シンプルモード B: セカンド・スペース C: ビデオツールボックス D: ゲームターボ", "answer": "B"}
+{"image_path": "../images/3/ja/backend_ja_10.jpg", "question": "提供されたモバイルUIスクリーンショットで、「Via」アプリタイルの真上に配置されている要素はどれですか？ A: クリーナー B: ディープクリーン C: アプリを管理 D: セキュリティスキャン", "answer": "B"}
+{"image_path": "../images/3/ja/clock_ja_10.jpg", "question": "「音量を大きく」と「スヌーズ」の間にあるオプションはどれですか？ A: 電源オフ時のアラーム B: アラームが鳴る前に通知 C: アラームが鳴ったときに振動する D: 音量ボタン", "answer": "B"}
+{"image_path": "../images/3/ja/homescreen_ja_10.jpg", "question": "「ニュース」項目はこのインターフェースで「おすすめ」セクションの相対的な位置はどこですか？ A: すぐ下 B: すぐ上 C: 右下 D: 左上", "answer": "A"}
+{"image_path": "../images/3/ja/music_ja_10.jpg", "question": "「自動的にアップデート」オプションのすぐ上にある要素はどれですか？ A: バージョン B: 利用規約 C: プライバシーポリシー D: 高度な設定", "answer": "A"}
+{"image_path": "../images/3/ja/note_ja_10.jpg", "question": "「セキュリティスキャン」の右にある機能は何ですか？ A: 「クリーナー」 B: 「ディープクリーン」 C: 「アプリを管理」 D: 「メモ」", "answer": "B"}
+{"image_path": "../images/3/ja/settings_ja_10.jpg", "question": "「パスワードの表示」のすぐ下にある要素はどれですか？ A: 権限マネージャ B: Google ロケーション履歴 C: Google の自動入力サービス D: 広告", "answer": "C"}
+{"image_path": "../images/3/ja/backend_ja_1.jpg", "question": "このモバイルスクリーンショットで「電卓」アプリのインターフェースの右上にある要素はどれですか？ A: セキュリティスキャン B: クリーナー C: ディープクリーン D: アプリを管理", "answer": "D"}
+{"image_path": "../images/3/ja/note_ja_2.jpg", "question": "画面右上隅の「︙」アイコンに対して「↑」アイコンはどこにありますか？ A: 「︙」アイコンの左側 B: 「︙」アイコンの真下 C: 「︙」アイコンの右側 D: 「︙」アイコンの左下", "answer": "A"}
+{"image_path": "../images/3/ja/homescreen_ja_4.jpg", "question": "「Wi-Fi」ボタンの真下にある要素はどれですか？ A: Blu-ray B: 「Bluetooth」 C: 「自動明るさ調整」 D: 「位置情報」", "answer": "B"}
+{"image_path": "../images/3/ja/settings_ja_5.jpg", "question": "インターフェースで「着信音」オプションのすぐ下にある要素は次のうちどれですか？ A: アラーム B: サイレント/DND C: 着信、リマインダー、通知 D: 通知", "answer": "A"}
+{"image_path": "../images/3/ja/clock_ja_6.jpg", "question": "「キャンセル」ボタンに対して「OK」ボタンはどこにありますか？ A: 「キャンセル」ボタンの左側 B: 「キャンセル」ボタンの上 C: 「キャンセル」ボタンの下 D: 「キャンセル」ボタンの右側", "answer": "D"}
+{"image_path": "../images/3/ja/music_ja_6.jpg", "question": "スクリーンショットで進行状況バーの真上にある要素はどれですか？ A: 「Play」ボタン B: 「音符」アイコン C: 「ハート」アイコン D: 「リピート」アイコン", "answer": "B"}
+{"image_path": "../images/3/ja/homescreen_ja_7.jpg", "question": "「セキュリティ」アプリアイコンに関連して、「Play ストア」アプリアイコンはインターフェースのどこにありますか？ A: 「セキュリティ」アプリアイコンの真上。 B: 「セキュリティ」アプリアイコンの真左。 C: 「セキュリティ」アプリアイコンの右上斜め。 D: 「セキュリティ」アプリアイコンの真右。", "answer": "A"}
+{"image_path": "../images/3/ja/backend_ja_3.jpg", "question": "インターフェースの中央下に直接配置されている要素はどれですか？ A: カレンダーアプリのアイコン B: Viaアプリウィンドウ C: 「×」ボタン D: ディープクリーンアイコン", "answer": "C"}
+{"image_path": "../images/3/ja/music_ja_5.jpg", "question": "「#2」プレイリストの真上にあるアイコンはどれですか？ A: 検索アイコン B: 「最近」アイコン C: 「ローカル」アイコン D: 「お気に入り」アイコン", "answer": "B"}
+{"image_path": "../images/3/ja/backend_ja_6.jpg", "question": "「電卓」ウィンドウの右側にあるアプリケーションウィンドウはどれですか？ A: 「クリーナー」 B: 「メモ」 C: 「時計」 D: 「ディープクリーン」", "answer": "C"}
+{"image_path": "../images/3/ja/music_ja_7.jpg", "question": "「すべてリピート」オプションのすぐ下にあるオプションは次のうちどれですか？ A: 0 不明なアーティスト | 不明なアルバム B: 4 不明なアーティスト | 不明なアルバム C: 閉じる D: 3 不明なアーティスト | 不明なアルバム", "answer": "A"}
+{"image_path": "../images/3/ja/map_ja_10.jpg", "question": "「場所を追加」ボタンのすぐ下にあるアイコンは何ですか？ A: 鉛筆アイコン B: 地図ピンアイコン C: カメラアイコン D: 吹き出しアイコン", "answer": "B"}
+{"image_path": "../images/3/ja/note_ja_3.jpg", "question": "インターフェースで下線付きの数字の真上に配置されている要素はどれですか？ A: 後方矢印 B: チェックマーク C: 前方矢印 D: 時刻表示", "answer": "D"}
+{"image_path": "../images/5/ja/phone_ja_1.jpg", "question": "「録音の上限」オプションのすぐ上にある設定はどれですか？ A: 指定した番号を録音 B: 不明な番号を記録 C: すべての通話を録音 D: 通話録音を表示", "answer": "C"}
+{"image_path": "../images/5/ja/forest_ja_1.jpg", "question": "「tree_type_121_title」テキストのすぐ下に配置されている要素はどれですか？ A: 好きな木を25分間植える進行バー B: デイリーチェックインセクション C: ラフレシアを30分間植えるチャレンジ D: 17日カウントダウンテキスト", "answer": "D"}
+{"image_path": "../images/5/ja/manager_ja_1.jpg", "question": "「消去」ボタンのすぐ下にある要素はどれですか？ A: アプリのクリーンアップセクションタイトル B: 202 MBストレージ詳細 C: ストレージ容量情報 D: QQクリーナー", "answer": "C"}
+{"image_path": "../images/5/ja/record_ja_1.jpg", "question": "Which element is directly above \"About Recorder\" on the interface? A: Personal Information We Collect B: Version C: Recording file format D: Cloud sync for recordings", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_1.jpg", "question": "「クリーンアップの統計情報」タイトルの直下にある要素はどれですか？ A: キャッシュのゴミ B: 合計で 6.81 GB を解放済み C: インストールパッケージ D: カテゴリー別", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_1.jpg", "question": "「写真」モードボタンの真上にある要素はどれですか？ A: AIボタン B: 動画モードテキスト C: ズームレベルインジケーター D: AIシーン強化通知", "answer": "C"}
+{"image_path": "../images/5/ja/message_ja_1.jpg", "question": "「ロック画面で通知の詳細を非表示にする」のすぐ上に配置されている要素はどれですか？ A: ロック画面 B: 通知を許可 C: 着信音 D: カテゴリー", "answer": "A"}
+{"image_path": "../images/5/ja/phone_ja_2.jpg", "question": "スイッチトグルボタンのすぐ左にある要素はどれですか？ A: 「マルチユーザー」テキスト B: ユーザーを追加して、デバイスを共有するテキスト C: 「←」矢印 D: 通知アイコン", "answer": "A"}
+{"image_path": "../images/5/ja/camera_ja_2.jpg", "question": "「写真」モードセレクターボタンのすぐ右にある要素はどれですか？ A: 円形のシャッターボタン B: 「ポートレート」モードセレクターボタン C: 「1x」とラベルされた倍率切替ボタン D: 写真を強化するための魔法の杖のシンボル", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_2.jpg", "question": "「ビデオ」セクションのすぐ上に配置されている要素はどれですか？ A: オーディオ B: 写真 C: クラウドドライブ D: すべてのファイル", "answer": "D"}
+{"image_path": "../images/5/ja/forest_ja_2.jpg", "question": "「新米植樹者」実績ラベルの直下にある要素はどれですか？ A: 戻る矢印アイコン B: 「報酬を獲得」テキスト C: 「共有」ボタン D: 時刻「15:22」", "answer": "B"}
+{"image_path": "../images/5/ja/manager_ja_2.jpg", "question": "「202 MB 個消去」ボタンは「キャッシュのゴミ」セクションのどこにありますか？ A: 「キャッシュのゴミ」セクションのすぐ上 B: 「キャッシュのゴミ」セクションの下 C: 「キャッシュのゴミ」セクションの右 D: 「キャッシュのゴミ」セクションと一体化している", "answer": "B"}
+{"image_path": "../images/5/ja/message_ja_2.jpg", "question": "「スマートメッセージ認識」オプションのすぐ下にあるトグルスイッチはどれですか？ A: 認証コード保護 B: サービスメッセージ C: カード表示 D: サービスメッセージの送信先", "answer": "C"}
+{"image_path": "../images/5/ja/record_ja_2.jpg", "question": "「アラーム音に設定」のすぐ下にあるオプションはどれですか？ A: 着信音に設定 B: メッセージ通知音として設定 C: 連絡先の着信音として設定 D: キャンセル", "answer": "C"}
+{"image_path": "../images/5/ja/file_ja_3.jpg", "question": "「ストレージ詳細」セクションに対して「アップグレード」ボタンはどこにありますか？ A: 「マイクラウド・...」ラベルの上とすぐ下。 B: 「マイクラウド・...」セクションの「クラウドストレージがいっぱいです。」テキストのすぐ下。 C: 画面上部の「管理」タイトルの隣。 D: 「バックアップ」と「クラウド同期を使用するアプリ」アイコンの下。", "answer": "B"}
+{"image_path": "../images/5/ja/manager_ja_3.jpg", "question": "グラフで最も多くの空き容量が解放された日付はどれですか？ A: 6月6日 B: 6月7日 C: 6月10日 D: 6月12日", "answer": "C"}
+{"image_path": "../images/5/ja/phone_ja_3.jpg", "question": "スクリーンショットで「データサービス」のすぐ上にあるメニューオプションはどれですか？ A: 名刺をスキャン B: ブロック＆フィルター C: 連絡先の管理 D: 設定", "answer": "C"}
+{"image_path": "../images/5/ja/record_ja_3.jpg", "question": "「レシーバーモード」ボタンは「標準録音 1」ラベルのどこにありますか？ A: そのすぐ下 B: そのすぐ上 C: その右側 D: その左側", "answer": "A"}
+{"image_path": "../images/5/ja/camera_ja_3.jpg", "question": "「動画」ボタンのすぐ左にあるアイコンはどれですか？ A: AI B: Flash C: Aperture D: Zoom", "answer": "C"}
+{"image_path": "../images/5/ja/message_ja_3.jpg", "question": "「フラッシュメッセージを許可する」オプションのすぐ上にある要素はどれですか？ A: WAP プッシュ B: MMSを自動ダウンロード C: メッセージの配信確認 D: SMS サービスセンター番号", "answer": "B"}
+{"image_path": "../images/5/ja/forest_ja_3.jpg", "question": "「限定の木」タブは「みんなの木」タブのどの位置にありますか？ A: 「みんなの木」タブの右側 B: 「みんなの木」タブの左側 C: 「みんなの木」タブの上 D: 「みんなの木」タブの下", "answer": "A"}
+{"image_path": "../images/5/ja/file_ja_4.jpg", "question": "「ファイルを開くためのデフォルトアプリを設定する」の直下にある項目はどれですか？ A: バージョン B: 非表示のファイルを表示する C: 機能の管理 D: スクリーンキャプチャーとカメラファイルを「最近のファイル」に表示", "answer": "B"}
+{"image_path": "../images/5/ja/message_ja_4.jpg", "question": "「位置情報解析」トグルのすぐ上にある要素はどれですか？ A: 個人情報の第三者との共有に... B: 個人情報の収集について C: プライバシー通知 D: ユーザー同意オプション", "answer": "A"}
+{"image_path": "../images/5/ja/phone_ja_4.jpg", "question": "「自動応答遅延」のすぐ下にあるオプションはどれですか？ A: 電源ボタンを押して通話を終了 B: 外部オーディオ機器に接続されているときは自動で応答 C: 応答/通話終了 D: Bluetooth または有線イヤホン、その他のオーディオ機器", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_4.jpg", "question": "「AAC」のすぐ下に位置するオプションはどれですか？ A: 録音のクラウド同期 B: 「MP3」 C: 「WAV」 D: 写真マークの提案", "answer": "C"}
+{"image_path": "../images/5/ja/forest_ja_4.jpg", "question": "地面に散らばった葉があるオレンジの木のすぐ左に配置されている木のアイコンはどれですか？ A: 上に数字10があるピンクの花の木 B: 紫の花の木 C: 白い雲のような花の木 D: 大きな緑の葉の木", "answer": "C"}
+{"image_path": "../images/5/ja/manager_ja_4.jpg", "question": "「プライバシー保護」のすぐ下にある要素はどれですか？ A: アプリロック B: アプリの非表示化 C: 医療情報 D: 緊急 SOS", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_4.jpg", "question": "「被写界深度」のテキストのすぐ上にある要素は何ですか？ A: 「f 2.8」 B: 赤い録画ボタン C: 「AI」アイコン D: 「1080P」アイコン", "answer": "A"}
+{"image_path": "../images/5/ja/file_ja_5.jpg", "question": "「追加」ボタンは箱を持った人のイラストに対してどの位置にありますか？ A: イラストの真上 B: イラストの真左 C: イラストの真下 D: イラストの真右", "answer": "D"}
+{"image_path": "../images/5/ja/message_ja_5.jpg", "question": "「メッセージ」テキスト入力フィールドのすぐ隣に表示されるアイコンはどれですか？ A: プラス記号のアイコン B: 送信メールアイコン C: 連絡先アイコン D: キャンセルアイコン", "answer": "A"}
+{"image_path": "../images/5/ja/forest_ja_5.jpg", "question": "「読込みに失敗しました」テキストの直上に配置されている要素は何ですか？ A: 「よくあるご質問」ボタン B: コインを示す緑色のアイコン C: 店舗のイラスト D: メニューバーアイコン", "answer": "C"}
+{"image_path": "../images/5/ja/camera_ja_5.jpg", "question": "「夜景」のオプションのすぐ上にあるのは何ですか？ A: カメラアイコン B: グリッドオーバーレイ C: 「1:1」アイコン D: 「0.6 1x 2」スケールオプション", "answer": "D"}
+{"image_path": "../images/5/ja/record_ja_5.jpg", "question": "「自動同期」トグルスイッチのすぐ下にある要素は何ですか？ A: 「Cloud sync for recordings」タイトル B: 「モバイルデータ通信を使用して同期する」トグルスイッチ C: 戻る矢印アイコン D: 下部のメニューアイコン", "answer": "B"}
+{"image_path": "../images/5/ja/manager_ja_5.jpg", "question": "「入金取引保護」トグルは画面に表示されている時刻のどこにありますか？ A: 時刻の真下 B: 時刻の真上 C: 時刻の右側 D: 時刻の左側", "answer": "A"}
+{"image_path": "../images/5/ja/manager_ja_6.jpg", "question": "「最適化」ボタンは「アプリ管理」セクションのどこにありますか？ A: すぐ上 B: すぐ下 C: すぐ左 D: すぐ右", "answer": "A"}
+{"image_path": "../images/5/ja/camera_ja_6.jpg", "question": "「手のひらを見せて撮影」トグルのすぐ上に配置されている要素はどれですか？ A: 「タップして撮影」トグル B: 「撮影方法」戻る矢印 C: ビューファインダー内の任意の場所をタップするテキスト D: バッテリーアイコン", "answer": "A"}
+{"image_path": "../images/5/ja/forest_ja_6.jpg", "question": "スクリーンショットの左上隅にある要素はどれですか？ A: 集中時間の合計: 1467 分 B: 年間選択ドロップダウン C: 概要 D: 戻る矢印", "answer": "C"}
+{"image_path": "../images/5/ja/record_ja_6.jpg", "question": "「標準録音 1」を選択するチェックボックスは項目のテキスト情報に対してどこにありますか？ A: テキスト情報の上 B: テキスト情報の右 C: テキスト情報の下 D: テキスト情報の左", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_6.jpg", "question": "「バナー」の上にあるアイテムは何ですか？ A: 緑の円 B: 赤い円 C: 灰色の長方形 D: 通知アイコン", "answer": "B"}
+{"image_path": "../images/5/ja/message_ja_6.jpg", "question": "「お気に入りはありません」テキストのすぐ上にある要素はどれですか？ A: 戻る矢印 B: 星に手を伸ばす人のイラスト C: 縦に並んだ3つの点 D: 時刻表示", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_6.jpg", "question": "「Douyin クリーナー」オプションのすぐ上にある要素はどれですか？ A: 写真 B: QQ クリーナー C: WeChat クリーナー D: APK", "answer": "C"}
+{"image_path": "../images/5/ja/phone_ja_7.jpg", "question": "「ダイヤルパッド検索」設定のすぐ上にある設定オプションはどれですか？ A: ローミングアシスタント B: 着信で点滅 C: その他の設定 D: 「着信で点滅」のトグルスイッチ", "answer": "A"}
+{"image_path": "../images/5/ja/manager_ja_7.jpg", "question": "「クリーンアップルールの自動更新」の直下にあるオプションはどれですか？ A: ストレージの自動クリーンアップ B: ウイルスデータベースの自動更新 C: アプリクリーナーのリマインダー D: ブロックリストの自動更新", "answer": "B"}
+{"image_path": "../images/5/ja/forest_ja_7.jpg", "question": "「植える」ボタンは「本物の木を植える」のテキストに対してどの位置にありますか？ A: 上で左側 B: 下で右側 C: 直接上 D: 直接下", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_7.jpg", "question": "「透かし」ボタンは「透かしの追加」セクションに対してどの位置にありますか？ A: すぐ上 B: 右側 C: すぐ下 D: 左側", "answer": "A"}
+{"image_path": "../images/5/ja/message_ja_7.jpg", "question": "「左にスワイプして削除する」トグルスイッチの位置は、「悪意のあるウェブサイトの特定」トグルの相対的な位置ですか？ A: 同じ縦列のすぐ下にあります。 B: 同じ縦列のすぐ上にあります。 C: 同じ水平行のすぐ右にあります。 D: 同じ水平行のすぐ左にあります。", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_7.jpg", "question": "「すべての録音」タイトルに対して「標準録音 1」再生ボタンはどこにありますか？ A: 「すべての録音」タイトルのすぐ上 B: 「すべての録音」タイトルのすぐ下 C: 「標準録音 1」ラベルの右側 D: 画面の一番下", "answer": "C"}
+{"image_path": "../images/5/ja/file_ja_7.jpg", "question": "「Douyin クリーナー」のすぐ上に配置されている要素はどれですか？ A: 「WeChat クリーナー」の「実行」ボタン B: 「ディープクリーンアップ」セクション C: 「QQ クリーナー」 D: 「WeChat クリーナー」", "answer": "D"}
+{"image_path": "../images/5/ja/manager_ja_8.jpg", "question": "「再スキャン」ボタンのすぐ上にあるのは何ですか？ A: 「提供しています。最終結果はスマートシールドが判断したものです。」 B: 「20:48」 C: Wi-Fiのアイコン D: 通知ベルのアイコン", "answer": "A"}
+{"image_path": "../images/5/ja/message_ja_8.jpg", "question": "「オープンソースライセンス」ボタンは「メッセージ」アプリのアイコンに対してどこにありますか？ A: 「メッセージ」アプリのアイコンの上 B: 「メッセージ」アプリのアイコンの左 C: 「メッセージ」アプリのアイコンの下 D: 「メッセージ」アプリのアイコンの右", "answer": "C"}
+{"image_path": "../images/5/ja/forest_ja_8.jpg", "question": "「友達」オプションのすぐ下にある要素はどれですか？ A: アチーブメント B: ストア C: 地球の森 D: タグ", "answer": "A"}
+{"image_path": "../images/5/ja/file_ja_8.jpg", "question": "検索ボックスの右側にある要素は何ですか？ A: 検索履歴 B: 「キャンセル」 C: ゴミ箱アイコン D: screenshot", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_8.jpg", "question": "「1:1」アイコンのすぐ右にある要素はどれですか？ A: AIアイコン B: クロス（X）アイコン C: タイマーアイコン D: 「設定」テキスト", "answer": "B"}
+{"image_path": "../images/5/ja/record_ja_8.jpg", "question": "「マーク」ボタンのすぐ右に配置されている要素はどれですか？ A: キャンセル B: 一時停止 C: 写真のマ… D: 保存", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_8.jpg", "question": "「もうすぐそちらに到着します。」のすぐ上にあるメッセージオプションはどれですか？ A: 後で折り返し電話します。 B: 現在通話できません。ご要件は何でしょうか？ C: 現在通話できません。後で折り返し電話してください。 D: Reply with SMS", "answer": "A"}
+{"image_path": "../images/5/ja/manager_ja_9.jpg", "question": "「認証コードのセキュリティ」セクションのすぐ下にある要素はどれですか？ A: WeChat B: システムセキュリティ C: アプリのセキュリティ D: UnionPay", "answer": "C"}
+{"image_path": "../images/5/ja/message_ja_9.jpg", "question": "インターフェースで、下部ナビゲーションバーの「メッセージ」タブは「通知」タブに対してどこに位置していますか？ A: 「通知」の左側 B: 「通知」の右側 C: 「通知」タブの上 D: 「通知」タブの下", "answer": "A"}
+{"image_path": "../images/5/ja/file_ja_9.jpg", "question": "「.7934039a」フォルダの直下に位置するフォルダは次のうちどれですか？ A: .aaa B: .ad_res C: .Application D: .bbb", "answer": "A"}
+{"image_path": "../images/5/ja/phone_ja_9.jpg", "question": "「国家不正行為防止センター (National Anti-Fraud Center) の拡張ブロック機能」のすぐ下に配置されている要素はどれですか？ A: 着信をブロック B: 許可リスト C: ブロックリスト D: 通話またはメッセージが拒否されたとき", "answer": "C"}
+{"image_path": "../images/5/ja/forest_ja_9.jpg", "question": "「現在の許可リスト」のテキストのすぐ上に配置されている要素は何ですか？ A: ストップウォッチボタン B: タイマーボタン C: ディープフォーカスアイコン D: 植え始めるテキスト", "answer": "C"}
+{"image_path": "../images/5/ja/record_ja_9.jpg", "question": "「オープンソースライセンス」ボタンは画面上のバージョン情報テキストに対してどこにありますか？ A: バージョン情報テキストのすぐ上 B: バージョン情報テキストのすぐ下 C: バージョン情報テキストの左側 D: バージョン情報テキストの右側", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_9.jpg", "question": "「クリエイティブ効果」トグルのすぐ下に位置するトグルオプションはどれですか？ A: Preserve settings B: 撮影モード C: プロ設定 D: クリエイティブ効果", "answer": "C"}
+{"image_path": "../images/5/ja/forest_ja_10.jpg", "question": "「00:00」タイマーのすぐ上にあるのは何ですか？ A: 「学習」とラベルされた言語切替ボタン B: 「569」とラベルされたコインカウンター C: 「今すぐ植え始めましょう！」ボタン D: 「始める」ボタン", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_10.jpg", "question": "ダイアログボックスの下中央に配置されている要素はどれですか？ A: キャンセルボタン B: すべて削除ボタン C: 標準録音 1 チェックボックス D: 「すべての録音を削除しますか？」テキスト", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_10.jpg", "question": "スクリーンショットで、「不明な番号の ID」スイッチのすぐ下に配置されている要素はどれですか？ A: クイックアクションパネルの説明 B: 「概要」リンク C: 「不明な番号の ID」の説明 D: 現在の時刻表示", "answer": "A"}
+{"image_path": "../images/5/ja/message_ja_10.jpg", "question": "「通話」タブの右側にあるオプションはどれですか？ A: 項目を選択 B: グループ C: 連絡先 D: グループがありません", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_10.jpg", "question": "「このデバイス上のファイルへのリモートアクセスを許可する」ボタンのすぐ下にある要素は何ですか？ A: 個人情報の収集について B: 接続パスワード C: cloud.oppo.comにサインイン D: プライバシー", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_10.jpg", "question": "「映画」要素の直下にあるオプションはどれですか？ A: ステッカー B: パノラマ C: テキストスキャナー D: マクロ", "answer": "A"}
+{"image_path": "../images/5/ja/manager_ja_10.jpg", "question": "「フォンマネージャーサービス」を有効にするトグルのすぐ下にあるのは何ですか？ A: 「プライバシー通知への同意を撤回する」ボタン B: パーソナル化されたおすすめコンテンツ C: プライバシー通知リンク D: フォンマネージャーユーザー同意書リンク", "answer": "B"}
+{"image_path": "../images/5/ja/manager_ja_11.jpg", "question": "「フォンマネージャー」ロゴアイコンの直上にある要素はどれですか？ A: 「オープンソースライセンス」ボタン B: 時間と通知が表示されるステータスバー C: 「フォンマネージャーについて」というテキスト D: 「バージョン：15.21.4」というテキスト", "answer": "C"}
+{"image_path": "../images/5/ja/file_ja_11.jpg", "question": "「ファイル転送用にモバイルデータ通信を許可」トグルスイッチのインターフェースで、直接左に配置されている要素はどれですか？ A: 「19:41」と表示されている時間 B: 「管理」というテキスト C: 戻る矢印アイコン D: 「ファイル転送用にモバイルデータ通信を許可」というテキスト", "answer": "D"}
+{"image_path": "../images/5/ja/record_ja_11.jpg", "question": "「保存しない」オプションはダイアログボックス内で「保存」オプションに対してどの位置にありますか？ A: 「保存」オプションの上 B: 「保存」オプションの下 C: 「保存」オプションの左 D: 「保存」オプションの右", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_11.jpg", "question": "「ボイスメ…」要素と位置4の「追加」要素の空間的関係は何ですか？ A: 「ボイスメ…」は位置4の真上にあります。 B: 「ボイスメ…」は位置4の真下にあります。 C: 「ボイスメ…」は位置4の左側にあります。 D: 「ボイスメ…」は位置4の右側にあります。", "answer": "A"}
+{"image_path": "../images/5/ja/forest_ja_11.jpg", "question": "「同期」オプションはインターフェース内で「プロバージョン」オプションのどこに位置していますか？ A: 「ギフトボックス」オプションのすぐ下 B: 「プロバージョン」オプションの上 C: 「ギフトボックス」オプションの右 D: 「プロバージョン」オプションの下", "answer": "D"}
+{"image_path": "../images/5/ja/message_ja_11.jpg", "question": "スクリーンショットで、「お気に入り」のドロップダウンメニューのすぐ下に位置するオプションはどれですか？ A: 編集 B: 設定 C: ブロック＆フィルター D: すべて既読にする", "answer": "C"}
+{"image_path": "../images/5/ja/camera_ja_11.jpg", "question": "「アスペクト比」ラベルは「写真」モードボタンのどの位置にありますか？ A: 上で少し右 B: 直接上 C: 下で左 D: 直接下", "answer": "A"}
+{"image_path": "../images/5/ja/phone_ja_5.jpg", "question": "「データをチャージ」要素の位置を「分数をチャージ」要素に対して正しく説明している選択肢はどれですか？ A: 左上 B: 右上 C: 直下 D: 右下", "answer": "D"}
+{"image_path": "../images/5/ja/record_ja_12.jpg", "question": "「すべての録音」ラベルは時間表示「16:05」のどこに位置していますか？ A: 時間表示の真上 B: 時間表示の真下 C: 時間表示の右側 D: 時間表示の左側", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_12.jpg", "question": "「アプリを追加」ボタンはイラスト画像に対してどこにありますか？ A: 画像の真上 B: 画像の真下 C: 画像の左側 D: 画像の右側", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_12.jpg", "question": "「SMS で返信」のすぐ上にあるメニューオプションは何ですか？ A: 着信 B: スピードダイヤル C: 応答/通話終了 D: 通話の録音", "answer": "A"}
+{"image_path": "../images/5/ja/forest_ja_12.jpg", "question": "「ヤドリギのリース」テキストのすぐ下に配置されている要素は何ですか？ A: ヤドリギのリースの説明 B: 15:22を示す時計 C: ヤドリギのリースのアニメーション画像 D: 「150」コインのコスト表示", "answer": "A"}
+{"image_path": "../images/5/ja/camera_ja_12.jpg", "question": "「位置情報のタグを追加する」のすぐ上にある設定はどれですか？ A: グリッドとガイド B: 自撮りをミラーモードにする C: 設定の保存 D: シャッター音", "answer": "B"}
+{"image_path": "../images/5/ja/message_ja_12.jpg", "question": "モバイルUIのスクリーンショットで、下部ナビゲーションバーの「通知」タブの右側に直接配置されているものは何ですか？ A: 赤い円の中にある「+」アイコン B: 四角いアイコン C: 円形アイコン D: 「メッセージ」タブ", "answer": "A"}
+{"image_path": "../images/5/ja/camera_ja_13.jpg", "question": "「弊社が収集する個人情報」のすぐ下にあるオプションはどれですか？ A: プライバシー通知 B: オープンソースライセンス C: 位置情報サービス D: カメラについて", "answer": "C"}
+{"image_path": "../images/5/ja/file_ja_13.jpg", "question": "「クラウドドライブ」のすぐ下にあるオプションはどれですか？ A: ストレージのクリーンアップ B: プライベートフォルダ C: 機能の管理 D: Tencent Docs", "answer": "A"}
+{"image_path": "../images/5/ja/phone_ja_13.jpg", "question": "「連絡先」のすぐ下に配置されている要素はどれですか？ A: SIMカードの連絡先をインポートする B: クラウドの同期を一時停止しました。 C: このデバイス D: インポート先", "answer": "B"}
+{"image_path": "../images/5/ja/record_ja_13.jpg", "question": "与えられたモバイルUIで、下部ナビゲーションバーの最も右にあるアクションボタンはどれですか？ A: 共有 B: 名前を変更 C: 着信音に設定 D: 削除", "answer": "D"}
+{"image_path": "../images/5/ja/forest_ja_13.jpg", "question": "モバイルインターフェースで「植樹の達人」実績の真上にある実績アイコンはどれですか？ A: 植樹エキスパート B: 植樹熟練者 C: 植樹見習い D: 新米植樹者", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_14.jpg", "question": "「スピーカーモード」ボタンは「標準録音 1」エントリーに対してどの位置にありますか？ A: すぐ上 B: 下で右側 C: すぐ下 D: 上で左側", "answer": "B"}
+{"image_path": "../images/5/ja/camera_ja_14.jpg", "question": "「写真」とラベル付けされたモードセレクターのすぐ左にある要素はどれですか？ A: 夜景 B: 動画 C: ポートレート D: FLASH", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_14.jpg", "question": "デフォルト設定が割り当てられていないリストの一番下にあるオプションはどれですか？ A: ブラウザ B: TXT C: ランチャー D: メッセージ", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_14.jpg", "question": "インターフェースの下部にある「通話」アイコンのすぐ上にある要素は何ですか？ A: 「通話」という単語 B: 「2」という数字 C: 「スマート検索に対応」というフレーズ D: 三点メニューアイコン", "answer": "D"}
+{"image_path": "../images/5/ja/record_ja_15.jpg", "question": "「設定」メニュー項目が開いているときに、そのすぐ下にある要素はどれですか？ A: 「編集」メニュー項目 B: 「標準録音 1」リスト項目 C: 再生ボタン D: 時計アイコン", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_15.jpg", "question": "「オンにする」ボタンは「キャンセル」ボタンのどこにありますか？ A: 右側 B: 左側 C: すぐ下 D: すぐ上", "answer": "A"}
+{"image_path": "../images/5/ja/file_ja_15.jpg", "question": "「マイファイルについて」テキストのすぐ下に配置されている要素はどれですか？ A: オープンソースライセンス B: マイファイルについて C: フォルダーアイコン D: バージョン：15.10.26", "answer": "D"}
+{"image_path": "../images/5/ja/phone_ja_16.jpg", "question": "画像で数字「8」の真上にある要素はどれですか？ A: 数字「7」 B: 数字「5」 C: テキスト「JKL」 D: テキスト「WXYZ」", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_16.jpg", "question": "モバイル画面の一番上に配置されているボタンはどれですか？ A: 「プライバシー通知への同意を撤回する」 B: 「プライバシー通知」 C: 「プライバシー」 D: 「←」", "answer": "B"}
+{"image_path": "../images/5/ja/record_ja_16.jpg", "question": "フィルターメニューで、「すべての録音」のオプションのすぐ下に配置されているオプションはどれですか？ A: 通話録音 B: キャンセル C: 最近削除した項目 D: 録音のフィルタリングテキスト", "answer": "A"}
+{"image_path": "../images/5/ja/phone_ja_17.jpg", "question": "連絡先をインポートするダイアログボックス内でリストの一番上に位置する要素はどれですか？ A: 別のデバイスからインポート B: SIMカードの連絡先をインポートする C: 別のアカウントから連絡先を同期する D: ストレージからvCardsをインポート", "answer": "B"}
+{"image_path": "../images/5/ja/file_ja_17.jpg", "question": "「ファイルがありません」テキストは、腕を上げた人のイラストに対してどこに位置していますか？ A: 人の腕の真下 B: 人の頭の上 C: 人の体の左側 D: 人が手を伸ばしているフォルダの中", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_17.jpg", "question": "「キャンセル」ボタンのすぐ上にあるオプションはどれですか？ A: インタビュー B: ミーティング C: 標準 D: Cloud sync for recordings", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_18.jpg", "question": "「プライバシー」タイトルのすぐ下にある要素はどれですか？ A: 「プライバシー通知への同意を撤回する」 B: 「レコーダーに関するプライバシー通知」 C: バッテリーアイコン D: ナビゲーションバー", "answer": "B"}
+{"image_path": "../images/5/ja/phone_ja_18.jpg", "question": "「View」オプションのすぐ下にあるのは何ですか？ A: ストレージからvCardsをインポート B: SIMカードの連絡先をインポートする C: 別のアカウントから連絡先を同期する D: SIMエラー通知", "answer": "B"}
+{"image_path": "../images/5/ja/record_ja_19.jpg", "question": "「撤回する」ボタンのすぐ上にある要素はどれですか？ A: 「撤回しない」ボタン B: 「レコーダーに関するプライバシー通知」テキスト C: 戻る矢印アイコン D: バッテリーのパーセンテージ表示", "answer": "A"}
+{"image_path": "../images/5/ja/record_ja_20.jpg", "question": "「録音ファイル形式」のすぐ右にある要素はどれですか？ A: MP3 B: Wi-Fi のみ C: 標準 D: オン", "answer": "A"}
+{"image_path": "../images/2/ja/calendar_ja_1.png", "question": "週表示でどの日に予定があり、その予定はその日のどの位置にありますか？ A: 8日(日)、日の上部にあります B: 11日(水)、日の始まりに近いです C: 13日(金)、日の中央にあります D: 10日(火)、日の下部にあります", "answer": "B"}
+{"image_path": "../images/2/ja/calendar_ja_2.png", "question": "「終日」トグルスイッチの真下にある要素はどれですか？ A: 「開始」日付フィールド B: 「終了」日付フィールド C: 「タイトル」入力フィールド D: 「場所またはビデオ通話」入力フィールド", "answer": "A"}
+{"image_path": "../images/2/ja/calendar_ja_3.png", "question": "「繰り返し」ドロップダウンメニューの真下にある要素はどれですか？ A: 「通知」セクション B: キーボード C: 「終了」日付フィールド D: 「追加」ボタン", "answer": "A"}
+{"image_path": "../images/2/ja/calendar_ja_4.png", "question": "「イベントを編集」ダイアログの「終了」フィールドの直下にある要素はどれですか？ A: 移動時間 B: 繰り返し C: 通知 D: 添付ファイルを追加...", "answer": "A"}
+{"image_path": "../images/2/ja/calendar_ja_5.png", "question": "「編集」ボタンの右側にある要素はどれですか？ A: 「イベントを削除」オプション B: 「カレンダー」ラベル C: 日付「2025年6月11日 水曜日」 D: 時間「12:00～13:00」", "answer": "C"}
+{"image_path": "../images/2/ja/calendar_ja_6.png", "question": "どの曜日に予定があり、それは木曜日と比べてどのような位置にありますか？ A: 火曜日、1日前 B: 水曜日、1日前 C: 金曜日、1日後 D: 日曜日、3日前", "answer": "B"}
+{"image_path": "../images/2/ja/calendar_ja_7.png", "question": "赤でハイライトされた日付を含む月の右隣の月はどれですか？ A: 7月 B: 5月 C: 8月 D: 4月", "answer": "A"}
+{"image_path": "../images/2/ja/calendar_ja_8.png", "question": "「カレンダー」ラベルの右側にある要素は何ですか？ A: 日付「2025年6月11日水曜日」 B: 時間「12:00〜13:00」 C: 紫の丸アイコン D: 「編集」という単語", "answer": "C"}
+{"image_path": "../images/2/ja/calendar_ja_9.png", "question": "「新規イベント」テキストボックスの右側にある要素はどれですか？ A: 「追加」ボタン B: 「場所またはビデオ通話」フィールド C: 「終日」トグルスイッチ D: 「繰り返し」ドロップダウンメニュー", "answer": "A"}
+{"image_path": "../images/2/ja/calendar_ja_10.png", "question": "インターフェースの上部で「週」ボタンの右に直接配置されている要素はどれですか？ A: 月 B: 年 C: 日 D: 検索バー", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_1.png", "question": "「ラップ数」列のヘッダーのすぐ右にある要素はどれですか？ A: スプリット B: 合計 C: 「開始」ボタン D: 世界時計", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_2.png", "question": "タイマーのカウントダウンのすぐ下にあるが、画面の中央にはない要素はどれですか？ A: 「再開」ボタン B: 「タイマー終了時」オプション C: 「終了」ボタン D: 「レーダー」オプション", "answer": "D"}
+{"image_path": "../images/2/ja/clock_ja_3.png", "question": "画面の中央上部にある「アラーム」ラベルのすぐ右にある要素はどれですか？ A: バッテリーアイコン B: Wi-Fi信号インジケーター C: 「+」アイコン D: 時刻表示（19:51）", "answer": "C"}
+{"image_path": "../images/2/ja/clock_ja_4.png", "question": "インターフェースの右上隅にある「サウンド」タイトルのすぐ左にある要素はどれですか？ A: 「戻る」ボタン B: 「編集」ボタン C: 着信音セクション D: 「曲を選択」オプション", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_5.png", "question": "「タイマー終了時」オプションのすぐ右にある要素はどれですか？ A: 開始ボタン B: レーダーオプション C: ストップウォッチタブ D: 終了ボタン", "answer": "B"}
+{"image_path": "../images/2/ja/clock_ja_6.png", "question": "「さざ波」のすぐ下にある音のオプションはどれですか？ A: きらめき B: サーキット C: サミット D: シルク", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_7.png", "question": "インターフェースでパリの右に位置している都市の時計はどれですか？ A: モスクワ B: 北京 C: ロンドン D: 東京", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_8.png", "question": "「ロンドン」時計の右に位置する都市の時計はどれですか？ A: パリ B: モスクワ C: ニューヨーク D: 北京", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_9.png", "question": "「サウンド」オプションのすぐ下にある要素はどれですか？ A: スヌーズ B: ラベル C: 繰り返し D: 保存", "answer": "A"}
+{"image_path": "../images/2/ja/clock_ja_10.png", "question": "画面下部の「アラーム」タブの右に直接配置されている要素はどれですか？ A: ストップウォッチ B: 世界時計 C: タイマー D: 編集", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_1.png", "question": "丸い吹き出しの真上にあり、円の下にある要素はどれですか？ A: 矢印 B: 星 C: 四角形 D: 菱形", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_2.png", "question": "「ロック」オプションの右にある要素はどれですか？ A: 錠のアイコン B: 鉛筆のアイコン C: ゴミ箱のアイコン D: コピーアイコン", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_3.png", "question": "「選択」ボタンのすぐ右にある要素はどれですか？ A: 検索バー B: バッテリーアイコン C: グリッドアイコン D: 鉛筆アイコン", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_4.png", "question": "「最近の項目」セクションの右側にある要素はどれですか？ A: 検索バー B: 「すべてのボード」セクション C: 最近のノートのサムネイル D: 「共有元」セクション", "answer": "C"}
+{"image_path": "../images/2/ja/freeform_ja_5.png", "question": "「よく使う項目」オプションのすぐ下にあるオプションはどれですか？ A: 検索 B: 名称変更 C: 複製 D: 方眼を非表示", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_6.png", "question": "「カメラ」オプションのドロップダウンメニューで、右に直接位置する要素はどれですか？ A: リンク B: スキャン C: カメラのアイコン D: 挿入元...", "answer": "C"}
+{"image_path": "../images/2/ja/freeform_ja_7.png", "question": "「テキストを挿入するには、ダブルタップします」と表示されているテキストボックスのすぐ上にある要素はどれですか？ A: フォントサイズセレクター B: 元に戻すボタン C: 共有ボタン D: スマイリーフェイスアイコン", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_8.png", "question": "「メール」アイコンの右にある要素は共同制作メニューにありますか？ A: メッセージ B: QQ C: リマインダー D: Zoom", "answer": "B"}
+{"image_path": "../images/2/ja/freeform_ja_9.png", "question": "「方眼を非表示」オプションの右側に直接配置されている要素はどれですか？ A: 「200%」ズームオプション B: インターフェースのグリッドエリア C: 「75%」ズームオプション D: バッテリーアイコン", "answer": "B"}
+{"image_path": "../images/2/ja/freeform_ja_10.png", "question": "「指で描画」トグルスイッチの真下にある要素はどれですか？ A: 「Pencil 設定...」 B: 「自動でしまう」トグルスイッチ C: 色選択サークル D: 「戻る」ボタン", "answer": "A"}
+{"image_path": "../images/2/ja/freeform_ja_11.png", "question": "「最近の項目」カテゴリーの右側にある要素はどれですか？ A: 「共有元」カテゴリー B: 数字「1」 C: 「よく使う項目」カテゴリー D: 検索バー", "answer": "B"}
+{"image_path": "../images/2/ja/home_ja_1.png", "question": "「WeChat」アプリのすぐ左にあるアプリアイコンはどれですか？ A: フリーボード B: QQ C: カレンダー D: 天気", "answer": "B"}
+{"image_path": "../images/2/ja/home_ja_2.png", "question": "「Procreate」アプリの右側で「QQ」アプリの下にあるアプリのアイコンはどれですか？ A: 連絡先 B: bilibili C: フリーボード D: WeChat", "answer": "A"}
+{"image_path": "../images/2/ja/home_ja_3.png", "question": "「Beijing 26°」天気ウィジェットのすぐ下にあるウィジェットはどれですか？ A: 「全受信」ウィジェット B: 「プレイを続ける」ウィジェット C: 「ポッドキャストの視聴を開始」ウィジェット D: 「木曜日 19」カレンダーウィジェット", "answer": "B"}
+{"image_path": "../images/2/ja/home_ja_4.png", "question": "「Beijing 26°」の天気ウィジェットのすぐ下にある要素はどれですか？ A: 「プレイを続ける」メディアコントロール B: 「全受信」メッセージセクション C: 「ポッドキャストの視聴を開始」ボタン D: 「木曜日 19」日付ウィジェット", "answer": "A"}
+{"image_path": "../images/2/ja/home_ja_5.png", "question": "「bilibili」アプリの右側で「WeChat」アプリの下にあるアプリのアイコンはどれですか？ A: 連絡先 B: App Store C: Goodnotes D: フリーボード", "answer": "D"}
+{"image_path": "../images/2/ja/home_ja_6.png", "question": "「メール」アプリの右側で「天気」アプリの左側にあるアプリのアイコンはどれですか？ A: ブック B: Procreate C: ミュージック D: マップ", "answer": "A"}
+{"image_path": "../images/2/ja/home_ja_7.png", "question": "「ユーティリティ」カテゴリーの真下にあり、「仕事の効率化とファイナンス」カテゴリーの右にあるカテゴリーはどれですか？ A: 情報と読書 B: SNS C: クリエイティビティ D: エンターテインメント", "answer": "B"}
+{"image_path": "../images/2/ja/home_ja_8.png", "question": "「ポッドキャスト」アプリの真下で、「探す」アプリの右にあるアプリはどれですか？ A: ショートカット B: 時計 C: 株価 D: ボイスメモ", "answer": "A"}
+{"image_path": "../images/2/ja/home_ja_9.png", "question": "「集中モード」アイコンのすぐ右にある要素はどれですか？ A: 明るさスライダー B: 音量コントロール C: 「機内モード」トグル D: 「再生停止中」アイコン", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_1.png", "question": "「連絡先カードを設定」のテキストのすぐ右にある要素はどれですか？ A: 完了 B: 自分の連絡先カードを開く C: マップでは、連絡先カードの自宅、勤務先、学校の住所が使用されます D: 連絡先カードのアイコン", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_2.png", "question": "「新規ガイド」テキストのすぐ右にある要素はどれですか？ A: 作成 B: キャンセル C: 0か所 D: 地図ビュー", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_3.png", "question": "「履歴」セクションのすぐ下にある要素はどれですか？ A: 「マイガイド」セクション B: 「ホイットニー山」ラベル C: 「アメリカ合衆国」ラベル D: 「カナダ」ラベル", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_4.png", "question": "「場所を選択」ダイアログボックスのすぐ右にある要素はどれですか？ A: 「報告」メニュー B: カナダとアメリカ合衆国を表示する地図 C: キーボード D: バッテリーアイコン", "answer": "B"}
+{"image_path": "../images/2/ja/map_ja_5.png", "question": "「履歴」セクションのすぐ下にあり、「マイガイド」セクションの上にある要素はどれですか？ A: 新規ガイド B: 哈尔滨工业大学科学园 C: 現在地を共有 D: 現在地をマーク", "answer": "B"}
+{"image_path": "../images/2/ja/map_ja_6.png", "question": "「ナンバープレートを追加」テキストの直下にある要素はどれですか？ A: 「続ける」ボタン B: 「あとで設定」リンク C: マップは、サービスパートナーと協力して... D: 「XXX - XX」ナンバープレートアイコン", "answer": "C"}
+{"image_path": "../images/2/ja/map_ja_7.png", "question": "「マップ」に追加ボタンの右側にある要素はどれですか？ A: 「送信」ボタン B: 地図プレビューセクション C: 「キャンセル」ボタン D: 「この場所に何を追加しますか？」というテキスト", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_8.png", "question": "「道路に関する問題を報告」オプションの真下にある要素はどれですか？ A: 場所に関する問題を報告 B: 「マップ」に追加 C: キャンセル D: 送信", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_9.png", "question": "「有料道路を避ける」トグルスイッチのすぐ下にある要素はどれですか？ A: 高速道路を避ける B: 階段を避ける C: 電動自転車 D: 地下鉄", "answer": "A"}
+{"image_path": "../images/2/ja/map_ja_10.png", "question": "「AirDrop」アイコンの右にある要素はどれですか？ A: コピーセクション B: カリフォルニアとネバダの境界線 C: 「メッセージ」アイコン D: 「メール」アイコン", "answer": "C"}
+{"image_path": "../images/2/ja/note_ja_1.png", "question": "「指で描画」トグルスイッチの真下にある要素はどれですか？ A: 「Pencil設定...」 B: 「自動でしまう」トグルスイッチ C: 色選択サークル D: 消しゴムアイコン", "answer": "A"}
+{"image_path": "../images/2/ja/note_ja_2.png", "question": "「マークアップ」オプションの右側にある要素はどれですか？ A: プリント B: 鉛筆と紙に似たアイコン C: \"ファイル\"に保存 D: コピー", "answer": "B"}
+{"image_path": "../images/2/ja/note_ja_3.png", "question": "「テキストをスキャン」オプションのドロップダウンメニューで、直接下にある要素はどれですか？ A: 写真またはビデオを撮る B: メモを共有するアイコン C: 書類をスキャン D: 写真またはビデオを選択", "answer": "A"}
+{"image_path": "../images/2/ja/note_ja_4.png", "question": "「1」のメモプレビューの右下にある要素はどれですか？ A: 検索バー B: タイムスタンプ「19:38」 C: テキスト「追加テキストなし」 D: 「メモ」タイトル", "answer": "C"}
+{"image_path": "../images/2/ja/note_ja_5.png", "question": "「Aa」のすぐ右にある要素はどれですか？ A: 元に戻す矢印 B: 「」アイコン C: 「」アイコン D: 「」アイコン", "answer": "B"}
+{"image_path": "../images/2/ja/note_ja_7.png", "question": "検索バーのすぐ左にある要素はどれですか？ A: バッテリーアイコン B: 「」ボタン C: 「」アイコン D: 時刻表示", "answer": "B"}
+{"image_path": "../images/2/ja/note_ja_8.png", "question": "「カスタマイズ」オプションの右側にある要素はどれですか？ A: 完了 B: リセット C: ドラッグして項目を削除 D: カメラアイコン", "answer": "A"}
+{"image_path": "../images/2/ja/note_ja_9.png", "question": "「タグ付きメモ」オプションの右側にある要素は何ですか？ A: 検索バー B: キーボード C: 「描画付きメモ」オプション D: メインのメモ編集エリア", "answer": "D"}
+{"image_path": "../images/2/ja/note_ja_10.png", "question": "「罫線と方眼」オプションのドロップダウンメニューで、右隣にある要素はどれですか？ A: 削除 B: メモを移動 C: 方眼アイコン D: ツールバーをカスタマイズ", "answer": "C"}
+{"image_path": "../images/2/ja/note_ja_11.png", "question": "「フォルダ」セクションの右側で、メモの内容の上にある要素はどれですか？ A: 「メモ」ヘッダー B: バッテリーアイコン C: 「編集」ボタン D: 時計アイコン", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_1.png", "question": "「AirPlayとHandoff」のすぐ下にある設定は一般設定メニューのどこにありますか？ A: ピクチャインピクチャ B: iPadストレージ C: Appのバックグラウンド更新 D: 日付と時刻", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_2.png", "question": "「コントロールセンター」オプションの左サイドバーで、直接上にある設定はどれですか？ A: 一般 B: スクリーンタイム C: 集中モード D: 画面表示と明るさ", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_3.png", "question": "「手書き」ボタンの右側にある要素はどれですか？ A: 削除 B: 選択 C: 挿入 D: 結合", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_4.png", "question": "「サブスクリプションを共有する」セクションのすぐ下にある要素はどれですか？ A: 購入アイテムを共有する B: ペアレンタルコントロールを設定する C: 続けるボタン D: 「キャンセル」リンク", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_5.png", "question": "「iCloud写真」セクションの直下にある要素はどれですか？ A: 「最近削除した項目」アルバム B: Goodnotes C: WeChat D: コントロールセンター", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_6.png", "question": "「App のアップデート」のすぐ下にある設定は自動ダウンロードセクションにありますか？ A: App内コンテンツ B: App ダウンロード C: ビデオの自動再生 D: 言語", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_7.png", "question": "「集中モード」の左側メニューで直接下にある設定はどれですか？ A: スクリーンタイム B: 一般 C: コントロールセンター D: 画面表示と明るさ", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_8.png", "question": "「テキストサイズを変更」オプションの直下にある設定はどれですか？ A: 文字を太くする B: Night Shift C: True Tone D: 自動ロック", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_9.png", "question": "「リマインダー」のすぐ下で「Bluetooth」の上にある設定は、プライバシーとセキュリティメニューのどこにありますか？ A: ローカルネットワーク B: 写真 C: マイク D: 音声認識", "answer": "B"}
+{"image_path": "../images/2/ja/setting_ja_10.png", "question": "「画面表示とテキストサイズ」のすぐ下にあり、「読み上げコンテンツ」の上にある設定はどれですか？ A: 動作 B: 音声解説 C: ズーム D: ポインタコントロール", "answer": "A"}
+{"image_path": "../images/2/ja/setting_ja_11.png", "question": "「着信音」オプションのすぐ下にある設定はどれですか？ A: メッセージ B: 新着メール C: メール送信 D: カレンダーの通知音", "answer": "A"}
+{"image_path": "../images/2/ja/weather_ja_1.png", "question": "「風」セクションのすぐ右にある要素はどれですか？ A: 視程 B: 「10日間天気予報」 C: 「空気質マップ」 D: 「UV指数」", "answer": "A"}
+{"image_path": "../images/2/ja/weather_ja_2.png", "question": "「その他の天気」セクションで「虹」オプションのすぐ下にある要素はどれですか？ A: 稲妻 B: 煙霧 C: 説明 D: もや", "answer": "A"}
+{"image_path": "../images/2/ja/weather_ja_3.png", "question": "「風」セクションの右側で、気圧計の上にある要素はどれですか？ A: 「10日間天気予報」 B: 「空気質マップ」 C: 「日別の概要」テキスト D: 「温度スケール」", "answer": "B"}
+{"image_path": "../images/2/ja/weather_ja_4.png", "question": "「空気質」セクションのすぐ右にある要素はどれですか？ A: 1時間ごとの天気予報 B: 空気質マップ C: 10日間天気予報 D: 「都市または空港名を検索」バー", "answer": "B"}
+{"image_path": "../images/2/ja/weather_ja_5.png", "question": "「気温」ラベルの右側にある要素はどれですか？ A: 閉じるボタン (X) B: 日付選択エリア C: 気圧計 D: 「日別の概要」セクション", "answer": "A"}
+{"image_path": "../images/2/ja/weather_ja_6.png", "question": "「リストを編集」オプションのドロップダウンメニューで、直接下にある要素はどれですか？ A: 通知 B: 摂氏（℃） C: 華氏（℉） D: 問題を報告", "answer": "A"}
+{"image_path": "../images/2/ja/weather_ja_7.png", "question": "「視程」セクションの右側で、圧力計の上にある要素はどれですか？ A: 「10日間天気予報」 B: 「空気質マップ」 C: 「日別の概要」テキスト D: 「温度」グラフ", "answer": "B"}
+{"image_path": "../images/2/ja/weather_ja_8.png", "question": "「UV指数」セクションの右側にあり、「品質マップ」の下にある要素はどれですか？ A: 「10日間予報」 B: 「空気質」テキスト C: 997 hPaを示す気圧計 D: 「2025年6月22日 日曜日」の日付", "answer": "C"}
+{"image_path": "../images/2/ja/weather_ja_9.png", "question": "「気温」セクションのすぐ下にある要素はどれですか？ A: 「送信」ボタン B: 「正確に感じる」オプション C: 「曇り」条件 D: 10日間天気予報セクション", "answer": "B"}
+{"image_path": "../images/2/ja/weather_ja_10.png", "question": "中央ポップアップウィンドウの「日の出」時刻のすぐ右にある要素はどれですか？ A: 「日の入」時刻 B: 閉じるボタン (X) C: グラフエリア D: 「薄明終了」時刻", "answer": "B"}
+{"image_path": "../images/2/ja/note_ja_6.png", "question": "「表示順序」ドロップダウンメニューの右に直接配置されている要素はどれですか？ A: 「日付でグループ化」オプション B: 「メモを選択」オプション C: 「添付ファイルを表示」オプション D: 「デフォルト（編集日）」オプション", "answer": "D"}
+{"image_path": "../images/4/ja/Gmail_ja_4.jpg", "question": "「スレッドリストの表示間隔」設定のすぐ上にある設定はどれですか？ A: モード B: スレッド表示 C: 通知を管理する D: スワイプの動作", "answer": "B"}
+{"image_path": "../images/4/ja/Gmail_ja_5.jpg", "question": "「ダークモード」オプションはテーマ選択ポップアップで「システムのデフォルト」オプションの相対位置はどこですか？ A: 上 B: 下 C: 左 D: 右", "answer": "A"}
+{"image_path": "../images/4/ja/Gmail_ja_6.jpg", "question": "「受信トレイの種類」の設定のすぐ下にある設定はどれですか？ A: 通知音 B: 通知 C: ラベルの管理 D: 受信トレイのカテゴリ", "answer": "D"}
+{"image_path": "../images/4/ja/Gmail_ja_8.jpg", "question": "「メールを作成」プレースホルダーのすぐ上にある要素はどれですか？ A: 宛先フィールド B: キーボード C: 「From」フィールド D: 件名フィールド", "answer": "D"}
+{"image_path": "../images/4/ja/Gmail_ja_9.jpg", "question": "「送信日時を設定」の直下にあるオプションはどれですか？ A: ヘルプとフィードバック B: 下書きを保存 C: 設定 D: 連絡先から追加", "answer": "D"}
+{"image_path": "../images/4/ja/google_play_ja_10.jpg", "question": "「パーソナライズの詳細」リンクのすぐ下にあるオプションはどれですか？ A: Google Play で保存されたデータ B: Play のパーソナライズと履歴 C: その他の Play パーソナライズ オプション D: Play 履歴", "answer": "B"}
+{"image_path": "../images/4/ja/google_play_ja_4.jpg", "question": "「定期購入」オプションのすぐ下にあるオプションはどれですか？ A: お支払い方法 B: 設定 C: コードを利用 D: 予算と履歴", "answer": "D"}
+{"image_path": "../images/4/ja/google_play_ja_5.jpg", "question": "「スキャン」ボタンのすぐ下にある要素はどれですか？ A: 最近スキャンしたアプリのセクション B: 有害なアプリは見つかりませんでしたメッセージ C: 詳細リンク D: 設定アイコン", "answer": "A"}
+{"image_path": "../images/4/ja/google_play_ja_7.jpg", "question": "「ファミリー」セクションのすぐ上にある設定はどれですか？ A: 購入の確認 B: ネットワーク設定 C: 全般 D: 基本情報", "answer": "A"}
+{"image_path": "../images/4/ja/google_play_ja_8.jpg", "question": "「デバイスの位置情報の使用」オプションのすぐ上にある設定はどれですか？ A: 「Google Play ストアに関するフィードバック」 B: 「Google Play Instant」 C: 「通知」 D: 「アカウントとデバイスの設定」", "answer": "A"}
+{"image_path": "../images/4/ja/twitter_ja_1.jpg", "question": "サイドメニューで「プレミアム」のすぐ下にあるメニュー項目はどれですか？ A: チャット B: ブックマーク C: 求人 D: リスト", "answer": "A"}
+{"image_path": "../images/4/ja/twitter_ja_10.jpg", "question": "「場所」設定でトグルスイッチの左に直接配置されている要素はどれですか？ A: ユーザー名 B: トグルスイッチの説明 C: 「戻る」ボタン D: VPNインジケーター", "answer": "B"}
+{"image_path": "../images/4/ja/twitter_ja_2.jpg", "question": "「アクセシビリティ」の設定のすぐ下にある設定はどれですか？ A: 言語 B: データ利用の設定 C: 表示 D: アカウント設定", "answer": "C"}
+{"image_path": "../images/4/ja/twitter_ja_3.jpg", "question": "プロフィールの誕生日情報のすぐ下に位置するアクションはどれですか？ A: 「プロフィールを編集」 B: 「5件のアカウントをフォロー」 C: 「2025年6月からXを利用しています」 D: 「ポスト」", "answer": "C"}
+{"image_path": "../images/4/ja/twitter_ja_4.jpg", "question": "「言語」オプションのすぐ上にある設定はどれですか？ A: アクセシビリティ B: 表示 C: データ利用の設定 D: アカウント設定", "answer": "B"}
+{"image_path": "../images/4/ja/twitter_ja_5.jpg", "question": "「スペース」オプションのすぐ上にあるメニュー項目はどれですか？ A: リスト B: 求人 C: ブックマーク D: 収益を得る", "answer": "A"}
+{"image_path": "../images/4/ja/google_play_ja_3.jpg", "question": "「概要」タブのすぐ下にある要素はどれですか？ A: 有害なアプリは見つかりませんでした B: アップデート利用可能 C: 192 GB / 492 GB 使用中 D: アプリをデバイスと同期", "answer": "A"}
+{"image_path": "../images/4/ja/twitter_ja_6.jpg", "question": "「セキュリティとアカウントアクセス」オプションのすぐ下にある設定はどれですか？ A: プレミアム B: 収益を得る C: プライバシーと安全 D: 通知", "answer": "A"}
+{"image_path": "../images/4/ja/twitter_ja_7.jpg", "question": "「アカウント情報」セクションの直下にあるオプションはどれですか？ A: データのアーカイブをダウンロード B: アカウントを削除 C: パスワードを変更する D: アカウント情報", "answer": "C"}
+{"image_path": "../images/4/ja/twitter_ja_8.jpg", "question": "「プロジェクトマネージャー」のすぐ上に表示されている職種は何ですか？ A: プロダクトマネージャー B: ビジネスアナリスト C: アカウントエグゼクティブ D: デザイナー", "answer": "B"}
+{"image_path": "../images/4/ja/twitter_ja_9.jpg", "question": "「通知」画面でユーザー名の直下に配置されている要素はどれですか？ A: VPNインジケーター B: 設定 C: 戻る矢印 D: フィルター", "answer": "D"}
+{"image_path": "../images/4/ja/Youtube_ja_1.jpg", "question": "「再生リスト」セクションのすぐ上にある要素はどれですか？ A: アカウントプロフィール写真 B: 「登録チャンネル」ボタン C: 「履歴」セクション D: 「作成した動画」ボタン", "answer": "C"}
+{"image_path": "../images/4/ja/Youtube_ja_2.jpg", "question": "「ハンドル」フィールドの右に直接配置されている要素はどれですか？ A: 「チャンネルを作成」ボタン B: カメラアイコン C: 編集アイコン D: 情報アイコン", "answer": "C"}
+{"image_path": "../images/4/ja/Youtube_ja_4.jpg", "question": "青いバーはグラフのどの曜日を表していますか？ A: 木 B: 金 C: 日 D: 月", "answer": "D"}
+{"image_path": "../images/4/ja/Youtube_ja_5.jpg", "question": "「新しい再生リストを作成」ボタンのすぐ上にあるプレイリストはどれですか？ A: 最近追加された B: 後で見る C: 高く評価した動画 D: 自分が所有", "answer": "C"}
+{"image_path": "../images/4/ja/Youtube_ja_7.jpg", "question": "「通知をオンにする」ボタンの真上にあるアイコンはどれですか？ A: ホームアイコン B: 検索アイコン C: ベルアイコン D: 登録チャンネルアイコン", "answer": "C"}
+{"image_path": "../images/4/ja/Youtube_ja_8.jpg", "question": "「ファミリー センター」オプションのすぐ下にある設定はどれですか？ A: 試験運用版の新機能を試す B: 請求とお支払い C: プライバシー D: 通知", "answer": "D"}
+{"image_path": "../images/4/ja/Youtube_ja_9.jpg", "question": "「制限付きモード」オプションのすぐ上にある設定はどれですか？ A: 音声検索の言語 B: フィードで再生 C: 国 / 地域 D: アプリの言語", "answer": "C"}
+{"image_path": "../images/4/ja/Youtube_ja_3.jpg", "question": "「再生履歴を検索します」バーは「A bizarre probability fact」ビデオのサムネイルに対してどこにありますか？ A: ビデオのサムネイルの上 B: ビデオのサムネイルの下 C: ビデオのサムネイルの左 D: ビデオのサムネイルの右", "answer": "A"}
+{"image_path": "../images/4/ja/google_play_ja_6.jpg", "question": "「ほしいものリスト」のすぐ下にある要素はどれですか？ A: 「書籍」セクション B: 新しい本を追加するアイコン C: リストを編集するボタン D: 設定メニュー", "answer": "A"}
+{"image_path": "../images/1/ja/booking_ja_1.jpg", "question": "ゲストの人数を選択する行で、青い「検索」ボタンの水平中央の真上にある入力フィールドはどれですか？ A: 「大人」入力フィールド B: 「子供」入力フィールド C: 「部屋」入力フィールド D: 「チェックアウト日」入力フィールド", "answer": "B"}
+{"image_path": "../images/1/ja/booking_ja_2.jpg", "question": "「ヘルプ＆サポート」セクションの最後に記載されているメニュー項目は次のうちどれですか？「インスピレーション」セクションの見出しの直前に表示されます。 A: カスタマーサービスへのお問い合わせ B: 宿泊施設を掲載する C: パートナー施設様向け：紛争解決 D: 季節のセール＆休暇シーズンのセール", "answer": "C"}
+{"image_path": "../images/1/ja/booking_ja_3.jpg", "question": "ソウルの「Local Stitch...」物件のカード内で、東京の物件のカードにある「9.5 最高」評価とほぼ同じ垂直レベルに位置する要素はどれですか？ A: 「Genius」ラベル B: 「ソウル、韓国」テキスト C: 「8.6 すばらしい」評価 D: 「HOLIDAYセール」ラベル", "answer": "C"}
+{"image_path": "../images/1/ja/booking_ja_4.jpg", "question": "次のUI要素のうち、青い「Genius」ギフトボックスのイラストの右端と最も直接的に垂直に並んでいるのはどれですか？ A: 「会員登録」リンク B: 「人気上昇中の観光スポット・アクティビティをチェック」バーの右向き山形アイコン（>） C: 「海外の都市」タブ D: 「旅して心に残る思い出をつくりましょう」ヘッダーの「…思い出をつくりましょう」テキスト", "answer": "B"}
+{"image_path": "../images/1/ja/booking_ja_6.jpg", "question": "メイン写真の下にある4つのアメニティグリッドで、「アパートメント」アメニティの斜め向かいにあるアメニティはどれですか？ A: 専用バスルーム B: バスタブ C: 景色 D: 「共有」アイコン", "answer": "C"}
+{"image_path": "../images/1/ja/booking_ja_7.jpg", "question": "メイン段落で「evolve」の水平位置を考慮すると、以下の地域リストの中でそれと最も直接的に垂直に整列しているUIコンポーネントはどれですか？ A: アフリカにおける移動制限および勧告 B: アジア太平洋における移動制限および勧告の「v」アイコン C: ヨーロッパにおける移動制限および勧告 D: 政府による移動制限および勧告", "answer": "A"}
+{"image_path": "../images/1/ja/booking_ja_8.jpg", "question": "「世界各地のバケーションレンタル」のタイトルの中央から垂直線を下に引いた場合、黄色の検索フォーム内でこの線が最も近く通過する要素はどれですか？ A: 「チェックイン日」フィールド B: 「チェックアウト日」フィールド C: 「子供」入力フィールド D: 「出張・ビジネスでの利用」チェックボックス", "answer": "B"}
+{"image_path": "../images/1/ja/booking_ja_9.jpg", "question": "「多くの宿がキャンセル無料プランを提供しています」と読まれるテキストと同じ水平線上に配置されているアイコンはどれですか？ A: 青い鍵とパーセント記号 B: スマートフォンのアイコン C: 椅子に座っている人のアイコン D: 「バンガロー」の画像", "answer": "C"}
+{"image_path": "../images/1/ja/podcast_ja_1.jpg", "question": "「保存済み」セクションのライブラリメニューで「編集」オプションの位置はどこですか？ A: そのすぐ下 B: その右側 C: その上で左側 D: その左端", "answer": "B"}
+{"image_path": "../images/1/ja/podcast_ja_2.jpg", "question": "「ホーム」タブからサイドバーの「最新のエピソード」セクションへのナビゲーションシーケンスは何ですか？ A: ホーム > 見つける > 番組 > 最新のエピソード B: ホーム > 検索 > ランキング > 最新のエピソード C: ホーム > 番組 > 保存済み > 最新のエピソード D: ホーム > ライブラリ > 最新のエピソード", "answer": "D"}
+{"image_path": "../images/1/ja/podcast_ja_3.jpg", "question": "「ホーム」アイコンの右にある要素はどれですか？ A: ポッドキャスト B: 見つける C: ランキング D: 検索", "answer": "B"}
+{"image_path": "../images/1/ja/podcast_ja_4.jpg", "question": "「再生済みエピソードを非表示」オプションは「最新のエピソードなし」テキストのどこにありますか？ A: すぐ下 B: 上で右側 C: 上で左側 D: すぐ右側", "answer": "B"}
+{"image_path": "../images/1/ja/booking_ja_5.jpg", "question": "「並べ替え」と「絞り込み」オプションに対して「キャンセル無料」タブはどこにありますか？ A: 「並べ替え」と「絞り込み」オプションの下 B: 「並べ替え」オプションの右で「絞り込み」オプションの左 C: 「並べ替え」と「絞り込み」オプションの上 D: 「並べ替え」オプションの右で「絞り込み」オプションの下", "answer": "A"}
+{"image_path": "../images/1/ja/podcast_ja_5.jpg", "question": "「ライブラリ」セクションタイトルの相対位置に「ダウンロード済み」オプションはどこにありますか？ A: 「ライブラリ」セクションタイトルの上 B: 「保存済み」オプションの下 C: 「最近アップデートされ...」オプションの上 D: 「ライブラリ」セクションタイトルの右", "answer": "B"}
+{"image_path": "../images/1/ja/booking_ja_10.jpg", "question": "「よく使われているその他の通貨」セクションのすぐ下にある通貨オプションはどれですか？ A: シンガポールドル B: ユーロ C: カナダドル D: USドル", "answer": "B"}

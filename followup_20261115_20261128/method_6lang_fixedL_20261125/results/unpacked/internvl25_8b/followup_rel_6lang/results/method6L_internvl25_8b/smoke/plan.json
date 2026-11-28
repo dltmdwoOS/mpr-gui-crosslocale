@@ -1,0 +1,53 @@
+{
+  "model": "internvl25_8b",
+  "pairs": 60,
+  "items": 2,
+  "inferences": 120,
+  "batch_size": 1,
+  "strict_batch_size": true,
+  "by_condition": {
+    "M_S": 60,
+    "M_H": 60
+  },
+  "by_language_pair": {
+    "en>fr": 2,
+    "en>ja": 2,
+    "en>ru": 2,
+    "en>th": 2,
+    "en>zh": 2,
+    "fr>en": 2,
+    "fr>ja": 2,
+    "fr>ru": 2,
+    "fr>th": 2,
+    "fr>zh": 2,
+    "ja>en": 2,
+    "ja>fr": 2,
+    "ja>ru": 2,
+    "ja>th": 2,
+    "ja>zh": 2,
+    "ru>en": 2,
+    "ru>fr": 2,
+    "ru>ja": 2,
+    "ru>th": 2,
+    "ru>zh": 2,
+    "th>en": 2,
+    "th>fr": 2,
+    "th>ja": 2,
+    "th>ru": 2,
+    "th>zh": 2,
+    "zh>en": 2,
+    "zh>fr": 2,
+    "zh>ja": 2,
+    "zh>ru": 2,
+    "zh>th": 2
+  },
+  "equal_question_pairs_all_input": {
+    "M_S_equals_O": 244,
+    "M_H_equals_O": 3,
+    "M_H_equals_M_S": 24
+  },
+  "images_checked": 948,
+  "or_source_checked": false,
+  "lock_pairs": 4740,
+  "experiment_fingerprint": "4de034e3b4afdd793f4f1022b358c541a75815c7ed31782cfccbc2b0270eecd5"
+}

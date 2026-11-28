@@ -1,0 +1,44 @@
+Fetching 19 files:   0%|          | 0/19 [00:00<?, ?it/s]Downloading 'model-00002-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/63fdb5528959e72f74516d7e4a5e66337e129428ad49ed82acef03ef648991ca.incomplete'
+Downloading 'model-00001-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/791690d15fbd7cb35c5024562a333b6962b4f399e8e00c1d039d516744fd8a9c.incomplete'
+Downloading 'README.md' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/8e135f3fdd0c65430f16bf2ea759a8b1f8d1d7f8.incomplete'
+Downloading 'added_tokens.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/482ced4679301bf287ebb310bdd1790eb4514232.incomplete'
+Downloading 'config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/58ee12a9fb3d8708a1e41e49cb9aa5ac5017b6a6.incomplete'
+Downloading 'merges.txt' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/31349551d90c7606f325fe0f11bbb8bd5fa0d7c7.incomplete'
+Downloading 'chat_template.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/732bd68bc5427d1fb6c06a59b3bf2456b2155d24.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/482ced4679301bf287ebb310bdd1790eb4514232
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/58ee12a9fb3d8708a1e41e49cb9aa5ac5017b6a6
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/732bd68bc5427d1fb6c06a59b3bf2456b2155d24
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/8e135f3fdd0c65430f16bf2ea759a8b1f8d1d7f8
+Downloading 'model-00003-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/8cd4f439df9219991790e0bd557176445165bfcdcae6b98acd4b2a4e70b4adfb.incomplete'
+Downloading 'model-00004-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/8cd5267eecb26fd6c77a88cf76a52805b887f2c571c424eb244b97464d3071f2.incomplete'
+Downloading 'model-00005-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/68774baed4c0324a411f21b30d3a9e69959f0ac0713eef456dbaaa798d0076d0.incomplete'
+Downloading 'model-00006-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/4fce8e78b8af34aa378ab2e6b627711a2527a4de66256d81d444b5e95b956c05.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/31349551d90c7606f325fe0f11bbb8bd5fa0d7c7
+Downloading 'model-00007-of-00007.safetensors' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/7b9c3b8638e8cab6cacf3315f2326816ceef2afc0706647d71be37494b462d9c.incomplete'
+Downloading '.gitattributes' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b
+Downloading 'model.safetensors.index.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/80f386c21099e316f5547a1449bc642dd3694a03.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/80f386c21099e316f5547a1449bc642dd3694a03
+Downloading 'preprocessor_config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/7f3b746825e5eef53ed8ed57a91df9e86ee62c0a.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/7f3b746825e5eef53ed8ed57a91df9e86ee62c0a
+Fetching 19 files:  42%|████▏     | 8/19 [00:11<00:15,  1.39s/it]Downloading 'special_tokens_map.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/ac23c0aaa2434523c494330aeb79c58395378103.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/ac23c0aaa2434523c494330aeb79c58395378103
+Fetching 19 files:  47%|████▋     | 9/19 [00:11<00:12,  1.27s/it]Downloading 'tokenizer.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa
+Fetching 19 files:  53%|█████▎    | 10/19 [00:12<00:11,  1.28s/it]Downloading 'tokenizer_config.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/d24b2b81da60e4e29f925c292a0d77bd4ddf935c.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/d24b2b81da60e4e29f925c292a0d77bd4ddf935c
+Fetching 19 files:  58%|█████▊    | 11/19 [00:13<00:09,  1.19s/it]Downloading 'vocab.json' to '/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/4783fe10ac3adce15ac8f358ef5462739852c569
+Fetching 19 files:  63%|██████▎   | 12/19 [00:13<00:07,  1.13s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/7b9c3b8638e8cab6cacf3315f2326816ceef2afc0706647d71be37494b462d9c
+Fetching 19 files:  68%|██████▊   | 13/19 [02:39<01:13, 12.26s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/8cd5267eecb26fd6c77a88cf76a52805b887f2c571c424eb244b97464d3071f2
+Fetching 19 files:  74%|███████▎  | 14/19 [03:07<01:06, 13.36s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/4fce8e78b8af34aa378ab2e6b627711a2527a4de66256d81d444b5e95b956c05
+Fetching 19 files:  79%|███████▉  | 15/19 [03:12<00:51, 12.85s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/791690d15fbd7cb35c5024562a333b6962b4f399e8e00c1d039d516744fd8a9c
+Fetching 19 files:  84%|████████▍ | 16/19 [03:18<00:37, 12.40s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/68774baed4c0324a411f21b30d3a9e69959f0ac0713eef456dbaaa798d0076d0
+Fetching 19 files:  89%|████████▉ | 17/19 [03:20<00:23, 11.78s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/63fdb5528959e72f74516d7e4a5e66337e129428ad49ed82acef03ef648991ca
+Fetching 19 files:  95%|█████████▍| 18/19 [03:20<00:11, 11.14s/it]Download complete. Moving file to /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/blobs/8cd4f439df9219991790e0bd557176445165bfcdcae6b98acd4b2a4e70b4adfb
+Fetching 19 files: 100%|██████████| 19/19 [03:25<00:00, 10.81s/it]Fetching 19 files: 100%|██████████| 19/19 [03:25<00:00, 10.81s/it]
+/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/snapshots/683d002dd99d8f95104d31e70391a39348857f4e
+snapshot /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/snapshots/683d002dd99d8f95104d31e70391a39348857f4e safetensors files 7 bytes 33168747240
+architectures ['Qwen2_5_VLForConditionalGeneration'] | llm None | template None
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+31G	/workspace/mpr-gui-crosslocale/.cache/huggingface

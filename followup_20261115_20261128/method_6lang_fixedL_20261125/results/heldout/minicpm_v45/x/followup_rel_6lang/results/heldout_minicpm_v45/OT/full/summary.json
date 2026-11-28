@@ -1,0 +1,20 @@
+{
+  "rows": 12400,
+  "statuses": {
+    "success": 12400
+  },
+  "parse_failures": 0,
+  "accuracy": {
+    "heldout/M_H": {
+      "correct": 4310,
+      "n": 6200,
+      "rate": 0.6952
+    },
+    "heldout/M_S": {
+      "correct": 4392,
+      "n": 6200,
+      "rate": 0.7084
+    }
+  },
+  "complete": true
+}

@@ -1,0 +1,17 @@
+2026-11-19T04:13:26Z 6x6: queue started: internvl25_8b
+2026-11-19T04:13:36Z 6x6: network check (15s range request): huggingface.co 81.6 MB/s, download.pytorch.org 84.1 MB/s (torch download needed: no); minimum 20
+2026-11-19T04:13:36Z 6x6: addon verified; free disk 37 GB
+2026-11-19T04:13:36Z 6x6: internvl25_8b start: OpenGVLab/InternVL2_5-8B@e9e4c0dc1db56bfab10458671519b7fa3dd29463 free 37 GB; expected full run 5.5-9.9 h at 0.25-0.45 s/inference (assumed, unmeasured)
+2026-11-19T04:13:36Z 6x6: internvl25_8b: setting up family ivl in /workspace/mpr-ivl (limit 2h)
+2026-11-19T04:13:40Z 6x6: internvl25_8b: family ivl ready (family ivl ready in /workspace/mpr-ivl)
+2026-11-19T04:13:40Z 6x6: internvl25_8b: download (limit 2h x3)
+2026-11-19T04:16:01Z 6x6: internvl25_8b downloaded, 16G on disk; free 22 GB
+2026-11-19T04:16:01Z 6x6: internvl25_8b smoke 6x6 (limit 45m)
+2026-11-19T04:18:00Z 6x6: internvl25_8b smoke ok: GATE passed unique_success=216/216 parse_rate=1.0 unparsed=0 median_s=0.321 eta_full_h=7.0 acc=0.7083 
+2026-11-19T04:18:00Z 6x6: internvl25_8b ETA check: ETA 7.0 h (smoke median x 79020 remaining inferences) vs timeout 16.0 h
+2026-11-19T04:18:00Z 6x6: internvl25_8b full 6x6 started (limit 16h)
+2026-11-19T12:55:25Z 6x6: internvl25_8b full 6x6 ok; gate ok: GATE passed unique_success=79020/79020 parse_rate=1.0 unparsed=0 median_s=0.295 eta_full_h=6.5 acc=0.7205 
+2026-11-19T12:55:30Z 6x6: internvl25_8b packaged: /workspace/queue_results/6x6_internvl25_8b/6x6_internvl25_8b_20261119_1255.tar.gz (18M)
+2026-11-19T12:55:30Z 6x6: internvl25_8b model cache kept (KEEP_MODEL_CACHE=1)
+2026-11-19T12:55:30Z 6x6: internvl25_8b finished in 521 min: smoke=ok full=ok gate=ok; free 22 GB
+2026-11-19T12:55:30Z 6x6: QUEUE FINISHED: internvl25_8b=ok. Download /workspace/queue_results/ and /workspace/QUEUE6I_STATUS, then DESTROY the instance (Stop keeps charging disk).

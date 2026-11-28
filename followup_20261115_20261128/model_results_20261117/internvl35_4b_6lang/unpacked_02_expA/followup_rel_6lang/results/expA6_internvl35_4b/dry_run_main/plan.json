@@ -1,0 +1,22 @@
+{
+  "model": "internvl35_4b",
+  "scope": "new",
+  "variant": "main",
+  "pairs": 2844,
+  "items": 158,
+  "inferences": 8532,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 2844,
+    "T": 2844,
+    "R": 2844
+  },
+  "by_split": {
+    "main": 2844
+  },
+  "T_equals_O_pairs": 5,
+  "T_equals_R_pairs": 168,
+  "T_condition": "T",
+  "retry_unchanged_pairs_skipped": 0,
+  "experiment_fingerprint": "f8361d3c8c805d173d182cf66e75b51291a2e4d5926ac61bc6b880acf9f2afe2"
+}

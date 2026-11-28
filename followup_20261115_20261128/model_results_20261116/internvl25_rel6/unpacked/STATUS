@@ -1,0 +1,14 @@
+2026-11-16T05:10:36Z ivl25_rel6: queue_internvl25_rel6 started (subset all); waiting for /workspace/MINICPM_DONE newer than 2026-11-16T02:11:00Z; marker now: an older marker exists and is ignored (mtime 1794712238)
+2026-11-16T05:40:37Z ivl25_rel6: still waiting for MINICPM_DONE newer than 2026-11-16T02:11:00Z (an older marker exists and is ignored; 1800s); the queue that writes it: NOT running (stopped early? check); its last status: 2026-11-16T05:40:15Z minicpm: FINISHED OK. Results: /workspace/queue_results/minicpm/minicpm_results_20261116.tar.gz
+2026-11-16T05:40:37Z ivl25_rel6: MINICPM_DONE found (mtime 1794807615 is later than 2026-11-16T02:11:00Z): OK 
+2026-11-16T05:40:46Z ivl25_rel6: network check (15s range request): huggingface.co 86.6 MB/s, download.pytorch.org 104.0 MB/s; minimum 20 MB/s (huggingface.co decides)
+2026-11-16T05:40:47Z ivl25_rel6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 68 GB free
+2026-11-16T05:40:47Z ivl25_rel6: step setup started (limit 90 min)
+2026-11-16T05:41:03Z ivl25_rel6: step setup ok
+2026-11-16T05:41:03Z ivl25_rel6: step model started (limit 120 min)
+2026-11-16T05:43:55Z ivl25_rel6: step model ok
+2026-11-16T05:43:55Z ivl25_rel6: step smoke_rel6 started (limit 40 min)
+2026-11-16T05:46:26Z ivl25_rel6: step smoke_rel6 ok
+2026-11-16T05:46:26Z ivl25_rel6: smoke gate: rel6: acc 0.776 unparsed 0 median 0.609 s/inf ETA full 7.53 h visual tokens {'min': 768, 'max': 1792, 'n': 192} | 
+2026-11-16T05:46:26Z ivl25_rel6: step full_rel6 started (limit 600 min)
+2026-11-16T10:24:14Z ivl25_rel6: step full_rel6 ok

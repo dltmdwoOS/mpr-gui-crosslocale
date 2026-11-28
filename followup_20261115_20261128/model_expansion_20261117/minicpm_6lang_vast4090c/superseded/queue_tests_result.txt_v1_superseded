@@ -1,0 +1,55 @@
+### plan: prints, changes nothing
+  PASS plan exits 0 and shows the counts 26,057 / 29,148 / 8,532 / 444 / 79,020 and batch 1
+  PASS plan created nothing in the workspace
+### ok: order, packages after each major step, verdict OK
+  PASS QUEUE_C2_DONE = OK, exit 0
+  PASS step order
+  PASS packages 01 02 03 00_final exist with .sha256 and per-file list
+  PASS package sha256 files verify
+  PASS package 02 holds REL predictions and package 03 holds retry predictions
+  PASS package 01 is written BEFORE the full REL step (status order)
+  PASS 6x6 linked into the results folder + sha lists
+  PASS status has the 6x6 lines and the consistency line
+  PASS status file is QUEUE_C2_STATUS (old QUEUE_C names untouched)
+### failure rules
+  PASS setup_env fails: nothing after it ran, verdict lists not-run steps
+  PASS setup_6lang fails: model + 6x6 still run, REL/ExpA/consistency not
+  PASS setup_6x6 fails: 6lang steps run, 6x6 not started
+  PASS model fails: no inference step, no 6x6
+  PASS REL smoke fails: consistency + REL full skipped; Exp A and 6x6 run
+  PASS Exp A smoke fails: REL continues, 6x6 runs
+  PASS consistency fails: non-fatal, verdict OK (non-fatal: consistency failed), exit 0
+  PASS REL full fails: Exp A and 6x6 still run, package 02 still written
+  PASS REL ETA stop (exit 3): FAILED steps: full_rel_eta, others continue
+  PASS Exp A full fails: retry not run, REL package present
+  PASS 6x6 not COMPLETE: FAILED steps: 6x6, earlier packages exist
+  PASS timeout reported
+  PASS SKIP_6X6 / SKIP_CONSISTENCY honoured
+### start conditions: GPU, other queues, net, disk, sha
+  PASS GPU process: FAILED steps: gpu, nothing started
+  PASS GPU memory 1500 MiB (limit): refused
+  PASS GPU memory 1499 MiB: starts
+  PASS not a 4090: refused
+  PASS slow net: FAILED steps: network; FORCE_SLOW_NET=1 continues
+  PASS FORCE_SLOW_NET=1: OK
+  PASS 37 GB free (as on vast4090c now), no Qwen deletion: refused (need 44)
+  PASS without DELETE_QWEN3_8B_CACHE the Qwen cache is untouched
+  PASS DELETE_QWEN3_8B_CACHE=1 deletes exactly the Qwen3-VL-8B cache dir
+  PASS other model cache, queue_results/qwen3_8b_frja, QUEUE_C_DONE and QUEUE_C_STATUS untouched
+  PASS wrong addon sha: FAILED steps: addon
+  PASS modified queue_6x6.sh: refused
+  PASS wrong images tar sha: refused
+  PASS freeze reference + constraints extracted from the addon, constraints have no -e line
+### dup and signal
+  PASS second copy refuses (already running), exit 1
+  PASS SIGTERM: no QUEUE_C2_DONE, status says interrupted
+### static
+  PASS bash -n
+  PASS exactly one rm -rf of the Qwen cache variable, and the variable is the fixed Qwen3-VL-8B path
+  PASS uses QUEUE_C2_STATUS/QUEUE_C2_DONE, never QUEUE_C_
+  PASS retry 3 hf download and retry 3 pip install present
+  PASS ADDON6_SHA in the queue equals the real tar
+  PASS SHA256SUMS verifies the upload files
+  PASS upload copy of the queue equals the top-level queue
+passed checks: 47, failed checks: 0
+bash local_tests/run_queue_tests.sh all  13.26s user 11.98s system 39% cpu 1:04.04 total

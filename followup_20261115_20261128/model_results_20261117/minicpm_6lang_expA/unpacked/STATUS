@@ -1,0 +1,35 @@
+2026-11-17T06:19:31Z minicpm_6lang: queue_minicpm_6lang started
+2026-11-17T06:19:31Z minicpm_6lang: GPU idle (1 MiB used, no compute process)
+2026-11-17T06:19:46Z minicpm_6lang: network check (15s range request): huggingface.co 42.7 MB/s, download.pytorch.org 90.8 MB/s (torch download needed: yes); minimum 20 MB/s
+2026-11-17T06:19:50Z minicpm_6lang: DELETE_QWEN3_8B_CACHE=1: deleted /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct; free disk now 49G
+2026-11-17T06:19:50Z minicpm_6lang: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 53 GB free (need 44)
+2026-11-17T06:19:50Z minicpm_6lang: step setup_env started (limit 90 min)
+2026-11-17T06:26:08Z minicpm_6lang: step setup_env ok
+2026-11-17T06:26:08Z minicpm_6lang: pip install path: constrained by the earlier freeze
+2026-11-17T06:26:08Z minicpm_6lang: freeze check: packages earlier 71, now 71, identical 71 KEY package differences (0): other differences (0, report only): 
+2026-11-17T06:26:08Z minicpm_6lang: step setup_6lang started (limit 30 min)
+2026-11-17T06:26:13Z minicpm_6lang: step setup_6lang ok
+2026-11-17T06:26:13Z minicpm_6lang: step setup_6x6 started (limit 180 min)
+2026-11-17T06:26:17Z minicpm_6lang: step setup_6x6 ok
+2026-11-17T06:26:17Z minicpm_6lang: step model started (limit 120 min)
+2026-11-17T06:28:54Z minicpm_6lang: step model ok
+2026-11-17T06:28:54Z minicpm_6lang: step smoke_6x6 started (limit 40 min)
+2026-11-17T06:31:22Z minicpm_6lang: step smoke_6x6 ok
+2026-11-17T06:31:22Z minicpm_6lang: 6x6 smoke gate: passed acc 0.8889 ETA full h 11.8 []
+2026-11-17T06:31:22Z minicpm_6lang: step smoke_rel started (limit 40 min)
+2026-11-17T06:33:22Z minicpm_6lang: step smoke_rel ok
+2026-11-17T06:33:22Z minicpm_6lang: smoke gate: rel fr/ja: acc 0.7411 unparsed 0 median 0.568 s/inf ETA full 4.11 h visual tokens {'min': 576, 'max': 576, 'n': 112} | 
+2026-11-17T06:33:22Z minicpm_6lang: step smoke_expa started (limit 40 min)
+2026-11-17T06:35:30Z minicpm_6lang: step smoke_expa ok
+2026-11-17T06:35:30Z minicpm_6lang: smoke gate: expA fr/ja: acc 0.8025 unparsed 0 median 0.531 s/inf ETA full 1.26 h visual tokens {'min': 576, 'max': 576, 'n': 162} | 
+2026-11-17T06:35:30Z minicpm_6lang: step consistency started (limit 60 min)
+2026-11-17T06:41:46Z minicpm_6lang: step consistency ok
+2026-11-17T06:41:46Z minicpm_6lang: consistency: label agreement 0.9933 accuracy old 0.725 new 0.7317
+2026-11-17T06:41:47Z minicpm_6lang: packaged /workspace/queue_results/minicpm_6lang/minicpm_6lang_01_setup_smoke_consistency_20261117.tar.gz (648K)
+2026-11-17T06:41:47Z minicpm_6lang: step full_rel started (limit 420 min)
+2026-11-17T10:35:46Z minicpm_6lang: step full_rel ok
+2026-11-17T10:35:49Z minicpm_6lang: packaged /workspace/queue_results/minicpm_6lang/minicpm_6lang_02_rel_new_only_20261117.tar.gz (15M)
+2026-11-17T10:35:49Z minicpm_6lang: step full_expa started (limit 180 min)
+2026-11-17T11:53:12Z minicpm_6lang: step full_expa ok
+2026-11-17T11:53:12Z minicpm_6lang: step retry_expa started (limit 60 min)
+2026-11-17T11:57:49Z minicpm_6lang: step retry_expa ok

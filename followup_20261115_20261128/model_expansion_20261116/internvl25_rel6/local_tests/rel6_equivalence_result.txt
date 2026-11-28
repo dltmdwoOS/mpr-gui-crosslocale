@@ -1,0 +1,38 @@
+PASS canonical inference ids: 4-lang runner == 6-lang runner restricted to en/zh/th/ru  [18432 vs 18432]
+PASS every 4-lang canonical id exists in the 6-lang run
+PASS rendered_prompt (system prompt + question) identical for all shared canonical inputs  [18432/18432]
+PASS mock prediction field generated_text identical  [18432/18432]
+PASS mock prediction field parsed_generated_label identical  [18432/18432]
+PASS mock prediction field generation_correct identical  [18432/18432]
+PASS mock prediction field label_logprobs identical  [18432/18432]
+PASS mock prediction field gold_rank identical  [18432/18432]
+PASS results rows: same row order, input_id, alias and question for the 4-lang subset
+PASS experiment fingerprint differs between the 4-lang and 6-lang runs  [bd3a08cede4b vs c081bba661e9]
+PASS 6-lang canonical = 4-lang canonical + new ones, new ones all involve fr/ja  [44489 = 18432 + 26057]
+PASS canonical count after dedup = 44,489 and rows = 52,572  [44489, 52572]
+PASS results rows carry the same fields as the 4-lang rows (plus object_extraction metadata only)  [['object_extraction']]
+PASS validate_dataset: 52,572 rows, 366 items
+PASS en/zh/th/ru rows equal the 4-lang server file (sha e5aa6cd0) (ignoring ['object_extraction'])  [{"object_extraction": 23424}]
+PASS en/zh/th/ru rows equal the 4-lang generator file (sha aa403674) (ignoring ['object_extraction'])  [{}]
+PASS INFO strict equality with the server 4-lang file is NOT byte-level: rows differing only by object_extraction  [23424 rows]
+PASS new_only keeps 29,148 rows  [29148]
+PASS new_only rows == conditions_6lang_new_rows_only.jsonl line by line
+PASS new_only: every row has fr or ja as query or GUI language, no legacy-only row
+PASS new_only + legacy-only rows = all rows, disjoint
+PASS unknown subset rejected
+PASS canonical ids of new_only subset == canonical ids of all minus the 4-lang ones  [26057 vs 26057]
+PASS all 2,193 located images have the manifest sha256  [2193 images, 0 bad]
+PASS fr/ja images come from the 6-lang root, en/zh/th/ru from the 4-lang root
+PASS predict() hands the located absolute image files to the adapter (non-mock path, stub adapter)  [['ang/assets/images/2/en/freeform_en_4.png', 'ang/assets/images/2/ru/freeform_ru_4.png', 'ang/assets/images/2/fr/freeform_fr_4.png', 'ang/assets/images/2/ja/freeform_ja_4.png']]
+PASS negative: one row missing -> rejected  [Incomplete quartet: rel::2/freeform_4.png/en/en]
+PASS negative: one duplicated row -> rejected  [Missing mapping or duplicate condition: rel::2/freeform_4.png, en, zh, R]
+PASS negative: gold differs inside one pair -> rejected  [Quartet changes gold_answer: rel::2/freeform_4.png/en/en]
+PASS negative: a non-ja pair of a ja-excluded item removed -> rejected  [Missing language pair: rel::2/setting_8.png/en/fr]
+PASS negative: a language pair of an ordinary item removed -> rejected  [Missing language pair: rel::1/booking_3.jpg/en/fr]
+PASS negative: screenshot folder language differs from GUI language -> rejected  [Image language folder differs from the GUI language: assets/images/2/zh/freeform_en_4.png]
+PASS negative: ja pair present for a ja-excluded item -> rejected  [ja pair present for a ja-excluded item: rel::1/booking_3.jpg/en/ja]
+PASS negative: wrong sha lock -> rejected
+PASS verify_bundle(images=True) passes on the real tree
+PASS negative: legacy root missing -> rejected
+
+failed checks: 0

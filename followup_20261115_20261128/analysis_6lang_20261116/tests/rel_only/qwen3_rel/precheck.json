@@ -1,0 +1,114 @@
+{
+ "passed": true,
+ "n_checks": 21,
+ "n_failed": 0,
+ "checks": [
+  {
+   "name": "input: eligible condition rows (4-lang)",
+   "ok": true,
+   "detail": "got 17168 expected 17168"
+  },
+  {
+   "name": "input: condition rows (4-lang)",
+   "ok": true,
+   "detail": "got 23424 expected 23424"
+  },
+  {
+   "name": "input: dependent eligible (4-lang)",
+   "ok": true,
+   "detail": "got 3576 expected 3576"
+  },
+  {
+   "name": "input: independent eligible (4-lang)",
+   "ok": true,
+   "detail": "got 716 expected 716"
+  },
+  {
+   "name": "input: dependent excluded (4-lang)",
+   "ok": true,
+   "detail": "got 48 expected 48"
+  },
+  {
+   "name": "results[old]: input_id unique",
+   "ok": true,
+   "detail": "23424 rows"
+  },
+  {
+   "name": "results[old]: all status == success",
+   "ok": true,
+   "detail": {
+    "success": 23424
+   }
+  },
+  {
+   "name": "results[old]: (pair_id, condition) unique",
+   "ok": true,
+   "detail": "23424 unique of 23424"
+  },
+  {
+   "name": "results[old]: (pair_id, condition) set equals input set",
+   "ok": true,
+   "detail": "missing 0, unexpected 0"
+  },
+  {
+   "name": "results[old]: row count",
+   "ok": true,
+   "detail": "got 23424 expected 23424"
+  },
+  {
+   "name": "results[old]: contains no fr/ja language",
+   "ok": true,
+   "detail": ""
+  },
+  {
+   "name": "results: language/parallel_id equal input",
+   "ok": true,
+   "detail": "got 0 expected 0"
+  },
+  {
+   "name": "results: text_dependency equals input",
+   "ok": true,
+   "detail": "got 0 expected 0"
+  },
+  {
+   "name": "results: primary_analysis_eligible == eligible_without_source_adjudication == input (cross-language rows)",
+   "ok": true,
+   "detail": "got 0 expected 0"
+  },
+  {
+   "name": "results: primary_analysis / source_issue consistent (cross: eligible == not source_issue; matched: false)",
+   "ok": true,
+   "detail": "got 0 expected 0"
+  },
+  {
+   "name": "results: every pair has exactly O,R,C,F",
+   "ok": true,
+   "detail": "5856 pairs"
+  },
+  {
+   "name": "results: dependent eligible quartets (4-lang)",
+   "ok": true,
+   "detail": "got 3576 expected 3576"
+  },
+  {
+   "name": "results: dependent excluded quartets (4-lang)",
+   "ok": true,
+   "detail": "got 48 expected 48"
+  },
+  {
+   "name": "results: independent eligible quartets (4-lang)",
+   "ok": true,
+   "detail": "got 716 expected 716"
+  },
+  {
+   "name": "results: eligible condition rows (4-lang; was hard-coded 17,168)",
+   "ok": true,
+   "detail": "got 17168 expected 17168"
+  },
+  {
+   "name": "results: total condition rows (4-lang)",
+   "ok": true,
+   "detail": "got 23424 expected 23424"
+  }
+ ]
+}

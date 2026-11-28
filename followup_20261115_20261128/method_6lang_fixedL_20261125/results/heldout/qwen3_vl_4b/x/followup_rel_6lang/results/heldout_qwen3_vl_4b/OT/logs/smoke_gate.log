@@ -1,0 +1,140 @@
+{
+  "mode": "smoke",
+  "model": "qwen3_vl_4b",
+  "batch": 1,
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "batch_sizes": {
+    "1": 120
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "heldout/M_H": {
+      "correct": 26,
+      "n": 60,
+      "rate": 0.4333
+    },
+    "heldout/M_S": {
+      "correct": 22,
+      "n": 60,
+      "rate": 0.3667
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      60,
+      22
+    ],
+    "M_H": [
+      60,
+      26
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        20,
+        8,
+        0
+      ],
+      "fr": [
+        20,
+        8,
+        0
+      ],
+      "ja": [
+        20,
+        4,
+        0
+      ],
+      "ru": [
+        20,
+        11,
+        0
+      ],
+      "th": [
+        20,
+        13,
+        0
+      ],
+      "zh": [
+        20,
+        4,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        20,
+        10,
+        0
+      ],
+      "ja": [
+        20,
+        12,
+        0
+      ],
+      "ru": [
+        20,
+        7,
+        0
+      ],
+      "th": [
+        20,
+        10,
+        0
+      ],
+      "zh": [
+        20,
+        6,
+        0
+      ],
+      "en": [
+        20,
+        3,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_qwen3_vl_4b_labels.jsonl.gz",
+      "common_rows": 0,
+      "label_agreement": null,
+      "by_condition": {}
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "C": 26,
+      "B": 48,
+      "A": 18,
+      "D": 28
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2104,
+      "max": 2185,
+      "n": 120
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.4
+  },
+  "warnings": [
+    "reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.495,
+    "full_inferences": 12400,
+    "eta_full_seconds": 6142.42,
+    "eta_full_hours": 1.71
+  },
+  "problems": [],
+  "status": "passed"
+}
+WARNING: reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule

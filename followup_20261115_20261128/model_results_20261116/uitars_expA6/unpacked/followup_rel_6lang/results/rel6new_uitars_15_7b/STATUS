@@ -1,0 +1,7 @@
+2026-11-16T20:15:42Z [uitars_15_7b rel6/new_only/b1] preflight passed
+2026-11-16T20:15:42Z [uitars_15_7b rel6/new_only/b1] smoke started (--max-items 2)
+2026-11-16T20:18:17Z [uitars_15_7b rel6/new_only/b1] smoke passed
+2026-11-16T20:22:28Z [uitars_15_7b rel6/new_only/b1] preflight passed
+2026-11-16T20:22:28Z [uitars_15_7b rel6/new_only/b1] ETA check ok: ETA 8.1 h (smoke median x 26057 remaining inferences) vs step timeout 11.0 h
+2026-11-16T20:22:28Z [uitars_15_7b rel6/new_only/b1] REL fr/ja full started (26057 inferences, 29148 condition rows)
+2026-11-17T04:02:20Z [uitars_15_7b rel6/new_only/b1] REL fr/ja full done

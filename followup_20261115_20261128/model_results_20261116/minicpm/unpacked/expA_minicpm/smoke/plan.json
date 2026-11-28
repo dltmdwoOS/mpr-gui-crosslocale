@@ -1,0 +1,15 @@
+{
+  "model": "generic",
+  "pairs": 36,
+  "items": 3,
+  "inferences": 108,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 36,
+    "T": 36,
+    "R": 36
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 9,
+  "experiment_fingerprint": "79c1e4f5bbeabae62d8b1a40bd7fe31bbc9a7e4146ae488f6334ea54db0d05bd"
+}

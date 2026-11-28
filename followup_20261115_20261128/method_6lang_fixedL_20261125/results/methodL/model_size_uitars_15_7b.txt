@@ -1,0 +1,3 @@
+/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B/snapshots/683d002dd99d8f95104d31e70391a39348857f4e
+safetensors_bytes=33168747240
+architectures=['Qwen2_5_VLForConditionalGeneration'] llm=None

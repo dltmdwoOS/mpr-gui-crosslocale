@@ -1,0 +1,17 @@
+### S1 real setup in an existing repo with images and frozen file (qwen3_vl_8b)
+  PASS setup ran for real and passed; verdict OK
+  PASS check_images log: 948 images, 18960 rows
+  PASS env_check inside setup passed (qwen3 contract)
+### S2 repo without frozen file and assets: copied from the sibling repo (mpr-minicpm), every image sha256 checked
+  PASS setup passed using the sibling copy; verdict OK
+### S2b one corrupted image: setup fails (sha256), nothing else runs
+  PASS corrupted image: step setup FAILED, no model step, verdict FAILED
+  PASS the sibling repo was not modified by the copy attempts
+### S3 mpr-ivl built from scratch: clone + patches (pip offline fails as expected)
+  PASS git clone + checkout 6664400 + five patches applied (HEAD = base + 5)
+  PASS venv created; pip failed (offline) -> setup FAILED, queue verdict FAILED steps: setup_internvl35_8b, model-specific (no queue STOP)
+  PASS partial repo kept, no .rstem6_installed marker
+  PASS rerun: repo state verified by patch-id (idempotent), fails again only at pip
+### S3b non-empty directory without .git is not deleted
+  PASS refuses to clone into a non-empty dir; file kept
+passed checks: 11, failed checks: 0

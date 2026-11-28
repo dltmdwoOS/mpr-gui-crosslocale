@@ -1,0 +1,42 @@
+{
+ "schema": "method6-inputs-v1",
+ "model": "uitars_15_7b",
+ "run": "heldout_20261125",
+ "input_set": "L",
+ "condition_map": {
+  "M_S": "L-D-S",
+  "M_H": "L-D-H"
+ },
+ "created": "2026-11-26T13:50:24.802139+00:00",
+ "pairs": 6200,
+ "rows": 12400,
+ "conditions": {
+  "M_S": 6200,
+  "M_H": 6200
+ },
+ "file_sha256": "1b68da22f559ad272824d3a282e69807bddaeec3e02268d798386c83d3f92199",
+ "editor_mode": "fixed_qwen3_8b",
+ "editor": {
+  "model_id": "Qwen/Qwen3-8B",
+  "revision": "47719a242beab8f9aecc40ce3928b034dd5dd559",
+  "family": "text"
+ },
+ "edit_mock": false,
+ "edit_contract_sha256": "5f6059b7f212d0c3d9f101073067ff43f1d2c5452ef5238fc4afbe7e2ae2ce90",
+ "rewrite_files_sha256": {
+  "rewrite_L-D-S.jsonl": "df8a4a3e58bd139ce8fbee177e6d014ddb8b453133254b8da258f12e10fe855c",
+  "rewrite_L-D-H.jsonl": "5a897c8883cb0d095b9f915e648c8fc1096611534fa5e9f8969edb15fe19a76a"
+ },
+ "source_lock_sha256": "03882df4b0394a06c45a9f9009752a69618061c6605ea62988238ab0c7c65905",
+ "stats": {
+  "M_H/equals_O": 234,
+  "M_H/fallback_original": 67,
+  "M_H/no_op_no_edits": 167,
+  "M_H/partial_fallback": 2651,
+  "M_H/success": 3315,
+  "M_S/equals_O": 3310,
+  "M_S/fallback_original": 2592,
+  "M_S/no_op_no_edits": 718,
+  "M_S/success": 2890
+ }
+}

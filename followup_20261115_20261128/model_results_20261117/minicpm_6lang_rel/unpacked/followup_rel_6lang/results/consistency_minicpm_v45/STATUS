@@ -1,0 +1,2 @@
+2026-11-17T06:36:01Z [minicpm_v45 consistency/b1] consistency run started (600 inferences, batch 1)
+2026-11-17T06:41:46Z [minicpm_v45 consistency/b1] consistency check done: label agreement 0.9933 ( 596 of 600 ) accuracy old 0.725 new 0.7317

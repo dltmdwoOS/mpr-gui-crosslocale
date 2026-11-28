@@ -1,0 +1,158 @@
+# Queue flow tests, final run 2026-11-16 (run_q3_queue_tests.sh; groups run in parallel). The 'plan' section was re-run alone (fA2) after fixing a quoting error in the test itself (bash -c with a path containing spaces).
+# Not run on a server, not run with a GPU, not run with the real model; fake nvidia-smi/curl/hf/df/timeout/flock shims, mock model, offline.
+### plan: --plan prints and changes nothing
+  PASS plan lists consistency, REL, Exp A and the numbers (26,057 / 9180 / 477)
+  PASS plan states the batch sizes (REL 1, Exp A 3) and the disk budget
+  PASS plan states estimates as estimates
+  PASS plan creates no status/done/result files
+  PASS env batch/split reflected in the plan (REL 4, Exp A 1, 8532)
+  PASS bash -n on every shipped script
+  PASS REL_BATCH=9 refused
+  PASS EXPA_BATCH=2 refused
+passed checks: 8, failed checks: 0
+GROUP DONE plan
+### stubok: step order, success verdict, nothing skipped
+  PASS QUEUE_C_DONE = OK
+  PASS six stub steps ran in the order smoke_rel smoke_expa consistency full_rel full_expa retry_expa
+  PASS no waiting for any other queue (no MINICPM/QUEUE_DONE needed)
+  PASS REL smoke fails: REL full and consistency skipped, Exp A still runs
+  PASS verdict FAILED steps: smoke_rel
+  PASS status reports the failed REL smoke
+  PASS Exp A smoke fails: Exp A full/retry skipped, REL still runs
+  PASS verdict FAILED steps: smoke_expa
+  PASS consistency fails: non-fatal; REL and Exp A continue
+  PASS verdict is OK (non-fatal: consistency failed) and the exit code is 0
+  PASS REL full fails: Exp A still runs; FAILED steps: full_rel
+  PASS Exp A full fails: retry not run
+passed checks: 12, failed checks: 0
+### gpu: a process on the GPU, or memory in use -> refuses at once, nothing started
+  PASS compute process present: FAILED steps: gpu
+  PASS status names the process
+  PASS no step started
+  PASS it did not wait (finished within seconds, no 'waiting')
+  PASS GPU memory 20000 MiB in use, no listed process: FAILED steps: gpu
+  PASS control: idle GPU starts
+  PASS not an RTX 4090: FAILED steps: gpu
+  PASS 1400 MiB (below the 1500 MiB limit) does not block
+passed checks: 8, failed checks: 0
+### net: slow -> STOP; FORCE_SLOW_NET=1 continues; HTTP 404 -> warning only; unreachable -> STOP
+  PASS slow: FAILED steps: network
+  PASS MB/s in status
+  PASS nothing downloaded or set up
+  PASS FORCE_SLOW_NET=1 continues
+  PASS 404: warning, continues
+  PASS unreachable: STOP
+passed checks: 6, failed checks: 0
+### fail: retries, timeout, ETA exit 3
+  PASS 2 transient download failures, then ok (retry x3)
+  PASS 3 failures: model step FAILED, nothing after it ran
+  PASS partial cache kept
+  PASS timeout reported (step full_rel TIMEOUT)
+  PASS ETA stop (exit 3) -> FAILED steps: full_rel_eta
+  PASS ETA stop message
+  PASS Exp A ETA stop -> FAILED steps: full_expa_eta
+  PASS static: model() uses retry 3 hf download
+  PASS static: no pip install anywhere in the queue
+passed checks: 9, failed checks: 0
+### cache: kept by default; DELETE_MODEL_CACHE=1 deletes after success only
+  PASS default: cache kept on success
+  PASS DELETE_MODEL_CACHE=1: this model's cache deleted after success
+  PASS rest of the HF cache dir untouched
+  PASS DELETE_MODEL_CACHE=1 but a step failed: cache kept
+passed checks: 4, failed checks: 0
+### sigint: TERM during a step -> no QUEUE_C_DONE
+  PASS no QUEUE_C_DONE
+  PASS status says interrupted
+passed checks: 2, failed checks: 0
+### dup: second copy refuses (flock)
+  PASS second run says already running
+  PASS second run exit code 1 and it did not touch QUEUE_C_DONE
+/Users/baegihyeon/Desktop/CUAI/CUAI_하계 컨퍼런스/model_expansion_20261116/qwen3_8b_frja/local_tests/run_q3_queue_tests.sh: line 295: 45099 Terminated: 15          ( cd "$W" && W="$W" FAKE_FAIL_STEP=smoke_rel_sleep bash queue_qwen3_8b_frja.sh > "$W/out1.txt" 2>&1 )
+passed checks: 2, failed checks: 0
+GROUP DONE plan stubok gpu net fail cache sigint dup
+### real: real setup (addon + image tar) / model (offline fake cache) / smokes / consistency / REL full / Exp A full / T_retry with --mock-model, real gates, real packaging
+  PASS QUEUE_C_DONE = OK
+  PASS GPU idle line
+  PASS network line with MB/s
+  PASS setup ok
+  PASS setup log: 12 inference-code hashes + config equal the 2026-11-07 contract
+  PASS setup log: venv ok with the pinned package list
+  PASS model ok (real checks: 4 shards, byte range, Qwen3VL architecture, A-D ids 32-35)
+  PASS model log shows label ids
+  PASS image tar unpacked (729 fr/ja images)
+  PASS 6-language modules import
+  PASS bundle verify passed (conditions sha256 locked)
+  PASS preflight: config/system prompt/12 code hashes equal contract (run script)
+  PASS legacy subset check ran on the real 4-language file (not skipped)
+  PASS REL smoke gate line
+  PASS Exp A smoke gate line
+  PASS REL smoke plan: --max-items 2 -> 160 condition rows / 112 inferences (new_only)
+  PASS Exp A smoke plan: 162 inferences
+  PASS order of status lines: smoke_rel < smoke_expa < consistency < full_rel < full_expa < retry_expa
+  PASS consistency: 600 rows, own folder, agreement json present
+  PASS consistency status line (label agreement, accuracy old/new)
+  PASS REL full: 26,057 inferences / 29,148 rows, gate passed
+  PASS REL full gate lists fr and ja per language
+  PASS REL full: every batch size is 1
+  PASS Exp A full: 9,180 rows, gate passed, anchors compared with the REL run
+  PASS T_retry: 477 rows, gate passed
+  PASS addon files unpacked in repo
+  PASS results tar + sha256 + per-file list inside
+  PASS results tar sha256 file verifies
+  PASS model cache of this model KEPT after success (default)
+  PASS status says cache kept
+  PASS 4-language folder: same file list as before (no result written there)
+  PASS no results folder under followup_rel_4lang
+  PASS original runner/data/code files and the old Exp A runner byte-identical after the run
+  PASS rerun: QUEUE_C_DONE OK
+  PASS rerun: REL full already done / Exp A already done / retry already done
+  PASS rerun: no prediction added
+passed checks: 36, failed checks: 0
+GROUP DONE real
+### batch: REL_BATCH=4 (strict) / EXPA_BATCH=1 / EXPA_SPLIT=main / CC_BATCH separate; SKIP_CONSISTENCY
+  PASS QUEUE_C_DONE = OK
+  PASS consistency skipped and said so
+  PASS REL batch 4: plan batch_size 4, 26,056 rows in batches of 4 + 1 tail batch of 1 (26,057 = 4 x 6,514 + 1), gate passed
+  PASS REL batch 4: contract has strict_batch_size true
+  PASS Exp A batch 1, split main: 8,532 rows, every batch size 1, gate passed
+  PASS T_retry split main: 444 rows
+  PASS consistency folder not created when skipped
+  PASS CC_BATCH=2: consistency run used batch 2 (gate checks it) and compare json says batch size 2
+passed checks: 8, failed checks: 0
+### resume: a half-finished REL full run (cut predictions, no gate) is completed by the same command; the earlier predictions are kept
+  PASS first run OK
+  PASS second run OK
+  PASS REL full completed: 26,057 unique rows, first 9,000 lines unchanged
+  PASS gate passed again
+  PASS same folder with another batch size (smoke dir reused): refused by the fingerprint
+passed checks: 5, failed checks: 0
+GROUP DONE batch resume
+### setup: real setup()/model()/preflight must refuse a wrong repo / config / venv / model (negative cases)
+  PASS repo code differs from the 2026-11-07 contract (system_prompts.py edited): setup FAILED before any download
+  PASS no model step ran
+  PASS repo config differs from the addon config (max_pixels): the smoke step FAILED (cmp in preflight), no full run
+  PASS wrong torch version: venv check fails -> setup FAILED, nothing installed
+  PASS qwen-vl-utils missing from the venv (EXPECT_SKIP cleared): setup FAILED
+  PASS no repo: STOP before any step
+  PASS addon sha mismatch: STOP
+  PASS addon sha mismatch: nothing unpacked
+  PASS 10 GB free and no cache: STOP (need 30)
+  PASS 10 GB free but the model is already cached: continues (resume case)
+  PASS wrong safetensors size (100 bytes): model step FAILED
+  PASS MODEL_BYTES given and one byte off: model step FAILED
+  PASS MODEL_BYTES given and exact: OK
+  PASS wrong architecture in config.json: model step FAILED
+  PASS a 4-language image missing: setup does not silently continue (verify/fetch fails offline)
+  PASS control: images pre-placed (no tar) -> OK
+  PASS control: status says images will be downloaded when no tar is present
+  PASS no venv: STOP (repo)
+  PASS a corrupted 4-language image (sha256) is detected: setup FAILED
+passed checks: 19, failed checks: 0
+### imgtar: bad image tar / addon with a path outside its own files
+  PASS image tar sha mismatch: STOP
+  PASS addon with a file outside its own paths: setup FAILED
+  PASS the existing 4-language runner was NOT overwritten
+  PASS image tar with a non fr/ja path: setup FAILED
+  PASS addon whose own SHA256SUMS does not match its files (tampered script): setup FAILED
+passed checks: 5, failed checks: 0
+GROUP DONE setup imgtar

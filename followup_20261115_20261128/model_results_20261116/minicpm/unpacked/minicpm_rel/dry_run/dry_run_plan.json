@@ -1,0 +1,14 @@
+{
+  "items": 366,
+  "condition_rows": 23424,
+  "actual_inferences": 18432,
+  "batch_size": 1,
+  "planned_model_batches": 18432,
+  "reused_condition_rows": 4992,
+  "source_issue_rows": 400,
+  "items_by_dependency": {
+    "dependent": 302,
+    "independent": 64
+  },
+  "experiment_fingerprint": "e056211a3c7065ef4c98f35a176573bd09bdd138759ff856d8a7e0ca45b4b77a"
+}

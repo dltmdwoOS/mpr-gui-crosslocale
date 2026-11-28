@@ -1,0 +1,67 @@
+{
+  "raw_rows": 79020,
+  "status_counts": {
+    "success": 79020
+  },
+  "analysis_rows": 79020,
+  "semantic_items": 2195,
+  "expected_rows": 79020,
+  "dimension_item_counts": {
+    "ael": 366,
+    "ap": 366,
+    "au": 366,
+    "rel": 366,
+    "wf": 365,
+    "wi": 366
+  },
+  "parse_failures": 0,
+  "generation_scoring_disagreements": 0,
+  "generation_scoring_disagreement_rate": 0.0,
+  "top_label_ties": 740,
+  "top_label_tie_rate": 0.009364717792963807,
+  "generation_token_tiebreak_disagreements": 0,
+  "generation_token_tiebreak_disagreement_rate": 0.0,
+  "stored_disagreement_mismatches": 0,
+  "stored_correct_vs_scoring_mismatches": 0,
+  "configuration_values": {
+    "attn_implementation": [
+      "sdpa"
+    ],
+    "code_commit": [
+      "b66da60c376e53c0a20a56d870ffce185889ea8c"
+    ],
+    "input_size": [
+      "448"
+    ],
+    "model_id": [
+      "openbmb/MiniCPM-V-4_5"
+    ],
+    "model_revision": [
+      "14a2004908140699317e2109e90573c1e6323c36"
+    ],
+    "precision": [
+      "bfloat16"
+    ],
+    "processor_profile": [
+      "minicpmv_slice9_448"
+    ],
+    "processor_revision": [
+      "14a2004908140699317e2109e90573c1e6323c36"
+    ],
+    "prompt_profile": [
+      "mpr_label_only_v1"
+    ],
+    "prompt_template_version": [
+      "cross_locale_system_v1"
+    ],
+    "run_id": [
+      "cross-locale-a21ffa060202"
+    ],
+    "system_prompt_mode": [
+      "english_fixed"
+    ],
+    "vision_token_limit": [
+      "640"
+    ]
+  }
+}

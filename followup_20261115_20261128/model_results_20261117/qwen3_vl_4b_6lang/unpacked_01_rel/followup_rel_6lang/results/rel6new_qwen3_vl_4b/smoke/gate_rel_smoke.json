@@ -1,0 +1,130 @@
+{
+  "kind": "rel",
+  "mode": "smoke",
+  "expected_rows": 112,
+  "rows": 112,
+  "statuses": {
+    "success": 112
+  },
+  "batch_sizes": {
+    "1": 112
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "by_condition(n,correct,unparsed)": {
+    "O": [
+      40,
+      28,
+      0
+    ],
+    "R": [
+      18,
+      7,
+      0
+    ],
+    "C": [
+      36,
+      25,
+      0
+    ],
+    "F": [
+      18,
+      7,
+      0
+    ]
+  },
+  "note": "REL rows are deduplicated inferences (conditions with identical prompts share one row)",
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        12,
+        6,
+        0
+      ],
+      "fr": [
+        32,
+        14,
+        0
+      ],
+      "ja": [
+        32,
+        25,
+        0
+      ],
+      "ru": [
+        12,
+        6,
+        0
+      ],
+      "th": [
+        12,
+        6,
+        0
+      ],
+      "zh": [
+        12,
+        10,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        32,
+        15,
+        0
+      ],
+      "ja": [
+        32,
+        24,
+        0
+      ],
+      "en": [
+        12,
+        6,
+        0
+      ],
+      "ru": [
+        12,
+        6,
+        0
+      ],
+      "th": [
+        12,
+        7,
+        0
+      ],
+      "zh": [
+        12,
+        9,
+        0
+      ]
+    }
+  },
+  "model_key": "qwen3_vl_4b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 72,
+      "B": 29,
+      "C": 6,
+      "D": 5
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2091,
+      "max": 2144,
+      "n": 112
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.5982
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.585,
+    "full_inferences": 26057,
+    "eta_full_seconds": 15252.67,
+    "eta_full_hours": 4.24
+  },
+  "problems": [],
+  "status": "passed"
+}

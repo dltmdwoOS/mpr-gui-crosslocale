@@ -1,0 +1,23 @@
+{
+  "languages": [
+    "en",
+    "zh",
+    "th",
+    "ru",
+    "fr",
+    "ja"
+  ],
+  "languages_subset": "all",
+  "items": 2,
+  "condition_rows": 288,
+  "actual_inferences": 192,
+  "batch_size": 1,
+  "planned_model_batches": 192,
+  "reused_condition_rows": 96,
+  "source_issue_rows": 0,
+  "items_by_dependency": {
+    "dependent": 1,
+    "independent": 1
+  },
+  "experiment_fingerprint": "3fa40107357b1c9f5faa199b0aac24c1ee6f7728c8e6ba357b4b70b1f227b92f"
+}

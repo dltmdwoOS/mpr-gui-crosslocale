@@ -1,0 +1,3 @@
+/workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B/snapshots/e9e4c0dc1db56bfab10458671519b7fa3dd29463
+safetensors_bytes=16150800432
+architectures=['InternVLChatModel'] llm=['InternLM2ForCausalLM']

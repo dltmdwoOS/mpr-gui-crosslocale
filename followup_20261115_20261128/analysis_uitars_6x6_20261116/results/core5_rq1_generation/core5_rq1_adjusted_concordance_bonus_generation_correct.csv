@@ -1,0 +1,2 @@
+estimate,conf.low,conf.high,nsim,estimand,outcome,contrast
+0.030057213420446347,0.02482882591282759,0.03529454150130964,2000,item-marginal standardized probability difference,generation_correct,matched_minus_counterfactual_mismatch

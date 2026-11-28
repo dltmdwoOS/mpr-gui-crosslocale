@@ -1,0 +1,644 @@
+{
+ "what": "Qwen3-VL-8B REL re-run of old 4-language canonical inferences on the new server vs the earlier 4090 run (report only)",
+ "subset_ids_sha256_of_list": "5adc8bfd30de9a3fcbc3db11b1f5fa76f29bbf9661308906b5966f617a78568a",
+ "subset_seed": 20261116,
+ "n_subset": 600,
+ "n_success_new": 600,
+ "n_missing_or_failed_new": 0,
+ "old_run": {
+  "batch_size": 4,
+  "experiment_fingerprint": "4b9bd340dcba8ca556e0110b0683570c578d6a3e03790b44e126b394c822ec5d",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "software_versions": {
+   "python": "3.12.15",
+   "platform": "Linux-6.8.0-142-generic-x86_64-with-glibc2.39",
+   "torch": "2.9.1+cu130",
+   "transformers": "4.57.6",
+   "accelerate": "1.15.0",
+   "qwen-vl-utils": "0.0.14",
+   "torchvision": "0.24.1+cu130",
+   "timm": "1.0.31",
+   "protobuf": "6.33.6",
+   "sentencepiece": "0.2.0",
+   "flash-attn": null
+  },
+  "median_inference_runtime_ms": 587.9504999999999
+ },
+ "new_run": {
+  "batch_sizes": {
+   "4": 600
+  },
+  "experiment_fingerprint": "f3b39792bc01073dd82c3d34d414a59ebff0b0a9ea8a1db693eede5c04a218ad",
+  "gpu": "NVIDIA GeForce RTX 4090",
+  "software_versions": {
+   "python": "3.12.3",
+   "platform": "Linux-5.15.0-177-generic-x86_64-with-glibc2.39",
+   "torch": "2.9.1+cu130",
+   "transformers": "4.57.6",
+   "accelerate": "1.15.0",
+   "qwen-vl-utils": "0.0.14",
+   "torchvision": "0.24.1+cu130",
+   "timm": "1.0.31",
+   "protobuf": "6.33.6",
+   "sentencepiece": "0.2.0",
+   "flash-attn": null
+  },
+  "median_inference_runtime_ms": 603.2925
+ },
+ "overall": {
+  "same_label": 595,
+  "label_agreement": 0.9917,
+  "same_scored_label": 595,
+  "same_correctness": 596,
+  "old_accuracy": 0.785,
+  "new_accuracy": 0.785,
+  "new_parse_failures": 0,
+  "mean_abs_gold_probability_diff": 0.00357,
+  "max_abs_gold_probability_diff": 0.1086
+ },
+ "by_condition": {
+  "C": {
+   "n": 136,
+   "same_label": 134,
+   "label_agreement": 0.9853,
+   "same_correctness": 134,
+   "old_accuracy": 0.7132,
+   "new_accuracy": 0.7132
+  },
+  "F": {
+   "n": 140,
+   "same_label": 139,
+   "label_agreement": 0.9929,
+   "same_correctness": 139,
+   "old_accuracy": 0.8143,
+   "new_accuracy": 0.8214
+  },
+  "O": {
+   "n": 185,
+   "same_label": 183,
+   "label_agreement": 0.9892,
+   "same_correctness": 184,
+   "old_accuracy": 0.7784,
+   "new_accuracy": 0.773
+  },
+  "R": {
+   "n": 139,
+   "same_label": 139,
+   "label_agreement": 1.0,
+   "same_correctness": 139,
+   "old_accuracy": 0.8345,
+   "new_accuracy": 0.8345
+  }
+ },
+ "by_language_pair(query->gui)": {
+  "en->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "en->ru": {
+   "n": 48,
+   "same_label": 47,
+   "label_agreement": 0.9792,
+   "same_correctness": 48,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.75
+  },
+  "en->th": {
+   "n": 48,
+   "same_label": 48,
+   "label_agreement": 1.0,
+   "same_correctness": 48,
+   "old_accuracy": 0.625,
+   "new_accuracy": 0.625
+  },
+  "en->zh": {
+   "n": 46,
+   "same_label": 46,
+   "label_agreement": 1.0,
+   "same_correctness": 46,
+   "old_accuracy": 0.8696,
+   "new_accuracy": 0.8696
+  },
+  "ru->en": {
+   "n": 46,
+   "same_label": 46,
+   "label_agreement": 1.0,
+   "same_correctness": 46,
+   "old_accuracy": 0.8478,
+   "new_accuracy": 0.8478
+  },
+  "ru->ru": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.8182
+  },
+  "ru->th": {
+   "n": 44,
+   "same_label": 44,
+   "label_agreement": 1.0,
+   "same_correctness": 44,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "ru->zh": {
+   "n": 47,
+   "same_label": 47,
+   "label_agreement": 1.0,
+   "same_correctness": 47,
+   "old_accuracy": 0.7447,
+   "new_accuracy": 0.7447
+  },
+  "th->en": {
+   "n": 46,
+   "same_label": 45,
+   "label_agreement": 0.9783,
+   "same_correctness": 45,
+   "old_accuracy": 0.8696,
+   "new_accuracy": 0.8913
+  },
+  "th->ru": {
+   "n": 46,
+   "same_label": 45,
+   "label_agreement": 0.9783,
+   "same_correctness": 45,
+   "old_accuracy": 0.7609,
+   "new_accuracy": 0.7391
+  },
+  "th->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.75
+  },
+  "th->zh": {
+   "n": 46,
+   "same_label": 45,
+   "label_agreement": 0.9783,
+   "same_correctness": 45,
+   "old_accuracy": 0.8043,
+   "new_accuracy": 0.8261
+  },
+  "zh->en": {
+   "n": 46,
+   "same_label": 46,
+   "label_agreement": 1.0,
+   "same_correctness": 46,
+   "old_accuracy": 0.8478,
+   "new_accuracy": 0.8478
+  },
+  "zh->ru": {
+   "n": 46,
+   "same_label": 45,
+   "label_agreement": 0.9783,
+   "same_correctness": 45,
+   "old_accuracy": 0.8261,
+   "new_accuracy": 0.8043
+  },
+  "zh->th": {
+   "n": 46,
+   "same_label": 46,
+   "label_agreement": 1.0,
+   "same_correctness": 46,
+   "old_accuracy": 0.7174,
+   "new_accuracy": 0.7174
+  },
+  "zh->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 1.0,
+   "new_accuracy": 1.0
+  }
+ },
+ "by_condition_and_language_pair": {
+  "C en->ru": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "C en->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.25,
+   "new_accuracy": 0.25
+  },
+  "C en->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "C ru->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.8182
+  },
+  "C ru->th": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.4545,
+   "new_accuracy": 0.4545
+  },
+  "C ru->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.6364,
+   "new_accuracy": 0.6364
+  },
+  "C th->en": {
+   "n": 11,
+   "same_label": 10,
+   "label_agreement": 0.9091,
+   "same_correctness": 10,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.9091
+  },
+  "C th->ru": {
+   "n": 12,
+   "same_label": 11,
+   "label_agreement": 0.9167,
+   "same_correctness": 11,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.6667
+  },
+  "C th->zh": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "C zh->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 1.0,
+   "new_accuracy": 1.0
+  },
+  "C zh->ru": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.8182
+  },
+  "C zh->th": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.6364,
+   "new_accuracy": 0.6364
+  },
+  "F en->ru": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.9167,
+   "new_accuracy": 0.9167
+  },
+  "F en->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.6667,
+   "new_accuracy": 0.6667
+  },
+  "F en->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.8182
+  },
+  "F ru->en": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.75
+  },
+  "F ru->th": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.9091,
+   "new_accuracy": 0.9091
+  },
+  "F ru->zh": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "F th->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 1.0,
+   "new_accuracy": 1.0
+  },
+  "F th->ru": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "F th->zh": {
+   "n": 12,
+   "same_label": 11,
+   "label_agreement": 0.9167,
+   "same_correctness": 11,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.8333
+  },
+  "F zh->en": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.75
+  },
+  "F zh->ru": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "F zh->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "O en->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "O en->ru": {
+   "n": 12,
+   "same_label": 11,
+   "label_agreement": 0.9167,
+   "same_correctness": 12,
+   "old_accuracy": 0.5833,
+   "new_accuracy": 0.5833
+  },
+  "O en->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.6667,
+   "new_accuracy": 0.6667
+  },
+  "O en->zh": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.9167,
+   "new_accuracy": 0.9167
+  },
+  "O ru->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.9091,
+   "new_accuracy": 0.9091
+  },
+  "O ru->ru": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.8182
+  },
+  "O ru->th": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "O ru->zh": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.6667,
+   "new_accuracy": 0.6667
+  },
+  "O th->en": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "O th->ru": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.6667,
+   "new_accuracy": 0.6667
+  },
+  "O th->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.75
+  },
+  "O th->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 1.0,
+   "new_accuracy": 1.0
+  },
+  "O zh->en": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.9167,
+   "new_accuracy": 0.9167
+  },
+  "O zh->ru": {
+   "n": 12,
+   "same_label": 11,
+   "label_agreement": 0.9167,
+   "same_correctness": 11,
+   "old_accuracy": 0.75,
+   "new_accuracy": 0.6667
+  },
+  "O zh->th": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.5455,
+   "new_accuracy": 0.5455
+  },
+  "O zh->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 1.0,
+   "new_accuracy": 1.0
+  },
+  "R en->ru": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.6667,
+   "new_accuracy": 0.6667
+  },
+  "R en->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.9167,
+   "new_accuracy": 0.9167
+  },
+  "R en->zh": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 1.0,
+   "new_accuracy": 1.0
+  },
+  "R ru->en": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.9167,
+   "new_accuracy": 0.9167
+  },
+  "R ru->th": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.8182,
+   "new_accuracy": 0.8182
+  },
+  "R ru->zh": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "R th->en": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  },
+  "R th->ru": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.9091,
+   "new_accuracy": 0.9091
+  },
+  "R th->zh": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.6364,
+   "new_accuracy": 0.6364
+  },
+  "R zh->en": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.7273,
+   "new_accuracy": 0.7273
+  },
+  "R zh->ru": {
+   "n": 11,
+   "same_label": 11,
+   "label_agreement": 1.0,
+   "same_correctness": 11,
+   "old_accuracy": 0.9091,
+   "new_accuracy": 0.9091
+  },
+  "R zh->th": {
+   "n": 12,
+   "same_label": 12,
+   "label_agreement": 1.0,
+   "same_correctness": 12,
+   "old_accuracy": 0.8333,
+   "new_accuracy": 0.8333
+  }
+ },
+ "question_text_mismatches_vs_earlier_prompt": [],
+ "context": "Earlier measurement on the old server (queue_results/batch1_check_qwen3_8b/batch1_vs_batch4.json): batch 1 vs batch 4 gave label agreement 0.9866 on 672 O/R rows (663 same); so about 1-2 % differences are expected from batch size and kernels alone.",
+ "note": "Report only. Agreement below about 0.90 would point to a data, image or environment difference and should be looked at before the fr/ja results are interpreted."
+}

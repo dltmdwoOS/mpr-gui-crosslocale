@@ -1,0 +1,31 @@
+{
+ "rows": 6200,
+ "items": 208,
+ "directions": 30,
+ "images": 1243,
+ "images_by_gui": {
+  "fr": 207,
+  "ja": 205,
+  "ru": 208,
+  "th": 207,
+  "zh": 208,
+  "en": 208
+ },
+ "pilot_items": [
+  "rel::1/booking_2.jpg",
+  "rel::3/music_6.jpg",
+  "rel::5/camera_8.jpg",
+  "rel::5/message_6.jpg"
+ ],
+ "pilot_pairs": 120,
+ "sha256": {
+  "heldout_inputs.jsonl": "d8fc94786a77b9e647dc9a978db7364963b0548a137e043ef44306ce1d658945",
+  "heldout_labels_PRIVATE.jsonl": "172d65b6b6db685d6470ffca4502d30146449b350a35f97a1489a9cc3d7c6908",
+  "heldout_pilot_pairs.txt": "316e6c6695e35abc47d97a8279299a209e6dbfc5a28cc6c0fa719974fbdd40e4",
+  "heldout_ocr_images.txt": "1e2aa35b74b93699179510bbff8af22b69d20ba20ab48d493329a816cb779a0c"
+ },
+ "source": {
+  "pairs_new": "7f4705e555d790b8c70a68209efc6a5392c07fb158cf3c8b4b896d9bde8698d0",
+  "conditions_6lang": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed"
+ }
+}

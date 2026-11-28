@@ -1,0 +1,15 @@
+2026-11-19T20:18:50Z method6: queue_method6 started; models: internvl35_8b
+2026-11-19T20:18:50Z method6: GPU idle (0 MiB, no compute process)
+2026-11-19T20:18:55Z method6: network check (15s): huggingface.co 89.9 MB/s; minimum 20 MB/s
+2026-11-19T20:18:57Z method6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 18 GB free; image tar: 1
+2026-11-19T20:18:57Z method6: === internvl35_8b: OpenGVLab/InternVL3_5-8B @ 9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79 (repo mpr-ivl, batch 1) ===
+2026-11-19T20:18:57Z method6: step setup_internvl35_8b started (limit 90 min)
+2026-11-19T20:19:02Z method6: step setup_internvl35_8b ok
+2026-11-19T20:19:02Z method6: step model_internvl35_8b started (limit 150 min)
+2026-11-19T20:19:08Z method6: step model_internvl35_8b ok
+2026-11-19T20:19:08Z method6: step smoke_internvl35_8b started (limit 40 min)
+2026-11-19T20:21:06Z method6: step smoke_internvl35_8b ok
+2026-11-19T20:21:06Z method6: smoke gate: internvl35_8b method6 smoke: acc by condition {'M_S': 0.533, 'M_H': 0.567} unparsed 0 median 0.811 s/inf ETA full 2.14 h visual tokens {'min': 2304, 'max': 2304, 'n': 120} prompt tokens {'min': 2412, 'max': 2511, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 14 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 14 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-19T20:21:06Z method6: step full_internvl35_8b started (limit 480 min)
+2026-11-19T22:22:49Z method6: step full_internvl35_8b ok
+2026-11-19T22:22:49Z method6: complete gate: internvl35_8b method6 full: acc by condition {'M_S': 0.718, 'M_H': 0.693} unparsed 0 median 0.78 s/inf ETA full 2.05 h visual tokens {'min': 1792, 'max': 2304, 'n': 9480} prompt tokens {'min': 1881, 'max': 2514, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 3717 rows, acc now None earlier None | 

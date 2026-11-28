@@ -1,0 +1,7 @@
+<p>모든 실험은 아래처럼 한 번의 입력과 한 글자의 출력으로 이루어집니다. 바뀌는 것은 ③의 질문과 보기 문구뿐이고, ① 지시와 ② 화면은 조건과 상관없이 같습니다.</p>
+<div class="chat">
+  <div class="msg sys"><div class="who">① 시스템 지시 (모든 언어·조건에서 영어로 고정)</div><div class="txt">You are a GUI reasoning assistant. Inspect the GUI image and answer the multiple-choice question. Respond with exactly one label: A, B, C, or D.</div></div>
+  <div class="msg user"><div class="who">② 화면 이미지 + ③ 질문과 보기 (조건에 따라 바뀜)</div><div class="txt">[중국어 알람 화면 이미지]<br>In relation to the 'Ringtone' element visible on this interface, which element is positioned directly below it? A: Mon to Fri B: Once C: Custom D: Default ringtone<br><br>Respond with exactly one label: A, B, C, or D.</div></div>
+  <div class="msg ai"><div class="who">④ 모델 출력 → 채점</div><div class="txt">B   <span class="ko">← 정답 B와 비교해 맞음/틀림만 기록</span></div></div>
+</div>
+<p class="small">출처: analysis_qwen3_20261108/raw/full_6x6.jsonl의 system_prompt, full_rel_predictions.jsonl의 rendered_prompt(rel::3/clock_5.jpg, 영어 질문 × 중국어 화면, O 조건). 모델마다 대화 형식 토큰만 다르고 문구는 같습니다.</p>

@@ -1,0 +1,7 @@
+2026-11-19T18:51:49Z [method6 qwen3_vl_8b] preflight passed
+2026-11-19T18:51:49Z [method6 qwen3_vl_8b] smoke started (--max-items 2 = 120 inferences)
+2026-11-19T18:53:27Z [method6 qwen3_vl_8b] smoke passed
+2026-11-19T18:53:33Z [method6 qwen3_vl_8b] preflight passed
+2026-11-19T18:53:33Z [method6 qwen3_vl_8b] ETA check ok: ETA 1.7 h (smoke median x 9480 remaining inferences) vs step timeout 8.0 h
+2026-11-19T18:53:33Z [method6 qwen3_vl_8b] full started (9,480 inferences)
+2026-11-19T20:36:08Z [method6 qwen3_vl_8b] full done

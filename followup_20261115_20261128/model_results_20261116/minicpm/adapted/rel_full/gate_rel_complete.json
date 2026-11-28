@@ -1,0 +1,116 @@
+{
+  "kind": "rel",
+  "mode": "complete",
+  "planned_inferences": 18432,
+  "predictions": 18432,
+  "statuses": {
+    "success": 18432
+  },
+  "parse_failures": 0,
+  "unparsed_fraction": 0.0,
+  "visual_token_count": {
+    "min": 576,
+    "mean": 576.9,
+    "max": 640
+  },
+  "prompt_token_count_max": 907,
+  "label_scoring_methods": {
+    "next_token_single_label": 18432
+  },
+  "generation_scoring_disagreement_rate": 0.0,
+  "median_inference_ms": 492.945,
+  "eta_hours_full_rel_at_median": 2.52,
+  "eta_hours_full_expA_at_median": 0.78,
+  "eta_full_seconds": 9085.96,
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 6016,
+      "C": 4282,
+      "B": 6052,
+      "D": 2082
+    },
+    "median_abcd_mass": 0.9999,
+    "visual_token_count": {
+      "min": 576,
+      "max": 640,
+      "n": 18432
+    },
+    "prompt_token_count": {
+      "min": 689,
+      "max": 907,
+      "n": 18432
+    },
+    "accuracy": 0.7242
+  },
+  "warnings": [],
+  "primary_descriptive_summary": {
+    "dependent": {
+      "complete_unflagged_mismatch_quartets": 3576,
+      "items": 301,
+      "generation_accuracy": {
+        "O": 0.697986577181208,
+        "R": 0.7374161073825504,
+        "C": 0.6778523489932886,
+        "F": 0.727069351230425
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": 3.942953020134228,
+          "errors_corrected": 372,
+          "errors_introduced": 231
+        },
+        "F-C": {
+          "difference_pp": 4.921700223713646,
+          "errors_corrected": 412,
+          "errors_introduced": 236
+        },
+        "C-O": {
+          "difference_pp": -2.0134228187919465,
+          "errors_corrected": 278,
+          "errors_introduced": 350
+        },
+        "F-R": {
+          "difference_pp": -1.034675615212528,
+          "errors_corrected": 253,
+          "errors_introduced": 290
+        }
+      },
+      "interaction_pp": 0.9787472035794109
+    },
+    "independent": {
+      "complete_unflagged_mismatch_quartets": 716,
+      "items": 63,
+      "generation_accuracy": {
+        "O": 0.7849162011173184,
+        "R": 0.7807262569832403,
+        "C": 0.7918994413407822,
+        "F": 0.8016759776536313
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": -0.41899441340782123,
+          "errors_corrected": 15,
+          "errors_introduced": 18
+        },
+        "F-C": {
+          "difference_pp": 0.9776536312849162,
+          "errors_corrected": 14,
+          "errors_introduced": 7
+        },
+        "C-O": {
+          "difference_pp": 0.6983240223463687,
+          "errors_corrected": 45,
+          "errors_introduced": 40
+        },
+        "F-R": {
+          "difference_pp": 2.094972067039106,
+          "errors_corrected": 50,
+          "errors_introduced": 35
+        }
+      },
+      "interaction_pp": 1.3966480446927276
+    }
+  },
+  "problems": [],
+  "status": "passed"
+}

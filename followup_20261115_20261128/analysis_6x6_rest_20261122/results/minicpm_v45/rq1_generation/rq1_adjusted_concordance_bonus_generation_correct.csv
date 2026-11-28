@@ -1,0 +1,2 @@
+estimate,conf.low,conf.high,nsim,estimand,outcome,interpretation
+0.014002945162939508,0.009283951002908842,0.018735802986790423,2000,item-marginal standardized probability difference,generation_correct,"Average diagonal-cell probability bonus beyond additive query/GUI effects, integrated over the fitted item-difficulty distribution"

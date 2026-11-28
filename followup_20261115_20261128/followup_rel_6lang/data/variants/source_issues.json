@@ -1,0 +1,54 @@
+[
+  {
+    "parallel_id": "rel::1/booking_3.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Hotel name and rating differ from other locales; check screenshot-equivalent referent."
+  },
+  {
+    "parallel_id": "rel::3/settings_6.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "App vault is paired with 桌面布局 (home screen layout); semantic correspondence needs adjudication."
+  },
+  {
+    "parallel_id": "rel::2/home_9.png",
+    "languages": [
+      "th"
+    ],
+    "reason": "Do Not Disturb option is paired with ไม่ได้เล่นอยู่ (Not Playing)."
+  },
+  {
+    "parallel_id": "rel::3/map_1.jpg",
+    "languages": [
+      "en",
+      "zh",
+      "th",
+      "ru"
+    ],
+    "reason": "Home / 通勤 / เริ่ม / Регулярно do not denote a straightforward translation-equivalent label."
+  },
+  {
+    "parallel_id": "rel::5/record_3.jpg",
+    "languages": [
+      "ru"
+    ],
+    "reason": "Standard recording 2 vs Standard recording 1; verify intended screen instance."
+  },
+  {
+    "parallel_id": "rel::4/Youtube_1.jpg",
+    "languages": [
+      "th"
+    ],
+    "reason": "Your videos is paired with liked videos in the Thai option."
+  },
+  {
+    "parallel_id": "rel::6/health_3.jpg",
+    "languages": [
+      "th"
+    ],
+    "reason": "Thai A-D are Sat/Sun/Mon/Tue; other locales use Mon/Tue/Wed/Thu. Thai screenshot confirms shifted weekday labels. Cross-locale A-D cannot be assumed semantically aligned."
+  }
+]

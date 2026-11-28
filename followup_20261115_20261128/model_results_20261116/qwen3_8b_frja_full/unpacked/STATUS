@@ -1,0 +1,23 @@
+2026-11-16T08:35:58Z qwen3_frja: queue_qwen3_8b_frja started (REL batch 4, Exp A batch 3, consistency batch 4, Exp A split main)
+2026-11-16T08:35:58Z qwen3_frja: GPU idle (1 MiB used, no compute process)
+2026-11-16T08:36:08Z qwen3_frja: network check (15s range request): huggingface.co 84.3 MB/s, download.pytorch.org 90.3 MB/s; minimum 20 MB/s (huggingface.co decides)
+2026-11-16T08:36:09Z qwen3_frja: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 54 GB free
+2026-11-16T08:36:09Z qwen3_frja: step setup started (limit 90 min)
+2026-11-16T08:36:19Z qwen3_frja: step setup ok
+2026-11-16T08:36:19Z qwen3_frja: step model started (limit 120 min)
+2026-11-16T08:38:57Z qwen3_frja: step model ok
+2026-11-16T08:38:57Z qwen3_frja: step smoke_rel started (limit 40 min)
+2026-11-16T08:41:09Z qwen3_frja: step smoke_rel ok
+2026-11-16T08:41:09Z qwen3_frja: smoke gate: rel fr/ja: acc 0.5893 unparsed 0 median 0.705 s/inf ETA full 5.1 h prompt tokens {'min': 2091, 'max': 2144, 'n': 112} | 
+2026-11-16T08:41:09Z qwen3_frja: step smoke_expa started (limit 40 min)
+2026-11-16T08:43:35Z qwen3_frja: step smoke_expa ok
+2026-11-16T08:43:35Z qwen3_frja: smoke gate: expA fr/ja: acc 0.6296 unparsed 0 median 0.66 s/inf ETA full 1.56 h prompt tokens {'min': 2091, 'max': 2211, 'n': 162} | 
+2026-11-16T08:43:35Z qwen3_frja: step consistency started (limit 60 min)
+2026-11-16T08:50:49Z qwen3_frja: step consistency ok
+2026-11-16T08:50:49Z qwen3_frja: consistency: label agreement 0.9917 accuracy old 0.785 new 0.785
+2026-11-16T08:50:49Z qwen3_frja: step full_rel started (limit 480 min)
+2026-11-16T13:26:18Z qwen3_frja: step full_rel ok
+2026-11-16T13:26:18Z qwen3_frja: step full_expa started (limit 180 min)
+2026-11-16T14:58:10Z qwen3_frja: step full_expa ok
+2026-11-16T14:58:10Z qwen3_frja: step retry_expa started (limit 60 min)
+2026-11-16T15:03:23Z qwen3_frja: step retry_expa ok

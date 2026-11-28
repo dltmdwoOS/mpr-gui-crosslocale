@@ -1,0 +1,169 @@
+/workspace/mpr-minicpm/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py:647: FutureWarning: The image_processor_class argument is deprecated and will be removed in v4.42. Please use `slow_image_processor_class`, or `fast_image_processor_class` instead
+  warnings.warn(
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+`torch_dtype` is deprecated! Use `dtype` instead!
+Loading checkpoint shards:   0%|          | 0/4 [00:00<?, ?it/s]Loading checkpoint shards: 100%|██████████| 4/4 [00:00<00:00, 48.21it/s]
+REL O/R/C/F (gpu, batch=1):   0%|          | 0/80 [00:00<?, ?it/s]REL O/R/C/F (gpu, batch=1):   1%|▏         | 1/80 [00:01<01:26,  1.09s/it]REL O/R/C/F (gpu, batch=1):   2%|▎         | 2/80 [00:01<01:00,  1.29it/s]REL O/R/C/F (gpu, batch=1):   4%|▍         | 3/80 [00:02<00:51,  1.49it/s]REL O/R/C/F (gpu, batch=1):   5%|▌         | 4/80 [00:02<00:47,  1.62it/s]REL O/R/C/F (gpu, batch=1):   6%|▋         | 5/80 [00:03<00:43,  1.71it/s]REL O/R/C/F (gpu, batch=1):   8%|▊         | 6/80 [00:03<00:42,  1.75it/s]REL O/R/C/F (gpu, batch=1):   9%|▉         | 7/80 [00:04<00:41,  1.78it/s]REL O/R/C/F (gpu, batch=1):  10%|█         | 8/80 [00:04<00:40,  1.79it/s]REL O/R/C/F (gpu, batch=1):  11%|█▏        | 9/80 [00:05<00:39,  1.79it/s]REL O/R/C/F (gpu, batch=1):  12%|█▎        | 10/80 [00:06<00:39,  1.79it/s]REL O/R/C/F (gpu, batch=1):  14%|█▍        | 11/80 [00:06<00:38,  1.79it/s]REL O/R/C/F (gpu, batch=1):  15%|█▌        | 12/80 [00:07<00:37,  1.79it/s]REL O/R/C/F (gpu, batch=1):  16%|█▋        | 13/80 [00:07<00:36,  1.82it/s]REL O/R/C/F (gpu, batch=1):  18%|█▊        | 14/80 [00:08<00:36,  1.82it/s]REL O/R/C/F (gpu, batch=1):  19%|█▉        | 15/80 [00:08<00:35,  1.84it/s]REL O/R/C/F (gpu, batch=1):  20%|██        | 16/80 [00:09<00:34,  1.85it/s]REL O/R/C/F (gpu, batch=1):  21%|██▏       | 17/80 [00:09<00:33,  1.87it/s]REL O/R/C/F (gpu, batch=1):  22%|██▎       | 18/80 [00:10<00:32,  1.88it/s]REL O/R/C/F (gpu, batch=1):  24%|██▍       | 19/80 [00:10<00:32,  1.89it/s]REL O/R/C/F (gpu, batch=1):  25%|██▌       | 20/80 [00:11<00:31,  1.89it/s]REL O/R/C/F (gpu, batch=1):  26%|██▋       | 21/80 [00:11<00:31,  1.88it/s]REL O/R/C/F (gpu, batch=1):  28%|██▊       | 22/80 [00:12<00:30,  1.89it/s]REL O/R/C/F (gpu, batch=1):  29%|██▉       | 23/80 [00:12<00:30,  1.87it/s]REL O/R/C/F (gpu, batch=1):  30%|███       | 24/80 [00:13<00:29,  1.88it/s]REL O/R/C/F (gpu, batch=1):  31%|███▏      | 25/80 [00:14<00:29,  1.87it/s]REL O/R/C/F (gpu, batch=1):  32%|███▎      | 26/80 [00:14<00:28,  1.88it/s]REL O/R/C/F (gpu, batch=1):  34%|███▍      | 27/80 [00:15<00:28,  1.88it/s]REL O/R/C/F (gpu, batch=1):  35%|███▌      | 28/80 [00:15<00:27,  1.88it/s]REL O/R/C/F (gpu, batch=1):  36%|███▋      | 29/80 [00:16<00:27,  1.88it/s]REL O/R/C/F (gpu, batch=1):  38%|███▊      | 30/80 [00:16<00:26,  1.88it/s]REL O/R/C/F (gpu, batch=1):  39%|███▉      | 31/80 [00:17<00:25,  1.88it/s]REL O/R/C/F (gpu, batch=1):  40%|████      | 32/80 [00:17<00:25,  1.89it/s]REL O/R/C/F (gpu, batch=1):  41%|████▏     | 33/80 [00:18<00:24,  1.89it/s]REL O/R/C/F (gpu, batch=1):  42%|████▎     | 34/80 [00:18<00:24,  1.87it/s]REL O/R/C/F (gpu, batch=1):  44%|████▍     | 35/80 [00:19<00:24,  1.87it/s]REL O/R/C/F (gpu, batch=1):  45%|████▌     | 36/80 [00:19<00:23,  1.88it/s]REL O/R/C/F (gpu, batch=1):  46%|████▋     | 37/80 [00:20<00:22,  1.88it/s]REL O/R/C/F (gpu, batch=1):  48%|████▊     | 38/80 [00:20<00:22,  1.88it/s]REL O/R/C/F (gpu, batch=1):  49%|████▉     | 39/80 [00:21<00:21,  1.89it/s]REL O/R/C/F (gpu, batch=1):  50%|█████     | 40/80 [00:22<00:21,  1.88it/s]REL O/R/C/F (gpu, batch=1):  51%|█████▏    | 41/80 [00:22<00:20,  1.89it/s]REL O/R/C/F (gpu, batch=1):  52%|█████▎    | 42/80 [00:23<00:20,  1.89it/s]REL O/R/C/F (gpu, batch=1):  54%|█████▍    | 43/80 [00:23<00:19,  1.89it/s]REL O/R/C/F (gpu, batch=1):  55%|█████▌    | 44/80 [00:24<00:19,  1.89it/s]REL O/R/C/F (gpu, batch=1):  56%|█████▋    | 45/80 [00:24<00:18,  1.89it/s]REL O/R/C/F (gpu, batch=1):  57%|█████▊    | 46/80 [00:25<00:17,  1.89it/s]REL O/R/C/F (gpu, batch=1):  59%|█████▉    | 47/80 [00:25<00:17,  1.89it/s]REL O/R/C/F (gpu, batch=1):  60%|██████    | 48/80 [00:26<00:16,  1.90it/s]REL O/R/C/F (gpu, batch=1):  61%|██████▏   | 49/80 [00:26<00:16,  1.89it/s]REL O/R/C/F (gpu, batch=1):  62%|██████▎   | 50/80 [00:27<00:16,  1.87it/s]REL O/R/C/F (gpu, batch=1):  64%|██████▍   | 51/80 [00:27<00:15,  1.88it/s]REL O/R/C/F (gpu, batch=1):  65%|██████▌   | 52/80 [00:28<00:14,  1.88it/s]REL O/R/C/F (gpu, batch=1):  66%|██████▋   | 53/80 [00:28<00:13,  1.94it/s]REL O/R/C/F (gpu, batch=1):  68%|██████▊   | 54/80 [00:29<00:13,  1.98it/s]REL O/R/C/F (gpu, batch=1):  69%|██████▉   | 55/80 [00:29<00:12,  2.01it/s]REL O/R/C/F (gpu, batch=1):  70%|███████   | 56/80 [00:30<00:11,  2.04it/s]REL O/R/C/F (gpu, batch=1):  71%|███████▏  | 57/80 [00:30<00:11,  2.05it/s]REL O/R/C/F (gpu, batch=1):  72%|███████▎  | 58/80 [00:31<00:10,  2.07it/s]REL O/R/C/F (gpu, batch=1):  74%|███████▍  | 59/80 [00:31<00:10,  2.08it/s]REL O/R/C/F (gpu, batch=1):  75%|███████▌  | 60/80 [00:32<00:09,  2.08it/s]REL O/R/C/F (gpu, batch=1):  76%|███████▋  | 61/80 [00:32<00:09,  2.08it/s]REL O/R/C/F (gpu, batch=1):  78%|███████▊  | 62/80 [00:33<00:08,  2.09it/s]REL O/R/C/F (gpu, batch=1):  79%|███████▉  | 63/80 [00:33<00:08,  2.09it/s]REL O/R/C/F (gpu, batch=1):  80%|████████  | 64/80 [00:34<00:07,  2.09it/s]REL O/R/C/F (gpu, batch=1):  81%|████████▏ | 65/80 [00:34<00:07,  2.09it/s]REL O/R/C/F (gpu, batch=1):  82%|████████▎ | 66/80 [00:35<00:06,  2.09it/s]REL O/R/C/F (gpu, batch=1):  84%|████████▍ | 67/80 [00:35<00:06,  2.10it/s]REL O/R/C/F (gpu, batch=1):  85%|████████▌ | 68/80 [00:36<00:05,  2.10it/s]REL O/R/C/F (gpu, batch=1):  86%|████████▋ | 69/80 [00:36<00:05,  2.09it/s]REL O/R/C/F (gpu, batch=1):  88%|████████▊ | 70/80 [00:36<00:04,  2.09it/s]REL O/R/C/F (gpu, batch=1):  89%|████████▉ | 71/80 [00:37<00:04,  2.07it/s]REL O/R/C/F (gpu, batch=1):  90%|█████████ | 72/80 [00:37<00:03,  2.09it/s]REL O/R/C/F (gpu, batch=1):  91%|█████████▏| 73/80 [00:38<00:03,  2.09it/s]REL O/R/C/F (gpu, batch=1):  92%|█████████▎| 74/80 [00:38<00:02,  2.09it/s]REL O/R/C/F (gpu, batch=1):  94%|█████████▍| 75/80 [00:39<00:02,  2.09it/s]REL O/R/C/F (gpu, batch=1):  95%|█████████▌| 76/80 [00:39<00:01,  2.09it/s]REL O/R/C/F (gpu, batch=1):  96%|█████████▋| 77/80 [00:40<00:01,  2.10it/s]REL O/R/C/F (gpu, batch=1):  98%|█████████▊| 78/80 [00:40<00:00,  2.10it/s]REL O/R/C/F (gpu, batch=1):  99%|█████████▉| 79/80 [00:41<00:00,  2.10it/s]REL O/R/C/F (gpu, batch=1): 100%|██████████| 80/80 [00:41<00:00,  2.10it/s]REL O/R/C/F (gpu, batch=1): 100%|██████████| 80/80 [00:41<00:00,  1.92it/s]
+{
+  "outcome": "generation_correct",
+  "batch_size": 1,
+  "execution_mode": "gpu",
+  "condition_rows": 128,
+  "statuses": {
+    "success": 128
+  },
+  "actual_successful_inferences": 80,
+  "source_issue_rows": 0,
+  "parse_failures": 0,
+  "primary_descriptive_summary": {
+    "dependent": {
+      "complete_unflagged_mismatch_quartets": 12,
+      "items": 1,
+      "generation_accuracy": {
+        "O": 0.8333333333333334,
+        "R": 0.5833333333333334,
+        "C": 0.8333333333333334,
+        "F": 0.5
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": -25.0,
+          "errors_corrected": 1,
+          "errors_introduced": 4
+        },
+        "F-C": {
+          "difference_pp": -33.333333333333336,
+          "errors_corrected": 2,
+          "errors_introduced": 6
+        },
+        "C-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 2,
+          "errors_introduced": 2
+        },
+        "F-R": {
+          "difference_pp": -8.333333333333334,
+          "errors_corrected": 2,
+          "errors_introduced": 3
+        }
+      },
+      "interaction_pp": -8.333333333333337
+    },
+    "independent": {
+      "complete_unflagged_mismatch_quartets": 12,
+      "items": 1,
+      "generation_accuracy": {
+        "O": 1.0,
+        "R": 1.0,
+        "C": 1.0,
+        "F": 1.0
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "F-C": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "C-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "F-R": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        }
+      },
+      "interaction_pp": 0.0
+    }
+  },
+  "note": "Unadjusted descriptive estimates; no independent-sample inference or CI. Failures exclude the entire quartet; unparseable generated labels count as wrong."
+}
+REL O/R/C/F (gpu, batch=1): 0it [00:00, ?it/s]REL O/R/C/F (gpu, batch=1): 0it [00:00, ?it/s]
+{
+  "outcome": "generation_correct",
+  "batch_size": 1,
+  "execution_mode": "gpu",
+  "condition_rows": 128,
+  "statuses": {
+    "success": 128
+  },
+  "actual_successful_inferences": 80,
+  "source_issue_rows": 0,
+  "parse_failures": 0,
+  "primary_descriptive_summary": {
+    "dependent": {
+      "complete_unflagged_mismatch_quartets": 12,
+      "items": 1,
+      "generation_accuracy": {
+        "O": 0.8333333333333334,
+        "R": 0.5833333333333334,
+        "C": 0.8333333333333334,
+        "F": 0.5
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": -25.0,
+          "errors_corrected": 1,
+          "errors_introduced": 4
+        },
+        "F-C": {
+          "difference_pp": -33.333333333333336,
+          "errors_corrected": 2,
+          "errors_introduced": 6
+        },
+        "C-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 2,
+          "errors_introduced": 2
+        },
+        "F-R": {
+          "difference_pp": -8.333333333333334,
+          "errors_corrected": 2,
+          "errors_introduced": 3
+        }
+      },
+      "interaction_pp": -8.333333333333337
+    },
+    "independent": {
+      "complete_unflagged_mismatch_quartets": 12,
+      "items": 1,
+      "generation_accuracy": {
+        "O": 1.0,
+        "R": 1.0,
+        "C": 1.0,
+        "F": 1.0
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "F-C": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "C-O": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        },
+        "F-R": {
+          "difference_pp": 0.0,
+          "errors_corrected": 0,
+          "errors_introduced": 0
+        }
+      },
+      "interaction_pp": 0.0
+    }
+  },
+  "note": "Unadjusted descriptive estimates; no independent-sample inference or CI. Failures exclude the entire quartet; unparseable generated labels count as wrong."
+}

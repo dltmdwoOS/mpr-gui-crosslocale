@@ -1,0 +1,52 @@
+build_method6_conditions.py: OK
+build_methodL_conditions.py: OK
+check_method6_gate.py: OK
+check_sanity_shared.py: OK
+contracts/ref_internvl25_expA_20261114.json: OK
+contracts/ref_internvl35_4b_expA_20261117.json: OK
+contracts/ref_internvl35_rel_20261109.json: OK
+contracts/ref_minicpm_rel_20261116.json: OK
+contracts/ref_qwen3_4b_expA_20261117.json: OK
+contracts/ref_qwen3_rel_20261107.json: OK
+contracts/ref_uitars_rel_20261114.json: OK
+env_check_method6.py: OK
+inputs/internvl25_8b/method6_conditions.jsonl: OK
+inputs/internvl25_8b/method6_lock.json: OK
+inputs/internvl35_4b/method6_conditions.jsonl: OK
+inputs/internvl35_4b/method6_lock.json: OK
+inputs/internvl35_8b/method6_conditions.jsonl: OK
+inputs/internvl35_8b/method6_lock.json: OK
+inputs/minicpm_v45/method6_conditions.jsonl: OK
+inputs/minicpm_v45/method6_lock.json: OK
+inputs/qwen3_vl_4b/method6_conditions.jsonl: OK
+inputs/qwen3_vl_4b/method6_lock.json: OK
+inputs/qwen3_vl_8b/method6_conditions.jsonl: OK
+inputs/qwen3_vl_8b/method6_lock.json: OK
+inputs/uitars_15_7b/method6_conditions.jsonl: OK
+inputs/uitars_15_7b/method6_lock.json: OK
+models/internvl2_5_8b.yaml: OK
+models/internvl3_5_4b_4090.yaml: OK
+models/internvl3_5_8b_4090.yaml: OK
+models/minicpm_v4_5_8b_4090.yaml: OK
+models/qwen3_vl_4b_4090_channels_last.yaml: OK
+models/qwen3_vl_8b_4090_channels_last.yaml: OK
+models/uitars_1_5_7b_4090.yaml: OK
+reference/rstem6_internvl25_8b_labels.jsonl.gz: OK
+reference/rstem6_internvl35_4b_labels.jsonl.gz: OK
+reference/rstem6_internvl35_8b_labels.jsonl.gz: OK
+reference/rstem6_minicpm_v45_labels.jsonl.gz: OK
+reference/rstem6_qwen3_vl_4b_labels.jsonl.gz: OK
+reference/rstem6_qwen3_vl_8b_labels.jsonl.gz: OK
+reference/rstem6_uitars_15_7b_labels.jsonl.gz: OK
+run_method6.py: OK
+run_method6.sh: OK
+source/rstem6_conditions.jsonl: OK
+source/rstem6_lock.json: OK
+frozen file copied from /workspace/mpr-gui-crosslocale
+image check failed (FileNotFoundError: [Errno 2] No such file or directory: '/workspace/mpr-minicpm/followup_rel_6lang/assets/images/1/fr/booking_fr_8.jpg'); copying missing images from sibling repos / tar
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+  "rows": 9480,
+  "images_checked": 948,
+  "status": "ok"
+model config, system prompt, inference-code hashes and package versions equal the earlier run of minicpm_v45

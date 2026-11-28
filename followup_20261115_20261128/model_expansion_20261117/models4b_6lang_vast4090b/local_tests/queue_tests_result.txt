@@ -1,0 +1,143 @@
+### plan
+  PASS plan: order, REL 26,057, Exp A 8,532 / 444, 79,020, strict true, wait rule
+  PASS plan labels estimates and states disk budget and failure rule
+  PASS plan creates no status/done/result files
+  PASS ONLY keeps the fixed order
+  PASS bash -n on every script
+  PASS python files compile
+  PASS upload copy of the queue equals the script and the addon sha in it matches the tar
+passed checks: 7, failed checks: 0
+
+### stub flow, failure rule
+  PASS all succeed: DONE OK, 17 steps in the planned order
+  PASS per model: 01_rel, 02_expA, 03_6x6 packages with sha256 + per-file lists; COMPLETE; final package
+  PASS final status lists both models with a+b ok and 6x6 ok
+  PASS status lines name 6x6 as the unchanged queue_6x6.sh step
+  PASS rerun: parts a+b of COMPLETE models skipped, 6x6 complete skipped, DONE OK
+  PASS SKIP_6X6=1: no six steps, caches kept with KEEP_MODEL_CACHE=1
+  PASS SKIP_6X6=1 without KEEP: caches deleted after parts a+b
+  PASS ONLY_6X6=1: only six steps
+  PASS model 1 cache kept for its 6x6 until its 6x6 (stub does not delete): both caches present at the end with 80 GB free
+  PASS 25 GB free < 20+10: the cache of model 1 is removed before model 2's download; status says so
+  PASS 15 GB free (< 20): STOP disk before the first download, environmental
+  PASS Qwen REL full fails: Exp A still runs for it, PARTIAL REL package, no COMPLETE, InternVL runs, its 6x6 runs
+  PASS status says 'continuing'
+  PASS final line shows ab_FAILED for qwen with rel=failed
+  PASS InternVL REL smoke fails: REL full skipped, Exp A runs, 6x6 of both still runs
+  PASS Qwen model step fails (download/check): that model stops (no smoke), InternVL runs; Qwen 6x6 still attempted
+  PASS ETA stop (exit 3) on InternVL REL: model-specific, listed with _eta, queue continues
+  PASS timeout of a full step: reported, queue continues
+  PASS Qwen 6x6 incomplete: model-specific, InternVL 6x6 still runs, PARTIAL 6x6 sha list, verdict names it
+  PASS six_setup fails (repo state / data differs): no six_run for that model, DONE lists six_setup_..., qwen 6x6 done before
+  PASS a+b gates already passed on disk: no setup/model/smoke/full steps, packaging only, COMPLETE, 6x6 runs
+  PASS REL gate passed earlier: REL steps skipped with a status line, Exp A runs, REL package still written
+  PASS setup of InternVL fails (identity/venv): queue STOPS, no 6x6 for anyone, qwen had finished a+b
+  PASS CUDA fatal error text in a step log: queue STOPS (InternVL not started), final package still written
+  PASS failed step leaves the GPU busy: environment re-check STOPS before any 6x6
+  PASS CUDA text in the 6x6 step: queue STOPS before the InternVL 6x6
+  PASS Qwen repo without venv: STOP repo for qwen3_vl_4b, queue ends (environmental), nothing else started
+  PASS duplicate start refused (already running), DONE untouched
+local_tests/run_b3_queue_tests.sh: line 66: 28588 Terminated: 15          ( cd "$W" && W="$W" FAKE_SLEEP="smoke_expa:qwen3_vl_4b" bash queue_b3_4b.sh > out1.txt 2>&1 )
+local_tests/run_b3_queue_tests.sh: line 21: 28768 Terminated: 15          ( cd "$W" && W="$W" FAKE_SLEEP="smoke_expa:qwen3_vl_4b" bash queue_b3_4b.sh > out1.txt 2>&1 )
+  PASS SIGTERM: status says interrupted, no QUEUE_B3_DONE
+passed checks: 29, failed checks: 0
+
+### wait for QUEUE_B2_DONE + idle GPU
+  PASS QUEUE_B2_DONE absent: waits (>= 4 s), then runs everything, status says it waited
+  PASS nothing ran before the file appeared (no step line before 'wait over')
+  PASS DONE exists but GPU busy (20,000 MiB): waits until it is free
+  PASS DONE exists but a queue_b2 process still runs: waits for it
+  PASS DONE never appears: STOP wait after the limit, nothing started
+  PASS B2 verdict FAILED: still starts (any content), content is logged
+  PASS NO_WAIT=1 starts without QUEUE_B2_DONE
+  PASS --plan never waits and writes nothing
+passed checks: 8, failed checks: 0
+
+### guards
+  PASS NO_WAIT=1 + GPU process: refused, nothing started
+  PASS NO_WAIT=1 + GPU memory used: refused
+  PASS not a 4090: refused
+  PASS NO_WAIT=1 + another queue script running: refused (others), nothing started
+  PASS slow network: STOP network, nothing started
+  PASS FORCE_SLOW_NET=1 continues
+  PASS HTTP 404 on the test URL: warning only
+  PASS addon sha mismatch: STOP addon, nothing started, before any waiting
+  PASS addon missing: STOP addon
+  PASS queue_6x6.sh with a different sha256: STOP addon (the 6x6 queue must be the unchanged file)
+  PASS image tar with a wrong sha256: STOP addon
+  PASS static: no pip install, no git checkout/reset/clean, no rm -rf outside the queue's own cache/stage paths
+  PASS static: nothing is written under followup_rel_4lang/results except the 6x6 result folder named by queue_6x6.sh
+passed checks: 13, failed checks: 0
+
+### counts from the real local data (dry-run, no model)
+  PASS qwen3_vl_4b REL new_only dry-run: 26,057 inferences, 29,148 condition rows, 366 items, languages en zh th ru fr ja, batch 1
+  PASS qwen3_vl_4b Exp A main dry-run: 2,844 pairs x O/T/R = 8,532 (2,844 each), batch 1
+  PASS qwen3_vl_4b Exp A T_retry dry-run: 148 pairs x O/T_retry/R = 444 (148 each)
+  PASS internvl35_4b REL new_only dry-run: 26,057 inferences, 29,148 condition rows, 366 items, languages en zh th ru fr ja, batch 1
+  PASS internvl35_4b Exp A main dry-run: 2,844 pairs x O/T/R = 8,532 (2,844 each), batch 1
+  PASS internvl35_4b Exp A T_retry dry-run: 148 pairs x O/T_retry/R = 444 (148 each)
+  PASS qwen3_vl_4b 6x6 dry-run: 79,020 unique input ids, 2,195 semantic items, ID-list sha256 = the 8B 6x6 runs (22ac60aa...)
+  PASS internvl35_4b 6x6 dry-run: 79,020 unique input ids, 2,195 semantic items, ID-list sha256 = the 8B 6x6 runs (22ac60aa...)
+dry-run plan: input_ids 79020 unique 79020 semantic_items 2195
+plan ids sha256 22ac60aa9b02a10ddc840e8e1a2d44c0bac4c3015678e9ff42b0a072ecd7b4c8
+dry-run plan: input_ids 79020 unique 79020 semantic_items 2195
+plan ids sha256 22ac60aa9b02a10ddc840e8e1a2d44c0bac4c3015678e9ff42b0a072ecd7b4c8
+passed checks: 8, failed checks: 0
+
+### real flow, two models (mock model, real queue_6x6.sh with Q6_TEST=1)
+  PASS QUEUE_B3_DONE = OK
+  PASS network, GPU and wait lines in the status
+  PASS qwen3_vl_4b: packages 01_rel, 02_expA (+ 03_6x6 files), sha256 checks, per-file lists, COMPLETE
+  PASS qwen3_vl_4b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS qwen3_vl_4b: env check equals the earlier 4-language contracts
+  PASS qwen3_vl_4b: REL new_only 26,057 gate passed (rows 26,057), batch 1, strict true, 29,148 rows
+  PASS qwen3_vl_4b: Exp A 8,532 and T_retry 444 gates passed; batch 1, strict true; anchor check vs own REL run ran (8,532-row O/R pairs = 5,688)
+  PASS qwen3_vl_4b: 6x6 gate passed, 79,020 rows, COMPLETE by queue_6x6.sh, tar linked into the b3 package folder
+  PASS qwen3_vl_4b: model cache deleted after success (by queue_6x6.sh)
+  PASS qwen3_vl_4b: 4-language folder file list unchanged and originals byte-identical
+  PASS qwen3_vl_4b: files of the B2 addon already in the repo were NOT touched (sha256 unchanged)
+  PASS internvl35_4b: packages 01_rel, 02_expA (+ 03_6x6 files), sha256 checks, per-file lists, COMPLETE
+  PASS internvl35_4b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS internvl35_4b: env check equals the earlier 4-language contracts
+  PASS internvl35_4b: REL new_only 26,057 gate passed (rows 26,057), batch 1, strict true, 29,148 rows
+  PASS internvl35_4b: Exp A 8,532 and T_retry 444 gates passed; batch 1, strict true; anchor check vs own REL run ran (8,532-row O/R pairs = 5,688)
+  PASS internvl35_4b: 6x6 gate passed, 79,020 rows, COMPLETE by queue_6x6.sh, tar linked into the b3 package folder
+  PASS internvl35_4b: model cache deleted after success (by queue_6x6.sh)
+  PASS internvl35_4b: 4-language folder file list unchanged and originals byte-identical
+  PASS internvl35_4b: files of the B2 addon already in the repo were NOT touched (sha256 unchanged)
+  PASS result folders: exactly the new ones (rel6new_, expA6_) per model, nothing in the 4-language tree except 6x6_<key>
+  PASS InternVL repo got the 6x6 raw data as a link to the Qwen repo data (verified: HF c1edb808, manifest 4dd919fc)
+  PASS 6x6 setup log: Qwen data reused (verified in place), no download
+  PASS final package contains the sha list of every package
+  PASS rerun of one model without COMPLETE: gates passed on disk -> packaging only, no new predictions, 6x6 resumes, DONE OK
+passed checks: 25, failed checks: 0
+
+### resume after a cut
+  PASS completed: 26,057 unique rows, the first 9,000 lines unchanged, DONE OK
+passed checks: 1, failed checks: 0
+
+### real setup / model / 6x6 negatives (ONLY=internvl35_4b unless noted, SKIP_6X6=1 unless noted)
+  PASS an existing server file differs from the addon version: setup refuses to overwrite, queue STOPS before any download
+  PASS repo inference code differs from the earlier run: setup FAILED before any download
+  PASS wrong torch version: setup FAILED, nothing installed
+  PASS qwen-vl-utils missing from the venv (not skipped): setup FAILED for qwen3_vl_4b
+  PASS Qwen3-VL-4B safetensors not exactly 8,875,719,344 bytes: model step FAILED
+  PASS InternVL3.5-4B safetensors outside 8.0-10.5 GB: model step FAILED
+  PASS tokenizer without the expected A-D ids / unusable: model step FAILED
+  PASS missing 4-language image (offline): setup FAILED
+  PASS corrupted fr image (sha256): setup FAILED
+  PASS InternVL repo without venv: STOP repo for internvl35_4b after qwen finished a+b; no 6x6 (environmental)
+  PASS b3 addon file on the server modified after an earlier unpack (config yaml): refused (differs / SHA256SUMS)
+passed checks: 11, failed checks: 0
+
+### 6x6 guards (ONLY_6X6=1, real queue_6x6.sh, Q6_TEST=1)
+  PASS 6x6 only: both models complete with the 79,020 gate, DONE OK, a+b folders untouched (no results dirs of 6lang)
+  PASS the real 6x6 smoke gate and the dry-run plan were run for each model
+  PASS Qwen repo HEAD is not 6664400: six_setup refuses (no git checkout -f), queue_6x6.sh not started for it; InternVL 6x6 still runs
+  PASS InternVL repo has only 4 of the 5 patches: six_setup refuses (nothing reset by us), Qwen 6x6 completes
+  PASS existing 6x6 raw data with another HF revision: six_setup refuses (nothing downloaded, nothing deleted)
+  PASS a manifest image is empty/missing: refused at the full check (verify after fn_setup / before)
+  PASS no 6x6 data anywhere: setup says it downloads (2.6 GB); queue_6x6.sh (test download = copy) completes, manifest rebuilt with the right sha
+  PASS 6x6 data absent and less than 8 GB free: six_setup stops before queue_6x6.sh
+passed checks: 8, failed checks: 0
+

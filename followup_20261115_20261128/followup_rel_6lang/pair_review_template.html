@@ -1,0 +1,75 @@
+<!doctype html>
+<html lang="ko"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
+<title>6개 언어 조합 · 추출 검수</title>
+<style>
+*{box-sizing:border-box}body{font:15px/1.65 system-ui,sans-serif;margin:0;background:#f2f5f8;color:#203047}header,main{max-width:1400px;margin:auto;padding:24px}h1{font-size:28px;margin:0}h2{font-size:20px;overflow-wrap:anywhere}h3{margin:0 0 8px}p{margin:8px 0}button,select,input,textarea{font:inherit;padding:8px;border:1px solid #a9b7c7;border-radius:5px;background:white;color:inherit}button{cursor:pointer}button:hover{background:#e8efff}label{display:inline-flex;gap:6px;align-items:center}.filters,.actions{display:flex;gap:10px;flex-wrap:wrap;margin-top:14px}.actions label{display:block;max-width:100%}.actions input[type=file]{display:block;width:320px;max-width:100%}.panel{background:white;border:1px solid #cbd5e1;border-radius:10px;padding:20px;margin:16px 0}.muted{color:#59677a}.banner{background:#e5eefc;padding:12px;border-radius:6px}.cols{display:grid;grid-template-columns:1fr 1fr;gap:22px}.side{min-width:0}mark{background:#fff0af;border-radius:3px;padding:1px 2px}.field{overflow-wrap:anywhere;border-bottom:1px solid #eee;padding:8px 0}.refs{font-size:13px;color:#456080}table{border-collapse:collapse;width:100%}td,th{border:1px solid #d7dfe8;padding:6px;text-align:left}.images img{max-width:100%;max-height:850px;object-fit:contain}.images a{display:block}textarea{display:block;width:100%;min-height:95px;margin-top:10px}.tag{padding:3px 8px;border-radius:4px;background:#e9edf3;font-size:13px;display:inline-block}.error{color:#a32c28}.pagination{display:flex;align-items:center;gap:12px}#message{min-height:24px;color:#17613d}details{margin:12px 0}pre{white-space:pre-wrap;overflow-wrap:anywhere}#record-list{max-height:200px;overflow:auto}.list-item{display:block;width:100%;text-align:left;margin:3px 0}.notice{border-left:4px solid #b95b23;padding-left:12px}@media(max-width:760px){.cols{grid-template-columns:1fr}header,main{padding:14px}}
+</style></head><body>
+<header><h1>6개 언어 조합 · 추출 검수</h1>
+<p>우선순위 1·2만 포함하며 역방향은 같은 기록으로 병합했습니다. <strong>개수는 질문·보기의 참조 표현 출현 횟수</strong>이며, 화면의 실제 객체 총수는 아닙니다.</p>
+<p class="banner">Codex의 1차 판정과 근거가 포함되어 있습니다. <b>pass는 명시된 검수 범위에서의 통과</b>이며 사람의 최종 승인이나 정답·스크린샷 전체 검증을 뜻하지 않습니다. 수동 판정은 별도로 저장됩니다.</p>
+<div class="filters">
+<label>언어 조합 <select id="pair"><option value="">전체 6개</option><option>en-zh</option><option>en-th</option><option>en-ru</option><option>zh-th</option><option>zh-ru</option><option>th-ru</option></select></label>
+<label>유형 <select id="dependency"><option value="">전체</option><option>dependent</option><option>independent</option></select></label>
+<label>우선순위 <select id="priority"><option value="">1·2 전체</option><option value="1">1</option><option value="2">2</option></select></label>
+<label>현재 판정 <select id="status"><option value="">전체</option><option>pass</option><option>extraction_error</option><option>alignment_error</option><option>source_issue</option><option>unreviewed</option><option>stale</option></select></label>
+<label>수동 판정 <select id="manual-filter"><option value="">전체</option><option value="pending">미입력</option><option value="done">입력 완료</option></select></label>
+<label>샘플 검색 <input id="search" placeholder="예: note_2"></label></div>
+<div class="actions"><button id="export">수동 판정 JSON 저장</button><button id="export-all">전체 근거 JSON 저장</button><label>판정 불러오기 <input id="import" type="file" accept=".json"></label></div>
+<p class="muted">수동 판정은 이 브라우저에 자동 보관됩니다. 다른 컴퓨터로 옮기거나 파일을 공유할 때는 JSON 저장을 누르세요. 원본 데이터가 바뀐 판정은 가져오지 않습니다.</p>
+<div id="message" role="status" aria-live="polite"></div><div id="summary"></div>
+</header><main>
+<div class="pagination"><button id="prev">이전</button><span id="position"></span><button id="next">다음</button></div>
+<details><summary>필터 결과 목록</summary><div id="record-list"></div></details><div id="card"></div>
+</main>
+<script type="application/json" id="data">__REVIEW_DATA__</script>
+<script>
+'use strict';
+const DATA=JSON.parse(document.getElementById('data').textContent), rows=DATA.records;
+const statuses=['pass','extraction_error','alignment_error','source_issue'];
+const labels={pass:'pass · 통과',extraction_error:'extraction_error · 추출 오류',alignment_error:'alignment_error · 대응 오류',source_issue:'source_issue · 원문·화면 문제'};
+const $=id=>document.getElementById(id), esc=s=>String(s??'').replace(/[&<>"']/g,c=>({'&':'&amp;','<':'&lt;','>':'&gt;','"':'&quot;',"'":'&#39;'}[c]));
+const storageKey='cuai-pair-review-manual-v1';let manual={}, filtered=[], index=0;
+function message(t){$('message').textContent=t}
+function validEdit(e,r){return e && e.source_fingerprint===r.source_fingerprint && statuses.includes(e.status) && typeof e.note==='string' && e.note.trim() && typeof e.reviewer==='string' && e.reviewer.trim()}
+try{const saved=JSON.parse(localStorage.getItem(storageKey)||'{}'); for(const r of rows)if(validEdit(saved[r.review_id],r))manual[r.review_id]=saved[r.review_id]}catch(e){message('브라우저 자동 보관을 읽지 못했습니다. JSON 저장을 이용하세요.')}
+function persist(){try{const all=JSON.parse(localStorage.getItem(storageKey)||'{}');Object.assign(all,manual);localStorage.setItem(storageKey,JSON.stringify(all));return true}catch(e){message('자동 보관 실패. 수동 판정 JSON 저장을 누르세요.');return false}}
+function current(r){return manual[r.review_id]?.status || r.assistant_review?.status || r.review_state}
+function updateFilter(){
+ filtered=rows.filter(r=>(!$('pair').value||r.language_pair===$('pair').value)&&(!$('dependency').value||r.text_dependency===$('dependency').value)&&(!$('priority').value||String(r.review_priority)===$('priority').value)&&(!$('status').value||current(r)===$('status').value)&&(!$('manual-filter').value||Boolean(manual[r.review_id])===($('manual-filter').value==='done'))&&r.parallel_id.toLowerCase().includes($('search').value.toLowerCase()));
+ index=Math.min(index,Math.max(0,filtered.length-1));render();
+}
+function fieldHtml(side,f){const text=side.fields[f],ss=side.extraction.mentions.filter(m=>m.field===f).sort((a,b)=>a.start-b.start);let html='',p=0; // Python offsets are Unicode code points, not JS UTF-16 indices.
+ const chars=Array.from(text);for(const s of ss){html+=esc(chars.slice(p,s.start).join(''))+'<mark title="'+esc(s.ref_id)+'">'+esc(chars.slice(s.start,s.end).join(''))+'</mark>';p=s.end}html+=esc(chars.slice(p).join(''));
+ return '<div class="field"><b>'+esc(f)+'</b> '+html+'<div class="refs">'+(ss.map(s=>esc(s.ref_id)+' = '+esc(s.text)).join(' · ')||'추출 구간 없음')+'</div></div>';
+}
+function render(){
+ const manualCount=rows.filter(r=>manual[r.review_id]).length;
+ $('summary').textContent=`대상 ${rows.length}건 · 필터 결과 ${filtered.length}건 · 수동 판정 ${manualCount}건 · 우선순위 3 제외`;
+ $('position').textContent=filtered.length?`${index+1} / ${filtered.length}`:'0 / 0';$('prev').disabled=index===0;$('next').disabled=index>=filtered.length-1;
+ $('record-list').innerHTML=filtered.map((r,i)=>`<button class="list-item" data-index="${i}">${esc(r.language_pair)} · P${r.review_priority} · ${esc(r.parallel_id)} · ${esc(current(r))}</button>`).join('');
+ if(!filtered.length){$('card').innerHTML='<p class="panel">조건에 맞는 기록이 없습니다.</p>';return}
+ const r=filtered[index],a=r.assistant_review,m=manual[r.review_id];
+ const countRows=['reference_occurrence_count','unique_reference_text_count','raw_quote_count'].map((k,i)=>'<tr><th>'+['추출 출현 횟수','서로 다른 표기 수','원시 따옴표 수'][i]+'</th>'+r.languages.map(l=>'<td>'+r.sides[l].extraction[k]+'</td>').join('')+'</tr>').join('');
+ const imageCols=r.languages.map(l=>`<section><h3>${esc(l)}</h3><a href="../../${esc(r.sides[l].image_path)}" target="_blank" rel="noopener"><img src="../../${esc(r.sides[l].image_path)}" alt="${esc(l)} 원본 화면" loading="lazy"></a><p class="image-error error" hidden>이미지 파일이 없습니다. assets/images 폴더를 준비하거나 fetch_images.py로 내려받으세요.</p></section>`).join('');
+ $('card').innerHTML=`<article class="panel"><h2>${esc(r.parallel_id)}</h2><p><span class="tag">${esc(r.language_pair)}</span> <span class="tag">${esc(r.text_dependency)}</span> <span class="tag">우선순위 ${r.review_priority}</span> · 현재 ${esc(current(r))}</p>
+ <p class="muted">자동 탐지: ${esc(r.review_flags.join(', '))} · 양방향 레코드 ${r.merged_direction_ids.length}개 병합</p>
+ <section class="banner"><b>Codex 1차 판정: ${esc(a?.status||r.review_state)}</b><p>${esc(a?.reason||'유효한 검수 결과가 없습니다. 원본 변경 여부를 확인하세요.')}</p>${a?`<p>권장 조치: ${esc(a.recommended_action)}</p><p>확신도: ${esc(a.confidence)} · 화면 확인: ${esc(a.visual_evidence?.length?a.visual_evidence.map(v=>v.language).join(', ')+' (관련 영역 대조)':'미실시 — 원문·추출 대응 검수')}</p>`:''}</section>
+ <table><thead><tr><th>기록 항목</th>${r.languages.map(l=>'<th>'+esc(l)+'</th>').join('')}</tr></thead><tbody>${countRows}</tbody></table>
+ <div class="cols">${r.languages.map(l=>`<section class="side"><h3>${esc(l)} 원문·추출 표현</h3>${['question_stem','A','B','C','D'].map(f=>fieldHtml(r.sides[l],f)).join('')}</section>`).join('')}</div>
+ <details id="screens"><summary>양쪽 스크린샷 대조 (클릭하면 원본 크기)</summary><div class="cols images">${imageCols}</div></details>
+ <section class="panel"><h3>사람의 수동 판정</h3><p class="muted">자동 판정을 확인한 뒤 판정·검수자·근거를 입력하세요. Codex 판정은 별도로 유지됩니다.</p>
+ <label>판정 <select id="manual-status"><option value="">미입력</option>${statuses.map(s=>'<option value="'+s+'" '+(m?.status===s?'selected':'')+'>'+esc(labels[s])+'</option>').join('')}</select></label>
+ <label>검수자 <input id="reviewer" value="${esc(m?.reviewer||'')}" placeholder="이름 또는 검수자 ID"></label>
+ <textarea id="manual-note" aria-label="판정 근거" placeholder="판정 근거를 입력하세요">${esc(m?.note||'')}</textarea><p><button id="save-manual">이 판정 저장</button></p></section>
+ <details><summary>출처·검수 범위</summary><p>검토 필드: question_stem, A, B, C, D. 관련 화면 확인 기록이 있어도 모든 문자·정답을 검증한 것은 아닙니다.</p><p>원본 fingerprint: ${esc(r.source_fingerprint)}</p><pre>${esc(JSON.stringify({merged_direction_ids:r.merged_direction_ids,source_issues:r.source_issues,assistant_review:a},null,2))}</pre></details></article>`;
+ $('card').querySelectorAll('img').forEach(img=>{img.onerror=()=>img.parentElement.nextElementSibling.hidden=false;if(img.complete&&!img.naturalWidth)img.onerror()});
+ $('save-manual').onclick=()=>{const s=$('manual-status').value,n=$('manual-note').value.trim(),v=$('reviewer').value.trim();if(!statuses.includes(s)||!n||!v){message('판정, 검수자, 근거를 모두 입력하세요.');return}manual[r.review_id]={review_id:r.review_id,source_fingerprint:r.source_fingerprint,status:s,note:n,reviewer:v,reviewer_type:'human',updated_at:new Date().toISOString()};const ok=persist();updateFilter();if(ok)message('이 브라우저에 판정을 저장했습니다. 공유하려면 JSON 저장을 누르세요.')};
+}
+function download(name,value){const b=new Blob([JSON.stringify(value,null,2)],{type:'application/json;charset=utf-8'}),u=URL.createObjectURL(b),a=document.createElement('a');a.href=u;a.download=name;a.click();setTimeout(()=>URL.revokeObjectURL(u),1000)}
+function exportPayload(){return {schema:'cuai-pair-review-manual-v1',exported_at:new Date().toISOString(),reviews:Object.values(manual)}}
+['pair','dependency','priority','status','manual-filter','search'].forEach(id=>$(id).addEventListener(id==='search'?'input':'change',()=>{index=0;updateFilter()}));
+$('prev').onclick=()=>{index--;render()};$('next').onclick=()=>{index++;render()};$('record-list').onclick=e=>{const b=e.target.closest('[data-index]');if(b){index=Number(b.dataset.index);render()}};
+$('export').onclick=()=>download('6개언어조합_수동판정.json',exportPayload());$('export-all').onclick=()=>download('6개언어조합_전체검수근거.json',{...DATA,manual_reviews:exportPayload().reviews});
+$('import').onchange=async e=>{try{const payload=JSON.parse(await e.target.files[0].text());if(payload.schema!=='cuai-pair-review-manual-v1'||!Array.isArray(payload.reviews))throw Error('수동 판정 JSON 형식이 아닙니다.');const indexById=new Map(rows.map(r=>[r.review_id,r]));let n=0,skipped=0;for(const edit of payload.reviews){const r=indexById.get(edit.review_id);if(r&&validEdit(edit,r)){manual[r.review_id]={...edit,reviewer_type:'human'};n++}else skipped++}const ok=persist();updateFilter();if(ok)message(`${n}건을 불러왔습니다. 원본 변경·대상 외·잘못된 형식 ${skipped}건은 제외했습니다.`)}catch(err){message('불러오기 실패: '+err.message)}e.target.value=''};
+updateFilter();
+</script></body></html>

@@ -1,0 +1,4 @@
+rq1 exit 0
+rq1_noTH exit 1
+boot exit 0
+core5 exit 0

@@ -1,0 +1,15 @@
+2026-11-26T13:50:49Z heldout: queue_method6 started; models: qwen3_vl_8b qwen3_vl_4b uitars_15_7b internvl35_8b internvl25_8b internvl35_4b minicpm_v45
+2026-11-26T13:50:50Z heldout: GPU idle (0 MiB, no compute process)
+2026-11-26T13:50:57Z heldout: network check (15s): huggingface.co 59.4 MB/s; minimum 20 MB/s
+2026-11-26T13:50:57Z heldout: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 88 GB free; image tar: 1
+2026-11-26T13:50:57Z heldout: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-26T13:50:58Z heldout: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-26T13:51:09Z heldout: step setup_qwen3_vl_8b ok
+2026-11-26T13:51:09Z heldout: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-26T13:53:08Z heldout: step model_qwen3_vl_8b ok
+2026-11-26T13:53:08Z heldout: step smoke_qwen3_vl_8b started (limit 80 min)
+2026-11-26T13:56:26Z heldout: step smoke_qwen3_vl_8b ok
+2026-11-26T13:56:26Z heldout: smoke gate: qwen3_vl_8b OT smoke: acc by condition {'M_S': 0.483, 'M_H': 0.483} unparsed 0 median 0.632 s/inf ETA full 2.18 h visual tokens not recorded prompt tokens {'min': 2104, 'max': 2185, 'n': 120} | reference rstem6_same_question: label agreement None on 0 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule | qwen3_vl_8b L smoke: acc by condition {'M_S': 0.433, 'M_H': 0.45} unparsed 0 median 0.633 s/inf ETA full 2.18 h visual tokens not recorded prompt tokens {'min': 2105, 'max': 2185, 'n': 120} | reference rstem6_same_question: label agreement None on 0 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule | 
+2026-11-26T13:56:26Z heldout: step full_qwen3_vl_8b started (limit 1440 min)
+2026-11-26T18:15:34Z heldout: step full_qwen3_vl_8b ok
+2026-11-26T18:15:34Z heldout: complete gate: qwen3_vl_8b OT full: acc by condition {'M_S': 0.733, 'M_H': 0.72} unparsed 0 median 0.605 s/inf ETA full 2.08 h visual tokens not recorded prompt tokens {'min': 1712, 'max': 2284, 'n': 12400} | reference rstem6_same_question: label agreement None on 0 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule | qwen3_vl_8b L full: acc by condition {'M_S': 0.729, 'M_H': 0.712} unparsed 0 median 0.605 s/inf ETA full 2.08 h visual tokens not recorded prompt tokens {'min': 1711, 'max': 2281, 'n': 12400} | reference rstem6_same_question: label agreement None on 0 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule | 

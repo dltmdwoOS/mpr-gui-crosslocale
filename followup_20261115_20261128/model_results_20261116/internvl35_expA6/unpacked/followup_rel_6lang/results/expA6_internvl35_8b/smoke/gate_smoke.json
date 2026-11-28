@@ -1,0 +1,146 @@
+{
+  "variant": "main",
+  "mode": "smoke",
+  "batch": 1,
+  "rows": 162,
+  "statuses": {
+    "success": 162
+  },
+  "batch_sizes": {
+    "1": 162
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 34,
+      "n": 54,
+      "rate": 0.6296
+    },
+    "main/R": {
+      "correct": 42,
+      "n": 54,
+      "rate": 0.7778
+    },
+    "main/T": {
+      "correct": 33,
+      "n": 54,
+      "rate": 0.6111
+    }
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        18,
+        17,
+        0
+      ],
+      "fr": [
+        45,
+        29,
+        0
+      ],
+      "ja": [
+        45,
+        26,
+        0
+      ],
+      "ru": [
+        18,
+        14,
+        0
+      ],
+      "th": [
+        18,
+        14,
+        0
+      ],
+      "zh": [
+        18,
+        9,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        45,
+        37,
+        0
+      ],
+      "ja": [
+        45,
+        30,
+        0
+      ],
+      "en": [
+        18,
+        13,
+        0
+      ],
+      "ru": [
+        18,
+        12,
+        0
+      ],
+      "th": [
+        18,
+        5,
+        0
+      ],
+      "zh": [
+        18,
+        12,
+        0
+      ]
+    }
+  },
+  "by_split_condition(n,correct)": {
+    "main/O": [
+      54,
+      34
+    ],
+    "main/T": [
+      54,
+      33
+    ],
+    "main/R": [
+      54,
+      42
+    ]
+  },
+  "anchor_vs_rel_new_only_run": null,
+  "T_equals_R_same_input_check": {
+    "pairs_T_equals_R": 16,
+    "same_answer": 16
+  },
+  "model_key": "internvl35_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 28,
+      "C": 65,
+      "A": 69
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": {
+      "min": 1792,
+      "max": 2304,
+      "n": 162
+    },
+    "prompt_token_count": {
+      "min": 1886,
+      "max": 2506,
+      "n": 162
+    },
+    "accuracy": 0.6728
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.783,
+    "full_inferences": 8532,
+    "eta_full_seconds": 6683.6,
+    "eta_full_hours": 1.86
+  },
+  "problems": [],
+  "status": "passed"
+}

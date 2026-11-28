@@ -1,0 +1,9 @@
+PASS downloads all 729 fr/ja images ({'downloaded': 729})
+PASS every downloaded file has the manifest sha256
+PASS no legacy (en/zh/th/ru) image was requested or written
+PASS second call: all cached, no request
+PASS a corrupted file is downloaded again
+PASS a download with wrong content is rejected (checksum mismatch, no file kept)
+PASS transient network errors are retried
+PASS an unexpected URL in the manifest is refused
+failed checks: 0

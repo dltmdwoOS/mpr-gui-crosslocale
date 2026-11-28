@@ -1,0 +1,81 @@
+{
+  "outcome": "generation_correct",
+  "batch_size": 1,
+  "execution_mode": "gpu",
+  "condition_rows": 29148,
+  "statuses": {
+    "success": 29148
+  },
+  "actual_successful_inferences": 26057,
+  "source_issue_rows": 544,
+  "parse_failures": 0,
+  "primary_descriptive_summary": {
+    "dependent": {
+      "complete_unflagged_mismatch_quartets": 5346,
+      "items": 301,
+      "generation_accuracy": {
+        "O": 0.6591844369622147,
+        "R": 0.7508417508417509,
+        "C": 0.6318742985409652,
+        "F": 0.7667414889637112
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": 9.16573138795361,
+          "errors_corrected": 764,
+          "errors_introduced": 274
+        },
+        "F-C": {
+          "difference_pp": 13.486719042274597,
+          "errors_corrected": 960,
+          "errors_introduced": 239
+        },
+        "C-O": {
+          "difference_pp": -2.7310138421249532,
+          "errors_corrected": 463,
+          "errors_introduced": 609
+        },
+        "F-R": {
+          "difference_pp": 1.5899738121960345,
+          "errors_corrected": 448,
+          "errors_introduced": 363
+        }
+      },
+      "interaction_pp": 4.320987654320985
+    },
+    "independent": {
+      "complete_unflagged_mismatch_quartets": 1076,
+      "items": 62,
+      "generation_accuracy": {
+        "O": 0.6933085501858736,
+        "R": 0.7016728624535316,
+        "C": 0.6821561338289963,
+        "F": 0.6979553903345725
+      },
+      "paired_contrasts": {
+        "R-O": {
+          "difference_pp": 0.8364312267657993,
+          "errors_corrected": 38,
+          "errors_introduced": 29
+        },
+        "F-C": {
+          "difference_pp": 1.579925650557621,
+          "errors_corrected": 44,
+          "errors_introduced": 27
+        },
+        "C-O": {
+          "difference_pp": -1.1152416356877324,
+          "errors_corrected": 70,
+          "errors_introduced": 82
+        },
+        "F-R": {
+          "difference_pp": -0.37174721189591076,
+          "errors_corrected": 70,
+          "errors_introduced": 74
+        }
+      },
+      "interaction_pp": 0.743494423791824
+    }
+  },
+  "note": "Unadjusted descriptive estimates; no independent-sample inference or CI. Failures exclude the entire quartet; unparseable generated labels count as wrong."
+}

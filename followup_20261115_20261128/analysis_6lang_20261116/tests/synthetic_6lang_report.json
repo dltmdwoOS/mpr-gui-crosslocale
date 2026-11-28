@@ -1,0 +1,246 @@
+[
+ {
+  "test": "P1 merged 6-language run: pre-opening checks passed",
+  "ok": true,
+  "detail": "71 checks"
+ },
+ {
+  "test": "P1 REL rows 52,572; eligible quartets 10,714 (old 4,292 + new 6,422)",
+  "ok": true,
+  "detail": {
+   "condition_rows": 52572,
+   "eligible_quartets": 10714,
+   "eligible_quartets_old": 4292,
+   "eligible_quartets_new": 6422,
+   "by_source": {
+    "old": 23424,
+    "new": 29148
+   }
+  }
+ },
+ {
+  "test": "P1 REL dependent: 8,922 quartets, 301 items",
+  "ok": true,
+  "detail": [
+   8922,
+   301
+  ]
+ },
+ {
+  "test": "P1 Exp A: 4,740 complete pairs, primary 4,736, sub2 1,747, collision-included 4,739, source-issue-dropped 4,726",
+  "ok": true,
+  "detail": [
+   4740,
+   4736
+  ]
+ },
+ {
+  "test": "P1 variants all6 / noTH_both / noTH_screen present in REL and Exp A",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "P1 T_retry sensitivity computed",
+  "ok": true,
+  "detail": {
+   "retry_pairs": 4740,
+   "primary_pairs_with_retry": 4736,
+   "complete_pairs": 4740
+  }
+ },
+ {
+  "test": "P1 new-rows-only (REL, Exp A) and sign-agreement table present",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "P1 per-row provenance: 52,572 REL rows with fingerprint/server/batch, both sources",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "P2 merged model: 4-language values are the copied existing values (REL, Exp A) exactly",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P2 copied Exp A contrasts.csv byte-identical to the existing one",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "P3 Thai indicator (a): value of the 6-language merged data equals the old-only value (question languages en/zh/th/ru only)",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P4 full 6-language layout runs",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "P4 full layout == merged layout for REL primary (same rows)",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P4 full layout == merged layout for Exp A primary (same rows)",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P5 full layout: 4-language REL values recomputed from the 4-lang rows == independent 4-language run (generation + scoring)",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P5 full layout: 4-language Exp A recomputed == independent 4-language run",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P5 full layout: 4-language Thai indicator recomputed == 4-language run",
+  "ok": true,
+  "detail": []
+ },
+ {
+  "test": "P5 full layout: recomputed 4-language Exp A contrasts.csv byte-identical to the independent 4-language run (all sets incl. sub2=708)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "P6 pre-opening checks pass on files that contain NO outcome fields (checks never read correctness)",
+  "ok": true,
+  "detail": ""
+ },
+ {
+  "test": "B01_rel_row_missing: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results[new]: (pair_id, condition) set equals input set",
+   "results[new]: row count",
+   "results: every pair has exactly O,R,C,F"
+  ]
+ },
+ {
+  "test": "B02_rel_eligible_flag_flipped: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results: primary_analysis_eligible == eligible_without_source_adjudication == input (cross-language rows)",
+   "results: primary_analysis / source_issue consistent (cross: eligible == not source_issue; matched: false)",
+   "results: dependent eligible quartets"
+  ]
+ },
+ {
+  "test": "B03_rel_status_not_success: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results[new]: all status == success"
+  ]
+ },
+ {
+  "test": "B04_rel_duplicate_row: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results[new]: input_id unique",
+   "results[new]: (pair_id, condition) unique",
+   "results[new]: row count"
+  ]
+ },
+ {
+  "test": "B05_rel_old_contains_fr_row: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results[old]: (pair_id, condition) set equals input set",
+   "results[old]: row count",
+   "results[old]: contains no fr/ja language"
+  ]
+ },
+ {
+  "test": "B06_rel_text_dependency_changed: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results: text_dependency equals input",
+   "results: dependent cross-language quartets",
+   "results: dependent eligible quartets"
+  ]
+ },
+ {
+  "test": "B07_rel_exclusions_dropped: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results: primary_analysis_eligible == eligible_without_source_adjudication == input (cross-language rows)",
+   "results: dependent eligible quartets",
+   "results: dependent eligible new (fr/ja part)"
+  ]
+ },
+ {
+  "test": "B08_rel_new_missing_entirely_wrong_scope: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "results[new]: (pair_id, condition) set equals input set",
+   "results[new]: row count",
+   "results[new]: every row has fr or ja"
+  ]
+ },
+ {
+  "test": "B09_expa_T_row_missing: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "expA results[new]: every main pair has O,T,R",
+   "expA: complete main pairs",
+   "expA: primary pairs (complete & not excluded)"
+  ]
+ },
+ {
+  "test": "B10_expa_status_not_success: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "expA results[new]: all main rows status == success",
+   "expA: complete main pairs",
+   "expA: primary pairs (complete & not excluded)"
+  ]
+ },
+ {
+  "test": "B11_expa_unknown_pair: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "expA results[new]: main pair set equals input pair set",
+   "expA: primary pairs (complete & not excluded)"
+  ]
+ },
+ {
+  "test": "B12_expa_old_has_new_pair_rows: rejected (exit 3, no results.json)",
+  "ok": true,
+  "detail": [
+   "expA results[old]: main pair set equals input pair set",
+   "expA results[old]: every main pair has O,T,R"
+  ]
+ },
+ {
+  "test": "B13 copied 4-language values inconsistent with old rows: stopped (no results.json)",
+  "ok": true,
+  "detail": "unt -> stop\"\n           ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~^^^^^^\nAssertionError: old rows of merged data do not match the copied 4-language quartet count -> stop"
+ },
+ {
+  "test": "B14 merged 6-language mode without existing 4-language values: refuses",
+  "ok": true,
+  "detail": "6-language merged mode needs --existing-json (4-language values are copied, not recomputed)"
+ },
+ {
+  "test": "B15 EXCLUDED = forest_9 only (collision pairs not excluded) is caught by the input checks",
+  "ok": true,
+  "detail": [
+   "inputs: primary pairs",
+   "inputs: primary new",
+   "inputs: sub2 in primary"
+  ]
+ },
+ {
+  "test": "B16 wrong expected complete-pair count (1,896) is caught",
+  "ok": true,
+  "detail": [
+   "expA: complete main pairs"
+  ]
+ }
+]

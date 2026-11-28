@@ -1,0 +1,27 @@
+{
+ "inputs_sha256": "63846840bad6f10e5203019b474ea86813be8ebddeee8128cf97c0e94e00216f",
+ "inventories_sha256": "8745aae465d158f0585be411a3c67ed09d9cdeceea76d8c270771bb9496c6862",
+ "rows": 4740,
+ "pairs_file_sha256": null,
+ "editor": {
+  "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+  "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+  "family": "qwen3_vl"
+ },
+ "cells": [
+  "V-D-S",
+  "V-D-H"
+ ],
+ "method_code_sha256": {
+  "followup_rel_4lang/method_dev/editor_matrix.py": "e54b418d763ba1c362069604689cdec322dd48a96394c027d5ef07109c8b7612",
+  "followup_rel_4lang/method_dev/stem_refinement_2x2.py": "ca43ae8b5bfeb64edaf52ad7178816531dfdb1d5d24517321496cf9debc6d2d7",
+  "followup_rel_4lang/method_dev/editor_matrix_backend.py": "013d06154dc79142ea6498b1ff288ac84ff4bf863d80faf2cfe894aaf485d77a",
+  "followup_rel_4lang/method_dev/two_stage_v2/pipeline.py": "c712136315b7629325b3307ea92035dc49bba2e230d395800f4ff59fdfa1e50b",
+  "followup_rel_4lang/method_dev/two_stage_v2/prompts.py": "e8bb96278ea87cc0eea27e97e3b874106f3e5e84458e7107fbdbc0e0a1a9d482",
+  "followup_rel_4lang/method_dev/two_stage_v2/legacy.py": "1bfa3c156cdd5a236d9020faacf9b4a24b71393cce4ceed63b50368cd2e11627",
+  "followup_rel_4lang/method_dev/two_stage_v2/backend.py": "e3d3e5f4c73b6a4e3d72e3e83b72682304d25282e9f3235171a7b34556e9ffce",
+  "01_code/src/mpr_crosslocale/methods/selective_alignment/schemas.py": "7ad47d91e16f2a117d90e8fddfe9d8404779172f755a9ec8aedc7dd89823cd94"
+ },
+ "runner_sha256": "cb39ef9e25d06137916afe6b48cd406817135f155542d94dcce8b22c5db61a51",
+ "mock": true
+}

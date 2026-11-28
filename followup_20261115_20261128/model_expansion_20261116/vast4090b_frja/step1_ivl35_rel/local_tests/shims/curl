@@ -1,0 +1,7 @@
+#!/bin/bash
+# prints what curl -w '%{size_download} %{time_total} %{http_code}' would print
+case "$*" in
+  *huggingface.co*) echo "${FAKE_NET_HF:-400000000 10.0 206}" ;;
+  *download.pytorch.org*) echo "${FAKE_NET_PT:-400000000 10.0 206}" ;;
+  *) exit 1 ;;
+esac

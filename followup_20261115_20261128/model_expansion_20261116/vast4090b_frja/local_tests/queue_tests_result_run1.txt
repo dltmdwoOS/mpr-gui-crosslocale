@@ -1,0 +1,87 @@
+### plan
+  PASS plan: order, 14,220 / 786 for InternVL2.5 (all6), 26,057 REL, 8,532 / 444 Exp A, strict flags
+  PASS plan labels estimates, states disk budget and the failure rule
+  PASS plan creates no status/done/result files
+  PASS ONLY keeps the fixed order
+  PASS EXPA_BATCH_internvl25_8b=3 refused (earlier run batch 1)
+  PASS bash -n on all scripts
+### stub flow, failure rule
+  PASS all succeed: DONE OK, 19 steps in the planned order
+  PASS per-model packages with sha256 and COMPLETE markers; caches deleted
+  PASS final status lists the three models as ok
+  PASS rerun: COMPLETE models skipped, nothing re-run
+  PASS KEEP_MODEL_CACHE=1 keeps all caches
+  PASS InternVL2.5 Exp A full fails: retry skipped for it, the next two models still run
+  PASS verdict names the failed step; PARTIAL package; cache of the failed model kept; others deleted
+  PASS status says 'continuing with the next model'
+  PASS InternVL3.5 REL smoke fails: its Exp A still runs, REL full skipped, UI-TARS runs
+  PASS InternVL3.5 model step fails (download/check): that model stops, UI-TARS still runs
+  PASS ETA stop (exit 3) on InternVL3.5 REL: model-specific, queue continues
+  PASS timeout of a full step: reported, model-specific, queue continues
+  PASS UI-TARS Exp A smoke fails: REL runs, Exp A full skipped
+  PASS SKIP_REL_internvl35_8b=1: REL steps not run
+  PASS step 1 already passed its REL gate: REL steps skipped with a status line, Exp A runs
+  PASS setup of InternVL3.5 fails (identity/venv): queue STOPS, UI-TARS not started
+  PASS CUDA fatal error text in a step log: queue STOPS, UI-TARS not started
+  PASS failed step leaves the GPU busy: environment re-check STOPS the queue
+  PASS 40 GB free: both InternVL models run, UI-TARS (needs 48) STOPS on disk before downloading
+  PASS UI-TARS repo without venv: STOP repo for that model (InternVL models done before)
+  PASS duplicate start refused (already running), DONE untouched
+run_b2_queue_tests.sh: line 60: 89123 Terminated: 15          ( cd "$W" && W="$W" FAKE_SLEEP="smoke_expa:internvl25_8b" bash queue_b2_frja.sh > out1.txt 2>&1 )
+run_b2_queue_tests.sh: line 19: 89267 Terminated: 15          ( cd "$W" && W="$W" FAKE_SLEEP="smoke_expa:internvl25_8b" bash queue_b2_frja.sh > out1.txt 2>&1 )
+  PASS SIGTERM: status says interrupted, no QUEUE_B2_DONE
+### guards
+  PASS GPU process: FAILED steps: gpu, nothing started
+  PASS GPU memory used: refused
+  PASS not a 4090: refused
+  PASS another queue script running: refused (others), nothing started
+  PASS slow network: STOP network, nothing started
+  PASS FORCE_SLOW_NET=1 continues
+  PASS HTTP 404 on the test URL: warning only
+  PASS addon sha mismatch: STOP addon, nothing started
+  PASS addon missing: STOP addon
+  PASS image tar with a wrong sha256: STOP addon
+  PASS static: no pip install, no rm -rf outside the queue's own cache/stage paths
+  PASS static: nothing is written under followup_rel_4lang/results
+### real flow, three models (mock model)
+  PASS QUEUE_B2_DONE = OK
+  PASS network and GPU lines in the status
+  PASS internvl25_8b: package, sha256, per-file list, COMPLETE
+  PASS internvl25_8b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS internvl25_8b: env check equals the earlier 4-language contracts
+  PASS internvl25_8b: model cache deleted after success
+  PASS internvl25_8b: 4-language folder file list unchanged and originals byte-identical
+  PASS internvl35_8b: package, sha256, per-file list, COMPLETE
+  PASS internvl35_8b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS internvl35_8b: env check equals the earlier 4-language contracts
+  PASS internvl35_8b: model cache deleted after success
+  PASS internvl35_8b: 4-language folder file list unchanged and originals byte-identical
+  PASS uitars_15_7b: package, sha256, per-file list, COMPLETE
+  PASS uitars_15_7b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS uitars_15_7b: env check equals the earlier 4-language contracts
+  PASS uitars_15_7b: model cache deleted after success
+  PASS uitars_15_7b: 4-language folder file list unchanged and originals byte-identical
+  PASS InternVL2.5 Exp A all6: 14,220 rows gate passed; retry 786 passed; batch sizes {1}
+  PASS InternVL2.5: no REL step in this queue (no rel6new_internvl25_8b folder)
+  PASS InternVL3.5: REL new_only 26,057 / 29,148 gate passed, strict false; Exp A 8,532 and retry 444 passed
+  FAIL UI-TARS: REL 26,057 (strict true), Exp A 8,532 + retry 444 passed; fr/ja images were copied from mpr-ivl and verified
+  PASS Exp A anchor check ran for InternVL3.5 (O/R answers vs its own REL run) and for UI-TARS
+  PASS addon files: the InternVL2.5 REL6 files already on the server were NOT touched (sha256 unchanged)
+  PASS result folders: exactly the 5 new ones, one set per model, none in the 4-language tree
+  PASS rerun of one model without COMPLETE: resumes ('already done'), no new predictions, DONE OK
+### resume after a cut
+  PASS completed: 26,057 unique rows, the first 9,000 lines unchanged, DONE OK
+### real setup / model negatives (ONLY=internvl35_8b unless noted)
+  PASS an existing server file differs from the addon version: setup refuses to overwrite, queue STOPS
+  PASS repo inference code differs from the earlier run: setup FAILED before any download
+  PASS wrong torch version: setup FAILED, nothing installed
+  PASS qwen-vl-utils missing from the venv (not skipped): setup FAILED for UI-TARS
+  PASS UI-TARS safetensors total outside 32.5-34.0 GB: model step FAILED
+  PASS InternVL2.5 byte sum differs from the exact 16,150,800,432: model step FAILED
+  PASS tokenizer without the expected A-D ids / unusable: model step FAILED
+  PASS missing 4-language image (offline): setup FAILED
+  PASS corrupted fr image (sha256): setup FAILED
+  PASS addon sha mismatch in the real script: STOP addon
+  PASS InternVL repo without venv: STOP repo for InternVL2.5; the queue ends (environmental)
+  PASS addon file on the server modified after an earlier unpack (config yaml): refused (differs / SHA256SUMS)
+passed checks: 77, failed checks: 1

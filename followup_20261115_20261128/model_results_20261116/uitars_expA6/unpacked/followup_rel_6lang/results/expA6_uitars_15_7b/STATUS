@@ -1,0 +1,10 @@
+2026-11-16T20:18:38Z [uitars_15_7b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-16T20:18:38Z [uitars_15_7b expA6/new/b1] smoke started (--max-items 3)
+2026-11-16T20:22:00Z [uitars_15_7b expA6/new/b1] smoke passed
+2026-11-17T04:02:43Z [uitars_15_7b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-17T04:02:43Z [uitars_15_7b expA6/new/b1] ETA check ok: ETA 2.6 h (smoke median x 8532 remaining inferences) vs step timeout 4.0 h
+2026-11-17T04:02:43Z [uitars_15_7b expA6/new/b1] Exp A full started (8532 inferences, scope new)
+2026-11-17T06:30:54Z [uitars_15_7b expA6/new/b1] Exp A full done
+2026-11-17T06:31:17Z [uitars_15_7b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-17T06:31:17Z [uitars_15_7b expA6/new/b1] Exp A T_retry started (444 inferences)
+2026-11-17T06:39:24Z [uitars_15_7b expA6/new/b1] Exp A T_retry done

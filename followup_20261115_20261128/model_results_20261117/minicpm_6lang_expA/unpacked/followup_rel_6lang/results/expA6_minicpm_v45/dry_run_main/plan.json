@@ -1,0 +1,22 @@
+{
+  "model": "minicpm_v45",
+  "scope": "new",
+  "variant": "main",
+  "pairs": 2844,
+  "items": 158,
+  "inferences": 8532,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 2844,
+    "T": 2844,
+    "R": 2844
+  },
+  "by_split": {
+    "main": 2844
+  },
+  "T_equals_O_pairs": 5,
+  "T_equals_R_pairs": 168,
+  "T_condition": "T",
+  "retry_unchanged_pairs_skipped": 0,
+  "experiment_fingerprint": "995e585f973bb327e3a7e78c4eb62319ee3ff019c00d16ec16a34103078f31a4"
+}

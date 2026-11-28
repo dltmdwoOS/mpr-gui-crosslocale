@@ -1,0 +1,144 @@
+{
+  "mode": "smoke",
+  "model": "qwen3_vl_8b",
+  "batch": 4,
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "batch_sizes": {
+    "4": 120
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/M_H": {
+      "correct": 25,
+      "n": 60,
+      "rate": 0.4167
+    },
+    "main/M_S": {
+      "correct": 29,
+      "n": 60,
+      "rate": 0.4833
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      60,
+      29
+    ],
+    "M_H": [
+      60,
+      25
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        20,
+        9,
+        0
+      ],
+      "fr": [
+        20,
+        9,
+        0
+      ],
+      "ja": [
+        20,
+        9,
+        0
+      ],
+      "ru": [
+        20,
+        8,
+        0
+      ],
+      "th": [
+        20,
+        11,
+        0
+      ],
+      "zh": [
+        20,
+        8,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        20,
+        9,
+        0
+      ],
+      "ja": [
+        20,
+        10,
+        0
+      ],
+      "ru": [
+        20,
+        11,
+        0
+      ],
+      "th": [
+        20,
+        4,
+        0
+      ],
+      "zh": [
+        20,
+        10,
+        0
+      ],
+      "en": [
+        20,
+        10,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_qwen3_vl_8b_labels.jsonl.gz",
+      "common_rows": 16,
+      "label_agreement": 0.9375,
+      "by_condition": {
+        "M_S==O/same": 9,
+        "M_S==R_stem/diff": 1,
+        "M_S==R_stem/same": 6
+      }
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "C": 94,
+      "A": 15,
+      "B": 7,
+      "D": 4
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2118,
+      "max": 2209,
+      "n": 120
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.45
+  },
+  "warnings": [
+    "reference 'rstem6_same_question': only 16 common rows, agreement 0.9375 not evaluated as a rule"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.643,
+    "full_inferences": 9480,
+    "eta_full_seconds": 6096.47,
+    "eta_full_hours": 1.69
+  },
+  "problems": [],
+  "status": "passed"
+}
+WARNING: reference 'rstem6_same_question': only 16 common rows, agreement 0.9375 not evaluated as a rule

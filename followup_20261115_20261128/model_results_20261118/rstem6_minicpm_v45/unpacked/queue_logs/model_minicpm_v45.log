@@ -1,0 +1,9 @@
+Fetching 23 files:   0%|          | 0/23 [00:00<?, ?it/s]Fetching 23 files: 100%|██████████| 23/23 [00:00<00:00, 4265.90it/s]
+/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/snapshots/14a2004908140699317e2109e90573c1e6323c36
+snapshot /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/snapshots/14a2004908140699317e2109e90573c1e6323c36 safetensors files 4 bytes 17391890184
+architectures ['MiniCPMV'] | llm None | template None
+/workspace/mpr-minicpm/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py:647: FutureWarning: The image_processor_class argument is deprecated and will be removed in v4.42. Please use `slow_image_processor_class`, or `fast_image_processor_class` instead
+  warnings.warn(
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+17G	/workspace/mpr-minicpm/.cache/huggingface

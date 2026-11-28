@@ -1,0 +1,10 @@
+== qwen3_vl_8b (repo q)
+model config, system prompt, inference-code hashes and package versions equal the earlier run of qwen3_vl_8b
+== uitars_15_7b (repo q)
+model config, system prompt, inference-code hashes and package versions equal the earlier run of uitars_15_7b
+== minicpm_v45 (repo mc)
+model config, system prompt, inference-code hashes and package versions equal the earlier run of minicpm_v45
+== internvl35_8b (repo ivl)
+model config, system prompt, inference-code hashes and package versions equal the earlier run of internvl35_8b
+== internvl25_8b (repo ivl)
+model config, system prompt, inference-code hashes and package versions equal the earlier run of internvl25_8b

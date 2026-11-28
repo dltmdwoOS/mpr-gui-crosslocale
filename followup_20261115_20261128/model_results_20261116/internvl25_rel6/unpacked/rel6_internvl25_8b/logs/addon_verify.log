@@ -1,0 +1,10 @@
+internvl2_5_8b.yaml: OK
+reference_contract_internvl25_rel_20261005.json: OK
+run_rel6_ivl25.sh: OK
+check_rel6_gate.py: OK
+../../01_code/src/mpr_crosslocale/data/rel_followup_6lang.py: OK
+../../01_code/src/mpr_crosslocale/inference/run_rel_followup_6lang.py: OK
+../run_inference_6lang.py: OK
+../data_bundle_6lang.py: OK
+../bundle_manifest.json: OK
+../data/rel_all_366/conditions_6lang.jsonl: OK

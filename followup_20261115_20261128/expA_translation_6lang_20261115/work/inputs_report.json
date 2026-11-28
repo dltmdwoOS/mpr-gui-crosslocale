@@ -1,0 +1,17 @@
+{
+ "items": 170,
+ "pairs_new": 3060,
+ "pairs_by_split": {
+  "pilot": 216,
+  "main": 2844
+ },
+ "skipped_excluded_locale": [],
+ "span_uses": 14004,
+ "translation_groups": 3060,
+ "pairs_without_spans": 0,
+ "inputs": {
+  "mixed_conditions_4lang_sha256": "a7fb09962989ead44c9e76184b5759aefb30bb34e4fd2f3eec091dffe2e54cbe",
+  "reference_mappings_6lang_sha256": "caffd602e362f349121e5e21e9cc72282624752a9ccba5a48c08d90fcc2a02ad",
+  "conditions_6lang_sha256": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed"
+ }
+}

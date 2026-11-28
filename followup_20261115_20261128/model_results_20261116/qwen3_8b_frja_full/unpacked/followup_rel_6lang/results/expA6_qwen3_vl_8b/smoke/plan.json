@@ -1,0 +1,21 @@
+{
+  "model": "qwen3",
+  "variant": "main",
+  "pairs": 54,
+  "items": 3,
+  "inferences": 162,
+  "batch_size": 3,
+  "by_condition": {
+    "O": 54,
+    "T": 54,
+    "R": 54
+  },
+  "by_split": {
+    "main": 54
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 16,
+  "T_condition": "T",
+  "retry_unchanged_pairs_skipped": 0,
+  "experiment_fingerprint": "4954f771c71a11a2b552d9681cd0912f4fff5f5404836588068c59db4b10b1c2"
+}

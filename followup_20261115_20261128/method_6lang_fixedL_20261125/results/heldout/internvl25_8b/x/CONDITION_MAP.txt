@@ -1,0 +1,3 @@
+HELD-OUT run (2026-11-25), 208 held-out REL items, 6,200 pairs (10 pairs with a wrong-language screenshot file excluded: booking_5 fr, forest_5 th).
+results/heldout_<KEY>/OT: M_S = O (original), M_H = T_gemma (Gemma 3 12B name/option translation, no screen)
+results/heldout_<KEY>/L:  M_S = L-D-S, M_H = L-D-H (fixed Qwen/Qwen3-8B @47719a24 edit)

@@ -1,0 +1,48 @@
+{
+ "pairs_written": 330,
+ "pairs_skipped": 5880,
+ "R_self_check": "all pairs reproduced",
+ "main_span_uses": 300,
+ "match_main_all": {
+  "different": 121,
+  "exact": 176,
+  "normalized": 3
+ },
+ "match_main_stem": {
+  "different": 40,
+  "exact": 20
+ },
+ "untranslated_main": 0,
+ "match_main_by_gui": {
+  "en": {
+   "exact": 20,
+   "different": 27,
+   "normalized": 3
+  },
+  "ru": {
+   "different": 28,
+   "exact": 22
+  },
+  "th": {
+   "exact": 38,
+   "different": 12
+  },
+  "zh": {
+   "exact": 39,
+   "different": 11
+  },
+  "fr": {
+   "different": 29,
+   "exact": 21
+  },
+  "ja": {
+   "exact": 36,
+   "different": 14
+  }
+ },
+ "reverted_collisions": [],
+ "pairs_T_options_not_distinct_while_O_distinct": [],
+ "translations_sha256": {
+  "work/smoke_gemma.jsonl": "d1e80c1c9a9fcd89d1774c511e0f8b8ff72d5206b95168fa68ccf1f86f24c61a"
+ }
+}

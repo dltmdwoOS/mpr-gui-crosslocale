@@ -1,0 +1,13 @@
+{
+ "wall_seconds_this_invocation": 27031.246556295082,
+ "model_loads": [
+  {
+   "model_load_ms": 5046.8545546755195,
+   "kind": "L"
+  }
+ ],
+ "new_editor_runtime_ms": 26991712.82256674,
+ "editor_calls": 13896,
+ "cache_hits": 0,
+ "output_limit_reached": 0
+}

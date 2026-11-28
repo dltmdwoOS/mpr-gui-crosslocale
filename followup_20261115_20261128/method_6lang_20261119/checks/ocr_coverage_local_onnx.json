@@ -1,0 +1,79 @@
+{
+ "fr": {
+  "images": 40,
+  "names": 40,
+  "local_onnx_hit": 0.9,
+  "b200_paddle_hit": null,
+  "b200_names": 0,
+  "missed_examples": [
+   "Informations à caractère personnel recueillies",
+   "Ajouter une télécommande",
+   "Services du Gestionnaire de téléphone",
+   "Sécurité du code de vérification"
+  ]
+ },
+ "ja": {
+  "images": 40,
+  "names": 41,
+  "local_onnx_hit": 0.8048780487804879,
+  "b200_paddle_hit": null,
+  "b200_names": 0,
+  "missed_examples": [
+   "ファミリー センター",
+   "不明な番号の ID",
+   "スケーティング（屋外）",
+   "多くの宿がキャンセル無料プランを提供しています",
+   "App のアップデート",
+   "プライバシー保護"
+  ]
+ },
+ "en": {
+  "images": 40,
+  "names": 42,
+  "local_onnx_hit": 0.9285714285714286,
+  "b200_paddle_hit": 0.9285714285714286,
+  "b200_names": 42,
+  "missed_examples": [
+   "application Recorder sur l",
+   "onglet \"Calls\" dans l",
+   "Auto updates for cleanup rules"
+  ]
+ },
+ "zh": {
+  "images": 40,
+  "names": 42,
+  "local_onnx_hit": 0.9523809523809523,
+  "b200_paddle_hit": 0.9523809523809523,
+  "b200_names": 42,
+  "missed_examples": [
+   "option \"通话录音存储上限\" dans l",
+   "onglet \"通话\" dans l"
+  ]
+ },
+ "th": {
+  "images": 40,
+  "names": 41,
+  "local_onnx_hit": 0.9512195121951219,
+  "b200_paddle_hit": 0.9512195121951219,
+  "b200_names": 41,
+  "missed_examples": [
+   "horloge de \"ลอนดอน\" sur l",
+   "ปิดเสียงอัตโนมัติ"
+  ]
+ },
+ "ru": {
+  "images": 40,
+  "names": 41,
+  "local_onnx_hit": 0.8292682926829268,
+  "b200_paddle_hit": 0.8048780487804879,
+  "b200_names": 41,
+  "missed_examples": [
+   "Показать больше данных (Кислород в крови)",
+   "Собираемые персональные данные",
+   "Умное распознавание сообщений",
+   "horloge de \"Лондон\" sur l",
+   "Центре защиты от мошенничества",
+   "Добавить метки местоположения"
+  ]
+ }
+}

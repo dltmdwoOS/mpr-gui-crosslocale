@@ -1,0 +1,7 @@
+dimension,outcome,estimate,conf.low,conf.high,nsim,estimand
+wf,generation_correct,0.01583402465412348,0.00476198860512287,0.027410583395183524,2000,item-marginal standardized probability difference
+wi,generation_correct,0.007967924117970595,2.6090502002226875e-4,0.016179519203100137,2000,item-marginal standardized probability difference
+au,generation_correct,0.010167800411151062,-0.0010875997199034123,0.020601665694331518,2000,item-marginal standardized probability difference
+ap,generation_correct,0.024825847954213005,0.014424045154320811,0.03521197133426921,2000,item-marginal standardized probability difference
+ael,generation_correct,0.025771122474585448,0.014206131543512019,0.0386281043354415,2000,item-marginal standardized probability difference
+rel,generation_correct,0.07416466212161321,0.060951147564669406,0.08697091371540239,2000,item-marginal standardized probability difference

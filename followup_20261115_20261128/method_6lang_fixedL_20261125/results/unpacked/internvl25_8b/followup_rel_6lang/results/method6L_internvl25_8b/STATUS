@@ -1,0 +1,7 @@
+2026-11-26T00:07:04Z [method6 internvl25_8b] preflight passed
+2026-11-26T00:07:04Z [method6 internvl25_8b] smoke started (--max-items 2 = 120 inferences)
+2026-11-26T00:07:56Z [method6 internvl25_8b] smoke passed
+2026-11-26T00:08:01Z [method6 internvl25_8b] preflight passed
+2026-11-26T00:08:01Z [method6 internvl25_8b] ETA check ok: ETA 0.8 h (smoke median x 9480 remaining inferences) vs step timeout 5.0 h
+2026-11-26T00:08:01Z [method6 internvl25_8b] full started (9,480 inferences)
+2026-11-26T01:07:10Z [method6 internvl25_8b] full done

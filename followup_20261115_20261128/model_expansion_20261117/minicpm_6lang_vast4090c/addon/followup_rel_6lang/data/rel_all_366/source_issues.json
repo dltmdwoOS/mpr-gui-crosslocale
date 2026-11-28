@@ -1,0 +1,106 @@
+[
+  {
+    "parallel_id": "rel::1/booking_3.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Hotel name and rating differ from other locales; check screenshot-equivalent referent."
+  },
+  {
+    "parallel_id": "rel::3/settings_6.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "App vault is paired with 桌面布局 (home screen layout); semantic correspondence needs adjudication."
+  },
+  {
+    "parallel_id": "rel::2/home_9.png",
+    "languages": [
+      "th"
+    ],
+    "reason": "Do Not Disturb option is paired with ไม่ได้เล่นอยู่ (Not Playing)."
+  },
+  {
+    "parallel_id": "rel::3/map_1.jpg",
+    "languages": [
+      "en",
+      "zh",
+      "th",
+      "ru"
+    ],
+    "reason": "Home / 通勤 / เริ่ม / Регулярно do not denote a straightforward translation-equivalent label."
+  },
+  {
+    "parallel_id": "rel::5/record_3.jpg",
+    "languages": [
+      "ru"
+    ],
+    "reason": "Standard recording 2 vs Standard recording 1; verify intended screen instance."
+  },
+  {
+    "parallel_id": "rel::4/Youtube_1.jpg",
+    "languages": [
+      "th"
+    ],
+    "reason": "Your videos is paired with liked videos in the Thai option."
+  },
+  {
+    "parallel_id": "rel::6/health_3.jpg",
+    "languages": [
+      "th"
+    ],
+    "reason": "Thai A-D are Sat/Sun/Mon/Tue; other locales use Mon/Tue/Wed/Thu. Thai screenshot confirms shifted weekday labels. Cross-locale A-D cannot be assumed semantically aligned."
+  },
+  {
+    "parallel_id": "rel::5/forest_10.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Coin label differs: 569 in Chinese vs 589 in other source locales; verify screen correspondence."
+  },
+  {
+    "parallel_id": "rel::3/backend_3.jpg",
+    "languages": [
+      "ru",
+      "th"
+    ],
+    "reason": "Close all vs × and Deep clean vs cleaner are heterogeneous label/icon descriptions."
+  },
+  {
+    "parallel_id": "rel::3/music_6.jpg",
+    "languages": [
+      "ru"
+    ],
+    "reason": "Russian specifies 02:00...04:11 whereas other locales refer generically to the progress bar; preserved as context, no invented reference alignment."
+  },
+  {
+    "parallel_id": "rel::2/map_10.png",
+    "languages": [
+      "th"
+    ],
+    "reason": "Messages option has Thai source label จัดความ; possible source typo, kept verbatim."
+  },
+  {
+    "parallel_id": "rel::5/phone_14.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Chinese digit and search phrase differ (9 / 拼音9键搜索 vs 2 / Supports smart search)."
+  },
+  {
+    "parallel_id": "rel::2/note_7.png",
+    "languages": [
+      "th",
+      "ru",
+      "zh"
+    ],
+    "reason": "Thai B/C have empty quoted labels; other locales mix visual descriptions and labels. No fabricated replacement spans."
+  },
+  {
+    "parallel_id": "rel::3/note_2.jpg",
+    "languages": [
+      "zh"
+    ],
+    "reason": "Chinese question reverses target/reference (three-dot relative to share), while options retain the original referent; requires adjudication."
+  }
+]

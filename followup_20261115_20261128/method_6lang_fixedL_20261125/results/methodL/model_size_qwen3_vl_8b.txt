@@ -1,0 +1,3 @@
+/workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct/snapshots/0c351dd01ed87e9c1b53cbc748cba10e6187ff3b
+safetensors_bytes=17534339512
+architectures=['Qwen3VLForConditionalGeneration'] llm=None

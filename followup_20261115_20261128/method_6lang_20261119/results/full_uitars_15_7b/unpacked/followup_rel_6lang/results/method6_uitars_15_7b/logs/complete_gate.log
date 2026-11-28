@@ -1,0 +1,145 @@
+{
+  "mode": "complete",
+  "model": "uitars_15_7b",
+  "batch": 1,
+  "rows": 9480,
+  "statuses": {
+    "success": 9480
+  },
+  "batch_sizes": {
+    "1": 9480
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 34,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/M_H": {
+      "correct": 2685,
+      "n": 4740,
+      "rate": 0.5665
+    },
+    "main/M_S": {
+      "correct": 2830,
+      "n": 4740,
+      "rate": 0.597
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      4740,
+      2830
+    ],
+    "M_H": [
+      4740,
+      2685
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        1580,
+        1039,
+        0
+      ],
+      "fr": [
+        1580,
+        939,
+        0
+      ],
+      "ja": [
+        1580,
+        853,
+        0
+      ],
+      "ru": [
+        1580,
+        916,
+        0
+      ],
+      "th": [
+        1580,
+        789,
+        0
+      ],
+      "zh": [
+        1580,
+        979,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        1580,
+        981,
+        0
+      ],
+      "ja": [
+        1580,
+        921,
+        0
+      ],
+      "ru": [
+        1580,
+        938,
+        0
+      ],
+      "th": [
+        1580,
+        735,
+        0
+      ],
+      "zh": [
+        1580,
+        907,
+        0
+      ],
+      "en": [
+        1580,
+        1033,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_uitars_15_7b_labels.jsonl.gz",
+      "common_rows": 5281,
+      "label_agreement": 1.0,
+      "by_condition": {
+        "M_H==O/same": 848,
+        "M_H==R/same": 30,
+        "M_H==R_opts/same": 369,
+        "M_H==R_stem/same": 36,
+        "M_S==O/same": 3397,
+        "M_S==R_opts/same": 4,
+        "M_S==R_stem/same": 597
+      }
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 3035,
+      "A": 2720,
+      "C": 2682,
+      "D": 1043
+    },
+    "median_abcd_mass": 0.9989,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2233,
+      "max": 2970,
+      "n": 9480
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.5818
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.988,
+    "full_inferences": 9480,
+    "eta_full_seconds": 9367.5,
+    "eta_full_hours": 2.6
+  },
+  "problems": [],
+  "status": "passed"
+}

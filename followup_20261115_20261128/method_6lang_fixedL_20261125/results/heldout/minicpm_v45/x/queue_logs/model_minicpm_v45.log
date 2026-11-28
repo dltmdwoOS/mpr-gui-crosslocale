@@ -1,0 +1,55 @@
+Fetching 23 files:   0%|          | 0/23 [00:00<?, ?it/s]Downloading 'README.md' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/88447e72847667085c8e48ec4bdbda11c1ef57c4.incomplete'
+Downloading '.gitattributes' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b.incomplete'
+Downloading 'added_tokens.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/4238f03344983475055a3487e654be7f5bbd5e15.incomplete'
+Downloading 'config.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/126378bbec97e713ebbb7d2bb2b389543107fff1.incomplete'
+Downloading 'image_processing_minicpmv.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/7ae14cf95bda781e178f9543a1635b02e3605939.incomplete'
+Downloading 'configuration_minicpm.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/5bfd3f4d7c2a00ded7f8c7d40e9433ea0dbd6370.incomplete'
+Downloading 'merges.txt' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/31349551d90c7606f325fe0f11bbb8bd5fa0d7c7.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/88447e72847667085c8e48ec4bdbda11c1ef57c4
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/52373fe24473b1aa44333d318f578ae6bf04b49b
+Downloading 'generation_config.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/233aece9d4f5ae3a524de27c8bab1bf74d25c1dc.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/4238f03344983475055a3487e654be7f5bbd5e15
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/126378bbec97e713ebbb7d2bb2b389543107fff1
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/7ae14cf95bda781e178f9543a1635b02e3605939
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/5bfd3f4d7c2a00ded7f8c7d40e9433ea0dbd6370
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/233aece9d4f5ae3a524de27c8bab1bf74d25c1dc
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/31349551d90c7606f325fe0f11bbb8bd5fa0d7c7
+Fetching 23 files:  35%|███▍      | 8/23 [00:00<00:00, 15.18it/s]Downloading 'model-00001-of-00004.safetensors' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/22643c1760b755c3c83b8631cd767fd667cb8aaababee5e4b3113210cd6177f0.incomplete'
+Downloading 'model-00002-of-00004.safetensors' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/8be1ef2c54e913ef8824520cfa9b4e604c2afcf089907992b340048bf502896a.incomplete'
+Downloading 'model-00003-of-00004.safetensors' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/9a2bd9a7b254f0671bccb84953876111fa64b889507dc12e22e98a1143b64fd7.incomplete'
+Downloading 'model-00004-of-00004.safetensors' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/f425aa9a351f9e9f600d1235e9a583ff6931a5225e7b2b02a159248b32bd522e.incomplete'
+Downloading 'model.safetensors.index.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/6091053aca66160ee87b9433b444d6cc2fc6332b.incomplete'
+Downloading 'modeling_minicpmv.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/d10cfc05681c8e19f33292c49f8a317658d1aed5.incomplete'
+Downloading 'modeling_navit_siglip.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/6fe732cf0d5884613003c00bccea0c5ae64a1905.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/6091053aca66160ee87b9433b444d6cc2fc6332b
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/d10cfc05681c8e19f33292c49f8a317658d1aed5
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/6fe732cf0d5884613003c00bccea0c5ae64a1905
+Downloading 'preprocessor_config.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/7111b617df9ae1127d9383c0983b996af98ff957.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/7111b617df9ae1127d9383c0983b996af98ff957
+Downloading 'processing_minicpmv.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/cefc24566249cd47da7b3d2ee3f936941455f4e4.incomplete'
+Downloading 'resampler.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/d7d1756294deb0f5a9e083a086392c786eda6f5a.incomplete'
+Downloading 'special_tokens_map.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/b0204ae49160c057726f8e0eb1eec485129bc87e.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/cefc24566249cd47da7b3d2ee3f936941455f4e4
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/d7d1756294deb0f5a9e083a086392c786eda6f5a
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/b0204ae49160c057726f8e0eb1eec485129bc87e
+Downloading 'tokenization_minicpmv_fast.py' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/c8411fa70c616474142442f883fc88b40363e0f2.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/c8411fa70c616474142442f883fc88b40363e0f2
+Fetching 23 files:  70%|██████▉   | 16/23 [00:00<00:00, 19.02it/s]Downloading 'tokenizer.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/c5a94a2c3913b8aa2175fffb5fd6cf4301958f323d06475bfd91037c13bdd74b.incomplete'
+Downloading 'tokenizer_config.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/aaf1d40a5ce6edc302b3c5f8de9e6074b643ce59.incomplete'
+Downloading 'vocab.json' to '/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/4783fe10ac3adce15ac8f358ef5462739852c569.incomplete'
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/aaf1d40a5ce6edc302b3c5f8de9e6074b643ce59
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/4783fe10ac3adce15ac8f358ef5462739852c569
+Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/c5a94a2c3913b8aa2175fffb5fd6cf4301958f323d06475bfd91037c13bdd74b
+Fetching 23 files:  83%|████████▎ | 19/23 [00:20<00:04,  1.05s/it]Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/f425aa9a351f9e9f600d1235e9a583ff6931a5225e7b2b02a159248b32bd522e
+Fetching 23 files:  87%|████████▋ | 20/23 [00:43<00:06,  2.20s/it]Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/9a2bd9a7b254f0671bccb84953876111fa64b889507dc12e22e98a1143b64fd7
+Fetching 23 files:  91%|█████████▏| 21/23 [01:16<00:07,  3.64s/it]Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/22643c1760b755c3c83b8631cd767fd667cb8aaababee5e4b3113210cd6177f0
+Fetching 23 files:  96%|█████████▌| 22/23 [01:28<00:04,  4.00s/it]Download complete. Moving file to /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/blobs/8be1ef2c54e913ef8824520cfa9b4e604c2afcf089907992b340048bf502896a
+Fetching 23 files: 100%|██████████| 23/23 [01:32<00:00,  4.00s/it]Fetching 23 files: 100%|██████████| 23/23 [01:32<00:00,  4.00s/it]
+/workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/snapshots/14a2004908140699317e2109e90573c1e6323c36
+snapshot /workspace/mpr-minicpm/.cache/huggingface/hub/models--openbmb--MiniCPM-V-4_5/snapshots/14a2004908140699317e2109e90573c1e6323c36 safetensors files 4 bytes 17391890184
+architectures ['MiniCPMV'] | llm None | template None
+/workspace/mpr-minicpm/.venv/lib/python3.12/site-packages/transformers/models/auto/image_processing_auto.py:647: FutureWarning: The image_processor_class argument is deprecated and will be removed in v4.42. Please use `slow_image_processor_class`, or `fast_image_processor_class` instead
+  warnings.warn(
+Using a slow image processor as `use_fast` is unset and a slow processor was saved with this model. `use_fast=True` will be the default behavior in v4.52, even if the model was saved with a slow processor. This will result in minor differences in outputs. You'll still be able to use a slow processor with `use_fast=False`.
+label ids {'A': [32], 'B': [33], 'C': [34], 'D': [35]}
+17G	/workspace/mpr-minicpm/.cache/huggingface

@@ -1,0 +1,27 @@
+### real flow, three models (mock model)
+  PASS QUEUE_B2_DONE = OK
+  PASS network and GPU lines in the status
+  PASS internvl25_8b: package, sha256, per-file list, COMPLETE
+  PASS internvl25_8b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS internvl25_8b: env check equals the earlier 4-language contracts
+  PASS internvl25_8b: model cache deleted after success
+  PASS internvl25_8b: 4-language folder file list unchanged and originals byte-identical
+  PASS internvl35_8b: package, sha256, per-file list, COMPLETE
+  PASS internvl35_8b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS internvl35_8b: env check equals the earlier 4-language contracts
+  PASS internvl35_8b: model cache deleted after success
+  PASS internvl35_8b: 4-language folder file list unchanged and originals byte-identical
+  PASS uitars_15_7b: package, sha256, per-file list, COMPLETE
+  PASS uitars_15_7b: model step ok with real checks (bytes, architecture, A-D ids)
+  PASS uitars_15_7b: env check equals the earlier 4-language contracts
+  PASS uitars_15_7b: model cache deleted after success
+  PASS uitars_15_7b: 4-language folder file list unchanged and originals byte-identical
+  PASS InternVL2.5 Exp A all6: 14,220 rows gate passed; retry 786 passed; batch sizes {1}
+  PASS InternVL2.5: no REL step in this queue (no rel6new_internvl25_8b folder)
+  PASS InternVL3.5: REL new_only 26,057 / 29,148 gate passed, strict false; Exp A 8,532 and retry 444 passed
+  PASS UI-TARS: REL 26,057 (strict true), Exp A 8,532 + retry 444 passed; fr/ja images were copied from mpr-ivl and verified
+  PASS Exp A anchor check ran for InternVL3.5 (O/R answers vs its own REL run) and for UI-TARS
+  PASS addon files: the InternVL2.5 REL6 files already on the server were NOT touched (sha256 unchanged)
+  PASS result folders: exactly the 5 new ones, one set per model, none in the 4-language tree
+  PASS rerun of one model without COMPLETE: resumes ('already done'), no new predictions, DONE OK
+passed checks: 25, failed checks: 0

@@ -1,0 +1,40 @@
+2026-11-17T07:03:32Z b3_4b: queue_b3_4b started; models: qwen3_vl_4b internvl35_4b
+2026-11-17T07:03:33Z b3_4b: upload files verified (sha256); image tar: 1
+2026-11-17T07:03:33Z b3_4b: waiting for /workspace/QUEUE_B2_DONE, no other queue script, no GPU process and GPU memory < 1500 MiB (poll 60s, max 96 h)
+2026-11-17T07:03:33Z b3_4b: still waiting (0s): condition met once, checking again
+2026-11-17T07:04:33Z b3_4b: wait over after 60s: /workspace/QUEUE_B2_DONE = 'OK '; GPU idle (0 MiB)
+2026-11-17T07:04:34Z b3_4b: GPU idle (0 MiB, no compute process)
+2026-11-17T07:04:38Z b3_4b: network check (15s): huggingface.co 93.3 MB/s; minimum 20 MB/s
+2026-11-17T07:04:38Z b3_4b: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 65 GB free; image tar: 1
+2026-11-17T07:04:38Z b3_4b: === qwen3_vl_4b: Qwen/Qwen3-VL-4B-Instruct @ ebb281ec70b05090aa6165b016eac8ec08e71b17 (repo mpr-gui-crosslocale; REL new_only 26057, Exp A 8532 + T_retry 444, batch 1, strict true; estimate 0.448 s/inference REL, 0.455 Exp A) ===
+2026-11-17T07:04:38Z b3_4b: step setup_qwen3_vl_4b started (limit 60 min)
+2026-11-17T07:04:44Z b3_4b: step setup_qwen3_vl_4b ok
+2026-11-17T07:04:44Z b3_4b: step model_qwen3_vl_4b started (limit 120 min)
+2026-11-17T07:06:12Z b3_4b: step model_qwen3_vl_4b ok
+2026-11-17T07:06:12Z b3_4b: step smoke_rel_qwen3_vl_4b started (limit 40 min)
+2026-11-17T07:08:11Z b3_4b: step smoke_rel_qwen3_vl_4b ok
+2026-11-17T07:08:11Z b3_4b: smoke gate: qwen3_vl_4b rel fr/ja: acc 0.5982 unparsed 0 median 0.585 s/inf ETA full 4.24 h visual tokens not recorded prompt tokens {'min': 2091, 'max': 2144, 'n': 112} | 
+2026-11-17T07:08:11Z b3_4b: step smoke_expa_qwen3_vl_4b started (limit 40 min)
+2026-11-17T07:10:20Z b3_4b: step smoke_expa_qwen3_vl_4b ok
+2026-11-17T07:10:20Z b3_4b: smoke gate: qwen3_vl_4b expA new: acc 0.7037 unparsed 0 median 0.517 s/inf ETA full 1.23 h visual tokens not recorded prompt tokens {'min': 2091, 'max': 2211, 'n': 162} | 
+2026-11-17T07:10:20Z b3_4b: step full_rel_qwen3_vl_4b started (limit 360 min)
+2026-11-17T10:44:13Z b3_4b: step full_rel_qwen3_vl_4b ok
+2026-11-17T10:44:17Z b3_4b: qwen3_vl_4b packaged (01_rel): /workspace/queue_results/b3_4b/qwen3_vl_4b/b3_qwen3_vl_4b_01_rel_20261117.tar.gz (14M); sha256 afd1785690befac66e4371f6c5453621625e2c850be4bbb84568f2f95d50cdb9
+2026-11-17T10:44:17Z b3_4b: step full_expa_qwen3_vl_4b started (limit 180 min)
+2026-11-17T11:55:09Z b3_4b: step full_expa_qwen3_vl_4b ok
+2026-11-17T11:55:09Z b3_4b: step retry_expa_qwen3_vl_4b started (limit 60 min)
+2026-11-17T11:59:28Z b3_4b: step retry_expa_qwen3_vl_4b ok
+2026-11-17T11:59:30Z b3_4b: qwen3_vl_4b packaged (02_expA): /workspace/queue_results/b3_4b/qwen3_vl_4b/b3_qwen3_vl_4b_02_expA_20261117.tar.gz (2.6M); sha256 67d6b4c282841ca6fd0f9fbadaa74b33f19a347164cf0bd1b13efb79616391e0
+2026-11-17T11:59:30Z b3_4b: === internvl35_4b: OpenGVLab/InternVL3_5-4B @ 481f6e32467eab4e922ccd7fd6cf420441a62331 (repo mpr-ivl; REL new_only 26057, Exp A 8532 + T_retry 444, batch 1, strict true; estimate 0.669 s/inference REL, 0.645 Exp A) ===
+2026-11-17T11:59:30Z b3_4b: step setup_internvl35_4b started (limit 60 min)
+2026-11-17T11:59:36Z b3_4b: step setup_internvl35_4b ok
+2026-11-17T11:59:36Z b3_4b: step model_internvl35_4b started (limit 120 min)
+2026-11-17T12:01:10Z b3_4b: step model_internvl35_4b ok
+2026-11-17T12:01:10Z b3_4b: step smoke_rel_internvl35_4b started (limit 40 min)
+2026-11-17T12:03:15Z b3_4b: step smoke_rel_internvl35_4b ok
+2026-11-17T12:03:15Z b3_4b: smoke gate: internvl35_4b rel fr/ja: acc 0.7143 unparsed 0 median 0.578 s/inf ETA full 4.18 h visual tokens {'min': 1792, 'max': 2304, 'n': 112} prompt tokens {'min': 1897, 'max': 2428, 'n': 112} | 
+2026-11-17T12:03:15Z b3_4b: step smoke_expa_internvl35_4b started (limit 40 min)
+2026-11-17T12:05:41Z b3_4b: step smoke_expa_internvl35_4b ok
+2026-11-17T12:05:41Z b3_4b: smoke gate: internvl35_4b expA new: acc 0.6235 unparsed 0 median 0.681 s/inf ETA full 1.61 h visual tokens {'min': 1792, 'max': 2304, 'n': 162} prompt tokens {'min': 1886, 'max': 2506, 'n': 162} | 
+2026-11-17T12:05:41Z b3_4b: step full_rel_internvl35_4b started (limit 480 min)
+2026-11-17T16:53:00Z b3_4b: step full_rel_internvl35_4b ok

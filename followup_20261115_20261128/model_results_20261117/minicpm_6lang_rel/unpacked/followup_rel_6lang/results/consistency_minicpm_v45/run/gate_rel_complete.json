@@ -1,0 +1,113 @@
+{
+  "kind": "rel",
+  "mode": "complete",
+  "expected_rows": 600,
+  "rows": 600,
+  "statuses": {
+    "success": 600
+  },
+  "batch_sizes": {
+    "1": 600
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "by_condition(n,correct,unparsed)": {
+    "C": [
+      136,
+      89,
+      0
+    ],
+    "F": [
+      140,
+      98,
+      0
+    ],
+    "R": [
+      139,
+      111,
+      0
+    ],
+    "O": [
+      185,
+      141,
+      0
+    ]
+  },
+  "note": "REL rows are deduplicated inferences (conditions with identical prompts share one row)",
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        153,
+        110,
+        0
+      ],
+      "zh": [
+        149,
+        108,
+        0
+      ],
+      "ru": [
+        148,
+        111,
+        0
+      ],
+      "th": [
+        150,
+        110,
+        0
+      ]
+    },
+    "gui": {
+      "zh": [
+        150,
+        117,
+        0
+      ],
+      "en": [
+        149,
+        121,
+        0
+      ],
+      "ru": [
+        151,
+        117,
+        0
+      ],
+      "th": [
+        150,
+        84,
+        0
+      ]
+    }
+  },
+  "model_key": "minicpm_v45",
+  "sanity": {
+    "distinct_generated_labels": {
+      "D": 65,
+      "C": 143,
+      "A": 192,
+      "B": 200
+    },
+    "median_abcd_mass": 0.9999,
+    "visual_token_count": {
+      "min": 576,
+      "max": 640,
+      "n": 600
+    },
+    "prompt_token_count": {
+      "min": 691,
+      "max": 854,
+      "n": 600
+    },
+    "accuracy": 0.7317
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.512,
+    "full_inferences": 600,
+    "eta_full_seconds": 307.12,
+    "eta_full_hours": 0.09
+  },
+  "problems": [],
+  "status": "passed"
+}

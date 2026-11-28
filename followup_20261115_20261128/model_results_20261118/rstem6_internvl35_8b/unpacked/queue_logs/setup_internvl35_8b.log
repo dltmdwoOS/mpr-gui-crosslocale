@@ -1,0 +1,404 @@
+check_6x6_gate.py: OK
+configs/internvl3_5_1b_4090.yaml: OK
+configs/internvl3_5_2b_4090.yaml: OK
+configs/internvl3_5_4b_4090.yaml: OK
+configs/qwen3_vl_2b_4090_channels_last.yaml: OK
+configs/qwen3_vl_4b_4090_channels_last.yaml: OK
+configs/uitars_1_5_7b_4090.yaml: OK
+internvl35_constraints_20261109.txt: OK
+ivl_patches/0001-Add-InternVL3.5-8B-single-4090-run-path-config-adapt.patch: OK
+ivl_patches/0002-Apply-review-fixes-measure-attention-eos-set-repo-lo.patch: OK
+ivl_patches/0003-InternVL3.5-max_num-8-2-304-visual-tokens-to-match-Q.patch: OK
+ivl_patches/0004-Unattended-all-stage-preflight-ETA-smoke-gate-full-r.patch: OK
+ivl_patches/0005-Runbook-time-estimate-anchored-on-Qwen3-measured-run.patch: OK
+minicpm_patches/0001-Add-MiniCPM-V-4.5-adapter-minicpmv-model-family.patch: OK
+/workspace/sixbysix_addon/internvl35_constraints_20261109.txt: OK
+Cloning into '/workspace/mpr-ivl'...
+Applying: Add InternVL3.5-8B single-4090 run path (config, adapter compat, grounding runner, preflight, runbook)
+Applying: Apply review fixes: measure attention, eos set, repo-local HF cache, torn-line resume, runbook gates and tile decision
+Applying: InternVL3.5: max_num 8 (2,304 visual tokens) to match Qwen3 actual visual tokens
+Applying: Unattended 'all' stage: preflight, ETA, smoke gate, full runs, completion gate, packaging
+Applying: Runbook: time estimate anchored on Qwen3 measured run
+Looking in indexes: https://pypi.org/simple, https://download.pytorch.org/whl/cu130
+Collecting torch==2.9.1+cu130 (from -r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached https://download-r2.pytorch.org/whl/cu130/torch-2.9.1%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (30 kB)
+Collecting torchvision==0.24.1+cu130 (from -r 01_code/requirements-qwen3-4090.txt (line 4))
+  Using cached https://download-r2.pytorch.org/whl/cu130/torchvision-0.24.1%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (5.9 kB)
+Collecting transformers==4.57.6 (from -r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached transformers-4.57.6-py3-none-any.whl.metadata (43 kB)
+Collecting qwen-vl-utils==0.0.14 (from -r 01_code/requirements-qwen3-4090.txt (line 6))
+  Using cached qwen_vl_utils-0.0.14-py3-none-any.whl.metadata (9.0 kB)
+Collecting accelerate==1.15.0 (from -r 01_code/requirements-qwen3-4090.txt (line 7))
+  Using cached accelerate-1.15.0-py3-none-any.whl.metadata (19 kB)
+Collecting huggingface-hub==0.36.2 (from -r 01_code/requirements-qwen3-4090.txt (line 8))
+  Using cached huggingface_hub-0.36.2-py3-none-any.whl.metadata (15 kB)
+Collecting tokenizers==0.22.2 (from -r 01_code/requirements-qwen3-4090.txt (line 9))
+  Using cached tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.3 kB)
+Collecting numpy==2.5.4 (from -r 01_code/requirements-qwen3-4090.txt (line 10))
+  Using cached numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (6.6 kB)
+Collecting pillow==13.0.0 (from -r 01_code/requirements-qwen3-4090.txt (line 11))
+  Using cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (9.1 kB)
+Collecting filelock (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading filelock-4.2.9-py3-none-any.whl.metadata (2.3 kB)
+Collecting typing-extensions>=4.10.0 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached typing_extensions-4.16.0-py3-none-any.whl.metadata (3.3 kB)
+Collecting setuptools (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached setuptools-84.2.1-py3-none-any.whl.metadata (6.6 kB)
+Collecting sympy>=1.13.3 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached sympy-1.14.0-py3-none-any.whl.metadata (12 kB)
+Collecting networkx>=2.5.1 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached networkx-3.7-py3-none-any.whl.metadata (6.7 kB)
+Collecting jinja2 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl.metadata (2.9 kB)
+Collecting fsspec>=0.8.5 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached fsspec-2026.6.0-py3-none-any.whl.metadata (10 kB)
+Collecting nvidia-cuda-nvrtc==13.0.48 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cuda-nvrtc/nvidia_cuda_nvrtc-13.0.48-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (90.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 90.2/90.2 MB 62.8 MB/s eta 0:00:00
+Collecting nvidia-cuda-runtime==13.0.48 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cuda-runtime/nvidia_cuda_runtime-13.0.48-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (2.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 2.2/2.2 MB 123.4 MB/s eta 0:00:00
+Collecting nvidia-cuda-cupti==13.0.48 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cuda-cupti/nvidia_cuda_cupti-13.0.48-py3-none-manylinux_2_25_x86_64.whl (10.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 10.7/10.7 MB 115.7 MB/s eta 0:00:00
+Collecting nvidia-cudnn-cu13==9.13.0.50 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cudnn-cu13/nvidia_cudnn_cu13-9.13.0.50-py3-none-manylinux_2_27_x86_64.whl (348.6 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 348.6/348.6 MB 81.1 MB/s eta 0:00:00
+Collecting nvidia-cublas==13.0.0.19 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cublas/nvidia_cublas-13.0.0.19-py3-none-manylinux_2_27_x86_64.whl (419.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 419.4/419.4 MB 76.9 MB/s eta 0:00:00
+Collecting nvidia-cufft==12.0.0.15 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cufft/nvidia_cufft-12.0.0.15-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (214.1 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 214.1/214.1 MB 93.0 MB/s eta 0:00:00
+Collecting nvidia-curand==10.4.0.35 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-curand/nvidia_curand-10.4.0.35-py3-none-manylinux_2_27_x86_64.whl (59.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 59.5/59.5 MB 108.8 MB/s eta 0:00:00
+Collecting nvidia-cusolver==12.0.3.29 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cusolver/nvidia_cusolver-12.0.3.29-py3-none-manylinux_2_27_x86_64.whl (193.5 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 193.5/193.5 MB 16.3 MB/s eta 0:00:00
+Collecting nvidia-cusparse==12.6.2.49 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cusparse/nvidia_cusparse-12.6.2.49-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (140.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 140.2/140.2 MB 98.9 MB/s eta 0:00:00
+Collecting nvidia-cusparselt-cu13==0.8.0 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cusparselt-cu13/nvidia_cusparselt_cu13-0.8.0-py3-none-manylinux2014_x86_64.whl (169.9 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 169.9/169.9 MB 85.0 MB/s eta 0:00:00
+Collecting nvidia-nccl-cu13==2.27.7 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached nvidia_nccl_cu13-2.27.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (2.0 kB)
+Collecting nvidia-nvshmem-cu13==3.3.24 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-nvshmem-cu13/nvidia_nvshmem_cu13-3.3.24-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (60.4 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 60.4/60.4 MB 11.5 MB/s eta 0:00:00
+Collecting nvidia-nvtx==13.0.39 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-nvtx/nvidia_nvtx-13.0.39-py3-none-manylinux1_x86_64.manylinux_2_5_x86_64.whl (147 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 147.2/147.2 kB 137.1 MB/s eta 0:00:00
+Collecting nvidia-nvjitlink==13.0.39 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-nvjitlink/nvidia_nvjitlink-13.0.39-py3-none-manylinux2010_x86_64.manylinux_2_12_x86_64.whl (40.7 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.7/40.7 MB 85.2 MB/s eta 0:00:00
+Collecting nvidia-cufile==1.15.0.42 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Downloading https://pypi.nvidia.com/nvidia-cufile/nvidia_cufile-1.15.0.42-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (1.2 MB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 1.2/1.2 MB 132.4 MB/s eta 0:00:00
+Collecting triton==3.5.1 (from torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached https://download-r2.pytorch.org/whl/triton-3.5.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl.metadata (1.7 kB)
+Collecting packaging>=20.0 (from transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached packaging-26.3-py3-none-any.whl.metadata (3.5 kB)
+Collecting pyyaml>=5.1 (from transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.4 kB)
+Collecting regex!=2019.12.17 (from transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Downloading regex-2026.11.7-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (40 kB)
+     ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 40.5/40.5 kB 1.4 MB/s eta 0:00:00
+Collecting requests (from transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached requests-2.34.2-py3-none-any.whl.metadata (4.8 kB)
+Collecting safetensors>=0.4.3 (from transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (4.2 kB)
+Collecting tqdm>=4.27 (from transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached tqdm-4.70.1-py3-none-any.whl.metadata (57 kB)
+Collecting av (from qwen-vl-utils==0.0.14->-r 01_code/requirements-qwen3-4090.txt (line 6))
+  Using cached av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl.metadata (5.0 kB)
+Collecting psutil (from accelerate==1.15.0->-r 01_code/requirements-qwen3-4090.txt (line 7))
+  Using cached psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl.metadata (22 kB)
+Collecting hf-xet<2.0.0,>=1.1.3 (from huggingface-hub==0.36.2->-r 01_code/requirements-qwen3-4090.txt (line 8))
+  Using cached hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl.metadata (4.9 kB)
+Collecting mpmath<1.4,>=1.1.0 (from sympy>=1.13.3->torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached mpmath-1.3.0-py3-none-any.whl.metadata (8.6 kB)
+Collecting MarkupSafe>=2.0 (from jinja2->torch==2.9.1+cu130->-r 01_code/requirements-qwen3-4090.txt (line 3))
+  Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (2.7 kB)
+Collecting charset_normalizer<4,>=2 (from requests->transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (46 kB)
+Collecting idna<4,>=2.5 (from requests->transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached idna-3.20-py3-none-any.whl.metadata (7.2 kB)
+Collecting urllib3<3,>=1.26 (from requests->transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached urllib3-2.8.0-py3-none-any.whl.metadata (7.4 kB)
+Collecting certifi>=2023.5.7 (from requests->transformers==4.57.6->-r 01_code/requirements-qwen3-4090.txt (line 5))
+  Using cached certifi-2026.10.23-py3-none-any.whl.metadata (2.5 kB)
+Using cached https://download-r2.pytorch.org/whl/cu130/torch-2.9.1%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl (612.6 MB)
+Using cached https://download-r2.pytorch.org/whl/cu130/torchvision-0.24.1%2Bcu130-cp312-cp312-manylinux_2_28_x86_64.whl (7.5 MB)
+Using cached transformers-4.57.6-py3-none-any.whl (12.0 MB)
+Using cached qwen_vl_utils-0.0.14-py3-none-any.whl (8.1 kB)
+Using cached accelerate-1.15.0-py3-none-any.whl (394 kB)
+Using cached huggingface_hub-0.36.2-py3-none-any.whl (566 kB)
+Using cached tokenizers-0.22.2-cp39-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (3.3 MB)
+Using cached numpy-2.5.4-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (16.7 MB)
+Using cached pillow-13.0.0-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (7.1 MB)
+Using cached nvidia_nccl_cu13-2.27.7-py3-none-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (193.9 MB)
+Using cached https://download-r2.pytorch.org/whl/triton-3.5.1-cp312-cp312-manylinux_2_27_x86_64.manylinux_2_28_x86_64.whl (170.5 MB)
+Using cached fsspec-2026.6.0-py3-none-any.whl (203 kB)
+Using cached hf_xet-1.8.0-cp38-abi3-manylinux2014_x86_64.manylinux_2_17_x86_64.whl (4.3 MB)
+Using cached networkx-3.7-py3-none-any.whl (2.1 MB)
+Using cached packaging-26.3-py3-none-any.whl (129 kB)
+Using cached pyyaml-6.0.3-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (807 kB)
+Downloading regex-2026.11.7-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (808 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 808.4/808.4 kB 11.5 MB/s eta 0:00:00
+Using cached safetensors-0.8.0-cp310-abi3-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (516 kB)
+Using cached sympy-1.14.0-py3-none-any.whl (6.3 MB)
+Using cached tqdm-4.70.1-py3-none-any.whl (80 kB)
+Using cached typing_extensions-4.16.0-py3-none-any.whl (45 kB)
+Using cached av-19.0.2-cp312-abi3-manylinux_2_28_x86_64.whl (35.0 MB)
+Downloading filelock-4.2.9-py3-none-any.whl (164 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 164.7/164.7 kB 45.9 MB/s eta 0:00:00
+Using cached https://download.pytorch.org/whl/jinja2-3.1.6-py3-none-any.whl (134 kB)
+Using cached psutil-7.2.2-cp36-abi3-manylinux2010_x86_64.manylinux_2_12_x86_64.manylinux_2_28_x86_64.whl (155 kB)
+Using cached requests-2.34.2-py3-none-any.whl (73 kB)
+Using cached setuptools-84.2.1-py3-none-any.whl (876 kB)
+Using cached certifi-2026.10.23-py3-none-any.whl (135 kB)
+Using cached charset_normalizer-3.5.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (257 kB)
+Using cached idna-3.20-py3-none-any.whl (69 kB)
+Using cached markupsafe-3.0.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (22 kB)
+Using cached mpmath-1.3.0-py3-none-any.whl (536 kB)
+Using cached urllib3-2.8.0-py3-none-any.whl (135 kB)
+Installing collected packages: nvidia-cusparselt-cu13, mpmath, urllib3, typing-extensions, triton, tqdm, sympy, setuptools, safetensors, regex, pyyaml, psutil, pillow, packaging, nvidia-nvtx, nvidia-nvshmem-cu13, nvidia-nvjitlink, nvidia-nccl-cu13, nvidia-curand, nvidia-cufile, nvidia-cuda-runtime, nvidia-cuda-nvrtc, nvidia-cuda-cupti, nvidia-cublas, numpy, networkx, MarkupSafe, idna, hf-xet, fsspec, filelock, charset_normalizer, certifi, av, requests, nvidia-cusparse, nvidia-cufft, nvidia-cudnn-cu13, jinja2, qwen-vl-utils, nvidia-cusolver, huggingface-hub, torch, tokenizers, transformers, torchvision, accelerate
+Successfully installed MarkupSafe-3.0.4 accelerate-1.15.0 av-19.0.2 certifi-2026.10.23 charset_normalizer-3.5.2 filelock-4.2.9 fsspec-2026.6.0 hf-xet-1.8.0 huggingface-hub-0.36.2 idna-3.20 jinja2-3.1.6 mpmath-1.3.0 networkx-3.7 numpy-2.5.4 nvidia-cublas-13.0.0.19 nvidia-cuda-cupti-13.0.48 nvidia-cuda-nvrtc-13.0.48 nvidia-cuda-runtime-13.0.48 nvidia-cudnn-cu13-9.13.0.50 nvidia-cufft-12.0.0.15 nvidia-cufile-1.15.0.42 nvidia-curand-10.4.0.35 nvidia-cusolver-12.0.3.29 nvidia-cusparse-12.6.2.49 nvidia-cusparselt-cu13-0.8.0 nvidia-nccl-cu13-2.27.7 nvidia-nvjitlink-13.0.39 nvidia-nvshmem-cu13-3.3.24 nvidia-nvtx-13.0.39 packaging-26.3 pillow-13.0.0 psutil-7.2.2 pyyaml-6.0.3 qwen-vl-utils-0.0.14 regex-2026.11.7 requests-2.34.2 safetensors-0.8.0 setuptools-84.2.1 sympy-1.14.0 tokenizers-0.22.2 torch-2.9.1+cu130 torchvision-0.24.1+cu130 tqdm-4.70.1 transformers-4.57.6 triton-3.5.1 typing-extensions-4.16.0 urllib3-2.8.0
+Obtaining file:///workspace/mpr-ivl/01_code
+  Installing build dependencies: started
+  Installing build dependencies: finished with status 'done'
+  Checking if build backend supports build_editable: started
+  Checking if build backend supports build_editable: finished with status 'done'
+  Getting requirements to build editable: started
+  Getting requirements to build editable: finished with status 'done'
+  Preparing editable metadata (pyproject.toml): started
+  Preparing editable metadata (pyproject.toml): finished with status 'done'
+Collecting datasets>=2.20.0 (from mpr-gui-crosslocale==0.1.0)
+  Using cached datasets-5.0.1-py3-none-any.whl.metadata (23 kB)
+Requirement already satisfied: huggingface-hub>=0.24.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (0.36.2)
+Requirement already satisfied: numpy>=1.26.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (2.5.4)
+Collecting pandas>=2.2.0 (from mpr-gui-crosslocale==0.1.0)
+  Using cached pandas-3.1.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl.metadata (16 kB)
+Requirement already satisfied: pillow>=10.0.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (13.0.0)
+Requirement already satisfied: pyyaml>=6.0.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (6.0.3)
+Requirement already satisfied: tqdm>=4.66.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (4.70.1)
+Requirement already satisfied: accelerate<2,>=0.33.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (1.15.0)
+Collecting einops==0.8.2 (from mpr-gui-crosslocale==0.1.0)
+  Using cached einops-0.8.2-py3-none-any.whl.metadata (13 kB)
+Collecting protobuf<7,>=5 (from mpr-gui-crosslocale==0.1.0)
+  Using cached protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl.metadata (593 bytes)
+Collecting sentencepiece==0.2.0 (from mpr-gui-crosslocale==0.1.0)
+  Using cached sentencepiece-0.2.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl.metadata (7.7 kB)
+Collecting timm<2,>=1.0.7 (from mpr-gui-crosslocale==0.1.0)
+  Using cached timm-1.0.31-py3-none-any.whl.metadata (42 kB)
+Requirement already satisfied: transformers<4.58,>=4.57.0 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (4.57.6)
+Requirement already satisfied: qwen-vl-utils<0.1,>=0.0.14 in ./.venv/lib/python3.12/site-packages (from mpr-gui-crosslocale==0.1.0) (0.0.14)
+Requirement already satisfied: packaging>=20.0 in ./.venv/lib/python3.12/site-packages (from accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (26.3)
+Requirement already satisfied: psutil in ./.venv/lib/python3.12/site-packages (from accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (7.2.2)
+Requirement already satisfied: torch>=2.0.0 in ./.venv/lib/python3.12/site-packages (from accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (2.9.1+cu130)
+Requirement already satisfied: safetensors>=0.4.3 in ./.venv/lib/python3.12/site-packages (from accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (0.8.0)
+Requirement already satisfied: filelock in ./.venv/lib/python3.12/site-packages (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (4.2.9)
+Collecting pyarrow>=21.0.0 (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl.metadata (3.0 kB)
+Collecting dill<0.4.2,>=0.3.0 (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached dill-0.4.1-py3-none-any.whl.metadata (10 kB)
+Requirement already satisfied: requests>=2.32.2 in ./.venv/lib/python3.12/site-packages (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (2.34.2)
+Collecting httpx<1.0.0 (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached httpx-0.28.1-py3-none-any.whl.metadata (7.1 kB)
+Collecting xxhash (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Downloading xxhash-4.0.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (17 kB)
+Collecting multiprocess<0.70.20 (from datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached multiprocess-0.70.19-py312-none-any.whl.metadata (7.5 kB)
+Requirement already satisfied: fsspec<=2026.6.0,>=2023.1.0 in ./.venv/lib/python3.12/site-packages (from fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (2026.6.0)
+Requirement already satisfied: hf-xet<2.0.0,>=1.1.3 in ./.venv/lib/python3.12/site-packages (from huggingface-hub>=0.24.0->mpr-gui-crosslocale==0.1.0) (1.8.0)
+Requirement already satisfied: typing-extensions>=3.7.4.3 in ./.venv/lib/python3.12/site-packages (from huggingface-hub>=0.24.0->mpr-gui-crosslocale==0.1.0) (4.16.0)
+Collecting python-dateutil>=2.9.0 (from pandas>=2.2.0->mpr-gui-crosslocale==0.1.0)
+  Using cached python_dateutil-4.0.0-py3-none-any.whl.metadata (7.3 kB)
+Requirement already satisfied: av in ./.venv/lib/python3.12/site-packages (from qwen-vl-utils<0.1,>=0.0.14->mpr-gui-crosslocale==0.1.0) (19.0.2)
+Requirement already satisfied: torchvision in ./.venv/lib/python3.12/site-packages (from timm<2,>=1.0.7->mpr-gui-crosslocale==0.1.0) (0.24.1+cu130)
+Requirement already satisfied: regex!=2019.12.17 in ./.venv/lib/python3.12/site-packages (from transformers<4.58,>=4.57.0->mpr-gui-crosslocale==0.1.0) (2026.11.7)
+Requirement already satisfied: tokenizers<=0.23.0,>=0.22.0 in ./.venv/lib/python3.12/site-packages (from transformers<4.58,>=4.57.0->mpr-gui-crosslocale==0.1.0) (0.22.2)
+Collecting aiohttp!=4.0.0a0,!=4.0.0a1 (from fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (8.3 kB)
+Collecting anyio (from httpx<1.0.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached anyio-4.16.0-py3-none-any.whl.metadata (4.7 kB)
+Requirement already satisfied: certifi in ./.venv/lib/python3.12/site-packages (from httpx<1.0.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (2026.10.23)
+Collecting httpcore==1.* (from httpx<1.0.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached httpcore-1.0.9-py3-none-any.whl.metadata (21 kB)
+Requirement already satisfied: idna in ./.venv/lib/python3.12/site-packages (from httpx<1.0.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (3.20)
+Collecting h11>=0.16 (from httpcore==1.*->httpx<1.0.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached h11-0.16.0-py3-none-any.whl.metadata (8.3 kB)
+Collecting tzdata (from python-dateutil>=2.9.0->pandas>=2.2.0->mpr-gui-crosslocale==0.1.0)
+  Using cached tzdata-2026.6-py2.py3-none-any.whl.metadata (1.4 kB)
+Requirement already satisfied: charset_normalizer<4,>=2 in ./.venv/lib/python3.12/site-packages (from requests>=2.32.2->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (3.5.2)
+Requirement already satisfied: urllib3<3,>=1.26 in ./.venv/lib/python3.12/site-packages (from requests>=2.32.2->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0) (2.8.0)
+Requirement already satisfied: setuptools in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (84.2.1)
+Requirement already satisfied: sympy>=1.13.3 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (1.14.0)
+Requirement already satisfied: networkx>=2.5.1 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (3.7)
+Requirement already satisfied: jinja2 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (3.1.6)
+Requirement already satisfied: nvidia-cuda-nvrtc==13.0.48 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (13.0.48)
+Requirement already satisfied: nvidia-cuda-runtime==13.0.48 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (13.0.48)
+Requirement already satisfied: nvidia-cuda-cupti==13.0.48 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (13.0.48)
+Requirement already satisfied: nvidia-cudnn-cu13==9.13.0.50 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (9.13.0.50)
+Requirement already satisfied: nvidia-cublas==13.0.0.19 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (13.0.0.19)
+Requirement already satisfied: nvidia-cufft==12.0.0.15 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (12.0.0.15)
+Requirement already satisfied: nvidia-curand==10.4.0.35 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (10.4.0.35)
+Requirement already satisfied: nvidia-cusolver==12.0.3.29 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (12.0.3.29)
+Requirement already satisfied: nvidia-cusparse==12.6.2.49 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (12.6.2.49)
+Requirement already satisfied: nvidia-cusparselt-cu13==0.8.0 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (0.8.0)
+Requirement already satisfied: nvidia-nccl-cu13==2.27.7 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (2.27.7)
+Requirement already satisfied: nvidia-nvshmem-cu13==3.3.24 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (3.3.24)
+Requirement already satisfied: nvidia-nvtx==13.0.39 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (13.0.39)
+Requirement already satisfied: nvidia-nvjitlink==13.0.39 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (13.0.39)
+Requirement already satisfied: nvidia-cufile==1.15.0.42 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (1.15.0.42)
+Requirement already satisfied: triton==3.5.1 in ./.venv/lib/python3.12/site-packages (from torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (3.5.1)
+Collecting aiohappyeyeballs>=2.5.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl.metadata (5.9 kB)
+Collecting aiosignal>=1.4.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached aiosignal-1.4.0-py3-none-any.whl.metadata (3.7 kB)
+Collecting attrs>=17.3.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached attrs-26.1.0-py3-none-any.whl.metadata (8.8 kB)
+Collecting frozenlist>=1.1.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl.metadata (20 kB)
+Collecting multidict<8.0,>=4.5 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (6.1 kB)
+Collecting propcache>=0.2.0 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (25 kB)
+Collecting yarl<2.0,>=1.25.1 (from aiohttp!=4.0.0a0,!=4.0.0a1->fsspec[http]<=2026.6.0,>=2023.1.0->datasets>=2.20.0->mpr-gui-crosslocale==0.1.0)
+  Using cached yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl.metadata (111 kB)
+Requirement already satisfied: mpmath<1.4,>=1.1.0 in ./.venv/lib/python3.12/site-packages (from sympy>=1.13.3->torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (1.3.0)
+Requirement already satisfied: MarkupSafe>=2.0 in ./.venv/lib/python3.12/site-packages (from jinja2->torch>=2.0.0->accelerate<2,>=0.33.0->mpr-gui-crosslocale==0.1.0) (3.0.4)
+Using cached einops-0.8.2-py3-none-any.whl (65 kB)
+Using cached sentencepiece-0.2.0-cp312-cp312-manylinux_2_17_x86_64.manylinux2014_x86_64.whl (1.3 MB)
+Using cached datasets-5.0.1-py3-none-any.whl (559 kB)
+Using cached pandas-3.1.1-cp312-cp312-manylinux_2_24_x86_64.manylinux_2_28_x86_64.whl (12.0 MB)
+Using cached protobuf-6.33.6-cp39-abi3-manylinux2014_x86_64.whl (323 kB)
+Using cached timm-1.0.31-py3-none-any.whl (2.8 MB)
+Using cached dill-0.4.1-py3-none-any.whl (120 kB)
+Using cached httpx-0.28.1-py3-none-any.whl (73 kB)
+Using cached httpcore-1.0.9-py3-none-any.whl (78 kB)
+Using cached multiprocess-0.70.19-py312-none-any.whl (150 kB)
+Using cached pyarrow-26.0.1-cp312-cp312-manylinux_2_28_x86_64.whl (55.0 MB)
+Using cached python_dateutil-4.0.0-py3-none-any.whl (92 kB)
+Downloading xxhash-4.0.2-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (261 kB)
+   ━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━━ 261.8/261.8 kB 4.2 MB/s eta 0:00:00
+Using cached aiohttp-3.14.5-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (1.9 MB)
+Using cached anyio-4.16.0-py3-none-any.whl (134 kB)
+Using cached tzdata-2026.6-py2.py3-none-any.whl (348 kB)
+Using cached aiohappyeyeballs-2.7.1-py3-none-any.whl (15 kB)
+Using cached aiosignal-1.4.0-py3-none-any.whl (7.5 kB)
+Using cached attrs-26.1.0-py3-none-any.whl (67 kB)
+Using cached frozenlist-1.8.0-cp312-cp312-manylinux1_x86_64.manylinux_2_28_x86_64.manylinux_2_5_x86_64.whl (242 kB)
+Using cached h11-0.16.0-py3-none-any.whl (37 kB)
+Using cached multidict-7.2.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (516 kB)
+Using cached propcache-0.5.4-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (250 kB)
+Using cached yarl-1.25.1-cp312-cp312-manylinux2014_x86_64.manylinux_2_17_x86_64.manylinux_2_28_x86_64.whl (117 kB)
+Checking if build backend supports build_editable: started
+Checking if build backend supports build_editable: finished with status 'done'
+Building wheels for collected packages: mpr-gui-crosslocale
+  Building editable for mpr-gui-crosslocale (pyproject.toml): started
+  Building editable for mpr-gui-crosslocale (pyproject.toml): finished with status 'done'
+  Created wheel for mpr-gui-crosslocale: filename=mpr_gui_crosslocale-0.1.0-0.editable-py3-none-any.whl size=6667 sha256=2c727a52ea1a4837680b7eaf4c933c5aae177c02b4272b38367c57422c7f9e84
+  Stored in directory: /tmp/pip-ephem-wheel-cache-stmnuul4/wheels/1f/65/45/6ce75d174392c11cfcb0867a8526b8d7d1993c464c541f6ef5
+Successfully built mpr-gui-crosslocale
+Installing collected packages: sentencepiece, xxhash, tzdata, pyarrow, protobuf, propcache, multidict, h11, frozenlist, einops, dill, attrs, anyio, aiohappyeyeballs, yarl, python-dateutil, multiprocess, httpcore, aiosignal, pandas, httpx, aiohttp, timm, datasets, mpr-gui-crosslocale
+Successfully installed aiohappyeyeballs-2.7.1 aiohttp-3.14.5 aiosignal-1.4.0 anyio-4.16.0 attrs-26.1.0 datasets-5.0.1 dill-0.4.1 einops-0.8.2 frozenlist-1.8.0 h11-0.16.0 httpcore-1.0.9 httpx-0.28.1 mpr-gui-crosslocale-0.1.0 multidict-7.2.1 multiprocess-0.70.19 pandas-3.1.1 propcache-0.5.4 protobuf-6.33.6 pyarrow-26.0.1 python-dateutil-4.0.0 sentencepiece-0.2.0 timm-1.0.31 tzdata-2026.6 xxhash-4.0.2 yarl-1.25.1
+No broken requirements found.
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.quarantine'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.quarantine'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+tar: Ignoring unknown extended header keyword 'LIBARCHIVE.xattr.com.apple.provenance'
+check_rstem6_gate.py: OK
+check_sanity_shared.py: OK
+contracts/ref_internvl25_expA_20261114.json: OK
+contracts/ref_internvl35_rel_20261109.json: OK
+contracts/ref_minicpm_rel_20261116.json: OK
+contracts/ref_qwen3_rel_20261107.json: OK
+contracts/ref_uitars_rel_20261114.json: OK
+env_check_rstem6.py: OK
+inputs/rstem6_conditions.jsonl: OK
+inputs/rstem6_lock.json: OK
+models/internvl2_5_8b.yaml: OK
+models/internvl3_5_8b_4090.yaml: OK
+models/minicpm_v4_5_8b_4090.yaml: OK
+models/qwen3_vl_8b_4090_channels_last.yaml: OK
+models/uitars_1_5_7b_4090.yaml: OK
+reference/rel_OR_internvl25_8b_labels.jsonl.gz: OK
+reference/rel_OR_internvl35_8b_labels.jsonl.gz: OK
+reference/rel_OR_minicpm_v45_labels.jsonl.gz: OK
+reference/rel_OR_qwen3_vl_8b_labels.jsonl.gz: OK
+reference/rel_OR_uitars_15_7b_labels.jsonl.gz: OK
+reference/rstem4lang_internvl35_8b_labels.jsonl.gz: OK
+reference/rstem4lang_qwen3_vl_8b_labels.jsonl.gz: OK
+run_rstem6.py: OK
+run_rstem6.sh: OK
+frozen file copied from /workspace/mpr-minicpm
+image check failed (FileNotFoundError: [Errno 2] No such file or directory: '/workspace/mpr-ivl/followup_rel_6lang/assets/images/1/fr/booking_fr_8.jpg'); copying missing images from sibling repos / tar
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+cp: warning: behavior of -n is non-portable and may change in future; use --update=none instead
+  "rows": 18960,
+  "images_checked": 948,
+  "status": "ok"
+model config, system prompt, inference-code hashes and package versions equal the earlier run of internvl35_8b

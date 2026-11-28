@@ -1,0 +1,46 @@
+1c1,9
+< """Gates for models without an earlier run contract (generic mode). No anchor-agreement gate.
+---
+> """Gate for the 6-language REL O/R/C/F run of InternVL2.5-8B. Copy of check_generic_gate.py (InternVL2.5 expA addon) with these changes only:
+>   G1 --full-n N   number of canonical (deduplicated) inferences of the FULL run, used for the ETA (default 44489 = 6 languages, all rows;
+>                   the 4-language default 18432 is wrong here).
+>   G2 --full-rows N  complete mode only: plan.json condition_rows and summary.json statuses must be exactly N rows, all 'success'
+>                   (52572 for all rows). Without it only the planned inference count is checked, as before.
+>   G3 per-language report (info only): rows / correct / unparsed by query language and by GUI language, so a fr/ja-specific
+>                   parsing or image problem is visible. It never fails the gate.
+> Everything else (success rows == expected, batch size 1, parse failure <= 50 %, sanity rules, InternVL2.5 token range and system prompt checks) is unchanged.
+> Original docstring follows.
+2a11,12
+> Gates for models without an earlier run contract (generic mode). No anchor-agreement gate.
+> 
+34c44
+< FULL_INFERENCES = {"rel": 18432, "expa": 5688}
+---
+> FULL_INFERENCES = {"rel": 44489, "expa": 5688}   # G1: rel = 6-language canonical count (all rows)
+153a164,172
+>     full_rows = None
+>     if "--full-n" in argv:
+>         i = argv.index("--full-n")
+>         FULL_INFERENCES["rel"] = int(argv[i + 1])
+>         del argv[i:i + 2]
+>     if "--full-rows" in argv:
+>         i = argv.index("--full-rows")
+>         full_rows = int(argv[i + 1])
+>         del argv[i:i + 2]
+174a194,207
+>     if full_rows is not None and mode == "complete":
+>         summary = json.loads((out / "summary.json").read_text(encoding="utf-8"))
+>         if plan.get("condition_rows") != full_rows or summary.get("condition_rows") != full_rows:
+>             problems.append(f"condition rows: plan {plan.get('condition_rows')}, summary {summary.get('condition_rows')}, expected {full_rows}")
+>         if summary.get("statuses") != {"success": full_rows}:
+>             problems.append(f"summary statuses {summary.get('statuses')} != all {full_rows} success")
+>     by_lang = {"query": {}, "gui": {}}
+>     for r in ok:
+>         parts = r["input_id"].split("::")
+>         for side, lang in (("query", parts[-3]), ("gui", parts[-2])):
+>             c = by_lang[side].setdefault(lang, [0, 0, 0])
+>             c[0] += 1
+>             c[1] += bool(r["generation_correct"])
+>             c[2] += not r["parse_success"]
+185a219
+>               "by_language(n,correct,unparsed)": by_lang,

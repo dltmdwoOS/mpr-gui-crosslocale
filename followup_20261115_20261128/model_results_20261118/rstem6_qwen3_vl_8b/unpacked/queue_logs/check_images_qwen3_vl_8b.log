@@ -1,0 +1,14 @@
+{
+  "rows": 18960,
+  "images_checked": 948,
+  "input_sha256": "940ed67e5a54a2fc03ab1c5060d1e41a960416aabbb88640c83ac78d0b103351",
+  "frozen_sha256": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed",
+  "equal_question_pairs": {
+    "R_stem_equals_O": 28,
+    "R_stem_equals_R": 10,
+    "R_opts_equals_O": 10,
+    "R_opts_equals_R": 28,
+    "O_equals_R": 6
+  },
+  "status": "ok"
+}

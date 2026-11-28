@@ -1,0 +1,134 @@
+{
+  "kind": "rel",
+  "mode": "smoke",
+  "expected_rows": 192,
+  "rows": 192,
+  "statuses": {
+    "success": 192
+  },
+  "batch_sizes": {
+    "1": 192
+  },
+  "parse_failures": 0,
+  "parse_failure_rate": 0.0,
+  "by_condition(n,correct,unparsed)": {
+    "O": [
+      72,
+      58,
+      0
+    ],
+    "R": [
+      30,
+      23,
+      0
+    ],
+    "C": [
+      60,
+      48,
+      0
+    ],
+    "F": [
+      30,
+      20,
+      0
+    ]
+  },
+  "note": "REL rows are deduplicated inferences (conditions with identical prompts share one row)",
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        32,
+        26,
+        0
+      ],
+      "fr": [
+        32,
+        27,
+        0
+      ],
+      "ja": [
+        32,
+        22,
+        0
+      ],
+      "ru": [
+        32,
+        22,
+        0
+      ],
+      "th": [
+        32,
+        26,
+        0
+      ],
+      "zh": [
+        32,
+        26,
+        0
+      ]
+    },
+    "gui": {
+      "en": [
+        32,
+        18,
+        0
+      ],
+      "fr": [
+        32,
+        30,
+        0
+      ],
+      "ja": [
+        32,
+        24,
+        0
+      ],
+      "ru": [
+        32,
+        25,
+        0
+      ],
+      "th": [
+        32,
+        25,
+        0
+      ],
+      "zh": [
+        32,
+        27,
+        0
+      ]
+    }
+  },
+  "model_key": "internvl25_8b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 65,
+      "B": 101,
+      "C": 20,
+      "D": 6
+    },
+    "median_abcd_mass": 0.9992,
+    "visual_token_count": {
+      "min": 768,
+      "max": 1792,
+      "n": 192
+    },
+    "prompt_token_count": {
+      "min": 874,
+      "max": 2047,
+      "n": 192
+    },
+    "rendered_prompt_checked": 192,
+    "accuracy": 0.776
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.609,
+    "full_inferences": 44489,
+    "eta_full_seconds": 27102.19,
+    "eta_full_hours": 7.53
+  },
+  "problems": [],
+  "status": "passed"
+}

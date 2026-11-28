@@ -1,0 +1,15 @@
+[2026-11-22 14:20:47] Reading full 6x6 table: /Users/baegihyeon/Desktop/CUAI/CUAI_하계 컨퍼런스/analysis_6x6_rest_20261122/derived/internvl35_4b_glmm.csv
+Error:
+! '/Users/baegihyeon/Desktop/CUAI/CUAI_하계
+  컨퍼런스/analysis_6x6_rest_20261122/derived/internvl35_4b_glmm.csv' does not
+  exist.
+Backtrace:
+    ▆
+ 1. ├─readr::read_csv(data_path, show_col_types = FALSE)
+ 2. │ └─vroom::vroom(...)
+ 3. │   └─vroom:::vroom_(...)
+ 4. └─vroom (local) `<fn>`("/Users/baegihyeon/Desktop/CUAI/CUAI_하계 컨퍼런스/analysis_6x6_rest_20261122/derived/internvl35_4b_glmm.csv")
+ 5.   └─vroom:::check_path(path)
+ 6.     └─cli::cli_abort(msg, call = call)
+ 7.       └─rlang::abort(...)
+Execution halted

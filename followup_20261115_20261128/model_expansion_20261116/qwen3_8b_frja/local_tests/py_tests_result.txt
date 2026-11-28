@@ -1,0 +1,73 @@
+# Python tests (test_q3_equivalence.py), final run 2026-11-16, fresh workspace (template + built addon + REL full mock run); raw log (progress-bar fragments included)
+### A REL new_only plan
+PASS A1 dry-run new_only exits 0
+PASS A2 29,148 condition rows, 26,057 inferences, 366 items, batch 1  [{'languages': ['en', 'zh', 'th', 'ru', 'fr', 'ja'], 'languages_subset': 'new_only', 'items': 366, 'condition_rows': 29148, 'actual_inferences': 26057, 'batch_size': 1, 'planned_model_batches': 26057, 'reused_condition_rows': 3091, 'source_issue_rows': 544, 'items_by_dependency': {'dependent': 302, 'independent': 64}, 'experiment_fingerprint': 'd9da2c015ad3d9563d9064ecaf06f6604fda349b180354fc6a588b5a15784503'}]
+PASS A3 languages en zh th ru fr ja, subset new_only
+PASS A4 independent count: rows with fr or ja in conditions_6lang.jsonl = 29,148  [29148]
+PASS A5 no kept row lacks fr/ja; 52,572 - 29,148 = 23,424 old 4-language rows left out (= earlier run's rows)
+PASS A6 plan.json of the InternVL2.5 queue (same module sha) agrees: 26,057 / 29,148
+PASS A7 batch 4 + --strict-batch-size accepted (Qwen family); same inference count, planned batches ceil(26057/4)=6515  [6515]
+PASS A8 batch 1 and batch 4 give different experiment fingerprints (never mixed in one folder)
+### B Exp A 6-language runner counts
+PASS B main/all: 3060 pairs -> 9180 inferences, O/T/R each 3060
+PASS B main/all: items 170, T==O pairs 5, T==R pairs 179 (independent count from the input files)  [(170, 5, 179)]
+PASS B main/all: by split main 2,844 / pilot 216  [{'pilot': 216, 'main': 2844}]
+PASS B main/main: 2844 pairs -> 8532 inferences, O/T/R each 2844
+PASS B main/pilot: 216 pairs -> 648 inferences, O/T/R each 216
+PASS B retry/all: 159 pairs -> 477 inferences, O/T_retry/R each 159
+PASS B retry/main: 148 pairs -> 444 inferences, O/T_retry/R each 148
+PASS B retry/pilot: 11 pairs -> 33 inferences, O/T_retry/R each 11
+PASS B batch 1 accepted
+PASS B batch 2 refused
+PASS B retry and main have different fingerprints
+PASS B smoke (--max-items 3): 54 pairs -> 162 inferences, 3 items  [(162, 3)]
+PASS B tampered input 'hash' is refused (differs from the lock)
+PASS B tampered input 'question' is refused (not stem+options)
+PASS B tampered input 'or' is refused (differs from the frozen REL row)
+PASS B tampered input 'gold' is refused (Gold differs)
+PASS B tampered input 'dup' is refused (Unexpected T pair counts)
+### C prompt equivalence
+PASS C1 OLD runner run_rel_T.py (sha d232a13d) mock run, 5,688 inferences  [00:00, 14455.36it/s]
+REL expA O/T/R qwen3 (mock, batch=3):  53%|█████▎    | 3009/5688 [00:00<00:00, 15144.37it/s]
+REL expA O/T/R qwen3 (mock, batch=3):  80%|███████▉  | 4540/5688 [00:00<00:00, 15216.24it/s]
+REL expA O/T/R qwen3 (mock, batch=3): 100%|██████████| 5688/5688 [00:00<00:00, 14949.50it/s]
+]
+PASS C2 NEW runner on the 4-language rows (mock), 5,688 inferences  [00:00, 12864.21it/s]
+REL expA6 main qwen3 (mock, batch=3):  69%|██████▉   | 3933/5688 [00:00<00:00, 12965.68it/s]
+REL expA6 main qwen3 (mock, batch=3):  92%|█████████▏| 5233/5688 [00:00<00:00, 12975.73it/s]
+REL expA6 main qwen3 (mock, batch=3): 100%|██████████| 5688/5688 [00:00<00:00, 12994.47it/s]
+]
+PASS C3 same input ids
+PASS C4 every record identical except timing/fingerprint fields (prompt, mock answer, label scores, pair/split/condition, batch id and size)  [0 differ, e.g. []]
+PASS C5 rendered_prompt identical in 5,688/5,688
+PASS C6 batches: one pair (O, T, R) per batch in both runs
+PASS C7 fingerprints differ (new schema/runner), as required
+PASS C8 REAL earlier Qwen3-VL-8B Exp A rendered prompts (5,688) == chat template + system prompt + build_prompt_text(question of the new runner's rows)  [0 differ]
+PASS C9 REAL earlier REL rendered prompts (18,432 canonical) == chat template + question text of conditions_6lang.jsonl  [0 differ, e.g. []]
+PASS C10 their input ids exist in conditions_6lang as rows (pair_id, condition)
+### D consistency subset
+PASS D1 selection script runs
+PASS D2 deterministic: re-run gives byte-identical ids file and reference file as shipped
+PASS D3 second re-run identical (3 runs agree)
+PASS D4 600 unique ids, seed 20261116, 52 cells, 16 language pairs, 4 conditions  [{'C': 136, 'F': 140, 'R': 139, 'O': 185}]
+PASS D5 every cell has 11 or 12 ids (floor 600/52 = 11, remainder spread)
+PASS D6 all ids are canonical inferences of the earlier run
+PASS D7 DISJOINT from the fr/ja REL results (canonical ids of rel6new_qwen3_vl_8b/full)  [0]
+PASS D8 every id has a language that is NOT fr/ja (old 4-language rows only)
+PASS D9 three different result folders, none inside followup_rel_4lang/results  [{'run_rel6_qwen3.sh': 'OUT="$PWD/followup_rel_6lang/results/rel6new_${KEY}"', 'run_consistency_qwen3.sh': 'OUT="$PWD/followup_rel_6lang/results/consistency_${KEY}"', 'run_expA6_qwen3.sh': 'OUT="$PWD/followup_rel_6lang/results/expA6_${KEY}"'}]
+PASS D10 consistency run (mock) via the unchanged 6-language runner: 600 success rows, exactly the subset ids  [
+REL O/R/C/F (mock, batch=1):   0%|          | 0/600 [00:00<?, ?it/s]
+REL O/R/C/F (mock, batch=1):  55%|█████▍    | 327/600 [00:00<00:00, 3269.64it/s]
+REL O/R/C/F (mock, batch=1): 100%|██████████| 600/600 [00:00<00:00, 4942.92it/s]
+]
+PASS D11 plan: 600 condition rows = 600 inferences, no reused rows
+PASS D12 consistency fingerprint differs from the fr/ja REL run (separate experiment)
+PASS D13 an id that does not exist stops the run before inference  [consistency subset: 599 rows found for 600 ids; missing e.g. ['rel_orcf::rel::9/none_1.jpg::en::zh::O']
+]
+PASS D14 comparison script: overall + by_condition + by_language_pair + cell table written
+PASS D15 comparison: n 600 / success 600 / the question text of the 600 re-run rows equals the earlier REAL prompts (chat-format copy of the mock run)  [[]]
+PASS D15b mock prompts (no chat template) are reported as mismatches, i.e. the check is not vacuous
+PASS D16 comparison logic: identical answers -> label agreement 1.0, gold probability diff 0
+
+RESULT: 52 passed, 0 failed
+PY DONE

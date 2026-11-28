@@ -1,0 +1,1785 @@
+images 1243, done 0, to do 1243
+/workspace/mpr-method/.venv-ocr/lib/python3.12/site-packages/paddle/utils/cpp_extension/extension_utils.py:712: UserWarning: No ccache found. Please be aware that recompiling all source files may be required. You can download and install ccache from: https://github.com/ccache/ccache/blob/master/doc/INSTALL.md
+  warnings.warn(warning_message)
+I1126 06:06:06.333022  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:06:06.348294  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:06:06.349848  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:06:06.351924  6507 print_statistics.cc:50] --- detected [11] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:06:06.358307  6507 print_statistics.cc:50] --- detected [43] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:06:06.370339  6507 print_statistics.cc:50] --- detected [62] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:06:06.385613  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:06:06.387205  6507 pir_interpreter.cc:1606] New Executor is Running ...
+W1126 06:06:06.387243  6507 gpu_resources.cc:116] Please NOTE: device: 0, GPU Compute Capability: 8.9, Driver API Version: 13.0, Runtime API Version: 13.0
+I1126 06:06:06.387497  6507 pir_interpreter.cc:1630] pir interpreter is running by multi-thread mode ...
+I1126 06:06:06.545409  6507 print_statistics.cc:44] --- detected [81, 563] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:06:06.546128  6507 print_statistics.cc:50] --- detected [84] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:06:06.546487  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:06:06.554350  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:06:06.575871  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:06:06.592093  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:06:06.608330  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+I1126 06:06:06.608798  6507 print_statistics.cc:50] --- detected [8] subgraphs!
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:06:06.609977  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:06:06.610677  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:06:06.615566  6507 print_statistics.cc:50] --- detected [31] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+I1126 06:06:06.619444  6507 print_statistics.cc:50] --- detected [9] subgraphs!
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+I1126 06:06:06.622617  6507 print_statistics.cc:50] --- detected [4] subgraphs!
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+I1126 06:06:06.624027  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:06:06.631342  6507 print_statistics.cc:50] --- detected [51] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:06:06.644624  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:06:06.759541  6507 print_statistics.cc:44] --- detected [115, 598] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:06:06.760212  6507 print_statistics.cc:50] --- detected [119] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:06:06.760516  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:06:06.767608  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:06:06.786324  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+I1126 06:06:06.786517  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:06:06.899989  6507 pir_interpreter.cc:1627] pir interpreter is running by trace mode ...
+OCR en 1/1243 success 21 strings
+OCR en 2/1243 success 17 strings
+OCR en 3/1243 success 14 strings
+OCR en 4/1243 success 18 strings
+OCR en 5/1243 success 6 strings
+OCR en 6/1243 success 15 strings
+OCR en 7/1243 success 27 strings
+OCR en 8/1243 success 18 strings
+OCR en 9/1243 success 39 strings
+OCR en 10/1243 success 17 strings
+OCR en 11/1243 success 23 strings
+OCR en 12/1243 success 7 strings
+OCR en 13/1243 success 11 strings
+OCR en 14/1243 success 44 strings
+OCR en 15/1243 success 15 strings
+OCR en 16/1243 success 14 strings
+OCR en 17/1243 success 16 strings
+OCR en 18/1243 success 22 strings
+OCR en 19/1243 success 14 strings
+OCR en 20/1243 success 45 strings
+OCR en 21/1243 success 7 strings
+OCR en 22/1243 success 10 strings
+OCR en 23/1243 success 5 strings
+OCR en 24/1243 success 9 strings
+OCR en 25/1243 success 16 strings
+OCR en 26/1243 success 8 strings
+OCR en 27/1243 success 19 strings
+OCR en 28/1243 success 14 strings
+OCR en 29/1243 success 18 strings
+OCR en 30/1243 success 7 strings
+OCR en 31/1243 success 3 strings
+OCR en 32/1243 success 29 strings
+OCR en 33/1243 success 11 strings
+OCR en 34/1243 success 13 strings
+OCR en 35/1243 success 6 strings
+OCR en 36/1243 success 8 strings
+OCR en 37/1243 success 22 strings
+OCR en 38/1243 success 10 strings
+OCR en 39/1243 success 53 strings
+OCR en 40/1243 success 16 strings
+OCR en 41/1243 success 8 strings
+OCR en 42/1243 success 21 strings
+OCR en 43/1243 success 10 strings
+OCR en 44/1243 success 44 strings
+OCR en 45/1243 success 22 strings
+OCR en 46/1243 success 89 strings
+OCR en 47/1243 success 21 strings
+OCR en 48/1243 success 8 strings
+OCR en 49/1243 success 9 strings
+OCR en 50/1243 success 9 strings
+OCR en 51/1243 success 18 strings
+OCR en 52/1243 success 14 strings
+OCR en 53/1243 success 14 strings
+OCR en 54/1243 success 13 strings
+OCR en 55/1243 success 25 strings
+OCR en 56/1243 success 25 strings
+OCR en 57/1243 success 27 strings
+OCR en 58/1243 success 27 strings
+OCR en 59/1243 success 11 strings
+OCR en 60/1243 success 11 strings
+OCR en 61/1243 success 29 strings
+OCR en 62/1243 success 38 strings
+OCR en 63/1243 success 15 strings
+OCR en 64/1243 success 10 strings
+OCR en 65/1243 success 25 strings
+OCR en 66/1243 success 20 strings
+OCR en 67/1243 success 14 strings
+OCR en 68/1243 success 18 strings
+OCR en 69/1243 success 21 strings
+OCR en 70/1243 success 22 strings
+OCR en 71/1243 success 34 strings
+OCR en 72/1243 success 40 strings
+OCR en 73/1243 success 13 strings
+OCR en 74/1243 success 17 strings
+OCR en 75/1243 success 10 strings
+OCR en 76/1243 success 24 strings
+OCR en 77/1243 success 15 strings
+OCR en 78/1243 success 12 strings
+OCR en 79/1243 success 8 strings
+OCR en 80/1243 success 29 strings
+OCR en 81/1243 success 10 strings
+OCR en 82/1243 success 13 strings
+OCR en 83/1243 success 15 strings
+OCR en 84/1243 success 26 strings
+OCR en 85/1243 success 36 strings
+OCR en 86/1243 success 55 strings
+OCR en 87/1243 success 37 strings
+OCR en 88/1243 success 35 strings
+OCR en 89/1243 success 9 strings
+OCR en 90/1243 success 23 strings
+OCR en 91/1243 success 8 strings
+OCR en 92/1243 success 45 strings
+OCR en 93/1243 success 20 strings
+OCR en 94/1243 success 10 strings
+OCR en 95/1243 success 31 strings
+OCR en 96/1243 success 16 strings
+OCR en 97/1243 success 10 strings
+OCR en 98/1243 success 37 strings
+OCR en 99/1243 success 35 strings
+OCR en 100/1243 success 26 strings
+OCR en 101/1243 success 37 strings
+OCR en 102/1243 success 11 strings
+OCR en 103/1243 success 37 strings
+OCR en 104/1243 success 26 strings
+OCR en 105/1243 success 20 strings
+OCR en 106/1243 success 24 strings
+OCR en 107/1243 success 38 strings
+OCR en 108/1243 success 17 strings
+OCR en 109/1243 success 14 strings
+OCR en 110/1243 success 16 strings
+OCR en 111/1243 success 21 strings
+OCR en 112/1243 success 35 strings
+OCR en 113/1243 success 18 strings
+OCR en 114/1243 success 27 strings
+OCR en 115/1243 success 22 strings
+OCR en 116/1243 success 9 strings
+OCR en 117/1243 success 9 strings
+OCR en 118/1243 success 44 strings
+OCR en 119/1243 success 10 strings
+OCR en 120/1243 success 18 strings
+OCR en 121/1243 success 43 strings
+OCR en 122/1243 success 18 strings
+OCR en 123/1243 success 11 strings
+OCR en 124/1243 success 29 strings
+OCR en 125/1243 success 14 strings
+OCR en 126/1243 success 21 strings
+OCR en 127/1243 success 42 strings
+OCR en 128/1243 success 5 strings
+OCR en 129/1243 success 19 strings
+OCR en 130/1243 success 17 strings
+OCR en 131/1243 success 15 strings
+OCR en 132/1243 success 29 strings
+OCR en 133/1243 success 43 strings
+OCR en 134/1243 success 82 strings
+OCR en 135/1243 success 17 strings
+OCR en 136/1243 success 12 strings
+OCR en 137/1243 success 15 strings
+OCR en 138/1243 success 26 strings
+OCR en 139/1243 success 9 strings
+OCR en 140/1243 success 10 strings
+OCR en 141/1243 success 11 strings
+OCR en 142/1243 success 22 strings
+OCR en 143/1243 success 38 strings
+OCR en 144/1243 success 10 strings
+OCR en 145/1243 success 25 strings
+OCR en 146/1243 success 30 strings
+OCR en 147/1243 success 26 strings
+OCR en 148/1243 success 8 strings
+OCR en 149/1243 success 18 strings
+OCR en 150/1243 success 26 strings
+OCR en 151/1243 success 13 strings
+OCR en 152/1243 success 23 strings
+OCR en 153/1243 success 21 strings
+OCR en 154/1243 success 24 strings
+OCR en 155/1243 success 36 strings
+OCR en 156/1243 success 28 strings
+OCR en 157/1243 success 30 strings
+OCR en 158/1243 success 8 strings
+OCR en 159/1243 success 31 strings
+OCR en 160/1243 success 3 strings
+OCR en 161/1243 success 11 strings
+OCR en 162/1243 success 15 strings
+OCR en 163/1243 success 8 strings
+OCR en 164/1243 success 19 strings
+OCR en 165/1243 success 23 strings
+OCR en 166/1243 success 45 strings
+OCR en 167/1243 success 26 strings
+OCR en 168/1243 success 6 strings
+OCR en 169/1243 success 42 strings
+OCR en 170/1243 success 14 strings
+OCR en 171/1243 success 42 strings
+OCR en 172/1243 success 14 strings
+OCR en 173/1243 success 15 strings
+OCR en 174/1243 success 24 strings
+OCR en 175/1243 success 36 strings
+OCR en 176/1243 success 23 strings
+OCR en 177/1243 success 12 strings
+OCR en 178/1243 success 16 strings
+OCR en 179/1243 success 9 strings
+OCR en 180/1243 success 47 strings
+OCR en 181/1243 success 8 strings
+OCR en 182/1243 success 42 strings
+OCR en 183/1243 success 23 strings
+OCR en 184/1243 success 15 strings
+OCR en 185/1243 success 50 strings
+OCR en 186/1243 success 18 strings
+OCR en 187/1243 success 75 strings
+OCR en 188/1243 success 8 strings
+OCR en 189/1243 success 69 strings
+OCR en 190/1243 success 33 strings
+OCR en 191/1243 success 25 strings
+OCR en 192/1243 success 41 strings
+OCR en 193/1243 success 13 strings
+OCR en 194/1243 success 1 strings
+OCR en 195/1243 success 12 strings
+OCR en 196/1243 success 15 strings
+OCR en 197/1243 success 45 strings
+OCR en 198/1243 success 36 strings
+OCR en 199/1243 success 33 strings
+OCR en 200/1243 success 6 strings
+OCR en 201/1243 success 9 strings
+OCR en 202/1243 success 75 strings
+OCR en 203/1243 success 18 strings
+OCR en 204/1243 success 48 strings
+OCR en 205/1243 success 18 strings
+OCR en 206/1243 success 7 strings
+OCR en 207/1243 success 4 strings
+OCR en 208/1243 success 18 strings
+I1126 06:06:32.690289  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:06:32.704844  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:06:32.706254  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:06:32.708244  6507 print_statistics.cc:50] --- detected [11] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:06:32.714695  6507 print_statistics.cc:50] --- detected [43] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:06:32.727018  6507 print_statistics.cc:50] --- detected [62] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:06:32.740722  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:06:32.828956  6507 print_statistics.cc:44] --- detected [81, 563] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:06:32.829644  6507 print_statistics.cc:50] --- detected [84] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:06:32.830013  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:06:32.837746  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:06:32.859004  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:06:32.874213  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:06:32.888468  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+I1126 06:06:32.888933  6507 print_statistics.cc:50] --- detected [8] subgraphs!
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:06:32.890091  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:06:32.890782  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:06:32.895563  6507 print_statistics.cc:50] --- detected [31] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+I1126 06:06:32.899298  6507 print_statistics.cc:50] --- detected [9] subgraphs!
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+I1126 06:06:32.902384  6507 print_statistics.cc:50] --- detected [4] subgraphs!
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+I1126 06:06:32.903715  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:06:32.910655  6507 print_statistics.cc:50] --- detected [51] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:06:32.923409  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:06:33.035272  6507 print_statistics.cc:44] --- detected [115, 598] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:06:33.035953  6507 print_statistics.cc:50] --- detected [119] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:06:33.036255  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:06:33.043653  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:06:33.062665  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+I1126 06:06:33.062856  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+OCR fr 209/1243 success 13 strings
+OCR fr 210/1243 success 13 strings
+OCR fr 211/1243 success 24 strings
+OCR fr 212/1243 success 8 strings
+OCR fr 213/1243 success 26 strings
+OCR fr 214/1243 success 49 strings
+OCR fr 215/1243 success 8 strings
+OCR fr 216/1243 success 24 strings
+OCR fr 217/1243 success 34 strings
+OCR fr 218/1243 success 23 strings
+OCR fr 219/1243 success 8 strings
+OCR fr 220/1243 success 13 strings
+OCR fr 221/1243 success 27 strings
+OCR fr 222/1243 success 44 strings
+OCR fr 223/1243 success 23 strings
+OCR fr 224/1243 success 21 strings
+OCR fr 225/1243 success 30 strings
+OCR fr 226/1243 success 13 strings
+OCR fr 227/1243 success 9 strings
+OCR fr 228/1243 success 13 strings
+OCR fr 229/1243 success 15 strings
+OCR fr 230/1243 success 21 strings
+OCR fr 231/1243 success 11 strings
+OCR fr 232/1243 success 25 strings
+OCR fr 233/1243 success 12 strings
+OCR fr 234/1243 success 14 strings
+OCR fr 235/1243 success 26 strings
+OCR fr 236/1243 success 15 strings
+OCR fr 237/1243 success 35 strings
+OCR fr 238/1243 success 24 strings
+OCR fr 239/1243 success 46 strings
+OCR fr 240/1243 success 47 strings
+OCR fr 241/1243 success 10 strings
+OCR fr 242/1243 success 45 strings
+OCR fr 243/1243 success 17 strings
+OCR fr 244/1243 success 36 strings
+OCR fr 245/1243 success 21 strings
+OCR fr 246/1243 success 25 strings
+OCR fr 247/1243 success 15 strings
+OCR fr 248/1243 success 14 strings
+OCR fr 249/1243 success 17 strings
+OCR fr 250/1243 success 17 strings
+OCR fr 251/1243 success 28 strings
+OCR fr 252/1243 success 15 strings
+OCR fr 253/1243 success 6 strings
+OCR fr 254/1243 success 35 strings
+OCR fr 255/1243 success 25 strings
+OCR fr 256/1243 success 11 strings
+OCR fr 257/1243 success 20 strings
+OCR fr 258/1243 success 45 strings
+OCR fr 259/1243 success 27 strings
+OCR fr 260/1243 success 23 strings
+OCR fr 261/1243 success 30 strings
+OCR fr 262/1243 success 7 strings
+OCR fr 263/1243 success 13 strings
+OCR fr 264/1243 success 35 strings
+OCR fr 265/1243 success 12 strings
+OCR fr 266/1243 success 15 strings
+OCR fr 267/1243 success 8 strings
+OCR fr 268/1243 success 11 strings
+OCR fr 269/1243 success 25 strings
+OCR fr 270/1243 success 16 strings
+OCR fr 271/1243 success 10 strings
+OCR fr 272/1243 success 25 strings
+OCR fr 273/1243 success 18 strings
+OCR fr 274/1243 success 38 strings
+OCR fr 275/1243 success 21 strings
+OCR fr 276/1243 success 11 strings
+OCR fr 277/1243 success 45 strings
+OCR fr 278/1243 success 6 strings
+OCR fr 279/1243 success 29 strings
+OCR fr 280/1243 success 84 strings
+OCR fr 281/1243 success 38 strings
+OCR fr 282/1243 success 75 strings
+OCR fr 283/1243 success 25 strings
+OCR fr 284/1243 success 35 strings
+OCR fr 285/1243 success 29 strings
+OCR fr 286/1243 success 22 strings
+OCR fr 287/1243 success 9 strings
+OCR fr 288/1243 success 6 strings
+OCR fr 289/1243 success 44 strings
+OCR fr 290/1243 success 18 strings
+OCR fr 291/1243 success 19 strings
+OCR fr 292/1243 success 11 strings
+OCR fr 293/1243 success 36 strings
+OCR fr 294/1243 success 48 strings
+OCR fr 295/1243 success 33 strings
+OCR fr 296/1243 success 13 strings
+OCR fr 297/1243 success 24 strings
+OCR fr 298/1243 success 38 strings
+OCR fr 299/1243 success 13 strings
+OCR fr 300/1243 success 22 strings
+OCR fr 301/1243 success 18 strings
+OCR fr 302/1243 success 24 strings
+OCR fr 303/1243 success 8 strings
+OCR fr 304/1243 success 24 strings
+OCR fr 305/1243 success 12 strings
+OCR fr 306/1243 success 78 strings
+OCR fr 307/1243 success 25 strings
+OCR fr 308/1243 success 6 strings
+OCR fr 309/1243 success 8 strings
+OCR fr 310/1243 success 9 strings
+OCR fr 311/1243 success 19 strings
+OCR fr 312/1243 success 18 strings
+OCR fr 313/1243 success 23 strings
+OCR fr 314/1243 success 11 strings
+OCR fr 315/1243 success 51 strings
+OCR fr 316/1243 success 34 strings
+OCR fr 317/1243 success 18 strings
+OCR fr 318/1243 success 30 strings
+OCR fr 319/1243 success 19 strings
+OCR fr 320/1243 success 38 strings
+OCR fr 321/1243 success 7 strings
+OCR fr 322/1243 success 17 strings
+OCR fr 323/1243 success 51 strings
+OCR fr 324/1243 success 12 strings
+OCR fr 325/1243 success 20 strings
+OCR fr 326/1243 success 28 strings
+OCR fr 327/1243 success 4 strings
+OCR fr 328/1243 success 10 strings
+OCR fr 329/1243 success 35 strings
+OCR fr 330/1243 success 18 strings
+OCR fr 331/1243 success 19 strings
+OCR fr 332/1243 success 10 strings
+OCR fr 333/1243 success 15 strings
+OCR fr 334/1243 success 46 strings
+OCR fr 335/1243 success 9 strings
+OCR fr 336/1243 success 14 strings
+OCR fr 337/1243 success 26 strings
+OCR fr 338/1243 success 15 strings
+OCR fr 339/1243 success 6 strings
+OCR fr 340/1243 success 35 strings
+OCR fr 341/1243 success 19 strings
+OCR fr 342/1243 success 20 strings
+OCR fr 343/1243 success 19 strings
+OCR fr 344/1243 success 52 strings
+OCR fr 345/1243 success 12 strings
+OCR fr 346/1243 success 16 strings
+OCR fr 347/1243 success 14 strings
+OCR fr 348/1243 success 31 strings
+OCR fr 349/1243 success 9 strings
+OCR fr 350/1243 success 38 strings
+OCR fr 351/1243 success 21 strings
+OCR fr 352/1243 success 28 strings
+OCR fr 353/1243 success 18 strings
+OCR fr 354/1243 success 15 strings
+OCR fr 355/1243 success 10 strings
+OCR fr 356/1243 success 44 strings
+OCR fr 357/1243 success 14 strings
+OCR fr 358/1243 success 21 strings
+OCR fr 359/1243 success 24 strings
+OCR fr 360/1243 success 45 strings
+OCR fr 361/1243 success 41 strings
+OCR fr 362/1243 success 16 strings
+OCR fr 363/1243 success 10 strings
+OCR fr 364/1243 success 64 strings
+OCR fr 365/1243 success 18 strings
+OCR fr 366/1243 success 41 strings
+OCR fr 367/1243 success 13 strings
+OCR fr 368/1243 success 29 strings
+OCR fr 369/1243 success 39 strings
+OCR fr 370/1243 success 22 strings
+OCR fr 371/1243 success 37 strings
+OCR fr 372/1243 success 30 strings
+OCR fr 373/1243 success 27 strings
+OCR fr 374/1243 success 27 strings
+OCR fr 375/1243 success 7 strings
+OCR fr 376/1243 success 8 strings
+OCR fr 377/1243 success 15 strings
+OCR fr 378/1243 success 9 strings
+OCR fr 379/1243 success 22 strings
+OCR fr 380/1243 success 7 strings
+OCR fr 381/1243 success 24 strings
+OCR fr 382/1243 success 15 strings
+OCR fr 383/1243 success 38 strings
+OCR fr 384/1243 success 29 strings
+OCR fr 385/1243 success 16 strings
+OCR fr 386/1243 success 23 strings
+OCR fr 387/1243 success 14 strings
+OCR fr 388/1243 success 24 strings
+OCR fr 389/1243 success 28 strings
+OCR fr 390/1243 success 18 strings
+OCR fr 391/1243 success 7 strings
+OCR fr 392/1243 success 6 strings
+OCR fr 393/1243 success 10 strings
+OCR fr 394/1243 success 78 strings
+OCR fr 395/1243 success 19 strings
+OCR fr 396/1243 success 7 strings
+OCR fr 397/1243 success 16 strings
+OCR fr 398/1243 success 17 strings
+OCR fr 399/1243 success 10 strings
+OCR fr 400/1243 success 13 strings
+OCR fr 401/1243 success 8 strings
+OCR fr 402/1243 success 10 strings
+OCR fr 403/1243 success 75 strings
+OCR fr 404/1243 success 8 strings
+OCR fr 405/1243 success 29 strings
+OCR fr 406/1243 success 12 strings
+OCR fr 407/1243 success 10 strings
+OCR fr 408/1243 success 7 strings
+OCR fr 409/1243 success 20 strings
+OCR fr 410/1243 success 9 strings
+OCR fr 411/1243 success 46 strings
+OCR fr 412/1243 success 9 strings
+OCR fr 413/1243 success 15 strings
+OCR fr 414/1243 success 35 strings
+OCR fr 415/1243 success 32 strings
+I1126 06:06:59.376686  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:06:59.391906  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:06:59.393342  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:06:59.395490  6507 print_statistics.cc:50] --- detected [11] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:06:59.401942  6507 print_statistics.cc:50] --- detected [43] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:06:59.414492  6507 print_statistics.cc:50] --- detected [62] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:06:59.427860  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:06:59.515810  6507 print_statistics.cc:44] --- detected [81, 563] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:06:59.516512  6507 print_statistics.cc:50] --- detected [84] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:06:59.516873  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:06:59.524649  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:06:59.546650  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:06:59.561223  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:06:59.578895  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+I1126 06:06:59.579380  6507 print_statistics.cc:50] --- detected [8] subgraphs!
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:06:59.580571  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:06:59.581274  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:06:59.586146  6507 print_statistics.cc:50] --- detected [31] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+I1126 06:06:59.589956  6507 print_statistics.cc:50] --- detected [9] subgraphs!
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+I1126 06:06:59.593051  6507 print_statistics.cc:50] --- detected [4] subgraphs!
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+I1126 06:06:59.594419  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:06:59.601529  6507 print_statistics.cc:50] --- detected [51] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:06:59.616467  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:06:59.733165  6507 print_statistics.cc:44] --- detected [115, 598] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:06:59.733865  6507 print_statistics.cc:50] --- detected [119] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:06:59.734176  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:06:59.741339  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:06:59.760248  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+I1126 06:06:59.760450  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+OCR ja 416/1243 success 18 strings
+OCR ja 417/1243 success 36 strings
+OCR ja 418/1243 success 17 strings
+OCR ja 419/1243 success 70 strings
+OCR ja 420/1243 success 13 strings
+OCR ja 421/1243 success 22 strings
+OCR ja 422/1243 success 14 strings
+OCR ja 423/1243 success 35 strings
+OCR ja 424/1243 success 16 strings
+OCR ja 425/1243 success 22 strings
+OCR ja 426/1243 success 7 strings
+OCR ja 427/1243 success 8 strings
+OCR ja 428/1243 success 24 strings
+OCR ja 429/1243 success 70 strings
+OCR ja 430/1243 success 31 strings
+OCR ja 431/1243 success 35 strings
+OCR ja 432/1243 success 12 strings
+OCR ja 433/1243 success 17 strings
+OCR ja 434/1243 success 8 strings
+OCR ja 435/1243 success 42 strings
+OCR ja 436/1243 success 9 strings
+OCR ja 437/1243 success 18 strings
+OCR ja 438/1243 success 15 strings
+OCR ja 439/1243 success 36 strings
+OCR ja 440/1243 success 10 strings
+OCR ja 441/1243 success 38 strings
+OCR ja 442/1243 success 22 strings
+OCR ja 443/1243 success 22 strings
+OCR ja 444/1243 success 54 strings
+OCR ja 445/1243 success 16 strings
+OCR ja 446/1243 success 18 strings
+OCR ja 447/1243 success 5 strings
+OCR ja 448/1243 success 11 strings
+OCR ja 449/1243 success 29 strings
+OCR ja 450/1243 success 25 strings
+OCR ja 451/1243 success 17 strings
+OCR ja 452/1243 success 4 strings
+OCR ja 453/1243 success 60 strings
+OCR ja 454/1243 success 25 strings
+OCR ja 455/1243 success 9 strings
+OCR ja 456/1243 success 26 strings
+OCR ja 457/1243 success 10 strings
+OCR ja 458/1243 success 8 strings
+OCR ja 459/1243 success 10 strings
+OCR ja 460/1243 success 6 strings
+OCR ja 461/1243 success 10 strings
+OCR ja 462/1243 success 45 strings
+OCR ja 463/1243 success 9 strings
+OCR ja 464/1243 success 15 strings
+OCR ja 465/1243 success 14 strings
+OCR ja 466/1243 success 21 strings
+OCR ja 467/1243 success 45 strings
+OCR ja 468/1243 success 4 strings
+OCR ja 469/1243 success 79 strings
+OCR ja 470/1243 success 40 strings
+OCR ja 471/1243 success 7 strings
+OCR ja 472/1243 success 4 strings
+OCR ja 473/1243 success 17 strings
+OCR ja 474/1243 success 25 strings
+OCR ja 475/1243 success 21 strings
+OCR ja 476/1243 success 70 strings
+OCR ja 477/1243 success 11 strings
+OCR ja 478/1243 success 19 strings
+OCR ja 479/1243 success 26 strings
+OCR ja 480/1243 success 9 strings
+OCR ja 481/1243 success 13 strings
+OCR ja 482/1243 success 11 strings
+OCR ja 483/1243 success 34 strings
+OCR ja 484/1243 success 23 strings
+OCR ja 485/1243 success 16 strings
+OCR ja 486/1243 success 22 strings
+OCR ja 487/1243 success 28 strings
+OCR ja 488/1243 success 22 strings
+OCR ja 489/1243 success 18 strings
+OCR ja 490/1243 success 13 strings
+OCR ja 491/1243 success 15 strings
+OCR ja 492/1243 success 7 strings
+OCR ja 493/1243 success 19 strings
+OCR ja 494/1243 success 18 strings
+OCR ja 495/1243 success 30 strings
+OCR ja 496/1243 success 7 strings
+OCR ja 497/1243 success 21 strings
+OCR ja 498/1243 success 16 strings
+OCR ja 499/1243 success 27 strings
+OCR ja 500/1243 success 17 strings
+OCR ja 501/1243 success 9 strings
+OCR ja 502/1243 success 25 strings
+OCR ja 503/1243 success 8 strings
+OCR ja 504/1243 success 13 strings
+OCR ja 505/1243 success 37 strings
+OCR ja 506/1243 success 16 strings
+OCR ja 507/1243 success 18 strings
+OCR ja 508/1243 success 26 strings
+OCR ja 509/1243 success 19 strings
+OCR ja 510/1243 success 57 strings
+OCR ja 511/1243 success 54 strings
+OCR ja 512/1243 success 28 strings
+OCR ja 513/1243 success 36 strings
+OCR ja 514/1243 success 19 strings
+OCR ja 515/1243 success 24 strings
+OCR ja 516/1243 success 23 strings
+OCR ja 517/1243 success 12 strings
+OCR ja 518/1243 success 11 strings
+OCR ja 519/1243 success 28 strings
+OCR ja 520/1243 success 10 strings
+OCR ja 521/1243 success 32 strings
+OCR ja 522/1243 success 22 strings
+OCR ja 523/1243 success 17 strings
+OCR ja 524/1243 success 7 strings
+OCR ja 525/1243 success 30 strings
+OCR ja 526/1243 success 16 strings
+OCR ja 527/1243 success 15 strings
+OCR ja 528/1243 success 10 strings
+OCR ja 529/1243 success 16 strings
+OCR ja 530/1243 success 20 strings
+OCR ja 531/1243 success 21 strings
+OCR ja 532/1243 success 27 strings
+OCR ja 533/1243 success 16 strings
+OCR ja 534/1243 success 29 strings
+OCR ja 535/1243 success 14 strings
+OCR ja 536/1243 success 9 strings
+OCR ja 537/1243 success 11 strings
+OCR ja 538/1243 success 52 strings
+OCR ja 539/1243 success 78 strings
+OCR ja 540/1243 success 42 strings
+OCR ja 541/1243 success 6 strings
+OCR ja 542/1243 success 43 strings
+OCR ja 543/1243 success 16 strings
+OCR ja 544/1243 success 36 strings
+OCR ja 545/1243 success 15 strings
+OCR ja 546/1243 success 24 strings
+OCR ja 547/1243 success 46 strings
+OCR ja 548/1243 success 23 strings
+OCR ja 549/1243 success 16 strings
+OCR ja 550/1243 success 11 strings
+OCR ja 551/1243 success 25 strings
+OCR ja 552/1243 success 8 strings
+OCR ja 553/1243 success 15 strings
+OCR ja 554/1243 success 8 strings
+OCR ja 555/1243 success 16 strings
+OCR ja 556/1243 success 31 strings
+OCR ja 557/1243 success 27 strings
+OCR ja 558/1243 success 10 strings
+OCR ja 559/1243 success 15 strings
+OCR ja 560/1243 success 26 strings
+OCR ja 561/1243 success 10 strings
+OCR ja 562/1243 success 13 strings
+OCR ja 563/1243 success 10 strings
+OCR ja 564/1243 success 18 strings
+OCR ja 565/1243 success 6 strings
+OCR ja 566/1243 success 30 strings
+OCR ja 567/1243 success 19 strings
+OCR ja 568/1243 success 13 strings
+OCR ja 569/1243 success 31 strings
+OCR ja 570/1243 success 18 strings
+OCR ja 571/1243 success 23 strings
+OCR ja 572/1243 success 9 strings
+OCR ja 573/1243 success 6 strings
+OCR ja 574/1243 success 37 strings
+OCR ja 575/1243 success 23 strings
+OCR ja 576/1243 success 6 strings
+OCR ja 577/1243 success 21 strings
+OCR ja 578/1243 success 19 strings
+OCR ja 579/1243 success 15 strings
+OCR ja 580/1243 success 8 strings
+OCR ja 581/1243 success 14 strings
+OCR ja 582/1243 success 33 strings
+OCR ja 583/1243 success 16 strings
+OCR ja 584/1243 success 47 strings
+OCR ja 585/1243 success 20 strings
+OCR ja 586/1243 success 9 strings
+OCR ja 587/1243 success 47 strings
+OCR ja 588/1243 success 24 strings
+OCR ja 589/1243 success 22 strings
+OCR ja 590/1243 success 11 strings
+OCR ja 591/1243 success 26 strings
+OCR ja 592/1243 success 26 strings
+OCR ja 593/1243 success 35 strings
+OCR ja 594/1243 success 33 strings
+OCR ja 595/1243 success 29 strings
+OCR ja 596/1243 success 51 strings
+OCR ja 597/1243 success 11 strings
+OCR ja 598/1243 success 33 strings
+OCR ja 599/1243 success 6 strings
+OCR ja 600/1243 success 9 strings
+OCR ja 601/1243 success 37 strings
+OCR ja 602/1243 success 45 strings
+OCR ja 603/1243 success 23 strings
+OCR ja 604/1243 success 30 strings
+OCR ja 605/1243 success 13 strings
+OCR ja 606/1243 success 14 strings
+OCR ja 607/1243 success 33 strings
+OCR ja 608/1243 success 24 strings
+OCR ja 609/1243 success 16 strings
+OCR ja 610/1243 success 16 strings
+OCR ja 611/1243 success 13 strings
+OCR ja 612/1243 success 22 strings
+OCR ja 613/1243 success 7 strings
+OCR ja 614/1243 success 37 strings
+OCR ja 615/1243 success 49 strings
+OCR ja 616/1243 success 38 strings
+OCR ja 617/1243 success 13 strings
+OCR ja 618/1243 success 47 strings
+OCR ja 619/1243 success 17 strings
+OCR ja 620/1243 success 27 strings
+I1126 06:07:30.305963  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:07:30.320990  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:07:30.322497  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:07:30.324508  6507 print_statistics.cc:50] --- detected [11] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:07:30.330863  6507 print_statistics.cc:50] --- detected [43] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:07:30.343689  6507 print_statistics.cc:50] --- detected [62] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:07:30.355966  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:07:30.443387  6507 print_statistics.cc:44] --- detected [81, 563] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:07:30.444130  6507 print_statistics.cc:50] --- detected [84] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:07:30.444499  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:07:30.452387  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:07:30.474351  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:07:30.488866  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:07:30.504063  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+I1126 06:07:30.504567  6507 print_statistics.cc:50] --- detected [8] subgraphs!
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:07:30.505740  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:07:30.506457  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:07:30.511337  6507 print_statistics.cc:50] --- detected [31] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+I1126 06:07:30.515197  6507 print_statistics.cc:50] --- detected [9] subgraphs!
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+I1126 06:07:30.518390  6507 print_statistics.cc:50] --- detected [4] subgraphs!
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+I1126 06:07:30.519773  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:07:30.527169  6507 print_statistics.cc:50] --- detected [51] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:07:30.540911  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:07:30.658445  6507 print_statistics.cc:44] --- detected [115, 598] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:07:30.659159  6507 print_statistics.cc:50] --- detected [119] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:07:30.659462  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:07:30.667527  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:07:30.686465  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+I1126 06:07:30.686661  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+OCR ru 621/1243 success 24 strings
+OCR ru 622/1243 success 19 strings
+OCR ru 623/1243 success 28 strings
+OCR ru 624/1243 success 31 strings
+OCR ru 625/1243 success 23 strings
+OCR ru 626/1243 success 8 strings
+OCR ru 627/1243 success 13 strings
+OCR ru 628/1243 success 25 strings
+OCR ru 629/1243 success 21 strings
+OCR ru 630/1243 success 26 strings
+OCR ru 631/1243 success 34 strings
+OCR ru 632/1243 success 22 strings
+OCR ru 633/1243 success 4 strings
+OCR ru 634/1243 success 31 strings
+OCR ru 635/1243 success 23 strings
+OCR ru 636/1243 success 29 strings
+OCR ru 637/1243 success 25 strings
+OCR ru 638/1243 success 15 strings
+OCR ru 639/1243 success 39 strings
+OCR ru 640/1243 success 17 strings
+OCR ru 641/1243 success 25 strings
+OCR ru 642/1243 success 16 strings
+OCR ru 643/1243 success 22 strings
+OCR ru 644/1243 success 27 strings
+OCR ru 645/1243 success 57 strings
+OCR ru 646/1243 success 8 strings
+OCR ru 647/1243 success 12 strings
+OCR ru 648/1243 success 20 strings
+OCR ru 649/1243 success 7 strings
+OCR ru 650/1243 success 41 strings
+OCR ru 651/1243 success 25 strings
+OCR ru 652/1243 success 23 strings
+OCR ru 653/1243 success 17 strings
+OCR ru 654/1243 success 45 strings
+OCR ru 655/1243 success 15 strings
+OCR ru 656/1243 success 13 strings
+OCR ru 657/1243 success 10 strings
+OCR ru 658/1243 success 8 strings
+OCR ru 659/1243 success 8 strings
+OCR ru 660/1243 success 43 strings
+OCR ru 661/1243 success 14 strings
+OCR ru 662/1243 success 8 strings
+OCR ru 663/1243 success 12 strings
+OCR ru 664/1243 success 16 strings
+OCR ru 665/1243 success 8 strings
+OCR ru 666/1243 success 8 strings
+OCR ru 667/1243 success 6 strings
+OCR ru 668/1243 success 11 strings
+OCR ru 669/1243 success 16 strings
+OCR ru 670/1243 success 11 strings
+OCR ru 671/1243 success 8 strings
+OCR ru 672/1243 success 8 strings
+OCR ru 673/1243 success 26 strings
+OCR ru 674/1243 success 26 strings
+OCR ru 675/1243 success 16 strings
+OCR ru 676/1243 success 20 strings
+OCR ru 677/1243 success 34 strings
+OCR ru 678/1243 success 13 strings
+OCR ru 679/1243 success 31 strings
+OCR ru 680/1243 success 9 strings
+OCR ru 681/1243 success 16 strings
+OCR ru 682/1243 success 6 strings
+OCR ru 683/1243 success 28 strings
+OCR ru 684/1243 success 11 strings
+OCR ru 685/1243 success 15 strings
+OCR ru 686/1243 success 25 strings
+OCR ru 687/1243 success 17 strings
+OCR ru 688/1243 success 29 strings
+OCR ru 689/1243 success 8 strings
+OCR ru 690/1243 success 13 strings
+OCR ru 691/1243 success 13 strings
+OCR ru 692/1243 success 7 strings
+OCR ru 693/1243 success 16 strings
+OCR ru 694/1243 success 25 strings
+OCR ru 695/1243 success 48 strings
+OCR ru 696/1243 success 28 strings
+OCR ru 697/1243 success 23 strings
+OCR ru 698/1243 success 43 strings
+OCR ru 699/1243 success 29 strings
+OCR ru 700/1243 success 72 strings
+OCR ru 701/1243 success 24 strings
+OCR ru 702/1243 success 28 strings
+OCR ru 703/1243 success 3 strings
+OCR ru 704/1243 success 21 strings
+OCR ru 705/1243 success 36 strings
+OCR ru 706/1243 success 16 strings
+OCR ru 707/1243 success 38 strings
+OCR ru 708/1243 success 14 strings
+OCR ru 709/1243 success 21 strings
+OCR ru 710/1243 success 10 strings
+OCR ru 711/1243 success 20 strings
+OCR ru 712/1243 success 14 strings
+OCR ru 713/1243 success 19 strings
+OCR ru 714/1243 success 8 strings
+OCR ru 715/1243 success 14 strings
+OCR ru 716/1243 success 37 strings
+OCR ru 717/1243 success 82 strings
+OCR ru 718/1243 success 16 strings
+OCR ru 719/1243 success 17 strings
+OCR ru 720/1243 success 14 strings
+OCR ru 721/1243 success 9 strings
+OCR ru 722/1243 success 12 strings
+OCR ru 723/1243 success 38 strings
+OCR ru 724/1243 success 9 strings
+OCR ru 725/1243 success 30 strings
+OCR ru 726/1243 success 35 strings
+OCR ru 727/1243 success 22 strings
+OCR ru 728/1243 success 11 strings
+OCR ru 729/1243 success 24 strings
+OCR ru 730/1243 success 13 strings
+OCR ru 731/1243 success 44 strings
+OCR ru 732/1243 success 15 strings
+OCR ru 733/1243 success 19 strings
+OCR ru 734/1243 success 8 strings
+OCR ru 735/1243 success 41 strings
+OCR ru 736/1243 success 9 strings
+OCR ru 737/1243 success 32 strings
+OCR ru 738/1243 success 15 strings
+OCR ru 739/1243 success 7 strings
+OCR ru 740/1243 success 14 strings
+OCR ru 741/1243 success 84 strings
+OCR ru 742/1243 success 24 strings
+OCR ru 743/1243 success 33 strings
+OCR ru 744/1243 success 20 strings
+OCR ru 745/1243 success 16 strings
+OCR ru 746/1243 success 15 strings
+OCR ru 747/1243 success 8 strings
+OCR ru 748/1243 success 12 strings
+OCR ru 749/1243 success 10 strings
+OCR ru 750/1243 success 37 strings
+OCR ru 751/1243 success 12 strings
+OCR ru 752/1243 success 37 strings
+OCR ru 753/1243 success 69 strings
+OCR ru 754/1243 success 22 strings
+OCR ru 755/1243 success 8 strings
+OCR ru 756/1243 success 38 strings
+OCR ru 757/1243 success 49 strings
+OCR ru 758/1243 success 39 strings
+OCR ru 759/1243 success 26 strings
+OCR ru 760/1243 success 9 strings
+OCR ru 761/1243 success 6 strings
+OCR ru 762/1243 success 45 strings
+OCR ru 763/1243 success 15 strings
+OCR ru 764/1243 success 11 strings
+OCR ru 765/1243 success 75 strings
+OCR ru 766/1243 success 34 strings
+OCR ru 767/1243 success 25 strings
+OCR ru 768/1243 success 19 strings
+OCR ru 769/1243 success 13 strings
+OCR ru 770/1243 success 26 strings
+OCR ru 771/1243 success 13 strings
+OCR ru 772/1243 success 7 strings
+OCR ru 773/1243 success 18 strings
+OCR ru 774/1243 success 38 strings
+OCR ru 775/1243 success 33 strings
+OCR ru 776/1243 success 15 strings
+OCR ru 777/1243 success 11 strings
+OCR ru 778/1243 success 32 strings
+OCR ru 779/1243 success 18 strings
+OCR ru 780/1243 success 27 strings
+OCR ru 781/1243 success 16 strings
+OCR ru 782/1243 success 9 strings
+OCR ru 783/1243 success 23 strings
+OCR ru 784/1243 success 13 strings
+OCR ru 785/1243 success 15 strings
+OCR ru 786/1243 success 4 strings
+OCR ru 787/1243 success 13 strings
+OCR ru 788/1243 success 33 strings
+OCR ru 789/1243 success 13 strings
+OCR ru 790/1243 success 22 strings
+OCR ru 791/1243 success 23 strings
+OCR ru 792/1243 success 26 strings
+OCR ru 793/1243 success 35 strings
+OCR ru 794/1243 success 6 strings
+OCR ru 795/1243 success 18 strings
+OCR ru 796/1243 success 6 strings
+OCR ru 797/1243 success 8 strings
+OCR ru 798/1243 success 16 strings
+OCR ru 799/1243 success 45 strings
+OCR ru 800/1243 success 12 strings
+OCR ru 801/1243 success 35 strings
+OCR ru 802/1243 success 15 strings
+OCR ru 803/1243 success 14 strings
+OCR ru 804/1243 success 12 strings
+OCR ru 805/1243 success 14 strings
+OCR ru 806/1243 success 8 strings
+OCR ru 807/1243 success 8 strings
+OCR ru 808/1243 success 34 strings
+OCR ru 809/1243 success 19 strings
+OCR ru 810/1243 success 45 strings
+OCR ru 811/1243 success 19 strings
+OCR ru 812/1243 success 25 strings
+OCR ru 813/1243 success 24 strings
+OCR ru 814/1243 success 16 strings
+OCR ru 815/1243 success 14 strings
+OCR ru 816/1243 success 24 strings
+OCR ru 817/1243 success 22 strings
+OCR ru 818/1243 success 10 strings
+OCR ru 819/1243 success 47 strings
+OCR ru 820/1243 success 38 strings
+OCR ru 821/1243 success 65 strings
+OCR ru 822/1243 success 38 strings
+OCR ru 823/1243 success 22 strings
+OCR ru 824/1243 success 39 strings
+OCR ru 825/1243 success 17 strings
+OCR ru 826/1243 success 15 strings
+OCR ru 827/1243 success 28 strings
+OCR ru 828/1243 success 34 strings
+I1126 06:07:55.186991  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:07:55.202106  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:07:55.203548  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:07:55.205567  6507 print_statistics.cc:50] --- detected [11] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:07:55.211907  6507 print_statistics.cc:50] --- detected [43] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:07:55.224640  6507 print_statistics.cc:50] --- detected [62] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:07:55.238159  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:07:55.326448  6507 print_statistics.cc:44] --- detected [81, 563] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:07:55.327179  6507 print_statistics.cc:50] --- detected [84] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:07:55.327548  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:07:55.335345  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:07:55.357849  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:07:55.372365  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:07:55.387759  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+I1126 06:07:55.388234  6507 print_statistics.cc:50] --- detected [8] subgraphs!
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:07:55.389392  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:07:55.390146  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:07:55.395139  6507 print_statistics.cc:50] --- detected [31] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+I1126 06:07:55.398993  6507 print_statistics.cc:50] --- detected [9] subgraphs!
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+I1126 06:07:55.402139  6507 print_statistics.cc:50] --- detected [4] subgraphs!
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+I1126 06:07:55.403517  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:07:55.410859  6507 print_statistics.cc:50] --- detected [51] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:07:55.424645  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:07:55.542874  6507 print_statistics.cc:44] --- detected [115, 598] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:07:55.543576  6507 print_statistics.cc:50] --- detected [119] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:07:55.543881  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:07:55.551107  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:07:55.569974  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+I1126 06:07:55.570174  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+OCR th 829/1243 success 14 strings
+OCR th 830/1243 success 10 strings
+OCR th 831/1243 success 30 strings
+OCR th 832/1243 success 40 strings
+OCR th 833/1243 success 20 strings
+OCR th 834/1243 success 19 strings
+OCR th 835/1243 success 32 strings
+OCR th 836/1243 success 28 strings
+OCR th 837/1243 success 46 strings
+OCR th 838/1243 success 49 strings
+OCR th 839/1243 success 8 strings
+OCR th 840/1243 success 16 strings
+OCR th 841/1243 success 15 strings
+OCR th 842/1243 success 20 strings
+OCR th 843/1243 success 87 strings
+OCR th 844/1243 success 19 strings
+OCR th 845/1243 success 25 strings
+OCR th 846/1243 success 37 strings
+OCR th 847/1243 success 18 strings
+OCR th 848/1243 success 26 strings
+OCR th 849/1243 success 61 strings
+OCR th 850/1243 success 15 strings
+OCR th 851/1243 success 31 strings
+OCR th 852/1243 success 12 strings
+OCR th 853/1243 success 14 strings
+OCR th 854/1243 success 8 strings
+OCR th 855/1243 success 27 strings
+OCR th 856/1243 success 9 strings
+OCR th 857/1243 success 85 strings
+OCR th 858/1243 success 43 strings
+OCR th 859/1243 success 18 strings
+OCR th 860/1243 success 39 strings
+OCR th 861/1243 success 8 strings
+OCR th 862/1243 success 11 strings
+OCR th 863/1243 success 14 strings
+OCR th 864/1243 success 6 strings
+OCR th 865/1243 success 21 strings
+OCR th 866/1243 success 14 strings
+OCR th 867/1243 success 18 strings
+OCR th 868/1243 success 25 strings
+OCR th 869/1243 success 40 strings
+OCR th 870/1243 success 33 strings
+OCR th 871/1243 success 14 strings
+OCR th 872/1243 success 19 strings
+OCR th 873/1243 success 12 strings
+OCR th 874/1243 success 21 strings
+OCR th 875/1243 success 37 strings
+OCR th 876/1243 success 9 strings
+OCR th 877/1243 success 35 strings
+OCR th 878/1243 success 23 strings
+OCR th 879/1243 success 10 strings
+OCR th 880/1243 success 10 strings
+OCR th 881/1243 success 12 strings
+OCR th 882/1243 success 35 strings
+OCR th 883/1243 success 19 strings
+OCR th 884/1243 success 20 strings
+OCR th 885/1243 success 43 strings
+OCR th 886/1243 success 31 strings
+OCR th 887/1243 success 24 strings
+OCR th 888/1243 success 27 strings
+OCR th 889/1243 success 12 strings
+OCR th 890/1243 success 21 strings
+OCR th 891/1243 success 56 strings
+OCR th 892/1243 success 11 strings
+OCR th 893/1243 success 23 strings
+OCR th 894/1243 success 17 strings
+OCR th 895/1243 success 14 strings
+OCR th 896/1243 success 7 strings
+OCR th 897/1243 success 36 strings
+OCR th 898/1243 success 25 strings
+OCR th 899/1243 success 26 strings
+OCR th 900/1243 success 21 strings
+OCR th 901/1243 success 23 strings
+OCR th 902/1243 success 8 strings
+OCR th 903/1243 success 6 strings
+OCR th 904/1243 success 39 strings
+OCR th 905/1243 success 8 strings
+OCR th 906/1243 success 11 strings
+OCR th 907/1243 success 15 strings
+OCR th 908/1243 success 8 strings
+OCR th 909/1243 success 36 strings
+OCR th 910/1243 success 28 strings
+OCR th 911/1243 success 15 strings
+OCR th 912/1243 success 60 strings
+OCR th 913/1243 success 8 strings
+OCR th 914/1243 success 9 strings
+OCR th 915/1243 success 30 strings
+OCR th 916/1243 success 33 strings
+OCR th 917/1243 success 34 strings
+OCR th 918/1243 success 19 strings
+OCR th 919/1243 success 22 strings
+OCR th 920/1243 success 12 strings
+OCR th 921/1243 success 23 strings
+OCR th 922/1243 success 19 strings
+OCR th 923/1243 success 26 strings
+OCR th 924/1243 success 13 strings
+OCR th 925/1243 success 10 strings
+OCR th 926/1243 success 35 strings
+OCR th 927/1243 success 11 strings
+OCR th 928/1243 success 21 strings
+OCR th 929/1243 success 26 strings
+OCR th 930/1243 success 22 strings
+OCR th 931/1243 success 18 strings
+OCR th 932/1243 success 9 strings
+OCR th 933/1243 success 41 strings
+OCR th 934/1243 success 75 strings
+OCR th 935/1243 success 8 strings
+OCR th 936/1243 success 11 strings
+OCR th 937/1243 success 40 strings
+OCR th 938/1243 success 8 strings
+OCR th 939/1243 success 19 strings
+OCR th 940/1243 success 73 strings
+OCR th 941/1243 success 44 strings
+OCR th 942/1243 success 46 strings
+OCR th 943/1243 success 10 strings
+OCR th 944/1243 success 13 strings
+OCR th 945/1243 success 38 strings
+OCR th 946/1243 success 15 strings
+OCR th 947/1243 success 17 strings
+OCR th 948/1243 success 21 strings
+OCR th 949/1243 success 13 strings
+OCR th 950/1243 success 17 strings
+OCR th 951/1243 success 43 strings
+OCR th 952/1243 success 7 strings
+OCR th 953/1243 success 7 strings
+OCR th 954/1243 success 17 strings
+OCR th 955/1243 success 16 strings
+OCR th 956/1243 success 8 strings
+OCR th 957/1243 success 6 strings
+OCR th 958/1243 success 22 strings
+OCR th 959/1243 success 28 strings
+OCR th 960/1243 success 16 strings
+OCR th 961/1243 success 7 strings
+OCR th 962/1243 success 10 strings
+OCR th 963/1243 success 28 strings
+OCR th 964/1243 success 36 strings
+OCR th 965/1243 success 32 strings
+OCR th 966/1243 success 33 strings
+OCR th 967/1243 success 6 strings
+OCR th 968/1243 success 30 strings
+OCR th 969/1243 success 41 strings
+OCR th 970/1243 success 56 strings
+OCR th 971/1243 success 10 strings
+OCR th 972/1243 success 17 strings
+OCR th 973/1243 success 20 strings
+OCR th 974/1243 success 30 strings
+OCR th 975/1243 success 4 strings
+OCR th 976/1243 success 23 strings
+OCR th 977/1243 success 15 strings
+OCR th 978/1243 success 16 strings
+OCR th 979/1243 success 17 strings
+OCR th 980/1243 success 51 strings
+OCR th 981/1243 success 7 strings
+OCR th 982/1243 success 36 strings
+OCR th 983/1243 success 10 strings
+OCR th 984/1243 success 50 strings
+OCR th 985/1243 success 43 strings
+OCR th 986/1243 success 22 strings
+OCR th 987/1243 success 31 strings
+OCR th 988/1243 success 9 strings
+OCR th 989/1243 success 27 strings
+OCR th 990/1243 success 13 strings
+OCR th 991/1243 success 9 strings
+OCR th 992/1243 success 22 strings
+OCR th 993/1243 success 14 strings
+OCR th 994/1243 success 16 strings
+OCR th 995/1243 success 16 strings
+OCR th 996/1243 success 38 strings
+OCR th 997/1243 success 19 strings
+OCR th 998/1243 success 36 strings
+OCR th 999/1243 success 9 strings
+OCR th 1000/1243 success 41 strings
+OCR th 1001/1243 success 21 strings
+OCR th 1002/1243 success 9 strings
+OCR th 1003/1243 success 7 strings
+OCR th 1004/1243 success 25 strings
+OCR th 1005/1243 success 5 strings
+OCR th 1006/1243 success 17 strings
+OCR th 1007/1243 success 26 strings
+OCR th 1008/1243 success 36 strings
+OCR th 1009/1243 success 24 strings
+OCR th 1010/1243 success 14 strings
+OCR th 1011/1243 success 20 strings
+OCR th 1012/1243 success 76 strings
+OCR th 1013/1243 success 16 strings
+OCR th 1014/1243 success 29 strings
+OCR th 1015/1243 success 12 strings
+OCR th 1016/1243 success 7 strings
+OCR th 1017/1243 success 13 strings
+OCR th 1018/1243 success 8 strings
+OCR th 1019/1243 success 14 strings
+OCR th 1020/1243 success 15 strings
+OCR th 1021/1243 success 10 strings
+OCR th 1022/1243 success 25 strings
+OCR th 1023/1243 success 16 strings
+OCR th 1024/1243 success 21 strings
+OCR th 1025/1243 success 13 strings
+OCR th 1026/1243 success 16 strings
+OCR th 1027/1243 success 27 strings
+OCR th 1028/1243 success 21 strings
+OCR th 1029/1243 success 24 strings
+OCR th 1030/1243 success 10 strings
+OCR th 1031/1243 success 17 strings
+OCR th 1032/1243 success 14 strings
+OCR th 1033/1243 success 15 strings
+OCR th 1034/1243 success 15 strings
+OCR th 1035/1243 success 14 strings
+I1126 06:08:19.568076  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:08:19.583271  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:08:19.584713  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:08:19.586753  6507 print_statistics.cc:50] --- detected [11] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:08:19.593150  6507 print_statistics.cc:50] --- detected [43] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:08:19.606009  6507 print_statistics.cc:50] --- detected [62] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:08:19.618494  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:08:19.702811  6507 print_statistics.cc:44] --- detected [81, 563] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:08:19.703588  6507 print_statistics.cc:50] --- detected [84] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:08:19.703958  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:08:19.711722  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:08:19.733565  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+I1126 06:08:19.749378  6507 schema.cc:75] can't find dialect onednn_op's compress id, return original dialectname, it's better to insert compress id in DialectIdMap() func
+[1m[35m--- Running PIR pass [add_shadow_output_after_dead_parameter_pass][0m
+[1m[35m--- Running PIR pass [delete_quant_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [delete_weight_dequant_linear_op_pass][0m
+[1m[35m--- Running PIR pass [map_op_to_another_pass][0m
+I1126 06:08:19.766700  6507 print_statistics.cc:50] --- detected [14] subgraphs!
+[1m[35m--- Running PIR pass [identity_op_clean_pass][0m
+I1126 06:08:19.767184  6507 print_statistics.cc:50] --- detected [8] subgraphs!
+[1m[35m--- Running PIR pass [silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [conv2d_bn_fuse_pass][0m
+I1126 06:08:19.768347  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_act_fuse_pass][0m
+I1126 06:08:19.769057  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [conv2d_add_fuse_pass][0m
+I1126 06:08:19.773977  6507 print_statistics.cc:50] --- detected [31] subgraphs!
+[1m[35m--- Running PIR pass [embedding_eltwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [fused_rotary_position_embedding_pass][0m
+[1m[35m--- Running PIR pass [fused_flash_attn_pass][0m
+[1m[35m--- Running PIR pass [multihead_matmul_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_add_act_fuse_pass][0m
+I1126 06:08:19.777830  6507 print_statistics.cc:50] --- detected [9] subgraphs!
+[1m[35m--- Running PIR pass [fc_elementwise_layernorm_fuse_pass][0m
+[1m[35m--- Running PIR pass [add_norm_fuse_pass][0m
+I1126 06:08:19.780903  6507 print_statistics.cc:50] --- detected [4] subgraphs!
+[1m[35m--- Running PIR pass [group_norm_silu_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_scale_fuse_pass][0m
+[1m[35m--- Running PIR pass [matmul_transpose_fuse_pass][0m
+I1126 06:08:19.782251  6507 print_statistics.cc:50] --- detected [2] subgraphs!
+[1m[35m--- Running PIR pass [transpose_flatten_concat_fuse_pass][0m
+[1m[35m--- Running PIR pass [remove_redundant_transpose_pass][0m
+[1m[35m--- Running PIR pass [horizontal_fuse_pass][0m
+[1m[35m--- Running PIR pass [transfer_layout_pass][0m
+[1m[35m--- Running PIR pass [common_subexpression_elimination_pass][0m
+I1126 06:08:19.789601  6507 print_statistics.cc:50] --- detected [51] subgraphs!
+[1m[35m--- Running PIR pass [params_sync_among_devices_pass][0m
+I1126 06:08:19.804564  6507 print_statistics.cc:50] --- detected [234] subgraphs!
+[1m[35m--- Running PIR pass [constant_folding_pass][0m
+I1126 06:08:19.920472  6507 print_statistics.cc:44] --- detected [115, 598] subgraphs!
+[1m[35m--- Running PIR pass [dead_code_elimination_pass][0m
+I1126 06:08:19.921166  6507 print_statistics.cc:50] --- detected [119] subgraphs!
+[1m[35m--- Running PIR pass [replace_fetch_with_shadow_output_pass][0m
+I1126 06:08:19.921470  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [remove_shadow_feed_pass][0m
+I1126 06:08:19.928707  6507 print_statistics.cc:50] --- detected [1] subgraphs!
+[1m[35m--- Running PIR pass [inplace_pass][0m
+I1126 06:08:19.947352  6507 print_statistics.cc:50] --- detected [6] subgraphs!
+I1126 06:08:19.947551  6507 analysis_predictor.cc:1217] ======= pir optimization completed =======
+OCR zh 1036/1243 success 20 strings
+OCR zh 1037/1243 success 21 strings
+OCR zh 1038/1243 success 15 strings
+OCR zh 1039/1243 success 14 strings
+OCR zh 1040/1243 success 7 strings
+OCR zh 1041/1243 success 26 strings
+OCR zh 1042/1243 success 8 strings
+OCR zh 1043/1243 success 16 strings
+OCR zh 1044/1243 success 36 strings
+OCR zh 1045/1243 success 39 strings
+OCR zh 1046/1243 success 19 strings
+OCR zh 1047/1243 success 36 strings
+OCR zh 1048/1243 success 17 strings
+OCR zh 1049/1243 success 10 strings
+OCR zh 1050/1243 success 16 strings
+OCR zh 1051/1243 success 12 strings
+OCR zh 1052/1243 success 24 strings
+OCR zh 1053/1243 success 5 strings
+OCR zh 1054/1243 success 7 strings
+OCR zh 1055/1243 success 24 strings
+OCR zh 1056/1243 success 23 strings
+OCR zh 1057/1243 success 12 strings
+OCR zh 1058/1243 success 8 strings
+OCR zh 1059/1243 success 8 strings
+OCR zh 1060/1243 success 48 strings
+OCR zh 1061/1243 success 8 strings
+OCR zh 1062/1243 success 11 strings
+OCR zh 1063/1243 success 10 strings
+OCR zh 1064/1243 success 45 strings
+OCR zh 1065/1243 success 10 strings
+OCR zh 1066/1243 success 15 strings
+OCR zh 1067/1243 success 6 strings
+OCR zh 1068/1243 success 28 strings
+OCR zh 1069/1243 success 14 strings
+OCR zh 1070/1243 success 11 strings
+OCR zh 1071/1243 success 20 strings
+OCR zh 1072/1243 success 36 strings
+OCR zh 1073/1243 success 37 strings
+OCR zh 1074/1243 success 14 strings
+OCR zh 1075/1243 success 13 strings
+OCR zh 1076/1243 success 10 strings
+OCR zh 1077/1243 success 8 strings
+OCR zh 1078/1243 success 31 strings
+OCR zh 1079/1243 success 17 strings
+OCR zh 1080/1243 success 10 strings
+OCR zh 1081/1243 success 22 strings
+OCR zh 1082/1243 success 25 strings
+OCR zh 1083/1243 success 22 strings
+OCR zh 1084/1243 success 18 strings
+OCR zh 1085/1243 success 31 strings
+OCR zh 1086/1243 success 15 strings
+OCR zh 1087/1243 success 26 strings
+OCR zh 1088/1243 success 11 strings
+OCR zh 1089/1243 success 8 strings
+OCR zh 1090/1243 success 44 strings
+OCR zh 1091/1243 success 19 strings
+OCR zh 1092/1243 success 36 strings
+OCR zh 1093/1243 success 36 strings
+OCR zh 1094/1243 success 14 strings
+OCR zh 1095/1243 success 26 strings
+OCR zh 1096/1243 success 17 strings
+OCR zh 1097/1243 success 18 strings
+OCR zh 1098/1243 success 23 strings
+OCR zh 1099/1243 success 9 strings
+OCR zh 1100/1243 success 39 strings
+OCR zh 1101/1243 success 21 strings
+OCR zh 1102/1243 success 10 strings
+OCR zh 1103/1243 success 15 strings
+OCR zh 1104/1243 success 78 strings
+OCR zh 1105/1243 success 9 strings
+OCR zh 1106/1243 success 14 strings
+OCR zh 1107/1243 success 60 strings
+OCR zh 1108/1243 success 19 strings
+OCR zh 1109/1243 success 17 strings
+OCR zh 1110/1243 success 32 strings
+OCR zh 1111/1243 success 17 strings
+OCR zh 1112/1243 success 5 strings
+OCR zh 1113/1243 success 99 strings
+OCR zh 1114/1243 success 13 strings
+OCR zh 1115/1243 success 47 strings
+OCR zh 1116/1243 success 44 strings
+OCR zh 1117/1243 success 16 strings
+OCR zh 1118/1243 success 7 strings
+OCR zh 1119/1243 success 48 strings
+OCR zh 1120/1243 success 5 strings
+OCR zh 1121/1243 success 9 strings
+OCR zh 1122/1243 success 14 strings
+OCR zh 1123/1243 success 16 strings
+OCR zh 1124/1243 success 18 strings
+OCR zh 1125/1243 success 83 strings
+OCR zh 1126/1243 success 36 strings
+OCR zh 1127/1243 success 10 strings
+OCR zh 1128/1243 success 40 strings
+OCR zh 1129/1243 success 40 strings
+OCR zh 1130/1243 success 24 strings
+OCR zh 1131/1243 success 51 strings
+OCR zh 1132/1243 success 56 strings
+OCR zh 1133/1243 success 23 strings
+OCR zh 1134/1243 success 10 strings
+OCR zh 1135/1243 success 15 strings
+OCR zh 1136/1243 success 22 strings
+OCR zh 1137/1243 success 44 strings
+OCR zh 1138/1243 success 26 strings
+OCR zh 1139/1243 success 77 strings
+OCR zh 1140/1243 success 7 strings
+OCR zh 1141/1243 success 8 strings
+OCR zh 1142/1243 success 31 strings
+OCR zh 1143/1243 success 31 strings
+OCR zh 1144/1243 success 22 strings
+OCR zh 1145/1243 success 26 strings
+OCR zh 1146/1243 success 11 strings
+OCR zh 1147/1243 success 21 strings
+OCR zh 1148/1243 success 21 strings
+OCR zh 1149/1243 success 35 strings
+OCR zh 1150/1243 success 11 strings
+OCR zh 1151/1243 success 9 strings
+OCR zh 1152/1243 success 19 strings
+OCR zh 1153/1243 success 18 strings
+OCR zh 1154/1243 success 19 strings
+OCR zh 1155/1243 success 19 strings
+OCR zh 1156/1243 success 48 strings
+OCR zh 1157/1243 success 4 strings
+OCR zh 1158/1243 success 7 strings
+OCR zh 1159/1243 success 10 strings
+OCR zh 1160/1243 success 8 strings
+OCR zh 1161/1243 success 27 strings
+OCR zh 1162/1243 success 18 strings
+OCR zh 1163/1243 success 37 strings
+OCR zh 1164/1243 success 11 strings
+OCR zh 1165/1243 success 24 strings
+OCR zh 1166/1243 success 16 strings
+OCR zh 1167/1243 success 12 strings
+OCR zh 1168/1243 success 9 strings
+OCR zh 1169/1243 success 7 strings
+OCR zh 1170/1243 success 14 strings
+OCR zh 1171/1243 success 16 strings
+OCR zh 1172/1243 success 17 strings
+OCR zh 1173/1243 success 13 strings
+OCR zh 1174/1243 success 11 strings
+OCR zh 1175/1243 success 18 strings
+OCR zh 1176/1243 success 32 strings
+OCR zh 1177/1243 success 18 strings
+OCR zh 1178/1243 success 27 strings
+OCR zh 1179/1243 success 9 strings
+OCR zh 1180/1243 success 15 strings
+OCR zh 1181/1243 success 22 strings
+OCR zh 1182/1243 success 14 strings
+OCR zh 1183/1243 success 29 strings
+OCR zh 1184/1243 success 10 strings
+OCR zh 1185/1243 success 27 strings
+OCR zh 1186/1243 success 37 strings
+OCR zh 1187/1243 success 76 strings
+OCR zh 1188/1243 success 22 strings
+OCR zh 1189/1243 success 20 strings
+OCR zh 1190/1243 success 26 strings
+OCR zh 1191/1243 success 13 strings
+OCR zh 1192/1243 success 23 strings
+OCR zh 1193/1243 success 25 strings
+OCR zh 1194/1243 success 21 strings
+OCR zh 1195/1243 success 27 strings
+OCR zh 1196/1243 success 12 strings
+OCR zh 1197/1243 success 26 strings
+OCR zh 1198/1243 success 42 strings
+OCR zh 1199/1243 success 34 strings
+OCR zh 1200/1243 success 16 strings
+OCR zh 1201/1243 success 17 strings
+OCR zh 1202/1243 success 8 strings
+OCR zh 1203/1243 success 19 strings
+OCR zh 1204/1243 success 13 strings
+OCR zh 1205/1243 success 24 strings
+OCR zh 1206/1243 success 22 strings
+OCR zh 1207/1243 success 23 strings
+OCR zh 1208/1243 success 13 strings
+OCR zh 1209/1243 success 9 strings
+OCR zh 1210/1243 success 10 strings
+OCR zh 1211/1243 success 11 strings
+OCR zh 1212/1243 success 47 strings
+OCR zh 1213/1243 success 27 strings
+OCR zh 1214/1243 success 48 strings
+OCR zh 1215/1243 success 24 strings
+OCR zh 1216/1243 success 40 strings
+OCR zh 1217/1243 success 15 strings
+OCR zh 1218/1243 success 33 strings
+OCR zh 1219/1243 success 17 strings
+OCR zh 1220/1243 success 6 strings
+OCR zh 1221/1243 success 41 strings
+OCR zh 1222/1243 success 6 strings
+OCR zh 1223/1243 success 21 strings
+OCR zh 1224/1243 success 33 strings
+OCR zh 1225/1243 success 11 strings
+OCR zh 1226/1243 success 35 strings
+OCR zh 1227/1243 success 25 strings
+OCR zh 1228/1243 success 25 strings
+OCR zh 1229/1243 success 50 strings
+OCR zh 1230/1243 success 46 strings
+OCR zh 1231/1243 success 18 strings
+OCR zh 1232/1243 success 16 strings
+OCR zh 1233/1243 success 33 strings
+OCR zh 1234/1243 success 16 strings
+OCR zh 1235/1243 success 34 strings
+OCR zh 1236/1243 success 13 strings
+OCR zh 1237/1243 success 33 strings
+OCR zh 1238/1243 success 12 strings
+OCR zh 1239/1243 success 35 strings
+OCR zh 1240/1243 success 31 strings
+OCR zh 1241/1243 success 45 strings
+OCR zh 1242/1243 success 6 strings
+OCR zh 1243/1243 success 15 strings
+COMPLETE 1243 {'success': 1243} 166s this invocation

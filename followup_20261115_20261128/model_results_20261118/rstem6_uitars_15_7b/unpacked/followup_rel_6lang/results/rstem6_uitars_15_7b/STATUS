@@ -1,0 +1,7 @@
+2026-11-18T12:42:03Z [rstem6 uitars_15_7b] preflight passed
+2026-11-18T12:42:03Z [rstem6 uitars_15_7b] smoke started (--max-items 2 = 240 inferences)
+2026-11-18T12:46:37Z [rstem6 uitars_15_7b] smoke passed
+2026-11-18T12:46:42Z [rstem6 uitars_15_7b] preflight passed
+2026-11-18T12:46:42Z [rstem6 uitars_15_7b] ETA check ok: ETA 5.6 h (smoke median x 18960 remaining inferences) vs step timeout 10.0 h
+2026-11-18T12:46:42Z [rstem6 uitars_15_7b] full started (18,960 inferences)
+2026-11-18T18:24:53Z [rstem6 uitars_15_7b] full done

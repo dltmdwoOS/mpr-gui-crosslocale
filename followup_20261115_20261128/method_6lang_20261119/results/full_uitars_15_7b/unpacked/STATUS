@@ -1,0 +1,40 @@
+2026-11-19T18:28:11Z method6: queue_method6 started; models: qwen3_vl_8b
+2026-11-19T18:28:11Z method6: GPU idle (0 MiB, no compute process)
+2026-11-19T18:28:21Z method6: network check (15s): huggingface.co 42.4 MB/s; minimum 20 MB/s
+2026-11-19T18:28:21Z method6: STOP: method6_solve_addon_20261119.tar.gz sha256 differs
+2026-11-19T18:28:21Z method6: models: qwen3_vl_8b=not_started
+2026-11-19T18:28:21Z method6: FINISHED FAILED steps: addon. Packages: /workspace/queue_results/method6/<KEY>/ and /workspace/queue_results/method6/PACKAGES_SHA256.txt
+2026-11-19T18:51:28Z method6: queue_method6 started; models: qwen3_vl_8b
+2026-11-19T18:51:28Z method6: GPU idle (0 MiB, no compute process)
+2026-11-19T18:51:33Z method6: network check (15s): huggingface.co 84.5 MB/s; minimum 20 MB/s
+2026-11-19T18:51:34Z method6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 44 GB free; image tar: 1
+2026-11-19T18:51:34Z method6: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-19T18:51:34Z method6: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-19T18:51:38Z method6: step setup_qwen3_vl_8b ok
+2026-11-19T18:51:38Z method6: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-19T18:51:44Z method6: step model_qwen3_vl_8b ok
+2026-11-19T18:51:44Z method6: step smoke_qwen3_vl_8b started (limit 40 min)
+2026-11-19T18:53:27Z method6: step smoke_qwen3_vl_8b ok
+2026-11-19T18:53:27Z method6: smoke gate: qwen3_vl_8b method6 smoke: acc by condition {'M_S': 0.517, 'M_H': 0.483} unparsed 0 median 0.654 s/inf ETA full 1.72 h visual tokens not recorded prompt tokens {'min': 2119, 'max': 2209, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 41 rows, acc now None earlier None | 
+2026-11-19T18:53:27Z method6: step full_qwen3_vl_8b started (limit 480 min)
+2026-11-19T20:36:08Z method6: step full_qwen3_vl_8b ok
+2026-11-19T20:36:08Z method6: complete gate: qwen3_vl_8b method6 full: acc by condition {'M_S': 0.764, 'M_H': 0.782} unparsed 1 median 0.618 s/inf ETA full 1.63 h visual tokens not recorded prompt tokens {'min': 1716, 'max': 2222, 'n': 9480} | reference rstem6_same_question: label agreement 0.9952 on 4814 rows, acc now None earlier None | 
+2026-11-19T20:36:09Z method6: qwen3_vl_8b packaged: /workspace/queue_results/method6/qwen3_vl_8b/method6_qwen3_vl_8b_results_20261119.tar.gz (2.0M); sha256 0ca88722472da1ebabbafa358307082214136ff4ee4e8c10315ab30d12d76eab
+2026-11-19T20:36:12Z method6: qwen3_vl_8b model cache deleted: /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct (free disk 56 GB)
+2026-11-19T20:36:12Z method6: models: qwen3_vl_8b=ok
+2026-11-19T20:36:12Z method6: FINISHED OK. Packages: /workspace/queue_results/method6/<KEY>/ and /workspace/queue_results/method6/PACKAGES_SHA256.txt
+2026-11-20T02:44:47Z method6: queue_method6 started; models: uitars_15_7b
+2026-11-20T02:44:47Z method6: GPU idle (0 MiB, no compute process)
+2026-11-20T02:44:53Z method6: network check (15s): huggingface.co 77.6 MB/s; minimum 20 MB/s
+2026-11-20T02:44:54Z method6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 29 GB free; image tar: 1
+2026-11-20T02:44:54Z method6: === uitars_15_7b: ByteDance-Seed/UI-TARS-1.5-7B @ 683d002dd99d8f95104d31e70391a39348857f4e (repo mpr-gui-crosslocale, batch 1) ===
+2026-11-20T02:44:54Z method6: step setup_uitars_15_7b started (limit 90 min)
+2026-11-20T02:44:59Z method6: step setup_uitars_15_7b ok
+2026-11-20T02:44:59Z method6: step model_uitars_15_7b started (limit 150 min)
+2026-11-20T02:45:04Z method6: step model_uitars_15_7b ok
+2026-11-20T02:45:04Z method6: step smoke_uitars_15_7b started (limit 40 min)
+2026-11-20T02:47:44Z method6: step smoke_uitars_15_7b ok
+2026-11-20T02:47:44Z method6: smoke gate: uitars_15_7b method6 smoke: acc by condition {'M_S': 0.717, 'M_H': 0.667} unparsed 0 median 1.059 s/inf ETA full 2.79 h visual tokens not recorded prompt tokens {'min': 2777, 'max': 2876, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 61 rows, acc now None earlier None | 
+2026-11-20T02:47:44Z method6: step full_uitars_15_7b started (limit 600 min)
+2026-11-20T05:29:46Z method6: step full_uitars_15_7b ok
+2026-11-20T05:29:46Z method6: complete gate: uitars_15_7b method6 full: acc by condition {'M_S': 0.597, 'M_H': 0.566} unparsed 0 median 0.988 s/inf ETA full 2.6 h visual tokens not recorded prompt tokens {'min': 2233, 'max': 2970, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 5281 rows, acc now None earlier None | 

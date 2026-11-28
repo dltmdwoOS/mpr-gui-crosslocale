@@ -1,0 +1,144 @@
+{
+  "variant": "main",
+  "mode": "smoke",
+  "batch": 1,
+  "rows": 162,
+  "statuses": {
+    "success": 162
+  },
+  "batch_sizes": {
+    "1": 162
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 35,
+      "n": 54,
+      "rate": 0.6481
+    },
+    "main/R": {
+      "correct": 42,
+      "n": 54,
+      "rate": 0.7778
+    },
+    "main/T": {
+      "correct": 37,
+      "n": 54,
+      "rate": 0.6852
+    }
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        18,
+        12,
+        0
+      ],
+      "fr": [
+        45,
+        37,
+        0
+      ],
+      "ja": [
+        45,
+        28,
+        0
+      ],
+      "ru": [
+        18,
+        12,
+        0
+      ],
+      "th": [
+        18,
+        13,
+        0
+      ],
+      "zh": [
+        18,
+        12,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        45,
+        30,
+        0
+      ],
+      "ja": [
+        45,
+        32,
+        0
+      ],
+      "en": [
+        18,
+        14,
+        0
+      ],
+      "ru": [
+        18,
+        13,
+        0
+      ],
+      "th": [
+        18,
+        11,
+        0
+      ],
+      "zh": [
+        18,
+        14,
+        0
+      ]
+    }
+  },
+  "by_split_condition(n,correct)": {
+    "main/O": [
+      54,
+      35
+    ],
+    "main/T": [
+      54,
+      37
+    ],
+    "main/R": [
+      54,
+      42
+    ]
+  },
+  "anchor_vs_rel_new_only_run": null,
+  "T_equals_R_same_input_check": {
+    "pairs_T_equals_R": 16,
+    "same_answer": 16
+  },
+  "model_key": "qwen3_vl_4b",
+  "sanity": {
+    "distinct_generated_labels": {
+      "C": 81,
+      "A": 70,
+      "B": 9,
+      "D": 2
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": "not recorded",
+    "prompt_token_count": {
+      "min": 2091,
+      "max": 2211,
+      "n": 162
+    },
+    "token_range_rule": "visual_token_count not recorded by this adapter; prompt_token_count used",
+    "accuracy": 0.7037
+  },
+  "warnings": [],
+  "timing": {
+    "median_s_per_inference": 0.517,
+    "full_inferences": 8532,
+    "eta_full_seconds": 4411.93,
+    "eta_full_hours": 1.23
+  },
+  "problems": [],
+  "status": "passed"
+}

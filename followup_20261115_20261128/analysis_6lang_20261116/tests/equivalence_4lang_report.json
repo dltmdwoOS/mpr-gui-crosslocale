@@ -1,0 +1,126 @@
+[
+ {
+  "model": "MiniCPM-V-4.5",
+  "compared": {
+   "rel (generation+scoring variants)": {
+    "leaves": 456,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "expa variants": {
+    "leaves": 162,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "thai_indicator_a": {
+    "leaves": 10,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "expa_complete_pairs": {
+    "leaves": 1,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "parse_failures": {
+    "leaves": 168,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "parse_failure_totals REL/ALL vs REL": {
+    "leaves": 4,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "parse_failure_totals ExpA/ALL vs ExpA": {
+    "leaves": 4,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "agreement": {
+    "leaves": 10,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "tokens (visual/prompt/batch_sizes)": {
+    "leaves": 16,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "thai_flag_a": {
+    "leaves": 9,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "replication verdicts": {
+    "leaves": 30,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "thai_exclusion_changes": {
+    "leaves": 72,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "scoring_vs_generation_decisions": {
+    "leaves": 24,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "rel_counts (rows, eligible quartets)": {
+    "leaves": 2,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "expA_analyze/contrasts.csv byte-identical": true,
+   "expA_analyze/glmm_rows.csv byte-identical": true,
+   "expA_analyze/summary.json sets (all analysis sets)": {
+    "leaves": 501,
+    "diffs": 0,
+    "first_diffs": []
+   }
+  },
+  "total_scalar_leaves_compared": 1469,
+  "n_differences": 0,
+  "identical": true,
+  "input_sha_equals_reference_provenance": true,
+  "precheck": {
+   "n_checks": 29,
+   "n_failed": 0
+  }
+ },
+ {
+  "model": "Qwen3-VL-8B",
+  "compared": {
+   "expa variants": {
+    "leaves": 162,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "thai_indicator_a": {
+    "leaves": 10,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "expA_analyze/contrasts.csv byte-identical": true,
+   "expA_analyze/glmm_rows.csv byte-identical": true,
+   "expA_analyze/summary.json sets (all analysis sets)": {
+    "leaves": 510,
+    "diffs": 0,
+    "first_diffs": []
+   },
+   "rel generation_correct vs context_8b rel": {
+    "leaves": 228,
+    "diffs": 0,
+    "first_diffs": []
+   }
+  },
+  "total_scalar_leaves_compared": 682,
+  "n_differences": 0,
+  "identical": true,
+  "precheck": {
+   "n_checks": 29,
+   "n_failed": 0
+  }
+ }
+]

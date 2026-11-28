@@ -1,0 +1,2 @@
+contrast,estimate,SE,df,asymp.LCL,asymp.UCL,z.ratio,p.value,interaction_odds_ratio,interaction_or_low,interaction_or_high
+dependent_minus_independent,0.984521335549009,0.17044854553993927,Inf,0.6504483250734929,1.318594346024525,5.776061816369781,7.646928903116647e-9,2.676530417786265,1.9163998065330345,3.7381631186319106

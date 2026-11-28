@@ -1,0 +1,142 @@
+{
+  "mode": "smoke",
+  "model": "internvl35_4b",
+  "batch": 1,
+  "rows": 120,
+  "statuses": {
+    "success": 120
+  },
+  "batch_sizes": {
+    "1": 120
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "heldout/M_H": {
+      "correct": 26,
+      "n": 60,
+      "rate": 0.4333
+    },
+    "heldout/M_S": {
+      "correct": 33,
+      "n": 60,
+      "rate": 0.55
+    }
+  },
+  "by_condition(n,correct)": {
+    "M_S": [
+      60,
+      33
+    ],
+    "M_H": [
+      60,
+      26
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        20,
+        13,
+        0
+      ],
+      "fr": [
+        20,
+        15,
+        0
+      ],
+      "ja": [
+        20,
+        3,
+        0
+      ],
+      "ru": [
+        20,
+        10,
+        0
+      ],
+      "th": [
+        20,
+        11,
+        0
+      ],
+      "zh": [
+        20,
+        7,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        20,
+        6,
+        0
+      ],
+      "ja": [
+        20,
+        9,
+        0
+      ],
+      "ru": [
+        20,
+        13,
+        0
+      ],
+      "th": [
+        20,
+        12,
+        0
+      ],
+      "zh": [
+        20,
+        12,
+        0
+      ],
+      "en": [
+        20,
+        7,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rstem6_same_question": {
+      "file": "rstem6_internvl35_4b_labels.jsonl.gz",
+      "common_rows": 0,
+      "label_agreement": null,
+      "by_condition": {}
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 59,
+      "C": 33,
+      "D": 19,
+      "A": 9
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": {
+      "min": 2304,
+      "max": 2304,
+      "n": 120
+    },
+    "prompt_token_count": {
+      "min": 2400,
+      "max": 2480,
+      "n": 120
+    },
+    "accuracy": 0.4917
+  },
+  "warnings": [
+    "reference 'rstem6_same_question': only 0 common rows, agreement None not evaluated as a rule"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.681,
+    "full_inferences": 12400,
+    "eta_full_seconds": 8444.7,
+    "eta_full_hours": 2.35
+  },
+  "problems": [],
+  "status": "passed"
+}

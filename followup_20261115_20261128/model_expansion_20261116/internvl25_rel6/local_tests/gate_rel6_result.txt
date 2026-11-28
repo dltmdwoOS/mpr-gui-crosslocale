@@ -1,0 +1,13 @@
+PASS good_smoke_eta_uses_full_n | status passed | [] | eta_h 4.03
+PASS per_language_report_has_fr_ja | status passed | [] | eta_h 4.03
+PASS complete_ok | status passed | [] | eta_h 0.03
+PASS complete_wrong_condition_rows | status failed | ['condition rows: plan 310, summary 310, expected 52572'] | eta_h 4.03
+PASS complete_not_all_success | status failed | ["summary statuses {'success': 305, 'failed': 5} != all 310 success"] | eta_h 4.03
+PASS complete_row_count_differs_from_expected | status failed | ['success rows 299 / all rows 299 != expected 300'] | eta_h 4.03
+PASS batch_size_not_1 | status failed | ['batch sizes other than 1: {2: 200}'] | eta_h 4.03
+PASS visual_too_small | status failed | ['200/200 rows have visual_token_count outside 768..1792 (min 256, max 256)'] | eta_h 4.03
+PASS chinese_default_system | status failed | ['200/200 rendered prompts lack the english_fixed system prompt or contain the default Chinese system message'] | eta_h 4.03
+PASS all_same_label | status failed | ["all 200 parsed labels are 'A'"] | eta_h 4.03
+PASS low_mass | status failed | ['median A-D probability mass 0.200 < 0.5'] | eta_h 4.03
+PASS unparsed_over_half | status failed | ['parse failure rate 1.000 > 0.5'] | eta_h 4.03
+failed: 0

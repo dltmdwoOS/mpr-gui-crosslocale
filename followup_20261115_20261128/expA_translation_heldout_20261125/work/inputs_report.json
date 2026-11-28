@@ -1,0 +1,231 @@
+{
+ "items": 208,
+ "items_by_group": {
+  "pilot": 12,
+  "noncandidate": 187,
+  "excluded": 9
+ },
+ "items_by_text_dependency": {
+  "dependent": 144,
+  "independent": 64
+ },
+ "pairs": 6200,
+ "pairs_by_group": {
+  "pilot": 360,
+  "noncandidate": 5570,
+  "excluded": 270
+ },
+ "pairs_source_issue": 226,
+ "skipped_excluded_locale": [
+  [
+   "rel::2/setting_8.png",
+   "en",
+   "ja"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "zh",
+   "ja"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "th",
+   "ja"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "ru",
+   "ja"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "fr",
+   "ja"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "ja",
+   "en"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "ja",
+   "zh"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "ja",
+   "th"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "ja",
+   "ru"
+  ],
+  [
+   "rel::2/setting_8.png",
+   "ja",
+   "fr"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "en",
+   "ja"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "zh",
+   "ja"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "th",
+   "ja"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "ru",
+   "ja"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "fr",
+   "ja"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "ja",
+   "en"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "ja",
+   "zh"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "ja",
+   "th"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "ja",
+   "ru"
+  ],
+  [
+   "rel::3/note_8.jpg",
+   "ja",
+   "fr"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "en",
+   "ja"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "zh",
+   "ja"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "th",
+   "ja"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "ru",
+   "ja"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "fr",
+   "ja"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "ja",
+   "en"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "ja",
+   "zh"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "ja",
+   "th"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "ja",
+   "ru"
+  ],
+  [
+   "rel::6/health_9.jpg",
+   "ja",
+   "fr"
+  ]
+ ],
+ "excluded_wrong_screenshot": [
+  [
+   "rel::1/booking_5.jpg",
+   "en",
+   "fr"
+  ],
+  [
+   "rel::1/booking_5.jpg",
+   "zh",
+   "fr"
+  ],
+  [
+   "rel::1/booking_5.jpg",
+   "th",
+   "fr"
+  ],
+  [
+   "rel::1/booking_5.jpg",
+   "ru",
+   "fr"
+  ],
+  [
+   "rel::1/booking_5.jpg",
+   "ja",
+   "fr"
+  ],
+  [
+   "rel::5/forest_5.jpg",
+   "en",
+   "th"
+  ],
+  [
+   "rel::5/forest_5.jpg",
+   "zh",
+   "th"
+  ],
+  [
+   "rel::5/forest_5.jpg",
+   "ru",
+   "th"
+  ],
+  [
+   "rel::5/forest_5.jpg",
+   "fr",
+   "th"
+  ],
+  [
+   "rel::5/forest_5.jpg",
+   "ja",
+   "th"
+  ]
+ ],
+ "span_uses": 23005,
+ "translation_groups": 5930,
+ "pairs_without_spans": 270,
+ "inputs": {
+  "method6_inputs_main158_sha256": "63846840bad6f10e5203019b474ea86813be8ebddeee8128cf97c0e94e00216f",
+  "reference_mappings_6lang_sha256": "caffd602e362f349121e5e21e9cc72282624752a9ccba5a48c08d90fcc2a02ad",
+  "conditions_6lang_sha256": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed"
+ }
+}

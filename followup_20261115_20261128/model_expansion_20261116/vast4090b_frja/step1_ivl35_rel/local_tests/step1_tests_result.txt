@@ -1,0 +1,56 @@
+### plan
+  PASS plan states 26,057 / 29148 / no --strict-batch-size
+  PASS plan labels the ETA an estimate
+  PASS plan creates no status/done/result files
+  PASS bash -n
+### real flow (mock model)
+  PASS QUEUE_B2_DONE = OK
+  PASS setup log: venv/code/system prompt/config equal earlier run
+  PASS ivl25 REL6 files verified by SHA256SUMS
+  PASS model ok, label ids 32..35
+  PASS smoke plan: 160 rows / 112 inferences
+  PASS smoke gate line in status
+  PASS full gate passed, 26,057 rows
+  PASS summary: 29,148 condition rows all success
+  PASS run contract: batch 1, strict false, internvl3_5 eager, new_only
+  PASS fr and ja in gate language report
+  PASS package + sha256 + per-file list
+  PASS model cache deleted after success
+  PASS 4-language folder file list unchanged, originals byte-identical
+  PASS result folder new, not the InternVL2.5 one
+  PASS rerun: OK, 'already done', no new predictions
+  PASS KEEP_MODEL_CACHE=1 keeps the cache
+### resume
+  PASS second run OK; 26,057 unique rows; first 9,000 lines unchanged
+### guards
+  PASS GPU process: FAILED steps: gpu, nothing started
+  PASS GPU memory used: refused
+  PASS not a 4090: refused
+  PASS another queue script running: refused (others)
+  PASS slow network: STOP network, no setup
+  PASS FORCE_SLOW_NET=1 continues to OK
+  PASS 10 GB free, no cache: STOP disk
+  PASS 10 GB free but cached: continues
+  PASS no venv: STOP repo
+### setup negatives
+  PASS tampered ivl25 REL6 gate file: setup FAILED, no model step
+  PASS repo code differs from earlier run: setup FAILED
+  PASS wrong torch version: setup FAILED, nothing installed
+  PASS wrong safetensors size: model FAILED
+  PASS size one byte below the allowed range: model FAILED
+  PASS missing 4-language image: setup FAILED (offline)
+  PASS corrupted fr image (sha256): setup FAILED
+  PASS config sha differs: setup FAILED
+### stub flow
+  PASS stub success OK
+  PASS smoke fails: full not run, FAILED steps: smoke
+  PASS ETA stop (exit 3): FAILED steps: full_eta + message
+  PASS timeout reported
+  PASS full fails: cache kept, FAILED steps: full
+  PASS 2 transient download failures then OK
+  PASS 3 download failures: FAILED steps: model
+  PASS duplicate start refused (already running), DONE untouched
+run_step1_tests.sh: line 91: 50077 Terminated: 15          ( cd "$W" && W="$W" FAKE_FAIL_STEP=smoke_sleep bash queue_b2_step1_ivl35_rel.sh > out1.txt 2>&1 )
+  PASS static: no pip install in the queue
+  PASS static: no --strict-batch-size in the REL command
+passed checks: 48, failed checks: 0

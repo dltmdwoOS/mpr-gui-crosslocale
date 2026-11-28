@@ -1,0 +1,60 @@
+{
+  "model": "generic",
+  "rules": {
+    "max_unparsed_fraction": 0.5,
+    "complete_rows": 5688
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "B": 21,
+      "A": 49,
+      "C": 37,
+      "D": 1
+    },
+    "median_abcd_mass": 0.9999,
+    "visual_token_count": {
+      "min": 576,
+      "max": 576,
+      "n": 108
+    },
+    "prompt_token_count": {
+      "min": 692,
+      "max": 798,
+      "n": 108
+    },
+    "accuracy": 0.8148
+  },
+  "warnings": [],
+  "median_s_per_inference": 0.519,
+  "eta_full_seconds": 2951.01,
+  "rows": 108,
+  "statuses": {
+    "success": 108
+  },
+  "parse_failures": 0,
+  "unparsed_fraction": 0.0,
+  "accuracy": {
+    "main/O": {
+      "correct": 28,
+      "n": 36,
+      "rate": 0.7778
+    },
+    "main/R": {
+      "correct": 30,
+      "n": 36,
+      "rate": 0.8333
+    },
+    "main/T": {
+      "correct": 30,
+      "n": 36,
+      "rate": 0.8333
+    }
+  },
+  "T_equals_R_same_input_check": {
+    "pairs_T_equals_R": 9,
+    "same_answer": 9
+  },
+  "visual_token_count_example": 576,
+  "problems": [],
+  "status": "passed"
+}

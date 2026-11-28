@@ -1,0 +1,79 @@
+{
+  "total": 163,
+  "priority_1": 24,
+  "priority_2": 139,
+  "judgments": {
+    "unreviewed": 163
+  },
+  "unique_samples": 47,
+  "by_pair": {
+    "en-zh": {
+      "total": 18,
+      "priority_1": 3,
+      "priority_2": 15,
+      "judgments": {
+        "unreviewed": 18
+      }
+    },
+    "en-th": {
+      "total": 18,
+      "priority_1": 4,
+      "priority_2": 14,
+      "judgments": {
+        "unreviewed": 18
+      }
+    },
+    "en-ru": {
+      "total": 32,
+      "priority_1": 2,
+      "priority_2": 30,
+      "judgments": {
+        "unreviewed": 32
+      }
+    },
+    "zh-th": {
+      "total": 28,
+      "priority_1": 6,
+      "priority_2": 22,
+      "judgments": {
+        "unreviewed": 28
+      }
+    },
+    "zh-ru": {
+      "total": 37,
+      "priority_1": 4,
+      "priority_2": 33,
+      "judgments": {
+        "unreviewed": 37
+      }
+    },
+    "th-ru": {
+      "total": 30,
+      "priority_1": 5,
+      "priority_2": 25,
+      "judgments": {
+        "unreviewed": 30
+      }
+    }
+  },
+  "by_dependency": {
+    "dependent": {
+      "total": 163,
+      "priority_1": 24,
+      "priority_2": 139,
+      "judgments": {
+        "unreviewed": 163
+      }
+    },
+    "independent": {
+      "total": 0,
+      "priority_1": 0,
+      "priority_2": 0,
+      "judgments": {}
+    }
+  },
+  "screenshots_inspected_pairs": 0,
+  "scope": "Assistant first-pass review of source text and extracted references; screenshots inspected only where explicitly recorded. Not human sign-off or a full gold-answer audit.",
+  "priority_3_included": false,
+  "directions_merged": true
+}

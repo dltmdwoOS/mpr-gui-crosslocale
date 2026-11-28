@@ -1,0 +1,29 @@
+2026-11-18T06:21:14Z rstem6: queue_rstem6_c started; models: qwen3_vl_8b minicpm_v45 uitars_15_7b internvl35_8b internvl25_8b
+2026-11-18T06:21:14Z rstem6: GPU idle (1 MiB, no compute process)
+2026-11-18T06:21:18Z rstem6: network check (15s): huggingface.co 110.8 MB/s; minimum 20 MB/s
+2026-11-18T06:21:22Z rstem6: network check (mpr-ivl needs a new venv): download.pytorch.org 112.3 MB/s
+2026-11-18T06:21:24Z rstem6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 29 GB free; image tar: 1
+2026-11-18T06:21:24Z rstem6: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-18T06:21:24Z rstem6: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-18T06:21:31Z rstem6: step setup_qwen3_vl_8b ok
+2026-11-18T06:21:31Z rstem6: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-18T06:24:10Z rstem6: step model_qwen3_vl_8b ok
+2026-11-18T06:24:10Z rstem6: step smoke_qwen3_vl_8b started (limit 40 min)
+2026-11-18T06:27:05Z rstem6: step smoke_qwen3_vl_8b ok
+2026-11-18T06:27:05Z rstem6: smoke gate: qwen3_vl_8b rstem6 smoke: acc by condition {'O': 0.517, 'R_stem': 0.5, 'R_opts': 0.517, 'R': 0.517} unparsed 0 median 0.638 s/inf ETA full 3.36 h visual tokens not recorded prompt tokens {'min': 2127, 'max': 2211, 'n': 240} | reference rstem4lang: label agreement 1.0 on 96 rows, acc now {'O': 0.5, 'R': 0.5, 'R_opts': 0.5, 'R_stem': 0.5} earlier {'O': 0.5, 'R': 0.5, 'R_opts': 0.5, 'R_stem': 0.5} | reference rel_OR: label agreement 0.9861 on 72 rows, acc now {'O': 0.5278, 'R': 0.5278} earlier {'O': 0.5278, 'R': 0.5278} | 
+2026-11-18T06:27:05Z rstem6: step full_qwen3_vl_8b started (limit 480 min)
+2026-11-18T09:45:04Z rstem6: step full_qwen3_vl_8b ok
+2026-11-18T09:45:04Z rstem6: complete gate: qwen3_vl_8b rstem6 full: acc by condition {'O': 0.727, 'R_stem': 0.792, 'R_opts': 0.757, 'R': 0.845} unparsed 2 median 0.595 s/inf ETA full 3.13 h visual tokens not recorded prompt tokens {'min': 1714, 'max': 2219, 'n': 18960} | reference rstem4lang: label agreement 1.0 on 7584 rows, acc now {'O': 0.7015, 'R': 0.8397, 'R_opts': 0.7321, 'R_stem': 0.7769} earlier {'O': 0.7015, 'R': 0.8397, 'R_opts': 0.7321, 'R_stem': 0.7769} | reference rel_OR: label agreement 0.9967 on 5682 rows, acc now {'O': 0.7447, 'R': 0.8481} earlier {'O': 0.7461, 'R': 0.8481} | 
+2026-11-18T09:45:06Z rstem6: qwen3_vl_8b packaged: /workspace/queue_results/rstem6/qwen3_vl_8b/rstem6_qwen3_vl_8b_results_20261118.tar.gz (3.7M); sha256 1d209d00052355001188495547451eb16b2fa4144dd38f5a95a66227483ae729
+2026-11-18T09:45:07Z rstem6: qwen3_vl_8b model cache deleted: /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct (free disk 24 GB)
+2026-11-18T09:45:07Z rstem6: === minicpm_v45: openbmb/MiniCPM-V-4_5 @ 14a2004908140699317e2109e90573c1e6323c36 (repo mpr-minicpm, batch 1) ===
+2026-11-18T09:45:07Z rstem6: step setup_minicpm_v45 started (limit 90 min)
+2026-11-18T09:45:14Z rstem6: step setup_minicpm_v45 ok
+2026-11-18T09:45:14Z rstem6: step model_minicpm_v45 started (limit 150 min)
+2026-11-18T09:45:21Z rstem6: step model_minicpm_v45 ok
+2026-11-18T09:45:21Z rstem6: step smoke_minicpm_v45 started (limit 40 min)
+2026-11-18T09:48:08Z rstem6: step smoke_minicpm_v45 ok
+2026-11-18T09:48:08Z rstem6: smoke gate: minicpm_v45 rstem6 smoke: acc by condition {'O': 0.683, 'R_stem': 0.7, 'R_opts': 0.783, 'R': 0.8} unparsed 0 median 0.55 s/inf ETA full 2.9 h visual tokens {'min': 576, 'max': 576, 'n': 240} prompt tokens {'min': 720, 'max': 804, 'n': 240} | reference rel_OR: label agreement 1.0 on 120 rows, acc now {'O': 0.6833, 'R': 0.8} earlier {'O': 0.6833, 'R': 0.8} WARN no reference file rstem4lang_minicpm_v45_labels.jsonl.gz: 'rstem4lang' comparison not evaluated | 
+2026-11-18T09:48:08Z rstem6: step full_minicpm_v45 started (limit 360 min)
+2026-11-18T12:36:28Z rstem6: step full_minicpm_v45 ok
+2026-11-18T12:36:29Z rstem6: complete gate: minicpm_v45 rstem6 full: acc by condition {'O': 0.728, 'R_stem': 0.768, 'R_opts': 0.748, 'R': 0.789} unparsed 0 median 0.51 s/inf ETA full 2.69 h visual tokens {'min': 576, 'max': 576, 'n': 18960} prompt tokens {'min': 689, 'max': 812, 'n': 18960} | reference rel_OR: label agreement 0.9984 on 9474 rows, acc now {'O': 0.7283, 'R': 0.7888} earlier {'O': 0.7278, 'R': 0.7886} WARN no reference file rstem4lang_minicpm_v45_labels.jsonl.gz: 'rstem4lang' comparison not evaluated | 

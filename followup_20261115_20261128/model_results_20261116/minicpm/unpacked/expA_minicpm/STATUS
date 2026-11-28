@@ -1,0 +1,7 @@
+2026-11-15T03:10:37Z FAILED at preflight (exit 1). See followup_rel_4lang/results/expA_minicpm/logs/
+2026-11-16T02:12:27Z preflight passed
+2026-11-16T02:12:27Z smoke started (108 inferences)
+2026-11-16T02:13:49Z smoke passed
+2026-11-16T04:52:00Z preflight passed
+2026-11-16T04:52:00Z full started (5,688 inferences)
+2026-11-16T05:40:10Z full done

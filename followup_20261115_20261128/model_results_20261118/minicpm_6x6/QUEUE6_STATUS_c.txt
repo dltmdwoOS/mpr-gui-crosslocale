@@ -1,0 +1,16 @@
+2026-11-17T11:57:50Z 6x6: queue started: minicpm_v45
+2026-11-17T11:57:58Z 6x6: network check (15s range request): huggingface.co 110.7 MB/s, download.pytorch.org 112.2 MB/s (torch download needed: no); minimum 20
+2026-11-17T11:57:58Z 6x6: addon verified; free disk 29 GB
+2026-11-17T11:57:58Z 6x6: minicpm_v45 start: openbmb/MiniCPM-V-4_5@14a2004908140699317e2109e90573c1e6323c36 free 29 GB; expected full run 6.6-13.2 h at 0.30-0.60 s/inference (assumed, unmeasured)
+2026-11-17T11:57:58Z 6x6: minicpm_v45: setting up family mc in /workspace/mpr-minicpm (limit 2h)
+2026-11-17T11:58:03Z 6x6: minicpm_v45: family mc ready (family mc ready in /workspace/mpr-minicpm)
+2026-11-17T11:58:03Z 6x6: minicpm_v45: download (limit 2h x3)
+2026-11-17T11:58:03Z 6x6: minicpm_v45 downloaded, 17G on disk; free 29 GB
+2026-11-17T11:58:03Z 6x6: minicpm_v45 smoke already passed
+2026-11-17T11:58:03Z 6x6: minicpm_v45 ETA check: ETA 11.8 h (smoke median x 79020 remaining inferences) vs timeout 20.0 h
+2026-11-17T11:58:03Z 6x6: minicpm_v45 full 6x6 started (limit 20h)
+2026-11-17T23:55:50Z 6x6: minicpm_v45 full 6x6 ok; gate ok: GATE passed unique_success=79020/79020 parse_rate=1.0 unparsed=0 median_s=0.521 eta_full_h=11.4 acc=0.806 
+2026-11-17T23:55:56Z 6x6: minicpm_v45 packaged: /workspace/queue_results/6x6_minicpm_v45/6x6_minicpm_v45_20261117_2355.tar.gz (18M)
+2026-11-17T23:55:56Z 6x6: minicpm_v45 model cache kept (KEEP_MODEL_CACHE=1)
+2026-11-17T23:55:56Z 6x6: minicpm_v45 finished in 717 min: smoke=ok full=ok gate=ok; free 29 GB
+2026-11-17T23:55:56Z 6x6: QUEUE FINISHED: minicpm_v45=ok. Download /workspace/queue_results/ and /workspace/QUEUE6_STATUS, then DESTROY the instance (Stop keeps charging disk).

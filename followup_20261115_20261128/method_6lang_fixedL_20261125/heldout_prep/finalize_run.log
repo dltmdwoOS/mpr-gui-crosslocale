@@ -1,0 +1,38 @@
+translation groups 5940 rows 5940 parse failures 0
+   "different": 1912,
+   "exact": 1751,
+   "normalized": 137
+  },
+  "ja": {
+   "exact": 1774,
+   "different": 2011,
+   "normalized": 10
+  }
+ },
+ "reverted_collisions": [],
+ "pairs_T_options_not_distinct_while_O_distinct": [
+  "rel::1/podcast_3.jpg::th::ja",
+  "rel::1/podcast_3.jpg::th::ru",
+  "rel::2/clock_10.png::fr::en",
+  "rel::2/weather_2.png::ja::fr",
+  "rel::2/weather_2.png::ja::ru",
+  "rel::2/weather_2.png::ja::th",
+  "rel::5/forest_13.jpg::th::zh",
+  "rel::6/health_3.jpg::fr::ru"
+ ],
+ "translations_sha256": {
+  "work/translations_gemma.jsonl": "57e7705705e782cc8ee8cbf9cfe555f13a3587e85e48869a96e64859603985e8"
+ }
+}
+source written: {'heldout_O.jsonl': 'b34f9acb8bf3f70b2512807760d1cb33fb3fa24d1e22ded6eb06eaee2c3f0729', 'heldout_T.jsonl': '85ab5712001d547c486e5888e2a74bbbdf52dd0b7ff0bdf0b45beb01fc3aab01'}
+{"OT": {"pairs": 6200, "rows": 12400, "conditions": {"M_S": 6200, "M_H": 6200}, "stats": {"T_equals_O": 665}}}
+local OT check ok: 12400 rows; O == editor input for every pair
+08bbdcc7903389556e7b3b95eda4901d1e8f478c575cacee480930f3ff178438  run_heldout_all.sh
+feba29561e4688c2ccbca018ac61dbdad4c7558d8a294c11a6c0e23cee252915  heldout_package_20261125.tar.gz
+5b80850fbf38c51042a9eff54226e13bd4026c0d88d6688e4d1d926b82e60754  internvl25_rel6_frja_images_20261116.tar
+total 11544
+drwxr-xr-x@  5 baegihyeon  staff      160 Nov 26 15:00 .
+drwxr-xr-x@ 15 baegihyeon  staff      480 Nov 26 15:00 ..
+-rw-r--r--@  1 baegihyeon  staff  5886928 Nov 26 15:00 heldout_package_20261125.tar.gz
+-rw-r--r--@  1 baegihyeon  staff    16172 Nov 26 15:00 run_heldout_all.sh
+-rw-r--r--@  1 baegihyeon  staff      290 Nov 26 15:00 UPLOAD_SHA256SUMS_HELDOUT

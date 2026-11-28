@@ -1,0 +1,170 @@
+{
+  "mode": "smoke",
+  "model": "internvl35_4b",
+  "batch": 1,
+  "rows": 240,
+  "statuses": {
+    "success": 240
+  },
+  "batch_sizes": {
+    "1": 240
+  },
+  "parse_failures": 0,
+  "parse_failure_limit": 3,
+  "misaligned_batches": 0,
+  "accuracy": {
+    "main/O": {
+      "correct": 28,
+      "n": 60,
+      "rate": 0.4667
+    },
+    "main/R": {
+      "correct": 35,
+      "n": 60,
+      "rate": 0.5833
+    },
+    "main/R_opts": {
+      "correct": 28,
+      "n": 60,
+      "rate": 0.4667
+    },
+    "main/R_stem": {
+      "correct": 35,
+      "n": 60,
+      "rate": 0.5833
+    }
+  },
+  "by_condition(n,correct)": {
+    "O": [
+      60,
+      28
+    ],
+    "R_stem": [
+      60,
+      35
+    ],
+    "R_opts": [
+      60,
+      28
+    ],
+    "R": [
+      60,
+      35
+    ]
+  },
+  "by_language(n,correct,unparsed)": {
+    "query": {
+      "en": [
+        40,
+        18,
+        0
+      ],
+      "fr": [
+        40,
+        28,
+        0
+      ],
+      "ja": [
+        40,
+        22,
+        0
+      ],
+      "ru": [
+        40,
+        17,
+        0
+      ],
+      "th": [
+        40,
+        21,
+        0
+      ],
+      "zh": [
+        40,
+        20,
+        0
+      ]
+    },
+    "gui": {
+      "fr": [
+        40,
+        25,
+        0
+      ],
+      "ja": [
+        40,
+        20,
+        0
+      ],
+      "ru": [
+        40,
+        16,
+        0
+      ],
+      "th": [
+        40,
+        11,
+        0
+      ],
+      "zh": [
+        40,
+        29,
+        0
+      ],
+      "en": [
+        40,
+        25,
+        0
+      ]
+    }
+  },
+  "references": {
+    "rel_OR": {
+      "file": "rel_OR_internvl35_4b_labels.jsonl.gz",
+      "common_rows": 72,
+      "label_agreement": 1.0,
+      "by_condition": {
+        "O/same": 36,
+        "R/same": 36
+      },
+      "accuracy_now": {
+        "O": 0.5556,
+        "R": 0.6111
+      },
+      "accuracy_earlier_run": {
+        "O": 0.5556,
+        "R": 0.6111
+      }
+    }
+  },
+  "sanity": {
+    "distinct_generated_labels": {
+      "A": 94,
+      "B": 34,
+      "C": 112
+    },
+    "median_abcd_mass": 1.0,
+    "visual_token_count": {
+      "min": 2304,
+      "max": 2304,
+      "n": 240
+    },
+    "prompt_token_count": {
+      "min": 2422,
+      "max": 2506,
+      "n": 240
+    },
+    "accuracy": 0.525
+  },
+  "warnings": [
+    "no reference file rstem4lang_internvl35_4b_labels.jsonl.gz: 'rstem4lang' comparison not evaluated"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.692,
+    "full_inferences": 18960,
+    "eta_full_seconds": 13116.08,
+    "eta_full_hours": 3.64
+  },
+  "problems": [],
+  "status": "passed"
+}

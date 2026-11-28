@@ -1,0 +1,63 @@
+PASS 0 earlier T_conditions.jsonl in the workspace is the one of the earlier run (sha 0ebbed0f)
+### uitars_15_7b
+PASS A new/main: 2844 pairs -> 8532 inferences  [{'model': 'uitars_15_7b', 'scope': 'new', 'variant': 'main', 'pairs': 2844, 'items': 158, 'inferences': 8532, 'batch_size': 1, 'by_condition': {'O': 2844, 'T': 2844, 'R': 2844}, 'by_split': {'main': 2]
+PASS A new/retry: 148 pairs -> 444 inferences  [{'model': 'uitars_15_7b', 'scope': 'new', 'variant': 'retry', 'pairs': 148, 'items': 51, 'inferences': 444, 'batch_size': 1, 'by_condition': {'O': 148, 'T_retry': 148, 'R': 148}, 'by_split': {'main': ]
+PASS A batch 2 refused
+PASS A uitars batch 3 allowed as an override (one pair per batch)
+PASS A smoke --max-items 3 (new): 162 inferences  [
+REL expA6 main uitars_15_7b (mock, batch=1):   0%|          | 0/162 [00:00<?, ?it/s]
+REL expA6 main uitars_15_7b (mock, batch=1): 100%|██████████| 162/162 [00:00<00:00, 12844.80it/s]
+]
+PASS A model config of the run == earlier Exp A run contract; strict flag follows the earlier run
+PASS A run contract strict_batch_size = earlier run  [True]
+PASS B1 OLD runner (mock) 5,688 inferences  [REL expA O/T/R uitars_15_7b (mock, batch=1):  55%|█████▍    | 3121/5688 [00:00<00:00, 15656.98it/s]
+REL expA O/T/R uitars_15_7b (mock, batch=1):  83%|████████▎ | 4722/5688 [00:00<00:00, 15815.93it/s]
+REL expA O/T/R uitars_15_7b (mock, batch=1): 100%|██████████| 5688/5688 [00:00<00:00, 15879.66it/s]
+]
+PASS B2 NEW runner on the 4-language rows (mock) 5,688 inferences  [REL expA6 main uitars_15_7b (mock, batch=1):  49%|████▉     | 2785/5688 [00:00<00:00, 14048.20it/s]
+REL expA6 main uitars_15_7b (mock, batch=1):  76%|███████▌  | 4321/5688 [00:00<00:00, 14642.84it/s]
+REL expA6 main uitars_15_7b (mock, batch=1): 100%|██████████| 5688/5688 [00:00<00:00, 14537.13it/s]
+]
+PASS B3 same input ids and same order
+PASS B4 every record identical except timing/fingerprint fields (rendered prompt, mock answer, label scores, batch id/size)  [0 differ]
+PASS B5 rendered_prompt identical 5,688/5,688
+PASS B6 fingerprints differ (new schema/runner)
+PASS C REAL earlier Exp A rendered prompts (5,688) == chat template + system prompt + question text of the rows fed to the new runner  [0 differ]
+PASS C2 earlier real run used batch 1 and the strict flag the new runner uses
+PASS G smoke gate passes on the new-scope mock run and reports ETA fields  [ the full run"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.0,
+    "full_inferences": 8532,
+    "eta_full_seconds": 0.12,
+    "eta_full_hours": 0.0
+  },
+  "problems": [],
+  "status": "passed"
+}
+WARNING: smoke accuracy 0.272 < 0.3 (chance is 0.25); check the output before trusting the full run
+]
+PASS E1 REL new_only dry-run: 26,057 inferences / 29,148 rows / 366 items / batch 1
+PASS E2 earlier REL contract: batch 1 and strict flag as used here  [(1, True)]
+PASS E3 REL smoke (mock, --max-items 2): 160 rows / 112 inferences  [
+REL O/R/C/F (mock, batch=1):   0%|          | 0/112 [00:00<?, ?it/s]
+REL O/R/C/F (mock, batch=1): 100%|██████████| 112/112 [00:00<00:00, 13164.13it/s]
+]
+PASS E4 REL smoke gate (mock) passes  [the full run"
+  ],
+  "timing": {
+    "median_s_per_inference": 0.0,
+    "full_inferences": 26057,
+    "eta_full_seconds": 0.39,
+    "eta_full_hours": 0.0
+  },
+  "problems": [],
+  "status": "passed"
+}
+WARNING: smoke accuracy 0.259 < 0.3 (chance is 0.25); check the output before trusting the full run
+]
+PASS E5 REAL earlier REL rendered prompts (18,432 canonical) == chat template + question text of conditions_6lang.jsonl  [0 differ]
+PASS F1 REL and Exp A write to different folders, none inside followup_rel_4lang  [{'run_rel6_b2.sh': 'OUT="$PWD/followup_rel_6lang/results/rel6new_${KEY}"', 'run_expA6_b2.sh': 'OUT="$PWD/followup_rel_6lang/results/expA6_${KEY}"'}]
+PASS F2 the per-model folders differ by key (rel6new_<KEY>, expA6_<KEY>), neither equals the earlier rel6_internvl25_8b
+
+RESULT: 24 passed, 0 failed

@@ -1,0 +1,10 @@
+analysis_6x6_rest_20261122 — 6x6 frozen-rule analysis (paper_plan_20261112/분석규칙_v1.md) for MiniCPM-V 4.5, Qwen3-VL-4B, InternVL3.5-4B, InternVL2.5-8B (4090 run).
+Code: analysis_internvl35_6x6_20261112/code_01 (same scripts and arguments as analysis_uitars_6x6_20261116/run.sh). R: conda env mpr-r-analysis.
+Steps per model: build_glmm_table -> rq1_glmm.R (generation_correct) -> core5_glmm.R (Thai-excluded 5x5) -> descriptive_glmm bootstrap 10,000 -> rel_text_dependency_glmm.R -> rq2_glmm.R fast (supplementary).
+Inputs: model_results_20261118/<model>_6x6/unpacked/.../full_6x6.jsonl.
+
+Run history:
+- run.sh (sequential). First attempt (bash 3.2 'declare -A' failure, run concurrently) left exit-1 lines in logs/done.txt for qwen3_vl_4b / internvl35_4b / internvl25_8b. Those lines are noise; valid lines start at "minicpm_v45 build exit 0".
+- run.sh completed MiniCPM all steps and qwen3_vl_4b build + rq1; stopped 2026-11-22 ~17:19 KST during qwen3_vl_4b core5 (restart from core5).
+- run_textdep.sh: minicpm_v45 and uitars OK; the other three failed (derived tables not yet built) -> rerun inside run_par.sh.
+- run_par.sh: the three remaining models run concurrently from 2026-11-22 17:19 KST; logs in logs/par/.

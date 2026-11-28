@@ -1,0 +1,94 @@
+2026-11-25T16:01:09Z method6: queue_method6 started; models: qwen3_vl_8b qwen3_vl_4b uitars_15_7b internvl35_8b internvl25_8b internvl35_4b minicpm_v45
+2026-11-25T16:01:09Z method6: GPU idle (0 MiB, no compute process)
+2026-11-25T16:01:15Z method6: network check (15s): huggingface.co 72.2 MB/s; minimum 20 MB/s
+2026-11-25T16:01:20Z method6: network check (mpr-ivl needs a new venv): download.pytorch.org 96.3 MB/s
+2026-11-25T16:01:21Z method6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 102 GB free; image tar: 1
+2026-11-25T16:01:21Z method6: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-25T16:01:21Z method6: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-25T16:01:30Z method6: step setup_qwen3_vl_8b ok
+2026-11-25T16:01:30Z method6: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-25T16:03:02Z method6: step model_qwen3_vl_8b ok
+2026-11-25T16:03:02Z method6: step smoke_qwen3_vl_8b started (limit 40 min)
+2026-11-25T16:04:43Z method6: step smoke_qwen3_vl_8b ok
+2026-11-25T16:04:43Z method6: smoke gate: qwen3_vl_8b method6 smoke: acc by condition {'M_S': 0.483, 'M_H': 0.417} unparsed 0 median 0.643 s/inf ETA full 1.69 h visual tokens not recorded prompt tokens {'min': 2118, 'max': 2209, 'n': 120} | reference rstem6_same_question: label agreement 0.9375 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 0.9375 not evaluated as a rule | 
+2026-11-25T16:04:43Z method6: step full_qwen3_vl_8b started (limit 480 min)
+2026-11-25T17:43:59Z method6: step full_qwen3_vl_8b ok
+2026-11-25T17:43:59Z method6: complete gate: qwen3_vl_8b method6 full: acc by condition {'M_S': 0.752, 'M_H': 0.753} unparsed 1 median 0.602 s/inf ETA full 1.58 h visual tokens not recorded prompt tokens {'min': 1716, 'max': 2229, 'n': 9480} | reference rstem6_same_question: label agreement 0.9941 on 4240 rows, acc now None earlier None | 
+2026-11-25T17:44:00Z method6: qwen3_vl_8b packaged: /workspace/queue_results/methodL/qwen3_vl_8b/method6L_qwen3_vl_8b_results_20261125.tar.gz (2.0M); sha256 89dc75f5652a26e2df2cab6f95fc61fb4586ea1d661827b565b976ddac4db41f
+2026-11-25T17:44:03Z method6: qwen3_vl_8b model cache deleted: /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-8B-Instruct (free disk 96 GB)
+2026-11-25T17:44:03Z method6: === qwen3_vl_4b: Qwen/Qwen3-VL-4B-Instruct @ ebb281ec70b05090aa6165b016eac8ec08e71b17 (repo mpr-gui-crosslocale, batch 1) ===
+2026-11-25T17:44:03Z method6: step setup_qwen3_vl_4b started (limit 90 min)
+2026-11-25T17:44:07Z method6: step setup_qwen3_vl_4b ok
+2026-11-25T17:44:07Z method6: step model_qwen3_vl_4b started (limit 150 min)
+2026-11-25T17:45:26Z method6: step model_qwen3_vl_4b ok
+2026-11-25T17:45:26Z method6: step smoke_qwen3_vl_4b started (limit 40 min)
+2026-11-25T17:46:48Z method6: step smoke_qwen3_vl_4b ok
+2026-11-25T17:46:48Z method6: smoke gate: qwen3_vl_4b method6 smoke: acc by condition {'M_S': 0.467, 'M_H': 0.55} unparsed 0 median 0.511 s/inf ETA full 1.35 h visual tokens not recorded prompt tokens {'min': 2118, 'max': 2209, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-25T17:46:48Z method6: step full_qwen3_vl_4b started (limit 480 min)
+2026-11-25T19:04:53Z method6: step full_qwen3_vl_4b ok
+2026-11-25T19:04:53Z method6: complete gate: qwen3_vl_4b method6 full: acc by condition {'M_S': 0.742, 'M_H': 0.748} unparsed 0 median 0.464 s/inf ETA full 1.22 h visual tokens not recorded prompt tokens {'min': 1716, 'max': 2229, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 4240 rows, acc now None earlier None | 
+2026-11-25T19:04:54Z method6: qwen3_vl_4b packaged: /workspace/queue_results/methodL/qwen3_vl_4b/method6L_qwen3_vl_4b_results_20261125.tar.gz (2.5M); sha256 e7e4404348fa2df1c4f040fee6b4786da4e97385e65345b2c5cd80c69beeb33b
+2026-11-25T19:04:55Z method6: qwen3_vl_4b model cache deleted: /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--Qwen--Qwen3-VL-4B-Instruct (free disk 96 GB)
+2026-11-25T19:04:55Z method6: === uitars_15_7b: ByteDance-Seed/UI-TARS-1.5-7B @ 683d002dd99d8f95104d31e70391a39348857f4e (repo mpr-gui-crosslocale, batch 1) ===
+2026-11-25T19:04:55Z method6: step setup_uitars_15_7b started (limit 90 min)
+2026-11-25T19:05:00Z method6: step setup_uitars_15_7b ok
+2026-11-25T19:05:00Z method6: step model_uitars_15_7b started (limit 150 min)
+2026-11-25T19:08:31Z method6: step model_uitars_15_7b ok
+2026-11-25T19:08:31Z method6: step smoke_uitars_15_7b started (limit 40 min)
+2026-11-25T19:11:07Z method6: step smoke_uitars_15_7b ok
+2026-11-25T19:11:07Z method6: smoke gate: uitars_15_7b method6 smoke: acc by condition {'M_S': 0.65, 'M_H': 0.65} unparsed 0 median 1.085 s/inf ETA full 2.86 h visual tokens not recorded prompt tokens {'min': 2768, 'max': 2859, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-25T19:11:07Z method6: step full_uitars_15_7b started (limit 600 min)
+2026-11-25T22:00:17Z method6: step full_uitars_15_7b ok
+2026-11-25T22:00:17Z method6: complete gate: uitars_15_7b method6 full: acc by condition {'M_S': 0.67, 'M_H': 0.677} unparsed 0 median 1.038 s/inf ETA full 2.73 h visual tokens not recorded prompt tokens {'min': 2235, 'max': 2859, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 4240 rows, acc now None earlier None | 
+2026-11-25T22:00:19Z method6: uitars_15_7b packaged: /workspace/queue_results/methodL/uitars_15_7b/method6L_uitars_15_7b_results_20261125.tar.gz (2.6M); sha256 fb88ea5c54b56ee401c46bcd2b2884aaa507aff72689ed3e63d5cfd44cd87100
+2026-11-25T22:00:23Z method6: uitars_15_7b model cache deleted: /workspace/mpr-gui-crosslocale/.cache/huggingface/hub/models--ByteDance-Seed--UI-TARS-1.5-7B (free disk 101 GB)
+2026-11-25T22:00:23Z method6: === internvl35_8b: OpenGVLab/InternVL3_5-8B @ 9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79 (repo mpr-ivl, batch 1) ===
+2026-11-25T22:00:23Z method6: step setup_internvl35_8b started (limit 90 min)
+2026-11-25T22:02:27Z method6: step setup_internvl35_8b ok
+2026-11-25T22:02:27Z method6: step model_internvl35_8b started (limit 150 min)
+2026-11-25T22:03:56Z method6: step model_internvl35_8b ok
+2026-11-25T22:03:56Z method6: step smoke_internvl35_8b started (limit 40 min)
+2026-11-25T22:05:52Z method6: step smoke_internvl35_8b ok
+2026-11-25T22:05:52Z method6: smoke gate: internvl35_8b method6 smoke: acc by condition {'M_S': 0.533, 'M_H': 0.683} unparsed 0 median 0.797 s/inf ETA full 2.1 h visual tokens {'min': 2304, 'max': 2304, 'n': 120} prompt tokens {'min': 2413, 'max': 2504, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-25T22:05:52Z method6: step full_internvl35_8b started (limit 480 min)
+2026-11-26T00:05:13Z method6: step full_internvl35_8b ok
+2026-11-26T00:05:13Z method6: complete gate: internvl35_8b method6 full: acc by condition {'M_S': 0.718, 'M_H': 0.705} unparsed 0 median 0.773 s/inf ETA full 2.03 h visual tokens {'min': 1792, 'max': 2304, 'n': 9480} prompt tokens {'min': 1881, 'max': 2524, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 4240 rows, acc now None earlier None | 
+2026-11-26T00:05:14Z method6: internvl35_8b packaged: /workspace/queue_results/methodL/internvl35_8b/method6L_internvl35_8b_results_20261125.tar.gz (2.6M); sha256 341156d85964f930157cdbc0d73e4df534646c1befdd79265d7bbf57179634c6
+2026-11-26T00:05:16Z method6: internvl35_8b model cache deleted: /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL3_5-8B (free disk 93 GB)
+2026-11-26T00:05:16Z method6: === internvl25_8b: OpenGVLab/InternVL2_5-8B @ e9e4c0dc1db56bfab10458671519b7fa3dd29463 (repo mpr-ivl, batch 1) ===
+2026-11-26T00:05:16Z method6: step setup_internvl25_8b started (limit 90 min)
+2026-11-26T00:05:21Z method6: step setup_internvl25_8b ok
+2026-11-26T00:05:21Z method6: step model_internvl25_8b started (limit 150 min)
+2026-11-26T00:06:58Z method6: step model_internvl25_8b ok
+2026-11-26T00:06:58Z method6: step smoke_internvl25_8b started (limit 40 min)
+2026-11-26T00:07:56Z method6: step smoke_internvl25_8b ok
+2026-11-26T00:07:56Z method6: smoke gate: internvl25_8b method6 smoke: acc by condition {'M_S': 0.85, 'M_H': 0.867} unparsed 0 median 0.305 s/inf ETA full 0.8 h visual tokens {'min': 768, 'max': 768, 'n': 120} prompt tokens {'min': 882, 'max': 1144, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-26T00:07:56Z method6: step full_internvl25_8b started (limit 300 min)
+2026-11-26T01:07:10Z method6: step full_internvl25_8b ok
+2026-11-26T01:07:10Z method6: complete gate: internvl25_8b method6 full: acc by condition {'M_S': 0.507, 'M_H': 0.569} unparsed 0 median 0.285 s/inf ETA full 0.75 h visual tokens {'min': 768, 'max': 1792, 'n': 9480} prompt tokens {'min': 860, 'max': 2110, 'n': 9480} | reference rstem6_same_question: label agreement 1.0 on 4240 rows, acc now None earlier None | 
+2026-11-26T01:07:11Z method6: internvl25_8b packaged: /workspace/queue_results/methodL/internvl25_8b/method6L_internvl25_8b_results_20261125.tar.gz (2.5M); sha256 1bb99cbc6a287ddf29a44c9bd8e8d27f550af8f5a6ed2418012bec8767d9bd5a
+2026-11-26T01:07:14Z method6: internvl25_8b model cache deleted: /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL2_5-8B (free disk 93 GB)
+2026-11-26T01:07:14Z method6: === internvl35_4b: OpenGVLab/InternVL3_5-4B @ 481f6e32467eab4e922ccd7fd6cf420441a62331 (repo mpr-ivl, batch 1) ===
+2026-11-26T01:07:14Z method6: step setup_internvl35_4b started (limit 90 min)
+2026-11-26T01:07:19Z method6: step setup_internvl35_4b ok
+2026-11-26T01:07:19Z method6: step model_internvl35_4b started (limit 150 min)
+2026-11-26T01:08:35Z method6: step model_internvl35_4b ok
+2026-11-26T01:08:35Z method6: step smoke_internvl35_4b started (limit 40 min)
+2026-11-26T01:10:16Z method6: step smoke_internvl35_4b ok
+2026-11-26T01:10:16Z method6: smoke gate: internvl35_4b method6 smoke: acc by condition {'M_S': 0.567, 'M_H': 0.583} unparsed 0 median 0.691 s/inf ETA full 1.82 h visual tokens {'min': 2304, 'max': 2304, 'n': 120} prompt tokens {'min': 2413, 'max': 2504, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-26T01:10:16Z method6: step full_internvl35_4b started (limit 480 min)
+2026-11-26T02:53:50Z method6: step full_internvl35_4b ok
+2026-11-26T02:53:50Z method6: complete gate: internvl35_4b method6 full: acc by condition {'M_S': 0.679, 'M_H': 0.688} unparsed 0 median 0.667 s/inf ETA full 1.76 h visual tokens {'min': 1792, 'max': 2304, 'n': 9480} prompt tokens {'min': 1881, 'max': 2524, 'n': 9480} | reference rstem6_same_question: label agreement 0.9993 on 4240 rows, acc now None earlier None | 
+2026-11-26T02:53:51Z method6: internvl35_4b packaged: /workspace/queue_results/methodL/internvl35_4b/method6L_internvl35_4b_results_20261125.tar.gz (2.6M); sha256 f946c3e3354c76aaca72f84374b7564dfc1ca507337597937d73b44b30530279
+2026-11-26T02:53:52Z method6: internvl35_4b model cache deleted: /workspace/mpr-ivl/.cache/huggingface/hub/models--OpenGVLab--InternVL3_5-4B (free disk 93 GB)
+2026-11-26T02:53:52Z method6: === minicpm_v45: openbmb/MiniCPM-V-4_5 @ 14a2004908140699317e2109e90573c1e6323c36 (repo mpr-minicpm, batch 1) ===
+2026-11-26T02:53:52Z method6: step setup_minicpm_v45 started (limit 90 min)
+2026-11-26T02:54:02Z method6: step setup_minicpm_v45 ok
+2026-11-26T02:54:02Z method6: step model_minicpm_v45 started (limit 150 min)
+2026-11-26T02:56:20Z method6: step model_minicpm_v45 ok
+2026-11-26T02:56:20Z method6: step smoke_minicpm_v45 started (limit 40 min)
+2026-11-26T02:57:47Z method6: step smoke_minicpm_v45 ok
+2026-11-26T02:57:47Z method6: smoke gate: minicpm_v45 method6 smoke: acc by condition {'M_S': 0.65, 'M_H': 0.717} unparsed 0 median 0.504 s/inf ETA full 1.33 h visual tokens {'min': 576, 'max': 576, 'n': 120} prompt tokens {'min': 711, 'max': 802, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 16 rows, acc now None earlier None WARN reference 'rstem6_same_question': only 16 common rows, agreement 1.0 not evaluated as a rule | 
+2026-11-26T02:57:47Z method6: step full_minicpm_v45 started (limit 360 min)
+2026-11-26T04:18:20Z method6: step full_minicpm_v45 ok
+2026-11-26T04:18:20Z method6: complete gate: minicpm_v45 method6 full: acc by condition {'M_S': 0.728, 'M_H': 0.72} unparsed 0 median 0.487 s/inf ETA full 1.28 h visual tokens {'min': 576, 'max': 576, 'n': 9480} prompt tokens {'min': 689, 'max': 822, 'n': 9480} | reference rstem6_same_question: label agreement 0.9962 on 4240 rows, acc now None earlier None | 

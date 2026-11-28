@@ -1,0 +1,10 @@
+2026-11-16T18:15:17Z [internvl35_8b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-16T18:15:17Z [internvl35_8b expA6/new/b1] smoke started (--max-items 3)
+2026-11-16T18:17:33Z [internvl35_8b expA6/new/b1] smoke passed
+2026-11-16T18:17:55Z [internvl35_8b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-16T18:17:55Z [internvl35_8b expA6/new/b1] ETA check ok: ETA 1.9 h (smoke median x 8532 remaining inferences) vs step timeout 4.0 h
+2026-11-16T18:17:55Z [internvl35_8b expA6/new/b1] Exp A full started (8532 inferences, scope new)
+2026-11-16T20:03:58Z [internvl35_8b expA6/new/b1] Exp A full done
+2026-11-16T20:04:20Z [internvl35_8b expA6/new/b1] preflight passed (Exp A scope new, batch 1, split main)
+2026-11-16T20:04:20Z [internvl35_8b expA6/new/b1] Exp A T_retry started (444 inferences)
+2026-11-16T20:10:09Z [internvl35_8b expA6/new/b1] Exp A T_retry done

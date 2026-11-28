@@ -1,0 +1,65 @@
+{
+  "items": 302,
+  "languages": [
+    "en",
+    "zh",
+    "th",
+    "ru",
+    "fr",
+    "ja"
+  ],
+  "pairs": 10839,
+  "condition_rows": 43356,
+  "rows_by_condition": {
+    "O": 10839,
+    "R": 10839,
+    "C": 10839,
+    "F": 10839
+  },
+  "mismatch_condition_rows": 36120,
+  "reference_occurrences": 7707,
+  "excluded_item_locales": [
+    {
+      "parallel_id": "rel::2/setting_8.png",
+      "locales": [
+        "ja"
+      ]
+    },
+    {
+      "parallel_id": "rel::3/note_8.jpg",
+      "locales": [
+        "ja"
+      ]
+    },
+    {
+      "parallel_id": "rel::6/health_9.jpg",
+      "locales": [
+        "ja"
+      ]
+    }
+  ],
+  "items_with_no_question_references": [
+    "rel::4/twitter_3.jpg",
+    "rel::4/Youtube_4.jpg",
+    "rel::5/file_8.jpg",
+    "rel::2/clock_2.png",
+    "rel::5/record_10.jpg",
+    "rel::5/forest_6.jpg",
+    "rel::5/phone_17.jpg",
+    "rel::3/map_1.jpg",
+    "rel::5/phone_2.jpg",
+    "rel::2/calendar_1.png",
+    "rel::6/sport_4.jpg",
+    "rel::5/file_16.jpg",
+    "rel::6/health_3.jpg",
+    "rel::5/file_14.jpg"
+  ],
+  "known_source_issue_items": 8,
+  "known_source_issue_pairs": 108,
+  "R_equals_O_mismatch_pairs": 68,
+  "source_manifest_sha256": "e52bd6e47ee8f7669889cb0718028c3dfaf173ff34fcf5bfc78a7af542301534",
+  "human_reviewed": false,
+  "screenshot_verified_all": false,
+  "construction": "O=source original; R=source context+target parallel references; C=target parallel context+source references; F=target parallel original",
+  "limitations": "GUI labels use existing localized QAS as proxies. No claim of exhaustive screenshot-label or translation validation. Known semantic mismatches are flagged in every affected row."
+}

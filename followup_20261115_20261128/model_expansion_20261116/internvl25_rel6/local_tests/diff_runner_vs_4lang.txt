@@ -1,0 +1,138 @@
+--- /Users/baegihyeon/Desktop/CUAI/CUAI_하계 컨퍼런스/internvl35_prep/mpr-gui-crosslocale/01_code/src/mpr_crosslocale/inference/run_rel_followup.py	2026-11-08 15:16:44
++++ /Users/baegihyeon/Desktop/CUAI/CUAI_하계 컨퍼런스/model_expansion_20261116/internvl25_rel6/addon/01_code/src/mpr_crosslocale/inference/run_rel_followup_6lang.py	2026-11-16 13:07:53
+@@ -1,5 +1,8 @@
+-"""Run frozen REL O/R/C/F inputs through the existing model adapters."""
++"""Run frozen 6-language REL O/R/C/F inputs (en, zh, th, ru, fr, ja) through the existing model adapters.
+ 
++Copy of inference/run_rel_followup.py with the changes listed in CHANGES_VS_4LANG (module data/rel_followup_6lang.py is used
++instead of data/rel_followup.py). input_id, prompt building, label scoring, answer parsing and the system prompt are unchanged."""
++
+ from __future__ import annotations
+ 
+ import argparse
+@@ -15,9 +18,11 @@
+ from pathlib import Path
+ from types import SimpleNamespace
+ 
+-from mpr_crosslocale.data.rel_followup import (
++from mpr_crosslocale.data.rel_followup_6lang import (
+     BUNDLE_MANIFEST,
+     CONDITIONS,
++    LANGUAGES,
++    NEW_LANGUAGES,
+     digest,
+     validate_dataset,
+     verify_bundle,
+@@ -35,6 +40,18 @@
+ from mpr_crosslocale.inference.system_prompts import build_system_prompt
+ 
+ 
++CHANGES_VS_4LANG = """
++R1 imports the 6-language data module (validation, bundle check).
++R2 new --languages-subset {all,new_only}: new_only keeps rows whose query or GUI language is fr or ja (default all).
++R3 new --legacy-data-root: second image root for en/zh/th/ru screenshots (default <data-root>/../followup_rel_4lang).
++   Image paths handed to the model adapter come from the located files; the model input is the same file bytes as in the 4-language runs.
++R4 the experiment fingerprint additionally contains languages, languages_subset, runner name and the legacy-root image sha list
++   (through bundle_manifest_sha256); code_identity lists data/rel_followup_6lang.py instead of data/rel_followup.py.
++R5 plan.json / run_contract.json record languages_subset and the language list.
++Unchanged: input_id, select_rows, inference_plan (dedup), read_cache, predict (prompt, system prompt), parse, scoring, export_results.
++"""
++
++
+ def stable_hash(value) -> str:
+     return hashlib.sha256(
+         json.dumps(value, sort_keys=True, ensure_ascii=False).encode()
+@@ -139,11 +156,24 @@
+         package / "inference/label_scoring.py",
+         package / "inference/option_scoring.py",
+         package / "inference/runtime.py",
+-        package / "data/rel_followup.py",
++        package / "data/rel_followup_6lang.py",
+     )
+     return {p.name: digest(p) for p in paths}
+ 
+ 
++def filter_languages(rows: list[dict], subset: str) -> list[dict]:
++    if subset == "all":
++        return rows
++    if subset == "new_only":
++        return [r for r in rows if r["query_language"] in NEW_LANGUAGES or r["gui_language"] in NEW_LANGUAGES]
++    raise ValueError(f"Unknown --languages-subset: {subset}")
++
++
++def image_file(args, row: dict) -> str:
++    located = getattr(args, "image_paths", {}).get(row["image_path"])
++    return str(Path(located).resolve()) if located else str((args.data_root / row["image_path"]).resolve())
++
++
+ def predict(adapter, row: dict, args, config: dict, system_prompt: str) -> dict:
+     if args.mock_model:
+         # Seed by actual canonical input, never by a reused condition or gold answer.
+@@ -164,7 +194,7 @@
+         adapter_row = {
+             "question_raw": row["question"],
+             "gold_label": row["gold_answer"],
+-            "image_paths": [str((args.data_root / row["image_path"]).resolve())],
++            "image_paths": [image_file(args, row)],
+         }
+         output = adapter.generate_one(
+             adapter_row,
+@@ -221,7 +251,7 @@
+         {
+             "question_raw": row["question"],
+             "gold_label": row["gold_answer"],
+-            "image_paths": [str((args.data_root / row["image_path"]).resolve())],
++            "image_paths": [image_file(args, row)],
+         }
+         for row in rows
+     ]
+@@ -386,11 +416,17 @@
+     if args.batch_size < 1:
+         raise ValueError("--batch-size must be positive")
+     args.data_root = args.data_root.resolve()
+-    rows, audit = validate_dataset(args.data_root, images=True)
++    args.legacy_data_root = (
++        args.legacy_data_root.resolve() if getattr(args, "legacy_data_root", None) else args.data_root.parent / "followup_rel_4lang"
++    )
++    args.languages_subset = getattr(args, "languages_subset", "all")
++    rows, audit = validate_dataset(args.data_root, args.legacy_data_root, images=True)
++    args.image_paths = audit.pop("_image_paths")
+     if (args.data_root / BUNDLE_MANIFEST).exists():
+-        verify_bundle(args.data_root, images=True)
++        verify_bundle(args.data_root, args.legacy_data_root, images=True)
+     elif not args.dry_run and not args.mock_model:
+         raise ValueError("Unpack a checksummed data bundle before GPU inference")
++    rows = filter_languages(rows, args.languages_subset)
+     rows = select_rows(rows, args.population, args.max_items, args.seed)
+     num_shards = getattr(args, "num_shards", 1)
+     shard_index = getattr(args, "shard_index", 0)
+@@ -416,6 +452,9 @@
+     system_prompt, _, template = build_system_prompt("english_fixed", "en")
+     mode = "mock" if args.mock_model else "gpu"
+     identity = {
++        "experiment": "rel_orcf_6lang_v1",
++        "languages": list(LANGUAGES),
++        "languages_subset": args.languages_subset,
+         "dataset_sha256": audit["conditions_sha256"],
+         "bundle_manifest_sha256": digest(args.data_root / BUNDLE_MANIFEST)
+         if (args.data_root / BUNDLE_MANIFEST).exists()
+@@ -438,6 +477,8 @@
+     }
+     fingerprint = stable_hash(identity)
+     plan = {
++        "languages": list(LANGUAGES),
++        "languages_subset": args.languages_subset,
+         "items": len({r["parallel_id"] for r in rows}),
+         "condition_rows": len(rows),
+         "actual_inferences": len(canonical),
+@@ -545,7 +586,9 @@
+ 
+ def main(argv: list[str] | None = None) -> None:
+     parser = argparse.ArgumentParser(description=__doc__)
+-    parser.add_argument("--data-root", type=Path, default=Path("followup_rel_4lang"))
++    parser.add_argument("--data-root", type=Path, default=Path("followup_rel_6lang"))
++    parser.add_argument("--legacy-data-root", type=Path, help="4-language data root holding the en/zh/th/ru screenshots (default: <data-root>/../followup_rel_4lang)")
++    parser.add_argument("--languages-subset", choices=("all", "new_only"), default="all", help="new_only: rows whose query or GUI language is fr or ja")
+     parser.add_argument("--model-config", type=Path, required=True)
+     parser.add_argument("--output-dir", type=Path, required=True)
+     parser.add_argument("--population", choices=("all", "mismatch", "matched"), default="all")

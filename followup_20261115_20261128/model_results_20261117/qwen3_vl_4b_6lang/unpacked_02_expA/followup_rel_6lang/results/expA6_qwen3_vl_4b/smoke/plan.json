@@ -1,0 +1,22 @@
+{
+  "model": "qwen3_vl_4b",
+  "scope": "new",
+  "variant": "main",
+  "pairs": 54,
+  "items": 3,
+  "inferences": 162,
+  "batch_size": 1,
+  "by_condition": {
+    "O": 54,
+    "T": 54,
+    "R": 54
+  },
+  "by_split": {
+    "main": 54
+  },
+  "T_equals_O_pairs": 0,
+  "T_equals_R_pairs": 16,
+  "T_condition": "T",
+  "retry_unchanged_pairs_skipped": 0,
+  "experiment_fingerprint": "dad5732d5b959a37aa124d38ead465d7ebe7e28a82e66392ebfa854365f9d593"
+}

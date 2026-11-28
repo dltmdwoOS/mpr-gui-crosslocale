@@ -1,0 +1,24 @@
+{
+  "rows": 12400,
+  "images_checked": 1243,
+  "input_sha256": "0f3348118f661220c948d23232bcbbb125e01d53e7455e57f7ae1e7f68581afe",
+  "frozen_sha256": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed",
+  "equal_question_pairs": {
+    "M_S_equals_O": 6200,
+    "M_H_equals_O": 665,
+    "M_H_equals_M_S": 665
+  },
+  "status": "ok"
+}
+{
+  "rows": 12400,
+  "images_checked": 1243,
+  "input_sha256": "1b68da22f559ad272824d3a282e69807bddaeec3e02268d798386c83d3f92199",
+  "frozen_sha256": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed",
+  "equal_question_pairs": {
+    "M_S_equals_O": 3310,
+    "M_H_equals_O": 234,
+    "M_H_equals_M_S": 277
+  },
+  "status": "ok"
+}

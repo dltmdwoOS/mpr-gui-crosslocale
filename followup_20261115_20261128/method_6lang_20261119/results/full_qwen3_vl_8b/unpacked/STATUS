@@ -1,0 +1,21 @@
+2026-11-19T18:28:11Z method6: queue_method6 started; models: qwen3_vl_8b
+2026-11-19T18:28:11Z method6: GPU idle (0 MiB, no compute process)
+2026-11-19T18:28:21Z method6: network check (15s): huggingface.co 42.4 MB/s; minimum 20 MB/s
+2026-11-19T18:28:21Z method6: STOP: method6_solve_addon_20261119.tar.gz sha256 differs
+2026-11-19T18:28:21Z method6: models: qwen3_vl_8b=not_started
+2026-11-19T18:28:21Z method6: FINISHED FAILED steps: addon. Packages: /workspace/queue_results/method6/<KEY>/ and /workspace/queue_results/method6/PACKAGES_SHA256.txt
+2026-11-19T18:51:28Z method6: queue_method6 started; models: qwen3_vl_8b
+2026-11-19T18:51:28Z method6: GPU idle (0 MiB, no compute process)
+2026-11-19T18:51:33Z method6: network check (15s): huggingface.co 84.5 MB/s; minimum 20 MB/s
+2026-11-19T18:51:34Z method6: checks ok: NVIDIA GeForce RTX 4090, 24564 MiB; 44 GB free; image tar: 1
+2026-11-19T18:51:34Z method6: === qwen3_vl_8b: Qwen/Qwen3-VL-8B-Instruct @ 0c351dd01ed87e9c1b53cbc748cba10e6187ff3b (repo mpr-gui-crosslocale, batch 4) ===
+2026-11-19T18:51:34Z method6: step setup_qwen3_vl_8b started (limit 90 min)
+2026-11-19T18:51:38Z method6: step setup_qwen3_vl_8b ok
+2026-11-19T18:51:38Z method6: step model_qwen3_vl_8b started (limit 150 min)
+2026-11-19T18:51:44Z method6: step model_qwen3_vl_8b ok
+2026-11-19T18:51:44Z method6: step smoke_qwen3_vl_8b started (limit 40 min)
+2026-11-19T18:53:27Z method6: step smoke_qwen3_vl_8b ok
+2026-11-19T18:53:27Z method6: smoke gate: qwen3_vl_8b method6 smoke: acc by condition {'M_S': 0.517, 'M_H': 0.483} unparsed 0 median 0.654 s/inf ETA full 1.72 h visual tokens not recorded prompt tokens {'min': 2119, 'max': 2209, 'n': 120} | reference rstem6_same_question: label agreement 1.0 on 41 rows, acc now None earlier None | 
+2026-11-19T18:53:27Z method6: step full_qwen3_vl_8b started (limit 480 min)
+2026-11-19T20:36:08Z method6: step full_qwen3_vl_8b ok
+2026-11-19T20:36:08Z method6: complete gate: qwen3_vl_8b method6 full: acc by condition {'M_S': 0.764, 'M_H': 0.782} unparsed 1 median 0.618 s/inf ETA full 1.63 h visual tokens not recorded prompt tokens {'min': 1716, 'max': 2222, 'n': 9480} | reference rstem6_same_question: label agreement 0.9952 on 4814 rows, acc now None earlier None | 

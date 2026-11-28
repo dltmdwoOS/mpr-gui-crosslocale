@@ -1,0 +1,76 @@
+{
+  "schema": "rel-followup-audit-6lang-v1",
+  "languages": [
+    "en",
+    "zh",
+    "th",
+    "ru",
+    "fr",
+    "ja"
+  ],
+  "ja_excluded_items": [
+    "rel::2/setting_8.png",
+    "rel::3/note_8.jpg",
+    "rel::6/health_9.jpg"
+  ],
+  "rows_per_item": {
+    "144": 363,
+    "100": 3
+  },
+  "rows_by_condition": {
+    "O": 13143,
+    "R": 13143,
+    "C": 13143,
+    "F": 13143
+  },
+  "structural_checks_passed": true,
+  "items": 366,
+  "rows": 52572,
+  "language_pairs": 13143,
+  "items_by_dependency": {
+    "dependent": 302,
+    "independent": 64
+  },
+  "mismatch_rows": 43800,
+  "unique_inferences_within_pairs": 44489,
+  "source_issue_rows": 944,
+  "source_issue_pairs": 236,
+  "source_issue_items": [
+    "rel::1/booking_3.jpg",
+    "rel::2/home_9.png",
+    "rel::2/map_10.png",
+    "rel::2/note_7.png",
+    "rel::3/backend_3.jpg",
+    "rel::3/calendar_5.jpg",
+    "rel::3/map_1.jpg",
+    "rel::3/music_6.jpg",
+    "rel::3/note_2.jpg",
+    "rel::3/settings_6.jpg",
+    "rel::4/Youtube_1.jpg",
+    "rel::5/forest_10.jpg",
+    "rel::5/phone_14.jpg",
+    "rel::5/record_3.jpg",
+    "rel::6/health_3.jpg",
+    "rel::6/health_4.jpg"
+  ],
+  "R_equals_O_mismatch_pairs": 742,
+  "method_item_counts": {
+    "parallel_quoted_references": 346,
+    "whole_option_label": 149,
+    "unquoted_option_label_with_wrapper_rule": 42,
+    "parallel_quoted_references+frja_explicit_alignment": 18,
+    "explicit_parallel_role_mapping+frja_explicit_alignment": 59,
+    "unquoted_option_label_with_wrapper_rule+frja_explicit_alignment": 3,
+    "navigation_path_labels": 1,
+    "visual_or_generic_description_not_label": 5
+  },
+  "image_files": 2193,
+  "images_present_checked": true,
+  "images_decoded_checked": false,
+  "conditions_sha256": "63101abfa53782b78d3f2d3c5b2d23264288e650822734fc75027d1159f731ed",
+  "images_located": 2193,
+  "review_scope": "Structural/reference reconstruction checks and known source-issue review; not exhaustive semantic or screenshot-label adjudication.",
+  "human_reviewed": false,
+  "screenshot_verified_all": false,
+  "source_issue_policy": "Infer all rows; exclude flagged full quartets from primary analysis."
+}

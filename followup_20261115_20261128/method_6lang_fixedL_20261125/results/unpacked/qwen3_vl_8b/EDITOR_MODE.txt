@@ -1,0 +1,1 @@
+FIXED EDITOR run (2026-11-25): conditions M_S = L-D-S, M_H = L-D-H, edited once by Qwen/Qwen3-8B @47719a24 for all solvers; NOT the 11/19 self-edit (V-D-S/V-D-H) results
