@@ -49,7 +49,6 @@ def run(args: argparse.Namespace) -> None:
     if batch_size < 1:
         raise ValueError("batch-size must be positive")
     repo_root = Path(args.repo_root).resolve()
-    manifest_rows = read_jsonl(args.manifest)
     dimensions = set(args.dimensions) if args.dimensions else None
     language_pairs = (
         parse_language_pairs(args.language_pairs)
@@ -61,14 +60,22 @@ def run(args: argparse.Namespace) -> None:
             include_mismatch=not args.matched_only,
         )
     )
-    plan = build_cross_locale_plan(
-        manifest_rows=manifest_rows,
-        language_pairs=language_pairs,
-        dimensions=dimensions,
-        sample_size=args.sample_size,
-        sample_unit=args.sample_unit,
-        seed=args.seed,
-    )
+    localized = getattr(args, "localized_inputs", None)
+    input_file = localized or args.manifest
+    if localized:
+        from mpr_crosslocale.data.localized_inputs import load_localized_inputs, plan_localized_inputs
+
+        inputs = load_localized_inputs(localized, repo_root, args.question_version)
+        plan = plan_localized_inputs(inputs, language_pairs, dimensions, args.sample_size, args.sample_unit, args.seed)
+    else:
+        plan = build_cross_locale_plan(
+            manifest_rows=read_jsonl(input_file),
+            language_pairs=language_pairs,
+            dimensions=dimensions,
+            sample_size=args.sample_size,
+            sample_unit=args.sample_unit,
+            seed=args.seed,
+        )
     num_shards = getattr(args, "num_shards", 1)
     shard_index = getattr(args, "shard_index", 0)
     selected = select_item_shard(plan.rows, num_shards, shard_index)
@@ -93,7 +100,7 @@ def run(args: argparse.Namespace) -> None:
     contract = {
         "schema": "cross-locale-run-contract-v1", "model_config": model_config,
         "batch_size": batch_size,
-        "manifest_sha256": hashlib.sha256(Path(args.manifest).read_bytes()).hexdigest(),
+        "manifest_sha256": hashlib.sha256(Path(input_file).read_bytes()).hexdigest(),
         "input_ids": [r["input_id"] for r in rows], "num_shards": num_shards,
         "shard_index": shard_index, "prompt_profile": prompt_profile,
         "generation": generation_config, "system_prompt_mode": args.system_prompt_mode,
@@ -106,6 +113,10 @@ def run(args: argparse.Namespace) -> None:
             Path(__file__).parents[1] / "models/qwen25vl.py",
             Path(__file__).parents[1] / "models/qwen3_memory.py")},
     }
+    if localized:
+        contract["question_version"] = args.question_version
+        contract["code_sha256"]["localized_inputs.py"] = hashlib.sha256(
+            (Path(__file__).parents[1] / "data/localized_inputs.py").read_bytes()).hexdigest()
     contract_path = args.output.with_suffix(args.output.suffix + ".contract.json")
     if contract_path.exists():
         if json.loads(contract_path.read_text(encoding="utf-8")) != contract:
@@ -437,7 +448,11 @@ def _utc_now() -> str:
 
 def main(argv: list[str] | None = None) -> None:
     parser = argparse.ArgumentParser(description="Run cross-locale MPR-GUI inference.")
-    parser.add_argument("--manifest", type=Path, default=Path("data/manifests/mpr_gui_manifest.jsonl"))
+    source = parser.add_mutually_exclusive_group()
+    source.add_argument("--manifest", type=Path, default=Path("data/manifests/mpr_gui_manifest.jsonl"))
+    source.add_argument("--localized-inputs", type=Path, help="Portable evaluation JSONL or JSONL.gz")
+    parser.add_argument("--question-version", choices=("localized", "original"), default="localized",
+                        help="Select which question text to load from --localized-inputs")
     parser.add_argument("--model-config", type=Path, default=Path("configs/models/qwen3_vl_4b.yaml"))
     parser.add_argument("--output", type=Path, default=Path("results/raw/cross_locale/qwen3vl4b.jsonl"))
     parser.add_argument("--failures-out", type=Path, default=Path("results/raw/cross_locale/failures.jsonl"))

@@ -149,7 +149,7 @@ def inventory_labels(visible):
     return result
 
 
-def rewrite(row, names, labels, vectors):
+def rewrite(row, names, labels, vectors, margin=None):
     import numpy as np
     from mpr_crosslocale.methods.selective_alignment.rewriter import apply_edits
 
@@ -165,8 +165,15 @@ def rewrite(row, names, labels, vectors):
         elif matrix is None:
             holds['no_candidates'] += 1
         else:
+            scores = matrix @ vectors[name]
             # Sorted names and first argmax preserve the frozen tie ordering.
-            target = choices[int(np.argmax(matrix @ vectors[name]))]
+            winner = int(np.argmax(scores))
+            if margin is not None and len(choices) > 1:
+                gap = float(scores[winner]) - float(np.partition(scores, -2)[-2])
+                if gap == 0 or gap < margin:
+                    holds['ambiguous_candidate'] += 1
+                    continue
+            target = choices[winner]
             if NUMBER.findall(name) != NUMBER.findall(target) or IDENTIFIER.findall(name) != IDENTIFIER.findall(target):
                 holds['numeric_or_identifier_change'] += 1
             else:
@@ -195,8 +202,9 @@ def localize(rows, pairs, inventories, extracted, config, embedding_snapshot):
     if texts:
         require_versions(config['packages']['inference'])
     vectors = encode(sorted(texts), config['embedding'], embedding_snapshot()) if texts else {}
-    return {pair: rewrite(row, extracted[pairs[pair][0]]['referents'], labels[pairs[pair][1]], vectors)
-            for pair, row in rows.items()}
+    return {pair: rewrite(rows[pair], extracted[source]['referents'], labels[image], vectors,
+                          margin=config.get('match_margin'))
+            for pair, (source, image) in pairs.items()}
 
 
 def solve(db, config, snapshot):

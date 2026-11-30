@@ -1,10 +1,11 @@
+import gzip
 import json
 import sqlite3
 
 import numpy as np
 import pytest
 
-from followup_rel_4lang.method_dev.stem_only.pipeline import journal, load_inputs, pending, records, save
+from followup_rel_4lang.method_dev.stem_only.pipeline import journal, load_inputs, pending, publish, records, save
 from followup_rel_4lang.method_dev.stem_only.worker import extract_referents, inventory_labels, locate, rewrite
 
 
@@ -15,6 +16,16 @@ def test_top1_applies_despite_small_gap_and_preserves_choices():
     assert value['question_stem'] == 'What is beside “Récurrence”?'
     assert value['question'] == 'What is beside “Récurrence”? A: Repeat B: Cancel C: Save D: Today'
     assert [edit['field'] for edit in value['edits']] == ['question_stem']
+
+
+def test_margin_leaves_only_the_ambiguous_name_unchanged():
+    row = {'question_stem': 'Between “Repeat” and “Cancel”?', 'options': dict.fromkeys('ABCD', 'Option')}
+    bank = {'Repeat': np.array([1., 0.]), 'Cancel': np.array([0., 1.]),
+            'Annuler': np.array([.49, .85]), 'Récurrence': np.array([.50, .05])}
+    value = rewrite(row, ['Repeat', 'Cancel'], inventory_labels(['Annuler', 'Récurrence']), bank, margin=.10)
+    assert value['question_stem'] == 'Between “Repeat” and “Annuler”?'
+    assert value['abstentions'] == {'ambiguous_candidate': 1}
+    assert [edit['text'] for edit in value['edits']] == ['Cancel']
 
 
 def test_ambiguous_and_numeric_names_are_not_replaced():
@@ -41,6 +52,22 @@ def test_json_retry_keeps_source_spelling():
     assert calls[1] == calls[0] + '\nFormat retry'
     assert result['referents'] == ['一般']
     assert result['rejected_names'] == 1
+
+
+def test_release_export_preserves_original_option_format(tmp_path):
+    raw = '  Beside “Repeat”?\nA：One\nB：Two\nC：Three\nD：Four'
+    original = {'question_raw': raw, 'question_stem': 'Beside “Repeat”?'}
+    edited = {'question_stem': 'Beside “Récurrence”?', 'question': 'normalized',
+              'edits': [{'replacement': 'Récurrence'}], 'abstentions': {}}
+    skipped = {'question_stem': original['question_stem'], 'question': 'normalized',
+               'edits': [], 'abstentions': {}}
+    with journal(tmp_path) as db:
+        save(db, 'match', {'mismatch': edited, 'matched': skipped})
+        publish(tmp_path, {'mismatch': original, 'matched': original}, {}, {}, db, edit_only=True)
+    with gzip.open(tmp_path / 'localized_questions.jsonl.gz', 'rt', encoding='utf-8') as stream:
+        first, second = map(json.loads, stream)
+    assert first['question'] == raw.replace('Repeat', 'Récurrence')
+    assert second['question'] == raw
 
 
 def test_batches_commit_atomically_and_resume(tmp_path):

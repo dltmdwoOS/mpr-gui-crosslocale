@@ -1,3 +1,5 @@
+import gzip
+import hashlib
 import json
 from argparse import Namespace
 from pathlib import Path
@@ -96,6 +98,38 @@ def test_cross_locale_rejects_changed_generation_contract(tmp_path):
     main(options + ["--max-new-tokens", "2"])
     with pytest.raises(ValueError, match="different experiment contract"):
         main(options + ["--max-new-tokens", "3"])
+
+
+def test_portable_eval_preserves_pair_specific_text_and_detects_corrupt_images(tmp_path):
+    bundle = tmp_path / "relocated"
+    image = bundle / "images/example.png"
+    image.parent.mkdir(parents=True)
+    image.write_bytes(b"image")
+    inputs = bundle / "inputs.jsonl.gz"
+    row = {
+        "pair_id": "cross_locale::rel::example::q=en::gui=ja", "parallel_id": "rel::example",
+        "dimension": "rel", "source_language": "en", "gui_language": "ja",
+        "question_raw": "Where is Search? A: one B: two C: three D: four",
+        "question": "Where is 検索? A: one B: two C: three D: four",
+        "image_path": "images/example.png", "image_sha256": hashlib.sha256(b"image").hexdigest(),
+        "gold_answer": "A",
+    }
+    with gzip.open(inputs, "wt", encoding="utf-8") as stream:
+        stream.write(json.dumps(row) + "\n")
+    config = Path(__file__).resolve().parents[2] / "01_code/configs/models/qwen3_vl_8b_4090_channels_last.yaml"
+    args = ["--localized-inputs", str(inputs), "--repo-root", str(bundle),
+            "--model-config", str(config), "--language-pairs", "en:ja", "--dry-run"]
+    for version, text, condition in (("localized", row["question"], "localized_mismatch"),
+                                     ("original", row["question_raw"], "raw_mismatch")):
+        output = tmp_path / f"{version}.jsonl"
+        flags = args + ["--question-version", version, "--output", str(output)]
+        main(flags)
+        prediction = json.loads(output.read_text())
+        assert prediction["input_id"] == row["pair_id"] and prediction["image_path"] == str(image)
+        assert prediction["condition"] == condition and text in prediction["rendered_prompt"]
+    image.write_bytes(b"corrupted")
+    with pytest.raises(ValueError, match="Screenshot checksum differs"):
+        main(args + ["--output", str(tmp_path / "invalid.jsonl")])
 
 
 def test_system_prompt_modes():

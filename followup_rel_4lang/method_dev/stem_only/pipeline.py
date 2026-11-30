@@ -1,6 +1,7 @@
 """Run the frozen screenshot-to-answer stem-only method on an MCQ JSONL file."""
 
 import argparse
+from collections import Counter
 from contextlib import closing, contextmanager
 import fcntl
 import gzip
@@ -8,6 +9,7 @@ import hashlib
 from importlib.metadata import version
 import io
 import json
+import math
 import os
 from pathlib import Path
 import shutil
@@ -48,6 +50,11 @@ def atomic_text(path, text):
     temp = path.with_suffix(path.suffix + '.partial')
     temp.write_text(text, encoding='utf-8')
     temp.replace(path)
+
+
+def progress(message, log):
+    print(message, flush=True)
+    log.write(message + '\n')
 
 
 def load_inputs(path, data_root, languages):
@@ -210,7 +217,7 @@ def run_worker(stage, out, lock_fd, executable, log, *, resource, source=None):
         paths.insert(0, str(source))
     child = {**os.environ, 'PYTHONPATH': os.pathsep.join(paths), 'HF_HUB_OFFLINE': '1', 'TRANSFORMERS_OFFLINE': '1'}
     cmd = [str(executable), '-u', '-m', WORKER, stage, str(out), str(resource)]
-    print(f'Running {stage}')
+    progress(f'Running {stage}', log)
     with subprocess.Popen(cmd, cwd=ROOT, env=child, text=True, stdout=subprocess.PIPE,
                           stderr=subprocess.STDOUT, pass_fds=(lock_fd,)) as proc:
         for line in proc.stdout:
@@ -220,25 +227,40 @@ def run_worker(stage, out, lock_fd, executable, log, *, resource, source=None):
             raise RuntimeError(f'{stage} failed with exit status {code}. See {out / "run.log"}')
 
 
-def publish(out, rows, images, sources, db):
+def publish(out, rows, images, sources, db, edit_only=False, scope=None):
     localization = records(db, 'match')
-    predictions = records(db, 'solve')
-    if rows.keys() != localization.keys() or rows.keys() != predictions.keys():
-        raise ValueError('The prediction journal does not cover every MCQ')
-    temporary = out / 'results.jsonl.partial'
-    with temporary.open('w', encoding='utf-8') as stream:
+    predictions = {} if edit_only else records(db, 'solve')
+    if rows.keys() != localization.keys() or (not edit_only and rows.keys() != predictions.keys()):
+        raise ValueError('The result journal does not cover every MCQ')
+    result = out / ('localized_questions.jsonl.gz' if edit_only else 'results.jsonl')
+    temporary = result.with_suffix(result.suffix + '.partial')
+    open_result = gzip.open if edit_only else open
+    with open_result(temporary, 'wt', encoding='utf-8') as stream:
         for pair, row in rows.items():
+            edited = localization[pair]
+            if 'question_raw' in row and edited['edits']:
+                stem = row['question_stem']
+                if stem not in row['question_raw']:
+                    raise ValueError(f'The edited stem is absent from the original question at {pair}')
+                edited = {**edited, 'question': row['question_raw'].replace(stem, edited['question_stem'], 1)}
+            elif 'question_raw' in row:
+                edited = {**edited, 'question': row['question_raw']}
             stream.write(compact({'pair_id': pair, **row, 'original_stem': row['question_stem'],
-                                  **localization[pair], **predictions[pair]}) + '\n')
-    temporary.replace(out / 'results.jsonl')
-    labeled = {p: row['gold_answer'] for p, row in rows.items() if row['gold_answer'] is not None}
-    correct = sum(predictions[p]['prediction'] == gold for p, gold in labeled.items())
-    report = {'pairs': len(rows), 'ocr_inputs': len(images), 'extraction_inputs': len(sources),
+                                  **edited, **predictions.get(pair, {})}) + '\n')
+    temporary.replace(result)
+    report = {**(scope or {}), 'pairs': len(rows), 'ocr_inputs': len(images), 'extraction_inputs': len(sources),
               'extraction_parse_failures': sum(r['parse_failed'] for r in records(db, 'extract').values()),
-              'changed_stems': sum(bool(row['edits']) for row in localization.values()),
-              'parsed_predictions': sum(r['prediction'] is not None for r in predictions.values()),
-              'labeled_pairs': len(labeled), 'correct': correct,
-              'accuracy': correct / len(labeled) if labeled else None}
+              'changed_stems': sum(bool(row['edits']) for row in localization.values())}
+    if edit_only:
+        holds = Counter()
+        for row in localization.values():
+            holds.update(row['abstentions'])
+        report.update(unchanged_stems=len(rows) - report['changed_stems'], abstentions=dict(holds))
+    else:
+        labeled = {p: row['gold_answer'] for p, row in rows.items() if row['gold_answer'] is not None}
+        correct = sum(predictions[p]['prediction'] == gold for p, gold in labeled.items())
+        report.update(parsed_predictions=sum(r['prediction'] is not None for r in predictions.values()),
+                      labeled_pairs=len(labeled), correct=correct, accuracy=correct / len(labeled) if labeled else None)
     atomic_text(out / 'summary.json', json.dumps(report, indent=2) + '\n')
 
 
@@ -246,10 +268,22 @@ def run(args, log, lock_fd):
     from .worker import localize
 
     config = read_json(CONFIG)
+    if args.margin is not None:
+        config['match_margin'] = args.margin
+    if args.edit_only:
+        config.pop('solver')
     out, cache = args.out.resolve(), args.cache.resolve()
-    rows = load_inputs(args.input, args.data_root.resolve(), config['ocr']['recognizers'])
+    scope = None
+    if args.release_root:
+        from .release import load_release
+
+        rows, scope = load_release(args.release_root)
+    else:
+        rows = load_inputs(args.input, args.data_root.resolve(), config['ocr']['recognizers'])
     sources, images, pair_jobs = {}, {}, {}
     for pair, row in rows.items():
+        if row.get('skip_reason'):
+            continue
         text = {k: row[k] for k in SOURCE_FIELDS}
         image = {k: row[k] for k in ('image_path', 'image_sha256', 'gui_language')}
         source_id = digest(text)
@@ -257,10 +291,20 @@ def run(args, log, lock_fd):
         sources[source_id] = text
         images.setdefault(image_id, image)
         pair_jobs[pair] = (source_id, image_id)
+    if scope is not None:
+        scope.update(eligible_mismatches=len(pair_jobs), match_margin=config.get('match_margin'))
+    tally = {**(scope or {}), 'pairs': len(rows), 'ocr_inputs': len(images), 'extraction_inputs': len(sources)}
+    progress(json.dumps(tally, ensure_ascii=False), log)
+    if args.plan:
+        return
     code = [Path(__file__), Path(__file__).with_name('worker.py'),
             METHOD / 'gpu_ocr_inventory.py', METHOD / 'ocr_inventory.py', METHOD / 'two_stage_v2/legacy.py',
             ROOT / '01_code/src/mpr_crosslocale/methods/selective_alignment/rewriter.py',
             ROOT / '01_code/src/mpr_crosslocale/methods/selective_alignment/schemas.py']
+    if args.release_root:
+        code += [Path(__file__).with_name('release.py')]
+        code += [ROOT / '01_code/src/mpr_crosslocale/data' / name for name in
+                 ('build_manifest.py', 'cross_locale_sampling.py', 'options.py')]
     manifest = {'config': config, 'inputs_sha256': digest(rows), 'code': {str(p.relative_to(ROOT)): file_sha(p) for p in code}}
     path = out / 'manifest.json'
     if path.exists() and read_json(path) != manifest:
@@ -289,11 +333,19 @@ def run(args, log, lock_fd):
             raise ValueError('OCR or extraction did not cover the prepared inputs')
         edited = records(db, 'match')
         if not edited:
+            progress(f'Localizing {len(pair_jobs)} language-mismatch pairs', log)
             edited = localize(rows, pair_jobs, ocr, names, config,
                               lambda: model_snapshot(config['embedding'], cache, args.download))
+            edited.update({p: {'question_stem': row['question_stem'], 'question': row['question_raw'],
+                               'edits': [], 'abstentions': {}}
+                           for p, row in rows.items() if row.get('skip_reason')})
             save(db, 'match', edited)
         if edited.keys() != rows.keys():
             raise ValueError('The saved localized inputs have incomplete coverage')
+        if args.edit_only:
+            publish(out, rows, images, sources, db, edit_only=True, scope=scope)
+            progress(f'Wrote {len(rows)} rows to {out / "localized_questions.jsonl.gz"}', log)
+            return
         solve_jobs = {p: {'image_path': rows[p]['image_path'], 'question': edited[p]['question']} for p in rows}
         saved = records(db, 'solve_input')
         if saved and saved != solve_jobs:
@@ -310,13 +362,22 @@ def run(args, log, lock_fd):
 
 def main():
     parser = argparse.ArgumentParser(description=__doc__)
-    parser.add_argument('--input', type=Path, required=True, help='Original MCQ JSONL or JSONL.gz')
+    source = parser.add_mutually_exclusive_group(required=True)
+    source.add_argument('--input', type=Path, help='Original MCQ JSONL or JSONL.gz')
+    source.add_argument('--release-root', type=Path, help='MPR-GUI release with images and qas directories')
     parser.add_argument('--out', type=Path, required=True)
     parser.add_argument('--data-root', type=Path, default=ROOT, help='Root for screenshot paths')
     parser.add_argument('--cache', type=Path, default=CACHE)
     parser.add_argument('--ocr-python', type=Path, default=ROOT / '.venv-ocr-gpu/bin/python')
     parser.add_argument('--download', action='store_true', help='Fill missing pinned model files in the personal cache')
+    parser.add_argument('--edit-only', action='store_true', help='Write the prepared MCQs without loading a solver')
+    parser.add_argument('--margin', type=float, help='Required LaBSE score gap between the top two OCR candidates')
+    parser.add_argument('--plan', action='store_true', help='Validate inputs and count work without loading models')
     args = parser.parse_args()
+    if args.margin is not None and (not math.isfinite(args.margin) or not 0 <= args.margin <= 2):
+        parser.error('--margin must be between 0 and 2')
+    if args.release_root and not args.edit_only:
+        parser.error('--release-root requires --edit-only')
     args.out.mkdir(parents=True, exist_ok=True)
     with (args.out / '.run.lock').open('a') as lock, (args.out / 'run.log').open('a', buffering=1) as log:
         try:
@@ -324,7 +385,8 @@ def main():
         except BlockingIOError:
             parser.exit(1, 'A run already owns this output directory.\n')
         run(args, log, lock.fileno())
-    print(args.out.resolve() / 'summary.json')
+    if not args.plan:
+        print(args.out.resolve() / 'summary.json')
 
 
 if __name__ == '__main__':
