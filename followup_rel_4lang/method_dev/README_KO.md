@@ -1,6 +1,8 @@
 # GCSA / RFA development harness
 
-최종 방법은 **PP-OCRv5 기반 질문 참조 정렬·보기 전체 번역**이다. Qwen3-VL-8B로 참조 추출과 후속 편집을 분리해 실행한다. 전체 개발 158문항·1,895쌍의 정확도는 8B 78.26%, 4B 73.98%였다. 초기 추출·정렬, 직접 재작성, 외부 대조, OCR 및 최종 편집 비교를 통일된 이름으로 정리했다. [방법 개발 최종 보고서](reports/FINAL_DEV_REPORT_KO.md) · [RTX 4090 파일럿](reports/PPOCR_EDITOR_MATRIX_4090_PILOT_KO.md)
+현재 동결한 방식은 **PP-OCRv5 Mobile + Gemma 본문 추출 + LaBSE Top-1 + Qwen3-VL-8B**다. [본문 전용 실행 안내](stem_only/README_KO.md)에서 입력 형식, 고정 설정, 재개 방법을 확인할 수 있다.
+
+이전 4언어 개발에서는 **PP-OCRv5 기반 질문 참조 정렬·보기 전체 번역**을 평가했다. 전체 개발 158문항·1,895쌍의 정확도는 8B 78.26%, 4B 73.98%였다. [당시 방법 개발 보고서](reports/FINAL_DEV_REPORT_KO.md) · [RTX 4090 파일럿](reports/PPOCR_EDITOR_MATRIX_4090_PILOT_KO.md)
 
 기존 비교 기준은 **PP-OCRv5 기반 Stem-only Selective Alignment (L-D-S)**다. [5단계 설명과 O/R/T/F·R_stem·Translate-Test·CLP 비교](reports/PPOCR_STEM_ALIGNMENT_WRAPUP_KO.md)에 동일 1,895쌍의 결과·비용을 정리했다. 외부 baseline 비교는 8B에서 완료했으며, 4B는 같은 OCR과 고정 8B LM으로 편집한 입력을 사용했다.
 
