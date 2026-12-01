@@ -1,0 +1,27 @@
+{
+  "semantic_items": 2195,
+  "pairs_by_dimension": {
+    "ael": 13176,
+    "ap": 13176,
+    "au": 13176,
+    "rel": 13176,
+    "wf": 13140,
+    "wi": 13176
+  },
+  "passthrough_by_reason": {
+    "same_language": 13170
+  },
+  "eligible_mismatches": 65850,
+  "match_margin": 0.1,
+  "pairs": 79020,
+  "ocr_inputs": 2196,
+  "extraction_inputs": 12926,
+  "extraction_parse_failures": 0,
+  "changed_stems": 32174,
+  "unchanged_stems": 46846,
+  "abstentions": {
+    "ambiguous_candidate": 17467,
+    "source_name_in_inventory": 3752,
+    "numeric_or_identifier_change": 701
+  }
+}
