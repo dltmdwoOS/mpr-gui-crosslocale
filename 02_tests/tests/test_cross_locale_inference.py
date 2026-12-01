@@ -127,6 +127,20 @@ def test_portable_eval_preserves_pair_specific_text_and_detects_corrupt_images(t
         prediction = json.loads(output.read_text())
         assert prediction["input_id"] == row["pair_id"] and prediction["image_path"] == str(image)
         assert prediction["condition"] == condition and text in prediction["rendered_prompt"]
+
+    translated = "Where is Recherche? A: one B: two C: three D: four"
+    first = {**row, "question_translated": translated}
+    second = {**first, "gui_language": "fr", "pair_id": "cross_locale::rel::example::q=en::gui=fr"}
+    with gzip.open(inputs, "wt", encoding="utf-8") as stream:
+        for example in (first, second):
+            stream.write(json.dumps(example) + "\n")
+    output = tmp_path / "explicit.jsonl"
+    main(["--localized-inputs", str(inputs), "--repo-root", str(bundle), "--model-config", str(config),
+          "--explicit-pairs", "--question-version", "translated", "--dry-run", "--output", str(output)])
+    predictions = [json.loads(line) for line in output.read_text().splitlines()]
+    assert [p["input_id"] for p in predictions] == [first["pair_id"], second["pair_id"]]
+    assert all(p["condition"] == "translated_mismatch" and translated in p["rendered_prompt"] for p in predictions)
+
     image.write_bytes(b"corrupted")
     with pytest.raises(ValueError, match="Screenshot checksum differs"):
         main(args + ["--output", str(tmp_path / "invalid.jsonl")])
@@ -167,6 +181,75 @@ def test_internvl_builds_numbered_multi_image_prompt():
     assert question.count("<image>") == 2
     assert question.startswith("Image-1: <image>\nImage-2: <image>\n")
     assert question.endswith("Respond with exactly one label: A, B, C, or D.")
+
+
+def test_internvl_batch_preserves_image_tiles_prompt_and_label_order():
+    from types import SimpleNamespace
+
+    labels = dict(zip("ABCD", range(4, 8), strict=True))
+    rows = [{"image_paths": [str(i)], "question_raw": f"Question {i}?", "gold_label": label}
+            for i, label in enumerate(labels, 1)]
+
+    class Tokenizer:
+        padding_side = "right"
+        pad_token_id = 0
+
+        def convert_tokens_to_ids(self, value):
+            return {"<IMG_CONTEXT>": 1, "<end>": 2}[value]
+
+        def __call__(self, prompts, return_tensors, padding):
+            assert self.padding_side == "left"
+            contexts = [p.count("<IMG_CONTEXT>") for p in prompts]
+            assert contexts == [2, 4, 6, 8]
+            data = torch.tensor([[0] * (8 - n) + [1] * n + [3] for n in contexts])
+            return {"input_ids": data, "attention_mask": data.ne(0).long()}
+
+        def encode(self, label, add_special_tokens):
+            return [labels[label]]
+
+        def batch_decode(self, rows, **kwargs):
+            assert rows == [[4, 2], [5, 2], [6, 2], [7, 2]]
+            return list(labels)
+
+    class Template:
+        sep = "<end>"
+        roles = ("user", "assistant")
+
+        def __init__(self):
+            self.messages = []
+
+        def append_message(self, role, text):
+            self.messages.append(f"{role}: {text or ''}")
+
+        def get_prompt(self):
+            return self.system_message + "\n" + "\n".join(self.messages)
+
+    calls = []
+
+    def generate(**kwargs):
+        calls.append(kwargs)
+        assert kwargs["input_ids"].shape == kwargs["attention_mask"].shape == (4, 9)
+        assert kwargs["pixel_values"].flatten().tolist() == [1, 2, 2, 3, 3, 3, 4, 4, 4, 4]
+        assert kwargs["eos_token_id"] == 2 and kwargs["output_logits"] and kwargs["return_dict_in_generate"]
+        logits = torch.zeros(4, 8)
+        logits[:, 4:] = torch.eye(4) * 10
+        return SimpleNamespace(sequences=torch.tensor([[i, 2, 0] for i in labels.values()]), logits=(logits,))
+
+    adapter = object.__new__(InternVL25Adapter)
+    adapter.tokenizer = Tokenizer()
+    adapter.model = SimpleNamespace(
+        device="cpu", num_image_token=2, conv_template=Template(), generate=generate, system_message="default",
+    )
+    adapter._prepare_images = lambda paths: (torch.full((int(paths[0]), 1), int(paths[0])), (int(paths[0]),))
+    outputs = adapter.generate_batch(rows, "mpr_label_only_v1", {"max_new_tokens": 2},
+                                     system_prompt="English prompt", score_labels=True)
+    assert len(calls) == 1 and adapter.tokenizer.padding_side == "right"
+    assert [o.raw_output for o in outputs] == list(labels)
+    assert [o.label_summary.scored_predicted_label for o in outputs] == list(labels)
+    assert [o.prompt_token_count for o in outputs] == [3, 5, 7, 9]
+    assert [o.visual_token_count for o in outputs] == [2, 4, 6, 8]
+    assert all(o.output_token_count == 2 for o in outputs)
+    assert all(o.rendered_prompt.startswith("English prompt\nuser: <image>") for o in outputs)
 
 
 def test_internvl_dynamic_preprocess_respects_visual_budget():
@@ -488,6 +571,13 @@ def test_cross_locale_real_batch_preserves_order_and_scores():
     assert calls == [4,3]
     assert [r[1] for r in results] == [str(i) for i in range(7)]
     assert all(r[2] is None for r in results)
+
+    calls.clear()
+    results = list(run_cross_locale.batch_outputs(
+        rows, Adapter(), args, "mpr_label_only_v1", {}, completed={"0", "4", "5", "6"},
+    ))
+    assert calls == [4]
+    assert [r[1] for r in results] == ["1", "2", "3"]
 
 
 def test_cross_locale_batch_size_is_part_of_resume_contract(tmp_path):

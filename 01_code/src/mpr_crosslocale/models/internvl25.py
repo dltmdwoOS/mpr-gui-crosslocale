@@ -368,6 +368,21 @@ class InternVL25Adapter:
         system_prompt: str | None,
         num_patches_list: tuple[int, ...],
     ):
+        rendered_prompt, expanded_prompt, separator = self._render_question(
+            question, system_prompt, num_patches_list
+        )
+        model_inputs = self.tokenizer(expanded_prompt, return_tensors="pt")
+        input_ids = model_inputs["input_ids"].to(self.model.device)
+        attention_mask = model_inputs["attention_mask"].to(self.model.device)
+        eos_token_id = self.tokenizer.convert_tokens_to_ids(separator)
+        return rendered_prompt, input_ids, attention_mask, eos_token_id, separator
+
+    def _render_question(
+        self,
+        question: str,
+        system_prompt: str | None,
+        num_patches_list: tuple[int, ...],
+    ) -> tuple[str, str, str]:
         template = deepcopy(self.model.conv_template)
         # None keeps the checkpoint default (a Chinese identity message for the
         # internvl2_5 template); an explicit string, including "", replaces it.
@@ -395,11 +410,16 @@ class InternVL25Adapter:
         if "<image>" in expanded_prompt:
             raise ValueError("InternVL prompt has more image placeholders than inputs")
 
-        model_inputs = self.tokenizer(expanded_prompt, return_tensors="pt")
-        input_ids = model_inputs["input_ids"].to(self.model.device)
-        attention_mask = model_inputs["attention_mask"].to(self.model.device)
-        eos_token_id = self.tokenizer.convert_tokens_to_ids(template.sep.strip())
-        return rendered_prompt, input_ids, attention_mask, eos_token_id, template.sep.strip()
+        return rendered_prompt, expanded_prompt, template.sep.strip()
+
+    def _mcq_generation_kwargs(self, config: dict[str, Any], eos_token_id: int, score_labels: bool):
+        kwargs = _clean_kwargs(dict(config))
+        kwargs["eos_token_id"] = eos_token_id
+        if self.tokenizer.pad_token_id is not None:
+            kwargs.setdefault("pad_token_id", self.tokenizer.pad_token_id)
+        if score_labels:
+            kwargs.update(return_dict_in_generate=True, output_logits=True)
+        return kwargs
 
     def generate_one(
         self,
@@ -427,13 +447,7 @@ class InternVL25Adapter:
             system_prompt,
             num_patches_list,
         )
-        generation_kwargs = _clean_kwargs(dict(generation_config))
-        generation_kwargs["eos_token_id"] = eos_token_id
-        if self.tokenizer.pad_token_id is not None:
-            generation_kwargs.setdefault("pad_token_id", self.tokenizer.pad_token_id)
-        if score_labels:
-            generation_kwargs["return_dict_in_generate"] = True
-            generation_kwargs["output_logits"] = True
+        generation_kwargs = self._mcq_generation_kwargs(generation_config, eos_token_id, score_labels)
 
         with torch.inference_mode():
             generation_output = self.model.generate(
@@ -469,6 +483,85 @@ class InternVL25Adapter:
             num_patches_list=num_patches_list,
             visual_token_count=visual_token_count,
         )
+
+    def generate_batch(
+        self,
+        input_rows: list[dict[str, Any]],
+        prompt_profile: str,
+        generation_config: dict[str, Any],
+        system_prompt: str | None = None,
+        score_labels: bool = False,
+    ) -> list[InternVLGenerateOutput]:
+        if not input_rows:
+            return []
+        import torch
+
+        tiles, patches, rendered, expanded = [], [], [], []
+        for row in input_rows:
+            if not row["image_paths"]:
+                raise ValueError("InternVL inference requires at least one image per input")
+            pixels, counts = self._prepare_images([str(path) for path in row["image_paths"]])
+            prompt, text, separator = self._render_question(
+                self.build_question(row, prompt_profile), system_prompt, counts
+            )
+            tiles.append(pixels)
+            patches.append(counts)
+            rendered.append(prompt)
+            expanded.append(text)
+        # The remote generate() consumes flattened tiles in prompt row order.
+        # Left padding keeps the generation position at the final real token in each row.
+        padding_side = self.tokenizer.padding_side
+        self.tokenizer.padding_side = "left"
+        try:
+            inputs = self.tokenizer(expanded, return_tensors="pt", padding=True)
+        finally:
+            self.tokenizer.padding_side = padding_side
+        input_ids = inputs["input_ids"].to(self.model.device)
+        attention_mask = inputs["attention_mask"].to(self.model.device)
+        prompt_lengths = attention_mask.sum(dim=1).tolist()
+        visual_lengths = [sum(counts) * self.model.num_image_token for counts in patches]
+        context_lengths = input_ids.eq(self.model.img_context_token_id).sum(dim=1).tolist()
+        if context_lengths != visual_lengths:
+            raise ValueError("InternVL image tiles and context tokens differ within the batch")
+        eos_token_id = self.tokenizer.convert_tokens_to_ids(separator)
+        kwargs = self._mcq_generation_kwargs(generation_config, eos_token_id, score_labels)
+        with torch.inference_mode():
+            result = self.model.generate(
+                pixel_values=torch.cat(tiles, dim=0),
+                input_ids=input_ids,
+                attention_mask=attention_mask,
+                **kwargs,
+            )
+        generated_ids = result.sequences if score_labels else result
+        if generated_ids.shape[0] != len(input_rows):
+            raise RuntimeError("InternVL batch generation returned an unexpected row count")
+        summaries = [None] * len(input_rows)
+        if score_labels:
+            logits = getattr(result, "logits", None)
+            if not logits or logits[0].shape[0] != len(input_rows):
+                raise RuntimeError("InternVL generation did not return first-step logits per row")
+            summaries = [
+                self._summarize_label_logits(logits[0][index], row)
+                for index, row in enumerate(input_rows)
+            ]
+        generated = generated_ids.detach().cpu().tolist()
+        tokens = [
+            seq[:next((i + 1 for i, token in enumerate(seq) if token == eos_token_id), len(seq))]
+            for seq in generated
+        ]
+        decoded = self.tokenizer.batch_decode(tokens, skip_special_tokens=True, clean_up_tokenization_spaces=False)
+        return [
+            InternVLGenerateOutput(
+                raw_output=decoded[i].split(separator, 1)[0].strip(),
+                rendered_prompt=rendered[i],
+                prompt_token_count=int(prompt_lengths[i]),
+                output_token_count=len(tokens[i]),
+                label_summary=summaries[i],
+                num_patches_list=patches[i],
+                visual_token_count=visual_lengths[i],
+            )
+            for i in range(len(input_rows))
+        ]
 
     def generate_freeform(
         self,

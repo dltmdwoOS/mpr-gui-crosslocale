@@ -1,0 +1,23 @@
+model_id: OpenGVLab/InternVL3_5-4B
+model_family: internvl3_5
+revision: 481f6e32467eab4e922ccd7fd6cf420441a62331
+dtype: bfloat16
+quantization: null
+trust_remote_code: true
+attn_implementation: eager
+use_flash_attn: false
+device_strategy: cuda:0
+
+processor_profile: internvl_dynamic_448_max8_2304
+input_size: 448
+min_num: 1
+max_num: 8
+use_thumbnail: true
+vision_token_limit: 2304
+
+prompt_profile: mpr_label_only_v1
+generation:
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 2
+  temperature: null

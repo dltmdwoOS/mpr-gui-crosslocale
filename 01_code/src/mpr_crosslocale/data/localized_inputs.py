@@ -7,7 +7,7 @@ import gzip
 import json
 from pathlib import Path
 
-from mpr_crosslocale.data.cross_locale_sampling import build_cross_locale_plan
+from mpr_crosslocale.data.cross_locale_sampling import CrossLocalePlan, build_cross_locale_plan
 from mpr_crosslocale.data.schema import LANGUAGES
 from mpr_crosslocale.data.validate_release import file_sha256
 
@@ -16,7 +16,9 @@ def load_localized_inputs(path: Path, bundle_root: Path, question_version: str) 
     image_root = (bundle_root / "images").resolve()
     if image_root != bundle_root / "images":
         raise ValueError("The evaluation image directory must be inside the bundle")
-    question_key = {"localized": "question", "original": "question_raw"}[question_version]
+    question_key = {"localized": "question", "original": "question_raw", "translated": "question_translated"}[question_version]
+    mismatch_condition = {"localized": "localized_mismatch", "original": "raw_mismatch",
+                          "translated": "translated_mismatch"}[question_version]
     open_file = gzip.open if path.suffix == ".gz" else open
     images, seen, rows = {}, set(), []
     with open_file(path, "rt", encoding="utf-8") as stream:
@@ -42,9 +44,7 @@ def load_localized_inputs(path: Path, bundle_root: Path, question_version: str) 
             if not isinstance(question, str) or not question.strip() or label not in ("A", "B", "C", "D"):
                 raise ValueError(f"Expected a scored multiple-choice question for {pair}")
             matched = src == gui
-            condition = "canonical_matched" if matched else (
-                "localized_mismatch" if question_version == "localized" else "raw_mismatch"
-            )
+            condition = "canonical_matched" if matched else mismatch_condition
             rows.append({
                 "input_id": pair, "parallel_id": item, "semantic_item_id": item,
                 "condition": condition, "matched": matched, "dimension": row["dimension"],
@@ -55,6 +55,15 @@ def load_localized_inputs(path: Path, bundle_root: Path, question_version: str) 
     if not rows:
         raise ValueError("The localized evaluation set contains no rows")
     return rows
+
+
+def plan_explicit_localized_inputs(rows):
+    """Keep the explicit pairs and their order, including sparse item/direction coverage."""
+    pairs = list(dict.fromkeys((row["question_language"], row["gui_language"]) for row in rows))
+    return CrossLocalePlan(
+        rows=rows, language_pairs=pairs, n_semantic_items=len({row["parallel_id"] for row in rows}),
+        n_evaluations=len(rows), missing=[],
+    )
 
 
 def plan_localized_inputs(rows, language_pairs, dimensions, sample_size, sample_unit, seed):

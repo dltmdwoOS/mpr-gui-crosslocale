@@ -44,7 +44,45 @@ PYTHONPATH=01_code/src .venv/bin/python -m followup_rel_4lang.method_dev.stem_on
 PYTHONPATH=01_code/src .venv/bin/python -m mpr_crosslocale.inference.run_cross_locale --localized-inputs "$BUNDLE/evaluation/localized_questions.jsonl.gz" --repo-root "$BUNDLE" --model-config 01_code/configs/models/qwen3_vl_8b_4090_channels_last.yaml --batch-size 4 --seed 42 --score-labels --resume --output results/mpr_gui_margin010_qwen3vl8b.jsonl --failures-out results/mpr_gui_margin010_qwen3vl8b_failures.jsonl
 ```
 
-`--sample-size 1 --dry-run`과 별도 출력 파일로 36개 프롬프트를 먼저 검사할 수 있다. 원문 대조군은 `--question-version original`과 별도 출력·실패 경로를 사용한다. 원문과 편집문은 같은 입력 ID와 화면·정답을 공유한다. `--mismatch-only`로 언어가 다른 쌍만 선택할 수 있다. 다른 풀이 모델은 해당 모델 설정과 별도 출력 경로를 사용하며, 현재 batched runner의 Qwen 계열 외에는 batch size 1을 사용한다.
+`--sample-size 1 --dry-run`과 별도 출력 파일로 36개 프롬프트를 먼저 검사할 수 있다. 원문 대조군은 `--question-version original`과 별도 출력·실패 경로를 사용한다. 원문과 편집문은 같은 입력 ID와 화면·정답을 공유한다. `--mismatch-only`로 언어가 다른 쌍만 선택할 수 있다.
+
+### InternVL3.5-4B REL 전체 평가
+
+```bash
+bash 01_code/scripts/run_internvl35_4b_rel.sh "$BUNDLE"
+```
+
+고정 BF16 revision을 개인 HF 캐시에 받거나 재사용한다. 실제 GPU batch 4를 한 번 확인한 뒤 REL 전체 13,176쌍을 푼다. `original`을 두 번째 인자로 주면 원문 대조군을 별도 경로에 저장한다. 기본 출력 아래의 `smoke.jsonl`, `predictions.jsonl`, `summary.json`, `summary.csv`와 `run.log`에서 검증과 본 실행을 확인할 수 있다. 같은 명령으로 성공한 예측부터 재개한다.
+
+### InternVL2.5-8B REL 전체 평가
+
+```bash
+bash 01_code/scripts/run_internvl_rel.sh 25_8b "$BUNDLE"
+```
+
+같은 REL 입력을 기존 held-out 평가의 고정 BF16 revision과 이미지 설정으로 batch 4에서 푼다. 과거 batch 1 설정은 `25_8b_b1`로 선택한다. 사전 확인은 4문항의 출력과 A–D 점수를 검사한다. `original`을 번들 경로 뒤에 주면 원문 대조군을 별도로 실행한다.
+
+### Qwen3-VL-4B와 InternVL3.5-8B의 REL 평가
+
+```bash
+bash 01_code/scripts/run_rel_solver.sh small_pair "$BUNDLE"
+```
+
+Qwen3-VL-4B, InternVL3.5-8B 순으로 실행한다. 각 모델에서 batch 4로 네 문항을 확인한 다음 동일한 REL 13,176쌍의 원문과 본문 편집문을 평가한다. 모델별로 이전 held-out에서 사용한 BF16 revision과 이미지 처리 설정을 사용한다. 두 조건은 같은 입력 ID 순서, 이미지, 정답, 프롬프트 양식, 디코딩 설정을 사용한다.
+
+기본 출력 경로는 `followup_rel_4lang/method_dev/artifacts/qwen3_vl_4b_rel_b4`와 `followup_rel_4lang/method_dev/artifacts/internvl35_8b_rel_b4`다. 각 경로의 `run.log`에서 진행 상황을 확인할 수 있다. 원문과 본문 편집문 예측은 `original/`과 `localized/`에 저장된다. 두 실행이 끝나면 `paired_summary.json`에 생성 답변과 A–D 후보 점수 기준의 정확도 차이를 각각 기록한다. 같은 명령으로 재개하면 완료된 결과를 사용하고 일부만 저장된 배치는 원래 순서로 처리한다. 고정 체크포인트가 개인 HF 캐시에 없으면 필요한 용량을 확인하고 내려받는다.
+
+### Qwen3-VL-4B의 최종 PDF held-out 재평가
+
+```bash
+bash 01_code/scripts/run_rel_solver.sh qwen3_vl_4b "$BUNDLE" heldout
+```
+
+기존 PDF의 208문항·6,200쌍과 보관된 O·T 문장을 검증한 뒤 현재 본문 편집문을 합친다. Qwen3-VL-8B의 batch 4와 BF16, SDPA, channels-last 이미지 패치 설정, 이미지 크기 범위, 영어 시스템 프롬프트, greedy 최대 2토큰을 따른다. 4B는 기존 4B 평가의 고정 revision을 사용한다. 보관된 pair 순서를 유지하며 각 조건에서 같은 네 pair를 한 배치로 처리한다.
+
+한 배치로 GPU smoke를 수행한 뒤 O, T, 현재 편집문 순으로 평가한다. 기본 결과 디렉토리는 `followup_rel_4lang/method_dev/artifacts/qwen3_vl_4b_heldout_b4`다. `heldout_plan.json`에서 입력과 설정을 확인할 수 있고, `heldout_summary.json`은 전체와 텍스트 의존성별 생성 답변 정확도, 문항 단위 부트스트랩 95% 구간, A–D 후보 점수 기반 결과를 기록한다.
+
+PDF 입력은 고정 Git 커밋 `e312f66fd906d40cb456f36c24887cb3caa161d9`에서 읽는다. 해당 커밋이 없는 경우 `git fetch origin results-6lang-method-heldout-20261128`로 가져온다. 다른 서버에서는 `MPR_CACHE_ROOT`와 `PYTHON_BIN`으로 개인 캐시와 Python을 지정할 수 있다. [REL 및 held-out 통합 실험 기록](../../artifacts/mpr_gui_rel_margin010_20261201/README_KO.md)
 
 ## 결과와 재개
 

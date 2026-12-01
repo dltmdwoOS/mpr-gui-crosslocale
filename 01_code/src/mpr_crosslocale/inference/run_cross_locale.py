@@ -42,6 +42,7 @@ from mpr_crosslocale.models.internvl25 import InternVL25Adapter
 from mpr_crosslocale.models.qwen25vl import Qwen25VLAdapter
 
 INTERNVL_FAMILIES = frozenset({"internvl2_5", "internvl3_5"})
+BATCHED_FAMILIES = INTERNVL_FAMILIES | {"qwen2_5_vl", "qwen3_vl"}
 
 
 def run(args: argparse.Namespace) -> None:
@@ -61,12 +62,23 @@ def run(args: argparse.Namespace) -> None:
         )
     )
     localized = getattr(args, "localized_inputs", None)
+    explicit_pairs = getattr(args, "explicit_pairs", False)
+    if explicit_pairs and (not localized or dimensions or args.language_pairs
+                           or args.question_languages or args.gui_languages
+                           or args.matched_only or args.mismatch_only or args.sample_size is not None
+                           or getattr(args, "num_shards", 1) != 1):
+        raise ValueError("--explicit-pairs requires --localized-inputs without filtering, sampling or sharding")
     input_file = localized or args.manifest
     if localized:
-        from mpr_crosslocale.data.localized_inputs import load_localized_inputs, plan_localized_inputs
+        from mpr_crosslocale.data.localized_inputs import (
+            load_localized_inputs, plan_explicit_localized_inputs, plan_localized_inputs,
+        )
 
         inputs = load_localized_inputs(localized, repo_root, args.question_version)
-        plan = plan_localized_inputs(inputs, language_pairs, dimensions, args.sample_size, args.sample_unit, args.seed)
+        if explicit_pairs:
+            plan = plan_explicit_localized_inputs(inputs)
+        else:
+            plan = plan_localized_inputs(inputs, language_pairs, dimensions, args.sample_size, args.sample_unit, args.seed)
     else:
         plan = build_cross_locale_plan(
             manifest_rows=read_jsonl(input_file),
@@ -84,8 +96,8 @@ def run(args: argparse.Namespace) -> None:
                    missing=select_item_shard(plan.missing, num_shards, shard_index))
     rows = resolve_paths(plan.rows, repo_root)
     model_config = load_yaml(args.model_config)
-    if batch_size > 1 and model_config.get("model_family") not in {"qwen2_5_vl", "qwen3_vl"}:
-        raise ValueError("Batched cross-locale inference supports Qwen VL only")
+    if batch_size > 1 and model_config.get("model_family") not in BATCHED_FAMILIES:
+        raise ValueError("Batched cross-locale inference supports Qwen VL and InternVL")
     _reject_mixed_model_output(args.output, model_config["model_id"])
     _reject_mixed_model_output(args.failures_out, model_config["model_id"])
     prompt_profile = args.prompt_profile or model_config.get("prompt_profile", "mpr_label_only_v1")
@@ -113,8 +125,21 @@ def run(args: argparse.Namespace) -> None:
             Path(__file__).parents[1] / "models/qwen25vl.py",
             Path(__file__).parents[1] / "models/qwen3_memory.py")},
     }
+    if model_config.get("model_family") in INTERNVL_FAMILIES:
+        contract["code_sha256"]["internvl25.py"] = hashlib.sha256(
+            (Path(__file__).parents[1] / "models/internvl25.py").read_bytes()).hexdigest()
+    run_metadata = {
+        "code_commit": git_commit(),
+        "software_versions": software_versions(),
+        "hardware": hardware_metadata(),
+        "attn_implementation": attn_implementation,
+        "use_flash_attn": effective_use_flash_attn,
+    }
     if localized:
         contract["question_version"] = args.question_version
+        if explicit_pairs:
+            contract.update(explicit_pairs=True, device_map=args.device_map,
+                            hardware=run_metadata["hardware"], software_versions=run_metadata["software_versions"])
         contract["code_sha256"]["localized_inputs.py"] = hashlib.sha256(
             (Path(__file__).parents[1] / "data/localized_inputs.py").read_bytes()).hexdigest()
     contract_path = args.output.with_suffix(args.output.suffix + ".contract.json")
@@ -126,14 +151,6 @@ def run(args: argparse.Namespace) -> None:
             raise ValueError("Existing output has no experiment contract; use a fresh output path")
         contract_path.parent.mkdir(parents=True, exist_ok=True)
         contract_path.write_text(json.dumps(contract, ensure_ascii=False, indent=2) + "\n", encoding="utf-8")
-    run_metadata = {
-        "code_commit": git_commit(),
-        "software_versions": software_versions(),
-        "hardware": hardware_metadata(),
-        "attn_implementation": attn_implementation,
-        "use_flash_attn": effective_use_flash_attn,
-    }
-
     write_sample_manifest(args.sample_manifest_out, plan, args)
     if plan.missing:
         append_jsonl(args.missing_out, plan.missing)
@@ -158,8 +175,9 @@ def run(args: argparse.Namespace) -> None:
         adapter = _build_model_adapter(args, model_config)
 
     retry_counts: dict[str, int] = {}
-    for row, output, batch_error, elapsed, actual_batch in batch_outputs(
-            pending, adapter, args, prompt_profile, generation_config):
+    outputs = batch_outputs(rows, adapter, args, prompt_profile, generation_config, completed=done)
+    for row, output, batch_error, elapsed, actual_batch in tqdm.tqdm(
+            outputs, total=len(pending), desc="Scoring", mininterval=15, disable=not getattr(args, "progress", False)):
         base = _result_base(row, args, model_config, prompt_profile, run_metadata)
         try:
             started = time.perf_counter()
@@ -241,7 +259,7 @@ def run(args: argparse.Namespace) -> None:
         raise SystemExit(f"Incomplete inference: {len(remaining)} inputs remain; rerun with --resume")
 
 
-def batch_outputs(rows, adapter, args, prompt_profile, generation_config):
+def batch_outputs(rows, adapter, args, prompt_profile, generation_config, *, completed=frozenset()):
     """Run real batches and preserve row order, including failures for resume."""
     offset = 0
     while offset < len(rows):
@@ -252,6 +270,9 @@ def batch_outputs(rows, adapter, args, prompt_profile, generation_config):
                 count = i
                 break
         chunk = rows[offset:offset+count]
+        offset += count
+        if all(row["input_id"] in completed for row in chunk):
+            continue
         started = time.perf_counter()
         error, outputs = None, [None] * count
         try:
@@ -272,8 +293,8 @@ def batch_outputs(rows, adapter, args, prompt_profile, generation_config):
             outputs = [None] * count
         elapsed = time.perf_counter() - started
         for row, output in zip(chunk, outputs, strict=True):
-            yield row, output, error, elapsed, count
-        offset += count
+            if row["input_id"] not in completed:
+                yield row, output, error, elapsed, count
 
 
 def write_sample_manifest(path: Path | None, plan, args: argparse.Namespace) -> None:
@@ -451,7 +472,9 @@ def main(argv: list[str] | None = None) -> None:
     source = parser.add_mutually_exclusive_group()
     source.add_argument("--manifest", type=Path, default=Path("data/manifests/mpr_gui_manifest.jsonl"))
     source.add_argument("--localized-inputs", type=Path, help="Portable evaluation JSONL or JSONL.gz")
-    parser.add_argument("--question-version", choices=("localized", "original"), default="localized",
+    parser.add_argument("--explicit-pairs", action="store_true",
+                        help="Use the portable rows and their order as the complete evaluation plan")
+    parser.add_argument("--question-version", choices=("localized", "original", "translated"), default="localized",
                         help="Select which question text to load from --localized-inputs")
     parser.add_argument("--model-config", type=Path, default=Path("configs/models/qwen3_vl_4b.yaml"))
     parser.add_argument("--output", type=Path, default=Path("results/raw/cross_locale/qwen3vl4b.jsonl"))
@@ -482,6 +505,7 @@ def main(argv: list[str] | None = None) -> None:
     parser.add_argument("--attn-implementation", default=None)
     parser.add_argument("--score-labels", action="store_true")
     parser.add_argument("--batch-size", type=int, default=1)
+    parser.add_argument("--progress", action="store_true")
     parser.add_argument("--resume", action="store_true")
     parser.add_argument("--dry-run", action="store_true")
     parser.add_argument("--mock-model", action="store_true")
