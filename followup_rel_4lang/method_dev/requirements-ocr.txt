@@ -1,5 +1,6 @@
 # Preserve installed Torch/NumPy/Transformers through setup_ocr.sh constraints.
 easyocr==1.7.2
+scipy==1.15.3
 opencv-python-headless==4.11.0.86
 scikit-image==0.25.2
 python-bidi==0.6.6
