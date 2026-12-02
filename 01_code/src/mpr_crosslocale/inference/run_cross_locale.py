@@ -128,6 +128,9 @@ def run(args: argparse.Namespace) -> None:
     if model_config.get("model_family") in INTERNVL_FAMILIES:
         contract["code_sha256"]["internvl25.py"] = hashlib.sha256(
             (Path(__file__).parents[1] / "models/internvl25.py").read_bytes()).hexdigest()
+    if model_config.get("model_family") == "minicpmv":
+        contract["code_sha256"]["minicpmv45.py"] = hashlib.sha256(
+            (Path(__file__).parents[1] / "models/minicpmv45.py").read_bytes()).hexdigest()
     run_metadata = {
         "code_commit": git_commit(),
         "software_versions": software_versions(),
@@ -414,6 +417,10 @@ def _build_model_adapter(args: argparse.Namespace, model_config: dict[str, Any])
         return _build_qwen_adapter(args, model_config)
     if model_family in INTERNVL_FAMILIES:
         return _build_internvl_adapter(args, model_config)
+    if model_family == "minicpmv":
+        from mpr_crosslocale.models.minicpmv45 import MiniCPMV45Adapter
+        return MiniCPMV45Adapter(model_config, device_map=args.device_map,
+                                 attn_implementation=args.attn_implementation)
     raise ValueError(f"Unsupported model_family: {model_family!r}")
 
 

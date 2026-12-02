@@ -528,95 +528,16 @@
     },
     "qwen3_vl_4b": {
       "Current": {
-        "scope": "REL rows",
-        "path_in_repo": null,
-        "predictions_sha256": "ca7fb36461977ed345919d61409793ecfca8d9a08ce88b73afd605ed0a7a5f06",
-        "contract": {
-          "schema": "cross-locale-run-contract-v1",
-          "model_config": {
-            "model_id": "Qwen/Qwen3-VL-4B-Instruct",
-            "model_family": "qwen3_vl",
-            "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
-            "dtype": "bfloat16",
-            "quantization": null,
-            "attn_implementation": "sdpa",
-            "device_strategy": "cuda:0",
-            "patch_embed_memory_format": "channels_last_3d",
-            "processor_profile": "qwen_4090_2mp",
-            "min_pixels": 262144,
-            "max_pixels": 2097152,
-            "prompt_profile": "mpr_label_only_v1",
-            "generation": {
-              "do_sample": false,
-              "num_beams": 1,
-              "max_new_tokens": 2,
-              "temperature": null
-            }
-          },
-          "batch_size": 4,
-          "manifest_sha256": "ad31a52bc3fa8d0b83b59b2e0815847a14f4a01bc83f2100affbf44bba8dd6fb",
-          "num_shards": 1,
-          "shard_index": 0,
-          "prompt_profile": "mpr_label_only_v1",
-          "generation": {
-            "do_sample": false,
-            "num_beams": 1,
-            "max_new_tokens": 2,
-            "temperature": null
-          },
-          "system_prompt_mode": "english_fixed",
-          "attn_implementation": "sdpa",
-          "score_labels": true,
-          "execution_mode": "gpu",
-          "seed": 42,
-          "code_sha256": {
-            "run_cross_locale.py": "4d3a4a8011fbda1cd0899cd7ffd39c4a5724ca6a07bf2c1667813e57e58f7d98",
-            "runtime.py": "42c831898441b8fa42d12a81003657489d0fe3a63a13eaaa9dbd3492e3ff1dd0",
-            "prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
-            "system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
-            "qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a",
-            "qwen3_memory.py": "fe00351f368cdaca85418f7d0f3d03b638cffd4c61a86258a875e646ea66c4b6",
-            "localized_inputs.py": "b204fa6ce1a6d50c88dec8d0b945776e262e21d6e57c803a7bca65a4fd3a194d"
-          },
-          "question_version": "localized",
-          "explicit_pairs": true,
-          "device_map": "cuda:0",
-          "hardware": {
-            "cuda_available": true,
-            "cuda_runtime_version": "13.0",
-            "gpu_count": 1,
-            "gpus": [
-              {
-                "index": 0,
-                "name": "NVIDIA B200 MIG 2g.45gb",
-                "compute_capability": "10.0",
-                "total_memory_bytes": 47513075712
-              }
-            ]
-          },
-          "software_versions": {
-            "python": "3.11.11",
-            "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
-            "torch": "2.9.1+cu130",
-            "transformers": "4.57.6",
-            "accelerate": "1.15.0",
-            "qwen-vl-utils": "0.0.14",
-            "torchvision": "0.24.1+cu130",
-            "timm": "1.0.30",
-            "protobuf": "6.33.2",
-            "sentencepiece": "0.2.0",
-            "flash-attn": null
-          }
+        "scope": "All 13,176 REL rows",
+        "path_in_repo": "followup_rel_4lang/artifacts/mpr_gui_rel_margin010_20261201/predictions/qwen3_vl_4b.jsonl.gz",
+        "predictions_sha256": "bcd2869c3ea23d0b237019db3f16f44937e935d7a3716f7b6105e40ecd348309",
+        "contracts": {
+          "remaining": "predictions/qwen3_vl_4b.remaining.contract.json.gz",
+          "heldout": "predictions/qwen3_vl_4b.heldout.contract.json.gz"
         },
-        "rel_input_ids_sha256": "76aba33fd5a99479d5aba6c902ca70a16213452c68b17dbaa59b4f4243584c51",
-        "rows": 6200,
         "batch_size_counts": {
-          "4": 6200
+          "4": 13176
         },
-        "unparsed": 0,
-        "first_prediction": "2026-12-01T02:26:16.123860+00:00",
-        "last_prediction": "2026-12-01T03:16:01.866498+00:00",
-        "prediction_window_seconds": 2985.7,
         "hardware": {
           "cuda_available": true,
           "cuda_runtime_version": "13.0",
@@ -642,11 +563,10 @@
           "protobuf": "6.33.2",
           "sentencepiece": "0.2.0",
           "flash-attn": null
-        },
-        "code_commit": "3a9742057238cf7b2126dca08ca582ef26b6c327"
+        }
       },
       "PDF_OT": {
-        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/qwen3_vl_4b/x/followup_rel_6lang/results/heldout_qwen3_vl_4b/OT/full",
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/qwen3_vl_4b/x/followup_rel_6lang/results/heldout_qwen3_vl_4b/OT/full/predictions.jsonl.gz",
         "batch_size": 1,
         "experiment_fingerprint": "400b1f0f419d423ed34dcd6abce61d4163c89c729969e2698776f57f49c635da",
         "queue_order": "pair_id sorted; M_S, M_H adjacent",
@@ -662,10 +582,11 @@
           "protobuf": "6.33.6",
           "sentencepiece": "0.2.0",
           "flash-attn": null
-        }
+        },
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/qwen3_vl_4b/x/followup_rel_6lang/results/heldout_qwen3_vl_4b/OT/full/run_contract.json"
       },
       "PDF_L": {
-        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/qwen3_vl_4b/x/followup_rel_6lang/results/heldout_qwen3_vl_4b/L/full",
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/qwen3_vl_4b/x/followup_rel_6lang/results/heldout_qwen3_vl_4b/L/full/predictions.jsonl.gz",
         "batch_size": 1,
         "experiment_fingerprint": "41fe2594f4961fedaad6ee657a82ccefc898795c35ee055a5981dadd91ad048e",
         "queue_order": "pair_id sorted; M_S, M_H adjacent",
@@ -681,7 +602,8 @@
           "protobuf": "6.33.6",
           "sentencepiece": "0.2.0",
           "flash-attn": null
-        }
+        },
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/qwen3_vl_4b/x/followup_rel_6lang/results/heldout_qwen3_vl_4b/L/full/run_contract.json"
       },
       "O": {
         "scope": "REL rows",
@@ -918,6 +840,298 @@
           "flash-attn": null
         },
         "code_commit": "3a9742057238cf7b2126dca08ca582ef26b6c327"
+      },
+      "Current_heldout": {
+        "scope": "REL rows",
+        "path_in_repo": null,
+        "predictions_sha256": "ca7fb36461977ed345919d61409793ecfca8d9a08ce88b73afd605ed0a7a5f06",
+        "contract": {
+          "schema": "cross-locale-run-contract-v1",
+          "model_config": {
+            "model_id": "Qwen/Qwen3-VL-4B-Instruct",
+            "model_family": "qwen3_vl",
+            "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+            "dtype": "bfloat16",
+            "quantization": null,
+            "attn_implementation": "sdpa",
+            "device_strategy": "cuda:0",
+            "patch_embed_memory_format": "channels_last_3d",
+            "processor_profile": "qwen_4090_2mp",
+            "min_pixels": 262144,
+            "max_pixels": 2097152,
+            "prompt_profile": "mpr_label_only_v1",
+            "generation": {
+              "do_sample": false,
+              "num_beams": 1,
+              "max_new_tokens": 2,
+              "temperature": null
+            }
+          },
+          "batch_size": 4,
+          "manifest_sha256": "ad31a52bc3fa8d0b83b59b2e0815847a14f4a01bc83f2100affbf44bba8dd6fb",
+          "num_shards": 1,
+          "shard_index": 0,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          },
+          "system_prompt_mode": "english_fixed",
+          "attn_implementation": "sdpa",
+          "score_labels": true,
+          "execution_mode": "gpu",
+          "seed": 42,
+          "code_sha256": {
+            "run_cross_locale.py": "4d3a4a8011fbda1cd0899cd7ffd39c4a5724ca6a07bf2c1667813e57e58f7d98",
+            "runtime.py": "42c831898441b8fa42d12a81003657489d0fe3a63a13eaaa9dbd3492e3ff1dd0",
+            "prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+            "system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+            "qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a",
+            "qwen3_memory.py": "fe00351f368cdaca85418f7d0f3d03b638cffd4c61a86258a875e646ea66c4b6",
+            "localized_inputs.py": "b204fa6ce1a6d50c88dec8d0b945776e262e21d6e57c803a7bca65a4fd3a194d"
+          },
+          "question_version": "localized",
+          "explicit_pairs": true,
+          "device_map": "cuda:0",
+          "hardware": {
+            "cuda_available": true,
+            "cuda_runtime_version": "13.0",
+            "gpu_count": 1,
+            "gpus": [
+              {
+                "index": 0,
+                "name": "NVIDIA B200 MIG 2g.45gb",
+                "compute_capability": "10.0",
+                "total_memory_bytes": 47513075712
+              }
+            ]
+          },
+          "software_versions": {
+            "python": "3.11.11",
+            "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+            "torch": "2.9.1+cu130",
+            "transformers": "4.57.6",
+            "accelerate": "1.15.0",
+            "qwen-vl-utils": "0.0.14",
+            "torchvision": "0.24.1+cu130",
+            "timm": "1.0.30",
+            "protobuf": "6.33.2",
+            "sentencepiece": "0.2.0",
+            "flash-attn": null
+          }
+        },
+        "rel_input_ids_sha256": "76aba33fd5a99479d5aba6c902ca70a16213452c68b17dbaa59b4f4243584c51",
+        "rows": 6200,
+        "batch_size_counts": {
+          "4": 6200
+        },
+        "unparsed": 0,
+        "first_prediction": "2026-12-01T02:26:16.123860+00:00",
+        "last_prediction": "2026-12-01T03:16:01.866498+00:00",
+        "prediction_window_seconds": 2985.7,
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "software_versions": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "code_commit": "3a9742057238cf7b2126dca08ca582ef26b6c327"
+      },
+      "REL_O": {
+        "archive_path": "followup_20261115_20261128/model_results_20261118/qwen3_vl_4b_6x6/unpacked/6x6_qwen3_vl_4b/full_6x6.jsonl.gz",
+        "recorded_batch_size": 1,
+        "rows": 13176
+      }
+    },
+    "internvl35_8b": {
+      "Current": {
+        "scope": "All 13,176 REL rows",
+        "path_in_repo": "followup_rel_4lang/artifacts/mpr_gui_rel_margin010_20261201/predictions/internvl35_8b.jsonl.gz",
+        "predictions_sha256": "c2c6756fafb40e8f34b75fd613170e7653ad055453661266cefbd33ad8117b05",
+        "contracts": {
+          "full": "predictions/internvl35_8b.full.contract.json.gz"
+        },
+        "batch_size_counts": {
+          "4": 13176
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "software_versions": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        }
+      },
+      "PDF_OT": {
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/internvl35_8b/x/followup_rel_6lang/results/heldout_internvl35_8b/OT/full/predictions.jsonl.gz",
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/internvl35_8b/x/followup_rel_6lang/results/heldout_internvl35_8b/OT/full/run_contract.json"
+      },
+      "PDF_L": {
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/internvl35_8b/x/followup_rel_6lang/results/heldout_internvl35_8b/L/full/predictions.jsonl.gz",
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/internvl35_8b/x/followup_rel_6lang/results/heldout_internvl35_8b/L/full/run_contract.json"
+      },
+      "REL_O": {
+        "source_archive_paths": [
+          "followup_20261115_20261128/model_results_20261116/internvl35_rel6new/unpacked/followup_rel_6lang/results/rel6new_internvl35_8b/full/predictions.jsonl.gz",
+          "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/internvl35_8b/x/followup_rel_6lang/results/heldout_internvl35_8b/OT/full/predictions.jsonl.gz",
+          "followup_20261115_20261128/model_results_20261118/rstem6_internvl35_8b/unpacked/followup_rel_6lang/results/rstem6_internvl35_8b/full/predictions.jsonl.gz"
+        ],
+        "overlapping_generated_labels": [
+          [
+            3707,
+            3707
+          ],
+          [
+            2844,
+            2844
+          ]
+        ],
+        "rows": 11676
+      }
+    },
+    "uitars_15_7b": {
+      "Current": {
+        "scope": "All 13,176 REL rows",
+        "path_in_repo": "followup_rel_4lang/artifacts/mpr_gui_rel_margin010_20261201/predictions/uitars_15_7b.jsonl.gz",
+        "predictions_sha256": "87c702b2a359debcf48e7959aade34af736beba3308bdbbfe4852ef7eef10803",
+        "contracts": {
+          "full": "predictions/uitars_15_7b.full.contract.json.gz"
+        },
+        "batch_size_counts": {
+          "4": 13176
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "software_versions": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        }
+      },
+      "PDF_OT": {
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/uitars_15_7b/x/followup_rel_6lang/results/heldout_uitars_15_7b/OT/full/predictions.jsonl.gz",
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/uitars_15_7b/x/followup_rel_6lang/results/heldout_uitars_15_7b/OT/full/run_contract.json"
+      },
+      "PDF_L": {
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/uitars_15_7b/x/followup_rel_6lang/results/heldout_uitars_15_7b/L/full/predictions.jsonl.gz",
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/uitars_15_7b/x/followup_rel_6lang/results/heldout_uitars_15_7b/L/full/run_contract.json"
+      },
+      "REL_O": {
+        "archive_path": "followup_20261115_20261128/analysis_uitars_6x6_20261116/6x6_uitars_15_7b/full_6x6.jsonl.gz",
+        "recorded_batch_size": 1,
+        "rows": 13176
+      }
+    },
+    "minicpm_v45": {
+      "Current": {
+        "scope": "All 13,176 REL rows",
+        "path_in_repo": "followup_rel_4lang/artifacts/mpr_gui_rel_margin010_20261201/predictions/minicpm_v45.jsonl.gz",
+        "predictions_sha256": "d1c50439f117ed632cd1bcdf96015d7ec1e84fb592f9cbec9eaff4f1edd71169",
+        "contracts": {
+          "full": "predictions/minicpm_v45.full.contract.json.gz"
+        },
+        "batch_size_counts": {
+          "1": 13176
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "software_versions": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        }
+      },
+      "PDF_OT": {
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/minicpm_v45/x/followup_rel_6lang/results/heldout_minicpm_v45/OT/full/predictions.jsonl.gz",
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/minicpm_v45/x/followup_rel_6lang/results/heldout_minicpm_v45/OT/full/run_contract.json"
+      },
+      "PDF_L": {
+        "archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/minicpm_v45/x/followup_rel_6lang/results/heldout_minicpm_v45/L/full/predictions.jsonl.gz",
+        "contract_archive_path": "followup_20261115_20261128/method_6lang_fixedL_20261125/results/heldout/minicpm_v45/x/followup_rel_6lang/results/heldout_minicpm_v45/L/full/run_contract.json"
+      },
+      "REL_O": {
+        "archive_path": "followup_20261115_20261128/model_results_20261118/minicpm_6x6/unpacked/6x6_minicpm_v45/full_6x6.jsonl.gz",
+        "recorded_batch_size": 1,
+        "rows": 13176
       }
     }
   },

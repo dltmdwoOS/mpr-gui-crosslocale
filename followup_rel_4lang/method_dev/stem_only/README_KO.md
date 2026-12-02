@@ -82,6 +82,23 @@ bash 01_code/scripts/run_rel_solver.sh qwen3_vl_4b "$BUNDLE" heldout
 
 한 배치로 GPU smoke를 수행한 뒤 O, T, 현재 편집문 순으로 평가한다. 기본 결과 디렉토리는 `followup_rel_4lang/method_dev/artifacts/qwen3_vl_4b_heldout_b4`다. `heldout_plan.json`에서 입력과 설정을 확인할 수 있고, `heldout_summary.json`은 전체와 텍스트 의존성별 생성 답변 정확도, 문항 단위 부트스트랩 95% 구간, A–D 후보 점수 기반 결과를 기록한다.
 
+### 남은 REL 0.10 편집판 평가
+
+고정 평가 번들 경로를 `BUNDLE`에 지정하고, 아래 명령 중 한 줄씩 실행한다. 각 실행은 해당 모델의 고정 revision을 개인 HF Hub 캐시에서 확인한다. 빠진 가중치를 받기 전에 남은 디스크 공간을 검사하고, 4쌍의 GPU smoke가 통과하면 평가를 시작한다.
+
+```bash
+bash 01_code/scripts/run_rel_solver.sh qwen3_vl_4b "$BUNDLE" remaining
+bash 01_code/scripts/run_rel_solver.sh 35_8b "$BUNDLE" frozen
+bash 01_code/scripts/run_rel_solver.sh uitars "$BUNDLE" frozen
+bash 01_code/scripts/run_rel_solver.sh minicpm "$BUNDLE" frozen
+```
+
+Qwen3-VL-4B는 기존 held-out 6,200쌍의 입력과 예측 계약을 검증하고 6,976쌍만 새로 풀어 전체 13,176쌍 예측을 저장한다. 기존 held-out 결과가 다른 경로에 있으면 `MPR_REL_QWEN4_HELDOUT`으로 지정한다. 나머지 모델은 REL 편집판 13,176쌍을 평가한다. Qwen3-VL-4B, InternVL3.5-8B, UI-TARS는 batch 4를 쓴다. MiniCPM은 기존 REL의 batch 1과 고정 체크포인트의 native image processing 및 thinking-off를 쓴다.
+
+결과는 각각 `qwen3_vl_4b_rel_b4_completed`, `internvl35_8b_rel_b4_localized`, `uitars_15_7b_rel_b4_localized`, `minicpm_v45_rel_b1_localized`에 저장된다. 모델별 `run.log`, `predictions.jsonl`, `summary.json`을 확인한다. Qwen3-VL-4B의 신규 예측과 실행 계약은 하위 `remaining/`에도 보관한다. 같은 명령으로 재개할 수 있고, 모델 가중치는 캐시에 남으므로 결과를 확인한 후 필요한 경우 수동으로 삭제한다.
+
+InternVL3.5-8B부터 세 모델을 연속 실행할 때는 `frozen_chain`을 사용한다. 각 모델의 고정 입력 13,176쌍과 결과 요약을 검증한 뒤 해당 revision만 담긴 모델 캐시 디렉토리를 지운다. 실패하면 다음 모델 시작 전에 멈춘다. 같은 명령으로 재개하면 완료된 모델의 결과를 확인하고 건너뛴다. 미완료 모델을 시작하기 전에 CUDA device 0에 32 GiB 이상의 빈 VRAM이 있는지 확인한다. 이후 가중치 다운로드의 디스크 검사와 GPU smoke가 각각 수행된다.
+
 PDF 입력은 고정 Git 커밋 `e312f66fd906d40cb456f36c24887cb3caa161d9`에서 읽는다. 해당 커밋이 없는 경우 `git fetch origin results-6lang-method-heldout-20261128`로 가져온다. 다른 서버에서는 `MPR_CACHE_ROOT`와 `PYTHON_BIN`으로 개인 캐시와 Python을 지정할 수 있다. [REL 및 held-out 통합 실험 기록](../../artifacts/mpr_gui_rel_margin010_20261201/README_KO.md)
 
 ## 결과와 재개

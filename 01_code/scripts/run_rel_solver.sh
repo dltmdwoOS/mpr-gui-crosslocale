@@ -2,7 +2,7 @@
 set -euo pipefail
 
 if [[ $# -lt 2 || $# -gt 4 ]]; then
-  echo "Usage: bash $0 small_pair|qwen3_vl_4b|35_8b|35_4b|25_8b|25_8b_b1 BUNDLE_ROOT [localized|original|both|heldout] [OUTPUT_DIR]" >&2
+  echo "Usage: bash $0 frozen_chain|small_pair|qwen3_vl_4b|35_8b|35_4b|25_8b|25_8b_b1|uitars|minicpm BUNDLE_ROOT [localized|original|both|heldout|frozen|remaining] [OUTPUT_DIR]" >&2
   exit 2
 fi
 runner="$(cd "$(dirname "$0")" && pwd -P)/run_rel_solver.sh"
@@ -11,6 +11,18 @@ bundle="$(cd "$2" && pwd -P)"
 artifacts="$repo/followup_rel_4lang/method_dev/artifacts"
 batch=4
 case "$1" in
+  frozen_chain)
+    [[ $# -eq 2 ]] || { echo "frozen_chain takes only BUNDLE_ROOT" >&2; exit 2; }
+    mkdir -p "$artifacts"
+    exec 8>"$artifacts/.rel_frozen_chain.lock"
+    flock -n 8 || { echo "The REL frozen chain is already active" >&2; exit 1; }
+    for solver in 35_8b uitars minicpm; do
+      echo "Starting REL frozen chain stage $solver"
+      MPR_REL_EVICT_ON_SUCCESS=1 MPR_REL_MIN_FREE_GPU_GIB=32 bash "$runner" "$solver" "$bundle" frozen
+    done
+    echo "All three REL frozen chain stages completed"
+    exit 0
+    ;;
   small_pair)
     [[ $# -eq 2 ]] || { echo "small_pair takes only BUNDLE_ROOT" >&2; exit 2; }
     mkdir -p "$artifacts"
@@ -36,17 +48,32 @@ case "$1" in
     config="internvl2_5_8b.yaml"
     if [[ "$1" == 25_8b_b1 ]]; then batch=1; fi
     ;;
+  uitars)
+    tag="uitars_15_7b"
+    config="uitars_1_5_7b_4090.yaml"
+    ;;
+  minicpm)
+    tag="minicpm_v45"
+    config="minicpm_v4_5_8b_4090.yaml"
+    batch=1
+    ;;
   *) echo "Unknown REL solver: $1" >&2; exit 2 ;;
 esac
 
 version="${3:-localized}"
 case "$version" in
   original|localized) versions=("$version"); experiment="${tag}_rel_b${batch}_$version" ;;
+  frozen) versions=(localized); experiment="${tag}_rel_b${batch}_localized" ;;
   both) versions=(original localized); experiment="${tag}_rel_b${batch}" ;;
   heldout)
     [[ "$tag" == qwen3_vl_4b ]] || { echo "heldout is configured for qwen3_vl_4b" >&2; exit 2; }
     versions=(original translated localized)
     experiment="${tag}_heldout_b${batch}"
+    ;;
+  remaining)
+    [[ "$tag" == qwen3_vl_4b ]] || { echo "Only Qwen3-VL-4B has a completed held-out run to reuse" >&2; exit 2; }
+    versions=(localized)
+    experiment="${tag}_rel_b${batch}_completed"
     ;;
   *) echo "Unknown question version: $version" >&2; exit 2 ;;
 esac
@@ -74,14 +101,41 @@ cd "$repo"
 scope=(--dimensions rel)
 smoke_scope=(--sample-size 1 --language-pairs en:fr fr:ja zh:en ru:th)
 smoke_inputs="$inputs"
-if [[ "$version" == heldout ]]; then
+remaining_args=(--bundle "$bundle" --out "$out"
+                --heldout "${MPR_REL_QWEN4_HELDOUT:-$artifacts/qwen3_vl_4b_heldout_b4}"
+                --model-config "$model_config")
+if [[ "$version" == remaining ]]; then
+  "$python" -u -m followup_rel_4lang.method_dev.heldout_followup.rel_remaining prepare "${remaining_args[@]}"
+  inputs="$out/remaining_questions.jsonl.gz"
+  smoke_inputs="$out/remaining_smoke.jsonl.gz"
+  scope=(--explicit-pairs)
+  smoke_scope=()
+elif [[ "$version" == heldout ]]; then
   "$python" -u -m followup_rel_4lang.method_dev.heldout_followup.frozen_rel_eval prepare \
     --bundle "$bundle" --out "$out" --model-config "$model_config"
   inputs="$out/heldout_questions.jsonl.gz"
   smoke_inputs="$out/heldout_smoke.jsonl.gz"
   scope=(--explicit-pairs)
   smoke_scope=()
+elif [[ "$version" == frozen ]]; then
+  "$python" -u -m followup_rel_4lang.method_dev.heldout_followup.rel_remaining verify --bundle "$bundle" --out "$out"
 fi
+if [[ "${MPR_REL_PLAN_ONLY:-0}" == 1 ]]; then exit 0; fi
+
+evict=0
+if [[ "${MPR_REL_EVICT_ON_SUCCESS:-0}" == 1 ]]; then
+  [[ "$version" == frozen && ( "$tag" == internvl35_8b || "$tag" == uitars_15_7b || "$tag" == minicpm_v45 ) ]] || {
+    echo "Cache eviction is supported only for the three frozen chain stages" >&2; exit 2;
+  }
+  evict=1
+  finish=("$python" -u -m followup_rel_4lang.method_dev.heldout_followup.rel_remaining finish
+          --bundle "$bundle" --out "$out" --model-config "$model_config" --batch-size "$batch")
+  if [[ -s "$out/summary.json" ]]; then
+    if "${finish[@]}"; then exit 0; else result=$?; fi
+    if [[ "$result" != 3 ]]; then exit "$result"; fi
+  fi
+fi
+
 HF_HUB_OFFLINE=0 TRANSFORMERS_OFFLINE=0 "$python" -u - "$model_config" <<'PY'
 from fnmatch import fnmatchcase
 import json
@@ -97,25 +151,45 @@ import yaml
 
 if not torch.cuda.is_available():
     raise SystemExit("CUDA is required for the REL evaluation")
+minimum_free = float(os.environ.get("MPR_REL_MIN_FREE_GPU_GIB", "0"))
+if minimum_free:
+    free, total = torch.cuda.mem_get_info(0)
+    print(f"CUDA device 0 free VRAM: {free / 2**30:.2f} / {total / 2**30:.2f} GiB", flush=True)
+    if free < minimum_free * 2**30:
+        raise SystemExit(f"Need at least {minimum_free:g} GiB free VRAM before starting this stage")
 spec = yaml.safe_load(Path(sys.argv[1]).read_text(encoding="utf-8"))
-if spec["model_family"].startswith("internvl"):
+family = spec["model_family"]
+if family.startswith("internvl"):
     import einops
     import timm
-else:
+elif family in {"qwen2_5_vl", "qwen3_vl"}:
     import qwen_vl_utils
+if family == "qwen3_vl":
     from transformers import Qwen3VLForConditionalGeneration
+elif family == "qwen2_5_vl":
+    from transformers import Qwen2_5_VLForConditionalGeneration
+elif family == "minicpmv":
+    from transformers import AutoModel, AutoProcessor, Qwen3ForCausalLM
 
 def complete(snapshot):
     index = snapshot / "model.safetensors.index.json"
     weights = (set(json.loads(index.read_text())["weight_map"].values())
                if index.is_file() else {"model.safetensors"})
-    required = {"config.json", "generation_config.json", "preprocessor_config.json", "tokenizer_config.json"}
-    if spec["model_family"] == "internvl2_5":
+    required = {"config.json", "preprocessor_config.json", "tokenizer_config.json"}
+    if family == "internvl2_5":
         required |= {"tokenizer.model", "modeling_internlm2.py", "modeling_internvl_chat.py"}
-    elif spec["model_family"] == "internvl3_5":
-        required |= {"tokenizer.json", "modeling_internvl_chat.py", "configuration_internvl_chat.py"}
+    elif family == "internvl3_5":
+        required |= {"tokenizer.json", "modeling_internvl_chat.py", "configuration_internvl_chat.py",
+                     "configuration_intern_vit.py", "modeling_intern_vit.py", "conversation.py"}
+    elif family == "minicpmv":
+        required |= {"tokenizer.json", "configuration_minicpm.py", "modeling_minicpmv.py",
+                     "image_processing_minicpmv.py", "processing_minicpmv.py", "tokenization_minicpmv_fast.py",
+                     "modeling_navit_siglip.py", "resampler.py"}
     else:
-        required |= {"tokenizer.json", "chat_template.json", "video_preprocessor_config.json"}
+        required |= {"tokenizer.json", "chat_template.json", "vocab.json", "merges.txt"}
+    # The pinned UI-TARS checkpoint has no separate generation_config.json.
+    if family != "qwen2_5_vl":
+        required.add("generation_config.json")
     return all((snapshot / f).is_file() for f in weights | required)
 
 cache = Path(os.environ["HF_HUB_CACHE"])
@@ -150,7 +224,7 @@ export HF_HUB_OFFLINE=1 TRANSFORMERS_OFFLINE=1
 args=(--repo-root "$bundle" --model-config "$model_config" "${scope[@]}"
       --batch-size "$batch" --seed 42 --system-prompt-mode english_fixed
       --prompt-profile mpr_label_only_v1 --score-labels --resume --progress)
-if [[ "$tag" == qwen3_vl_4b ]]; then args+=(--device-map cuda:0); fi
+if [[ "$tag" == qwen3_vl_4b || "$tag" == uitars_15_7b ]]; then args+=(--device-map cuda:0); fi
 "$python" -u -m mpr_crosslocale.inference.run_cross_locale "${args[@]}" --localized-inputs "$smoke_inputs" \
   --question-version "${versions[-1]}" "${smoke_scope[@]}" \
   --output "$out/smoke.jsonl" --failures-out "$out/smoke_failures.jsonl"
@@ -176,9 +250,12 @@ if len(success) != 4 or any(
 print(f"Four-row GPU smoke passed with batch size {batch}", flush=True)
 PY
 
+if [[ "${MPR_REL_SMOKE_ONLY:-0}" == 1 ]]; then exit 0; fi
+
 for question_version in "${versions[@]}"; do
   target="$out"
   if [[ "${#versions[@]}" -gt 1 ]]; then target="$out/$question_version"; fi
+  if [[ "$version" == remaining ]]; then target="$out/remaining"; fi
   echo "Solving REL $question_version · $tag · batch $batch"
   "$python" -u -m mpr_crosslocale.inference.run_cross_locale "${args[@]}" \
     --localized-inputs "$inputs" --question-version "$question_version" \
@@ -186,9 +263,14 @@ for question_version in "${versions[@]}"; do
   "$python" -m mpr_crosslocale.analysis.summarize_cross_locale \
     --input "$target/predictions.jsonl" --json-out "$target/summary.json" --csv-out "$target/summary.csv"
 done
+if [[ "$evict" == 1 ]]; then "${finish[@]}"; fi
 
 if [[ "$version" == heldout ]]; then
   "$python" -u -m followup_rel_4lang.method_dev.heldout_followup.frozen_rel_eval summarize --out "$out"
+elif [[ "$version" == remaining ]]; then
+  "$python" -u -m followup_rel_4lang.method_dev.heldout_followup.rel_remaining merge "${remaining_args[@]}"
+  "$python" -m mpr_crosslocale.analysis.summarize_cross_locale \
+    --input "$out/predictions.jsonl" --json-out "$out/summary.json" --csv-out "$out/summary.csv"
 elif [[ "$version" == both ]]; then
   "$python" - "$out" <<'PY'
 import json

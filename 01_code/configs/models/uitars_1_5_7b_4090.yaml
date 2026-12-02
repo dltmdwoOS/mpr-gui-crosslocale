@@ -1,0 +1,16 @@
+model_id: ByteDance-Seed/UI-TARS-1.5-7B
+model_family: qwen2_5_vl
+revision: 683d002dd99d8f95104d31e70391a39348857f4e
+dtype: bfloat16
+quantization: null
+attn_implementation: sdpa
+device_strategy: cuda:0
+processor_profile: qwen_4090_2mp
+min_pixels: 262144
+max_pixels: 2097152
+prompt_profile: mpr_label_only_v1
+generation:
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 2
+  temperature: null

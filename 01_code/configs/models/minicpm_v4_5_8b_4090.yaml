@@ -1,0 +1,19 @@
+model_id: openbmb/MiniCPM-V-4_5
+model_family: minicpmv
+revision: 14a2004908140699317e2109e90573c1e6323c36
+dtype: bfloat16
+quantization: null
+trust_remote_code: true
+attn_implementation: sdpa
+device_strategy: cuda:0
+processor_profile: minicpmv_slice9_448
+max_slice_nums: 9
+input_size: 448
+vision_token_limit: 640
+enable_thinking: false
+prompt_profile: mpr_label_only_v1
+generation:
+  do_sample: false
+  num_beams: 1
+  max_new_tokens: 2
+  temperature: null
