@@ -1,0 +1,313 @@
+{
+  "archive": "e312f66fd906d40cb456f36c24887cb3caa161d9",
+  "items": 158,
+  "pairs": 4740,
+  "required": 4712,
+  "models": {
+    "ppocrv5_mobile": {
+      "inventory": {
+        "images": 948,
+        "counts": {
+          "success": 948
+        },
+        "median_candidates": 21.0,
+        "median_archived_runtime_ms": 139.72868327982724
+      },
+      "by_gui_language": {
+        "all": {
+          "total": 4712,
+          "exact": 3951,
+          "partial": 434,
+          "normalized": 95,
+          "absent": 232
+        },
+        "fr": {
+          "total": 780,
+          "exact": 666,
+          "partial": 90,
+          "absent": 19,
+          "normalized": 5
+        },
+        "ja": {
+          "total": 786,
+          "partial": 85,
+          "exact": 633,
+          "absent": 68
+        },
+        "ru": {
+          "total": 790,
+          "partial": 100,
+          "exact": 630,
+          "normalized": 5,
+          "absent": 55
+        },
+        "th": {
+          "total": 790,
+          "partial": 95,
+          "normalized": 80,
+          "exact": 560,
+          "absent": 55
+        },
+        "zh": {
+          "total": 789,
+          "exact": 749,
+          "absent": 25,
+          "partial": 10,
+          "normalized": 5
+        },
+        "en": {
+          "total": 777,
+          "partial": 54,
+          "exact": 713,
+          "absent": 10
+        }
+      },
+      "unique_image_target": {
+        "exact": 795,
+        "partial": 87,
+        "normalized": 19,
+        "absent": 47
+      },
+      "paired": {
+        "n_items": 158,
+        "n_pairs": 4712,
+        "correct": [
+          4046,
+          4046
+        ],
+        "effects_pp": {
+          "candidate_minus_ppocrv5": [
+            0.0,
+            0.0,
+            0.0
+          ]
+        }
+      }
+    },
+    "easyocr_6lang": {
+      "inventory": {
+        "images": 948,
+        "counts": {
+          "success": 948
+        },
+        "median_candidates": 20.0,
+        "median_archived_runtime_ms": 325.229287147522
+      },
+      "by_gui_language": {
+        "all": {
+          "total": 4712,
+          "exact": 3786,
+          "partial": 464,
+          "absent": 387,
+          "normalized": 75
+        },
+        "fr": {
+          "total": 780,
+          "exact": 661,
+          "partial": 95,
+          "absent": 24
+        },
+        "ja": {
+          "total": 786,
+          "partial": 75,
+          "absent": 108,
+          "exact": 603
+        },
+        "ru": {
+          "total": 790,
+          "absent": 80,
+          "partial": 115,
+          "exact": 595
+        },
+        "th": {
+          "total": 790,
+          "partial": 105,
+          "normalized": 70,
+          "exact": 505,
+          "absent": 110
+        },
+        "zh": {
+          "total": 789,
+          "exact": 734,
+          "absent": 40,
+          "partial": 10,
+          "normalized": 5
+        },
+        "en": {
+          "total": 777,
+          "partial": 64,
+          "exact": 688,
+          "absent": 25
+        }
+      },
+      "unique_image_target": {
+        "exact": 762,
+        "partial": 93,
+        "absent": 78,
+        "normalized": 15
+      },
+      "paired": {
+        "n_items": 158,
+        "n_pairs": 4712,
+        "correct": [
+          3861,
+          4046
+        ],
+        "effects_pp": {
+          "candidate_minus_ppocrv5": [
+            -3.926,
+            -6.261,
+            -1.695
+          ]
+        }
+      }
+    },
+    "ppocrv6_v5_th_ru": {
+      "inventory": {
+        "images": 948,
+        "counts": {
+          "success": 948
+        },
+        "median_candidates": 21.0,
+        "median_archived_runtime_ms": null
+      },
+      "by_gui_language": {
+        "all": {
+          "total": 4712,
+          "exact": 3996,
+          "partial": 409,
+          "normalized": 100,
+          "absent": 207
+        },
+        "fr": {
+          "total": 780,
+          "exact": 676,
+          "partial": 85,
+          "absent": 14,
+          "normalized": 5
+        },
+        "ja": {
+          "total": 786,
+          "partial": 70,
+          "exact": 668,
+          "absent": 43,
+          "normalized": 5
+        },
+        "ru": {
+          "total": 790,
+          "partial": 100,
+          "exact": 630,
+          "normalized": 5,
+          "absent": 55
+        },
+        "th": {
+          "total": 790,
+          "partial": 95,
+          "normalized": 80,
+          "exact": 560,
+          "absent": 55
+        },
+        "zh": {
+          "total": 789,
+          "exact": 749,
+          "absent": 30,
+          "partial": 5,
+          "normalized": 5
+        },
+        "en": {
+          "total": 777,
+          "partial": 54,
+          "exact": 713,
+          "absent": 10
+        }
+      },
+      "unique_image_target": {
+        "exact": 804,
+        "partial": 82,
+        "normalized": 20,
+        "absent": 42
+      },
+      "paired": {
+        "n_items": 158,
+        "n_pairs": 4712,
+        "correct": [
+          4096,
+          4046
+        ],
+        "effects_pp": {
+          "candidate_minus_ppocrv5": [
+            1.061,
+            0.212,
+            1.912
+          ]
+        }
+      }
+    },
+    "easyocr_archived_4lang": {
+      "inventory": {
+        "images": 632,
+        "counts": {
+          "success": 632
+        },
+        "median_candidates": 20.0,
+        "median_archived_runtime_ms": 309.52193727716804
+      },
+      "by_gui_language": {
+        "all": {
+          "total": 3146,
+          "absent": 255,
+          "partial": 294,
+          "exact": 2522,
+          "normalized": 75
+        },
+        "ru": {
+          "total": 790,
+          "absent": 80,
+          "partial": 115,
+          "exact": 595
+        },
+        "th": {
+          "total": 790,
+          "partial": 105,
+          "normalized": 70,
+          "exact": 505,
+          "absent": 110
+        },
+        "zh": {
+          "total": 789,
+          "exact": 734,
+          "absent": 40,
+          "partial": 10,
+          "normalized": 5
+        },
+        "en": {
+          "total": 777,
+          "partial": 64,
+          "exact": 688,
+          "absent": 25
+        }
+      },
+      "unique_image_target": {
+        "absent": 51,
+        "partial": 59,
+        "exact": 507,
+        "normalized": 15
+      },
+      "paired": {
+        "n_items": 158,
+        "n_pairs": 3146,
+        "correct": [
+          2597,
+          2742
+        ],
+        "effects_pp": {
+          "candidate_minus_ppocrv5": [
+            -4.609,
+            -7.143,
+            -2.069
+          ]
+        }
+      }
+    }
+  }
+}

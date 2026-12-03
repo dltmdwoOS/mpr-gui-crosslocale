@@ -1,5 +1,9 @@
 # REL 4언어 O/R/C/F 추론
 
+6언어 최종 본문 정렬, 6×6 전체 평가와 7개 모델의 REL 결과는
+[교차언어 본문 참조 정렬 최종 보고서](method_dev/reports/SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)에 모았다.
+이 문서는 앞서 수행한 4언어 통제 실험과 해당 실행 기록을 설명한다.
+
 **2026-11-10 R_stem / R_opts 두 모델 분석 통합:** [Qwen3·InternVL3.5 결과](results/rstem_ropts_20261110/README_KO.md), [분석 코드·계획 및 재현 방법](analysis/rstem_ropts/README_KO.md).
 모델당 7,584행 완료, 파싱 실패 0건. 실행기는 이 폴더의 `run_rel_mixed.py`·`run_rel_mixed_internvl.py`, 잠긴 입력은 `rstem_ropts_inputs/`에 있다.
 

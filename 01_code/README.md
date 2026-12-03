@@ -4,6 +4,9 @@ MPR-GUI-Bench의 질문 언어와 GUI 언어를 독립적으로 조합해 Qwen-V
 InternVL2.5를 평가하는 코드입니다. 이 저장소는 모델 학습 코드가 아니라,
 사전 학습된 모델을 이용한 inference 및 평가 코드입니다.
 
+교차언어 본문 참조 정렬의 최종 설정과 7개 풀이 모델의 REL 결과는
+[최종 보고서](../followup_rel_4lang/method_dev/reports/SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)에 있습니다.
+
 ## 평가 구성
 
 - 언어: `en`, `zh`, `fr`, `ru`, `ja`, `th`
@@ -14,8 +17,8 @@ InternVL2.5를 평가하는 코드입니다. 이 저장소는 모델 학습 코�
 - JSONL 중단 후 재실행
 - 언어 조합 및 dimension별 결과 요약
 
-원본 MPR-GUI 데이터, 생성된 manifest, 모델 checkpoint와 실험 결과는
-저장소에 포함하지 않습니다.
+원본 MPR-GUI 스크린샷과 모델 가중치는 별도로 준비합니다. 동결한 파생 입력,
+실행 계약, 평가 결과는 [연구 아카이브](../followup_rel_4lang/artifacts/mpr_gui_rel_margin010_20261201/README_KO.md)에서 확인할 수 있습니다.
 
 ## Vast.ai 준비
 

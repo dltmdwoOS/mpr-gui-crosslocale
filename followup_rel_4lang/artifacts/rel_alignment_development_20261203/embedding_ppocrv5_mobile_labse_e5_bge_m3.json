@@ -1,0 +1,217 @@
+{
+  "archive": "e312f66fd906d40cb456f36c24887cb3caa161d9",
+  "items": 158,
+  "pairs": 4740,
+  "required": 4712,
+  "inventory": "ppocrv5_mobile",
+  "ranking": {
+    "labse": {
+      "model": {
+        "model_id": "sentence-transformers/LaBSE",
+        "revision": "836121a0533e5664b21c7aacc5d22951f2b8b25b",
+        "max_length": 256,
+        "pooling": "cls_dense_tanh",
+        "prefix": ""
+      },
+      "unique_strings": 11171,
+      "ranking_seconds": 0.12163862120360136,
+      "by_gui_language": {
+        "all": {
+          "total": 4712,
+          "available": 4046,
+          "top1": 3507,
+          "top3": 3816,
+          "reciprocal_rank": 3681.414409161761
+        },
+        "fr": {
+          "total": 780,
+          "available": 671,
+          "top1": 551,
+          "top3": 619,
+          "reciprocal_rank": 588.1047972634282
+        },
+        "ja": {
+          "total": 786,
+          "available": 633,
+          "top1": 557,
+          "top3": 606,
+          "reciprocal_rank": 583.1954109186308
+        },
+        "ru": {
+          "total": 790,
+          "available": 635,
+          "top1": 541,
+          "top3": 596,
+          "reciprocal_rank": 572.1962107374178
+        },
+        "th": {
+          "total": 790,
+          "available": 640,
+          "top1": 553,
+          "top3": 611,
+          "reciprocal_rank": 584.0209714218767
+        },
+        "zh": {
+          "total": 789,
+          "available": 754,
+          "top1": 655,
+          "top3": 694,
+          "reciprocal_rank": 682.6291868934824
+        },
+        "en": {
+          "total": 777,
+          "available": 713,
+          "top1": 650,
+          "top3": 690,
+          "reciprocal_rank": 671.2678319269282
+        }
+      }
+    },
+    "e5": {
+      "model": {
+        "model_id": "intfloat/multilingual-e5-base",
+        "revision": "d128750597153bb5987e10b1c3493a34e5a4502a",
+        "max_length": 512,
+        "pooling": "masked_mean",
+        "prefix": "query: "
+      },
+      "unique_strings": 11171,
+      "ranking_seconds": 0.11522102542221546,
+      "by_gui_language": {
+        "all": {
+          "total": 4712,
+          "available": 4046,
+          "top1": 2996,
+          "top3": 3446,
+          "reciprocal_rank": 3275.3614345429887
+        },
+        "fr": {
+          "total": 780,
+          "available": 671,
+          "top1": 453,
+          "top3": 536,
+          "reciprocal_rank": 505.0277850973313
+        },
+        "ja": {
+          "total": 786,
+          "available": 633,
+          "top1": 462,
+          "top3": 533,
+          "reciprocal_rank": 507.8597684091041
+        },
+        "ru": {
+          "total": 790,
+          "available": 635,
+          "top1": 418,
+          "top3": 505,
+          "reciprocal_rank": 472.586186305022
+        },
+        "th": {
+          "total": 790,
+          "available": 640,
+          "top1": 486,
+          "top3": 567,
+          "reciprocal_rank": 532.1241286130913
+        },
+        "zh": {
+          "total": 789,
+          "available": 754,
+          "top1": 577,
+          "top3": 648,
+          "reciprocal_rank": 623.4858088481893
+        },
+        "en": {
+          "total": 777,
+          "available": 713,
+          "top1": 600,
+          "top3": 657,
+          "reciprocal_rank": 634.2777572702494
+        }
+      }
+    },
+    "bge_m3": {
+      "model": {
+        "model_id": "BAAI/bge-m3",
+        "revision": "5617a9f61b028005a4858fdac845db406aefb181",
+        "pooling": "cls",
+        "prefix": "",
+        "max_length": 512
+      },
+      "unique_strings": 11171,
+      "ranking_seconds": 0.11949037294834852,
+      "by_gui_language": {
+        "all": {
+          "total": 4712,
+          "available": 4046,
+          "top1": 3320,
+          "top3": 3685,
+          "reciprocal_rank": 3530.137989938433
+        },
+        "fr": {
+          "total": 780,
+          "available": 671,
+          "top1": 484,
+          "top3": 561,
+          "reciprocal_rank": 530.5659803510678
+        },
+        "ja": {
+          "total": 786,
+          "available": 633,
+          "top1": 533,
+          "top3": 578,
+          "reciprocal_rank": 559.5897202975882
+        },
+        "ru": {
+          "total": 790,
+          "available": 635,
+          "top1": 517,
+          "top3": 587,
+          "reciprocal_rank": 556.2662027912025
+        },
+        "th": {
+          "total": 790,
+          "available": 640,
+          "top1": 547,
+          "top3": 608,
+          "reciprocal_rank": 578.0562590187589
+        },
+        "zh": {
+          "total": 789,
+          "available": 754,
+          "top1": 623,
+          "top3": 678,
+          "reciprocal_rank": 658.4991903698804
+        },
+        "en": {
+          "total": 777,
+          "available": 713,
+          "top1": 616,
+          "top3": 673,
+          "reciprocal_rank": 647.1606371099324
+        }
+      }
+    }
+  },
+  "reference_model": "labse",
+  "paired_conditional_top1": {
+    "n_items": 157,
+    "n_pairs": 4046,
+    "correct": [
+      3507,
+      2996,
+      3320
+    ],
+    "effects_pp": {
+      "e5_minus_labse": [
+        -12.63,
+        -15.276,
+        -10.103
+      ],
+      "bge_m3_minus_labse": [
+        -4.622,
+        -6.536,
+        -2.716
+      ]
+    }
+  }
+}

@@ -11,12 +11,20 @@ def main():
     p.add_argument('--manifest',type=Path,required=True)
     p.add_argument('--download',action='store_true')
     a=p.parse_args()
+    hf_home = a.hf_home.resolve()
+    cache = (hf_home / 'hub').resolve()
+    if not cache.is_relative_to(hf_home):
+        p.error('The Hub cache must remain inside --hf-home')
+    os.environ['HF_HOME'] = str(hf_home)
+    os.environ['HF_HUB_CACHE'] = str(cache)
+    os.environ['HUGGINGFACE_HUB_CACHE'] = str(cache)
+    os.environ.pop('TRANSFORMERS_CACHE', None)
     from huggingface_hub import HfApi,snapshot_download
     info=HfApi().model_info(MODEL,revision=REVISION,files_metadata=True)
     if info.sha!=REVISION:raise ValueError('Revision mismatch')
     selected=[f for f in info.siblings if f.rfilename.endswith('.safetensors') or f.rfilename in
               ('config.json','generation_config.json','model.safetensors.index.json','tokenizer.json','tokenizer_config.json','vocab.json','merges.txt','special_tokens_map.json','chat_template.jinja')]
-    cache=a.hf_home.resolve()/'hub';snapshot=cache/'models--Qwen--Qwen3-8B'/'snapshots'/REVISION
+    snapshot=cache/'models--Qwen--Qwen3-8B'/'snapshots'/REVISION
     total=sum(f.size or 0 for f in selected)
     cached=sum(f.size or 0 for f in selected if (snapshot/f.rfilename).is_file() and (snapshot/f.rfilename).stat().st_size==f.size)
     ancestor=cache

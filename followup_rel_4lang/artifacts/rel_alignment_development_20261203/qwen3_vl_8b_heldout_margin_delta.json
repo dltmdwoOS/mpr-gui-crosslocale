@@ -1,0 +1,793 @@
+{
+  "columns": [
+    "baseline_010",
+    "global_005",
+    "conditional_005_cosine_0.70"
+  ],
+  "heldout_pairs": 6200,
+  "fillers": 2,
+  "unparsed_changed_union": {
+    "baseline_010": 0,
+    "global_005": 0,
+    "conditional_005_cosine_0.70": 0
+  },
+  "estimated_full_heldout_delta_pp_from_changed_questions": {
+    "generated": {
+      "global_minus_baseline": [
+        -0.742,
+        -1.274,
+        -0.274
+      ],
+      "conditional_minus_baseline": [
+        -0.081,
+        -0.241,
+        0.049
+      ],
+      "conditional_minus_global": [
+        0.661,
+        0.227,
+        1.148
+      ]
+    },
+    "scored": {
+      "global_minus_baseline": [
+        -0.742,
+        -1.274,
+        -0.274
+      ],
+      "conditional_minus_baseline": [
+        -0.081,
+        -0.241,
+        0.049
+      ],
+      "conditional_minus_global": [
+        0.661,
+        0.227,
+        1.148
+      ]
+    }
+  },
+  "generated": {
+    "union_changed": {
+      "n_items": 125,
+      "n_pairs": 558,
+      "correct": [
+        383,
+        337,
+        378
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -8.244,
+          -13.852,
+          -2.972
+        ],
+        "conditional_minus_baseline": [
+          -0.896,
+          -2.642,
+          0.576
+        ],
+        "conditional_minus_global": [
+          7.348,
+          2.539,
+          12.461
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 68.638,
+        "global_005": 60.3943,
+        "conditional_005_cosine_0.70": 67.7419
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 35,
+          "losses": 81
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 72,
+          "losses": 31
+        }
+      }
+    },
+    "both_changed": {
+      "n_items": 33,
+      "n_pairs": 75,
+      "correct": [
+        53,
+        48,
+        48
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.6667,
+        "global_005": 64.0,
+        "conditional_005_cosine_0.70": 64.0
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "global_changed": {
+      "n_items": 125,
+      "n_pairs": 558,
+      "correct": [
+        383,
+        337,
+        378
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -8.244,
+          -13.852,
+          -2.972
+        ],
+        "conditional_minus_baseline": [
+          -0.896,
+          -2.642,
+          0.576
+        ],
+        "conditional_minus_global": [
+          7.348,
+          2.539,
+          12.461
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 68.638,
+        "global_005": 60.3943,
+        "conditional_005_cosine_0.70": 67.7419
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 35,
+          "losses": 81
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 72,
+          "losses": 31
+        }
+      }
+    },
+    "conditional_changed": {
+      "n_items": 33,
+      "n_pairs": 75,
+      "correct": [
+        53,
+        48,
+        48
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.6667,
+        "global_005": 64.0,
+        "conditional_005_cosine_0.70": 64.0
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "global_changed_dependent": {
+      "n_items": 96,
+      "n_pairs": 455,
+      "correct": [
+        319,
+        281,
+        315
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -8.352,
+          -14.52,
+          -2.644
+        ],
+        "conditional_minus_baseline": [
+          -0.879,
+          -2.708,
+          0.683
+        ],
+        "conditional_minus_global": [
+          7.473,
+          2.32,
+          13.175
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.1099,
+        "global_005": 61.7582,
+        "conditional_005_cosine_0.70": 69.2308
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 30,
+          "losses": 68
+        },
+        "conditional_minus_baseline": {
+          "gains": 3,
+          "losses": 7
+        },
+        "conditional_minus_global": {
+          "gains": 61,
+          "losses": 27
+        }
+      }
+    },
+    "global_changed_independent": {
+      "n_items": 29,
+      "n_pairs": 103,
+      "correct": [
+        64,
+        56,
+        63
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -7.767,
+          -21.277,
+          3.362
+        ],
+        "conditional_minus_baseline": [
+          -0.971,
+          -6.061,
+          2.597
+        ],
+        "conditional_minus_global": [
+          6.796,
+          -3.39,
+          19.388
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 62.1359,
+        "global_005": 54.3689,
+        "conditional_005_cosine_0.70": 61.165
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 5,
+          "losses": 13
+        },
+        "conditional_minus_baseline": {
+          "gains": 1,
+          "losses": 2
+        },
+        "conditional_minus_global": {
+          "gains": 11,
+          "losses": 4
+        }
+      }
+    },
+    "conditional_changed_dependent": {
+      "n_items": 28,
+      "n_pairs": 62,
+      "correct": [
+        44,
+        40,
+        40
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -6.452,
+          -19.355,
+          4.918
+        ],
+        "conditional_minus_baseline": [
+          -6.452,
+          -19.355,
+          4.918
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.9677,
+        "global_005": 64.5161,
+        "conditional_005_cosine_0.70": 64.5161
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 3,
+          "losses": 7
+        },
+        "conditional_minus_baseline": {
+          "gains": 3,
+          "losses": 7
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "conditional_changed_independent": {
+      "n_items": 5,
+      "n_pairs": 13,
+      "correct": [
+        9,
+        8,
+        8
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -7.692,
+          -44.444,
+          22.222
+        ],
+        "conditional_minus_baseline": [
+          -7.692,
+          -44.444,
+          22.222
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 69.2308,
+        "global_005": 61.5385,
+        "conditional_005_cosine_0.70": 61.5385
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 1,
+          "losses": 2
+        },
+        "conditional_minus_baseline": {
+          "gains": 1,
+          "losses": 2
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "scored": {
+    "union_changed": {
+      "n_items": 125,
+      "n_pairs": 558,
+      "correct": [
+        383,
+        337,
+        378
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -8.244,
+          -13.852,
+          -2.972
+        ],
+        "conditional_minus_baseline": [
+          -0.896,
+          -2.642,
+          0.576
+        ],
+        "conditional_minus_global": [
+          7.348,
+          2.539,
+          12.461
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 68.638,
+        "global_005": 60.3943,
+        "conditional_005_cosine_0.70": 67.7419
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 35,
+          "losses": 81
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 72,
+          "losses": 31
+        }
+      }
+    },
+    "both_changed": {
+      "n_items": 33,
+      "n_pairs": 75,
+      "correct": [
+        53,
+        48,
+        48
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.6667,
+        "global_005": 64.0,
+        "conditional_005_cosine_0.70": 64.0
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "global_changed": {
+      "n_items": 125,
+      "n_pairs": 558,
+      "correct": [
+        383,
+        337,
+        378
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -8.244,
+          -13.852,
+          -2.972
+        ],
+        "conditional_minus_baseline": [
+          -0.896,
+          -2.642,
+          0.576
+        ],
+        "conditional_minus_global": [
+          7.348,
+          2.539,
+          12.461
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 68.638,
+        "global_005": 60.3943,
+        "conditional_005_cosine_0.70": 67.7419
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 35,
+          "losses": 81
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 72,
+          "losses": 31
+        }
+      }
+    },
+    "conditional_changed": {
+      "n_items": 33,
+      "n_pairs": 75,
+      "correct": [
+        53,
+        48,
+        48
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_baseline": [
+          -6.667,
+          -19.048,
+          4.286
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.6667,
+        "global_005": 64.0,
+        "conditional_005_cosine_0.70": 64.0
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_baseline": {
+          "gains": 4,
+          "losses": 9
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "global_changed_dependent": {
+      "n_items": 96,
+      "n_pairs": 455,
+      "correct": [
+        319,
+        281,
+        315
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -8.352,
+          -14.52,
+          -2.644
+        ],
+        "conditional_minus_baseline": [
+          -0.879,
+          -2.708,
+          0.683
+        ],
+        "conditional_minus_global": [
+          7.473,
+          2.32,
+          13.175
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.1099,
+        "global_005": 61.7582,
+        "conditional_005_cosine_0.70": 69.2308
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 30,
+          "losses": 68
+        },
+        "conditional_minus_baseline": {
+          "gains": 3,
+          "losses": 7
+        },
+        "conditional_minus_global": {
+          "gains": 61,
+          "losses": 27
+        }
+      }
+    },
+    "global_changed_independent": {
+      "n_items": 29,
+      "n_pairs": 103,
+      "correct": [
+        64,
+        56,
+        63
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -7.767,
+          -21.277,
+          3.362
+        ],
+        "conditional_minus_baseline": [
+          -0.971,
+          -6.061,
+          2.597
+        ],
+        "conditional_minus_global": [
+          6.796,
+          -3.39,
+          19.388
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 62.1359,
+        "global_005": 54.3689,
+        "conditional_005_cosine_0.70": 61.165
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 5,
+          "losses": 13
+        },
+        "conditional_minus_baseline": {
+          "gains": 1,
+          "losses": 2
+        },
+        "conditional_minus_global": {
+          "gains": 11,
+          "losses": 4
+        }
+      }
+    },
+    "conditional_changed_dependent": {
+      "n_items": 28,
+      "n_pairs": 62,
+      "correct": [
+        44,
+        40,
+        40
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -6.452,
+          -19.355,
+          4.918
+        ],
+        "conditional_minus_baseline": [
+          -6.452,
+          -19.355,
+          4.918
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 70.9677,
+        "global_005": 64.5161,
+        "conditional_005_cosine_0.70": 64.5161
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 3,
+          "losses": 7
+        },
+        "conditional_minus_baseline": {
+          "gains": 3,
+          "losses": 7
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    },
+    "conditional_changed_independent": {
+      "n_items": 5,
+      "n_pairs": 13,
+      "correct": [
+        9,
+        8,
+        8
+      ],
+      "effects_pp": {
+        "global_minus_baseline": [
+          -7.692,
+          -44.444,
+          22.222
+        ],
+        "conditional_minus_baseline": [
+          -7.692,
+          -44.444,
+          22.222
+        ],
+        "conditional_minus_global": [
+          0.0,
+          0.0,
+          0.0
+        ]
+      },
+      "accuracy_pct": {
+        "baseline_010": 69.2308,
+        "global_005": 61.5385,
+        "conditional_005_cosine_0.70": 61.5385
+      },
+      "flips": {
+        "global_minus_baseline": {
+          "gains": 1,
+          "losses": 2
+        },
+        "conditional_minus_baseline": {
+          "gains": 1,
+          "losses": 2
+        },
+        "conditional_minus_global": {
+          "gains": 0,
+          "losses": 0
+        }
+      }
+    }
+  },
+  "run": {
+    "distinct_batch_forwards": 281,
+    "actual_gpu_rows": 1124,
+    "hardware": {
+      "cuda_available": true,
+      "cuda_runtime_version": "13.0",
+      "gpu_count": 1,
+      "gpus": [
+        {
+          "index": 0,
+          "name": "NVIDIA B200 MIG 2g.45gb",
+          "compute_capability": "10.0",
+          "total_memory_bytes": 47513075712
+        }
+      ]
+    },
+    "execution": "cuda",
+    "finished_at_utc": "2026-12-01T08:40:30.136436+00:00"
+  }
+}

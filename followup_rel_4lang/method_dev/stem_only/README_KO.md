@@ -1,15 +1,15 @@
-# 본문 전용 정렬 v1
+# 본문 전용 정렬 · 실행 안내
 
-원문 질문·보기와 화면 이미지에서 시작해 Qwen3-VL의 A–D 응답을 저장한다. PP-OCRv5 Mobile은 화면을 읽고, 고정 Gemma 3 12B는 질문 본문의 GUI 이름을 추출한다. CPU LaBSE가 OCR 목록의 1위 후보를 고르면, 코드가 검증된 본문 위치에만 치환을 적용한다. 보기는 원문과 동일하다.
+PP-OCRv5 Mobile이 화면을 읽고, Gemma 3 12B가 질문 본문의 GUI 이름을 추출한다. LaBSE가 OCR 목록의 1위 후보를 고르면, 코드가 검증된 본문 위치에만 치환을 적용한다. 보기는 원문과 동일하다. 평가 VLM은 수정된 질문과 스크린샷으로 A–D 답을 생성한다. 전체 방법과 결과는 [최종 보고서](../reports/SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)에 있다.
 
-개발 실험에서 선택한 기존 Gemma 프롬프트, 한 번의 JSON 형식 재시도, OCR 언어별 가중치와 체크섬, LaBSE의 CLS·dense·tanh·L2 정규화, Qwen3-VL의 revision·코드·환경을 [동결 설정](../configs/stem_only_v1.json)에 기록했다. 매칭에는 점수 하한이나 1·2위 점수차 규칙이 없다. 원문 이름이 화면 목록에 이미 있거나, 숫자·식별자가 바뀌거나, 치환 위치가 서로 겹치면 해당 치환을 건너뛴다. 본문 추출과 화면 인식은 독립적으로 수행하며, 별도 text-dependency 라우팅은 없다.
+[기본 설정](../configs/stem_only_v1.json)에 Gemma 프롬프트와 JSON 형식 재시도 1회, OCR 언어별 가중치, LaBSE 풀링·정규화, 추론 환경을 기록했다. **최종 결과를 재현하려면 `--margin 0.10`을 지정한다.** 후보가 둘 이상일 때 LaBSE 1·2위 점수차가 0.10 미만이면 해당 이름을 그대로 둔다. 절대 유사도 하한은 없다. 원문 이름이 이미 화면 목록에 있거나 숫자·식별자가 바뀌거나 치환 위치가 겹쳐도 보류한다. 본문 추출과 화면 인식은 독립적으로 수행한다. 평가의 text dependency는 결과 분석용 주석이다.
 
 ## 실행
 
 저장소 루트에서 실행한다. `.venv`와 `.venv-ocr-gpu`는 설정의 `packages.inference`와 `packages.ocr`에 맞춘 Linux CUDA 환경이다. OCR에는 기존 [Paddle CUDA 요구사항](../requirements-ocr-gpu.txt)과 CUDA 13용 Paddle 3.3.0을 사용한다. Gemma와 Qwen은 분리된 프로세스에서 순차 실행한다. 저장소 이력에서 설정에 고정된 solver commit을 읽을 수 있어야 한다.
 
 ```bash
-PYTHONPATH=01_code/src .venv/bin/python -u -m followup_rel_4lang.method_dev.stem_only.pipeline --input path/to/mcq.jsonl --data-root "$PWD" --out followup_rel_4lang/method_dev/artifacts/stem_only_run
+PYTHONPATH=01_code/src .venv/bin/python -u -m followup_rel_4lang.method_dev.stem_only.pipeline --input path/to/mcq.jsonl --data-root "$PWD" --margin 0.10 --out followup_rel_4lang/method_dev/artifacts/stem_only_run
 ```
 
 입력은 JSONL 또는 JSONL.gz다. `source_language`와 `gui_language`에는 `en`, `fr`, `ja`, `ru`, `th`, `zh`를 쓴다. 화면 경로는 `--data-root` 아래에 둔다. `image_sha256`은 선택 필드이며 지정하면 실제 파일과 대조한다. 정확도를 계산할 때만 `gold_answer`를 제공한다.
@@ -82,7 +82,7 @@ bash 01_code/scripts/run_rel_solver.sh qwen3_vl_4b "$BUNDLE" heldout
 
 한 배치로 GPU smoke를 수행한 뒤 O, T, 현재 편집문 순으로 평가한다. 기본 결과 디렉토리는 `followup_rel_4lang/method_dev/artifacts/qwen3_vl_4b_heldout_b4`다. `heldout_plan.json`에서 입력과 설정을 확인할 수 있고, `heldout_summary.json`은 전체와 텍스트 의존성별 생성 답변 정확도, 문항 단위 부트스트랩 95% 구간, A–D 후보 점수 기반 결과를 기록한다.
 
-### 남은 REL 0.10 편집판 평가
+### REL 0.10 편집판 평가 재현
 
 고정 평가 번들 경로를 `BUNDLE`에 지정하고, 아래 명령 중 한 줄씩 실행한다. 각 실행은 해당 모델의 고정 revision을 개인 HF Hub 캐시에서 확인한다. 빠진 가중치를 받기 전에 남은 디스크 공간을 검사하고, 4쌍의 GPU smoke가 통과하면 평가를 시작한다.
 

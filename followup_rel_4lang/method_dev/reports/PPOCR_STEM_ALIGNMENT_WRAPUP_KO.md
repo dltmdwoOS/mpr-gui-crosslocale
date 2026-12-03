@@ -1,5 +1,7 @@
 # PP-OCRv5 기반 Stem-only Selective Alignment 정리
 
+이 문서는 당시 고정 Qwen3 편집기 E1/M0의 개발 기록이다. 이후 동결한 Gemma 3 12B 추출·LaBSE 정렬의 설정과 평가는 [최종 보고서](SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)에 있다.
+
 앞으로 사용할 방법은 **PP-OCRv5 기반 Stem-only Selective Alignment**로 정리한다. 기존 코드의 `E1/M0 + ppocrv5_cuda`이며 새 추출기나 번역기를 추가한 방법이 아니다. Screenshot의 실제 문자열을 이용해 질문 본문(stem)의 GUI 참조 이름만 맞추고, 관계 문맥과 A–D 선택지는 원문 그대로 유지한다.
 
 158개 main text-dependent REL 문항·EN/ZH/TH/RU의 12개 mismatch 방향, 총 1,895쌍에서 내부 개발 평가를 완료했다. 실행에는 기존 pilot 48행과 사전 제외 1행을 남기되 주 분석에서 뺐다. 학습·fine-tuning은 없고 추론 시 정답·gold span·parallel 질문·GT bbox를 사용하지 않는다. 다만 이 개발 집합을 관찰하면서 prompt와 방법을 선택했으므로 독립적인 최종 검증은 아니다.

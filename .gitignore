@@ -6,6 +6,7 @@ __pycache__/
 # Expanded data, screenshots and GPU outputs stay outside Git.
 /followup_rel_4lang/data/
 /followup_rel_4lang/assets/
+/followup_rel_6lang/assets/images/
 /followup_rel_4lang/sources/
 /followup_rel_4lang/annotation/
 /followup_rel_4lang/bundles/*

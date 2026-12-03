@@ -1,4 +1,6 @@
-# 선택적 정렬 개발 실험: 현재까지의 정리
+# 선택적 정렬 개발 실험 · 2026-11-17
+
+이 문서는 당시 E1/M0 개발 결과를 기록한다. 이후 동결한 Gemma 3 12B 추출·LaBSE 정렬의 설정과 평가는 [최종 보고서](SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)에 있다.
 
 후속 GPU OCR도 전체158문항·1,895쌍에서 완료했다. [최신 결과와 시간 비교](GPU_OCR_FULL_DEV_RESULTS_KO.md): 8B는 EasyOCR CUDA74.14%·72.26분, PP-OCRv5 74.93%·67.07분이며 4B는72.66%·70.04분, 73.09%·65.02분이다. PP−VLM 정확도 CI는두solver모두0을 포함한다. 아래 역사적158문항 표의 OCR는 기존 CPU EasyOCR 결과이며 GPU 결과는 별도 보고서·전체 표에 보존했다.
 

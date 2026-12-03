@@ -1,6 +1,12 @@
-# GCSA / RFA development harness
+# 교차언어 본문 참조 정렬 · 개발 기록
 
-현재 동결한 방식은 **PP-OCRv5 Mobile + Gemma 본문 추출 + LaBSE Top-1 + Qwen3-VL-8B**다. [본문 전용 실행 안내](stem_only/README_KO.md)에서 입력 형식, 고정 설정, 재개 방법을 확인할 수 있다.
+최종 방법은 **Gemma 3 12B 본문 추출 + PP-OCRv5 Mobile + LaBSE Top-1(1·2위 점수차 0.10)**이다. Qwen3-VL-8B로 6차원 전체를 평가했고, REL은 7개 풀이 모델에서 평가했다. T는 Gemma 3 12B로 주석 참조 표현을 번역한 기존 대조군이다.
+
+- [최종 보고서와 재현 정보](reports/SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)
+- [동결 방법 실행과 평가 번들 준비](stem_only/README_KO.md)
+- [6×6 전체 평가](../artifacts/mpr_gui_6x6_margin010_20261201/README_KO.md) · [REL 7개 모델 및 기존 held-out 비교](../artifacts/mpr_gui_rel_margin010_20261201/README_KO.md)
+
+아래는 최종 설정을 선택하기 전의 개발 기록이다. 6언어 held-out 후속 진단과 occurrence 보정 절차는 [개발 실행 안내](heldout_followup/RUNBOOK_KO.md)에 있다.
 
 이전 4언어 개발에서는 **PP-OCRv5 기반 질문 참조 정렬·보기 전체 번역**을 평가했다. 전체 개발 158문항·1,895쌍의 정확도는 8B 78.26%, 4B 73.98%였다. [당시 방법 개발 보고서](reports/FINAL_DEV_REPORT_KO.md) · [RTX 4090 파일럿](reports/PPOCR_EDITOR_MATRIX_4090_PILOT_KO.md)
 
@@ -34,7 +40,7 @@ Qwen3-VL-4B 전체158문항 완료: [전체 개발 결과](reports/QWEN3_VL_4B_T
 
 새 이미지 직접 조건 완료: [완성형 selective rewrite](reports/VISUAL_SELECTIVE_REWRITE_KO.md). Screenshot과 원본 MCQ를 Qwen3-VL에 주고 stem·A–D 전체를 반환하게 했다. Inventory·별도 extractor·edit/occurrence 출력은 없다. Main240쌍은171정답(71.25%)·구조 실패0이며, source annotation 밖 문맥 경고가 형식 정규화 후에도174쌍에 남아 referent-only 방법으로 검증됐다고 볼 수 없다. Main 처리 합12.74분, 전체288쌍 실제 wall19.34분이다. [전체 예측](reports/VISUAL_SELECTIVE_REWRITE_CASES_KO.md)과 원문 prompt·문맥 audit을 보존했다. `bash followup_rel_4lang/method_dev/scripts/run_visual_selective_rewrite.sh --run`은 완료 결과를 재사용한다.
 
-전체 비용 비교: [Inventory·LM·VLM 합산 시간과 정확도](reports/END_TO_END_COST_KO.md). 같은 main240쌍의 기록 구간을 재구성하면 Stem 분리36.97분, Stem 통합39.82분, Hybrid GUI47.33분, Stem+Options 통합50.49분이다. 공통 inventory29.56분을 포함하며, 재사용 비용도 별도 표기했다. 모델 적재·일부 orchestration은 제외하고 VLM 배치 시간은 문항 수로 안분한 값이다. 과거 RTX4090 R/F·Mac Gemma T와 현재 B200 T형을 구분했다. 추가 추론은 없었다.
+[Inventory·LM·VLM 합산 시간과 정확도](reports/END_TO_END_COST_KO.md)는 당시 개발 240쌍의 기록을 재구성한 것이다. Stem 분리 36.97분, Stem 통합 39.82분, Hybrid GUI 47.33분, Stem+Options 통합 50.49분이다. 공통 inventory 29.56분을 포함한다. 모델 적재·일부 실행 준비 시간은 집계에서 제외했고 VLM 배치 시간은 문항 수로 안분했다. 실행 환경별 누적 시간과 재사용 비용을 기록했다.
 
 추가 완료: [Stem+Options referents 통합](reports/SINGLE_PASS_ALL_GUI_KO.md). Stem뿐 아니라 A–D의 referents도 같은 LM 기본 호출1회에서 추출·정렬한다. Main240쌍에서179정답(74.58%)으로 Stem 전용 통합173개보다6개, Hybrid178개보다1개 높지만 CI가 넓다. Main LM 시간은17.87분이며 직전12개 범위 위반 중8개에 편집이 적용됐어도 그 subset의 정답 수는3개로 같았다. `bash followup_rel_4lang/method_dev/scripts/run_single_pass_all.sh --run`으로 완료 결과를 재사용하거나 중단 지점부터 재개한다. [전체288쌍 결과 표](reports/SINGLE_PASS_ALL_CASES_KO.md)와 prompt·비용·실패 추적을 보존했다.
 
