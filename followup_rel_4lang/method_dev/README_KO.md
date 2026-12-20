@@ -2,6 +2,7 @@
 
 최종 방법은 **Gemma 3 12B 본문 추출 + PP-OCRv5 Mobile + LaBSE Top-1(1·2위 점수차 0.10)**이다. Qwen3-VL-8B로 6차원 전체를 평가했고, REL은 7개 풀이 모델에서 평가했다. T는 Gemma 3 12B로 주석 참조 표현을 번역한 기존 대조군이다.
 
+- [Phase B 실행 설계](reports/PHASE_B_PLAN_KO.md) · [결과와 원시 예측 검증](reports/phase_b/README_KO.md)
 - [최종 보고서와 재현 정보](reports/SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)
 - [동결 방법 실행과 평가 번들 준비](stem_only/README_KO.md)
 - [6×6 전체 평가](../artifacts/mpr_gui_6x6_margin010_20261201/README_KO.md) · [REL 7개 모델 및 기존 held-out 비교](../artifacts/mpr_gui_rel_margin010_20261201/README_KO.md)
