@@ -1,0 +1,972 @@
+{
+  "main": {
+    "all": {
+      "n": 948,
+      "positive": 948,
+      "hits": 924,
+      "needed": 948,
+      "recall": 97.47,
+      "all_found": 924,
+      "extra": 27,
+      "nonempty": 934
+    },
+    "common4": {
+      "n": 632,
+      "positive": 632,
+      "hits": 614,
+      "needed": 632,
+      "recall": 97.15,
+      "all_found": 614,
+      "extra": 23,
+      "nonempty": 624
+    },
+    "quoted": {
+      "n": 929,
+      "positive": 929,
+      "hits": 912,
+      "needed": 929,
+      "recall": 98.17,
+      "all_found": 912,
+      "extra": 22,
+      "nonempty": 921
+    },
+    "not_all_quoted": {
+      "n": 19,
+      "positive": 19,
+      "hits": 12,
+      "needed": 19,
+      "recall": 63.16,
+      "all_found": 12,
+      "extra": 5,
+      "nonempty": 13
+    },
+    "single": {
+      "n": 948,
+      "positive": 948,
+      "hits": 924,
+      "needed": 948,
+      "recall": 97.47,
+      "all_found": 924,
+      "extra": 27,
+      "nonempty": 934
+    },
+    "en": {
+      "n": 158,
+      "positive": 158,
+      "hits": 156,
+      "needed": 158,
+      "recall": 98.73,
+      "all_found": 156,
+      "extra": 2,
+      "nonempty": 156
+    },
+    "fr": {
+      "n": 158,
+      "positive": 158,
+      "hits": 153,
+      "needed": 158,
+      "recall": 96.84,
+      "all_found": 153,
+      "extra": 6,
+      "nonempty": 157
+    },
+    "ja": {
+      "n": 158,
+      "positive": 158,
+      "hits": 151,
+      "needed": 158,
+      "recall": 95.57,
+      "all_found": 151,
+      "extra": 10,
+      "nonempty": 154
+    },
+    "ru": {
+      "n": 158,
+      "positive": 158,
+      "hits": 157,
+      "needed": 158,
+      "recall": 99.37,
+      "all_found": 157,
+      "extra": 3,
+      "nonempty": 158
+    },
+    "th": {
+      "n": 158,
+      "positive": 158,
+      "hits": 154,
+      "needed": 158,
+      "recall": 97.47,
+      "all_found": 154,
+      "extra": 2,
+      "nonempty": 154
+    },
+    "zh": {
+      "n": 158,
+      "positive": 158,
+      "hits": 153,
+      "needed": 158,
+      "recall": 96.84,
+      "all_found": 153,
+      "extra": 4,
+      "nonempty": 155
+    },
+    "all_quote_False": {
+      "hits": 12,
+      "needed": 19,
+      "recall": 63.16
+    },
+    "all_quote_True": {
+      "hits": 912,
+      "needed": 929,
+      "recall": 98.17
+    },
+    "common4_quote_False": {
+      "hits": 6,
+      "needed": 10,
+      "recall": 60.0
+    },
+    "common4_quote_True": {
+      "hits": 608,
+      "needed": 622,
+      "recall": 97.75
+    }
+  },
+  "heldout": {
+    "all": {
+      "n": 1245,
+      "positive": 1071,
+      "hits": 1436,
+      "needed": 1542,
+      "recall": 93.13,
+      "all_found": 979,
+      "extra": 156,
+      "nonempty": 1140
+    },
+    "common4": {
+      "n": 829,
+      "positive": 713,
+      "hits": 954,
+      "needed": 1026,
+      "recall": 92.98,
+      "all_found": 650,
+      "extra": 109,
+      "nonempty": 764
+    },
+    "quoted": {
+      "n": 1014,
+      "positive": 1014,
+      "hits": 1391,
+      "needed": 1458,
+      "recall": 95.4,
+      "all_found": 949,
+      "extra": 56,
+      "nonempty": 1010
+    },
+    "not_all_quoted": {
+      "n": 57,
+      "positive": 57,
+      "hits": 45,
+      "needed": 84,
+      "recall": 53.57,
+      "all_found": 30,
+      "extra": 11,
+      "nonempty": 48
+    },
+    "single": {
+      "n": 612,
+      "positive": 612,
+      "hits": 584,
+      "needed": 612,
+      "recall": 95.42,
+      "all_found": 584,
+      "extra": 50,
+      "nonempty": 605
+    },
+    "multiple": {
+      "n": 459,
+      "positive": 459,
+      "hits": 852,
+      "needed": 930,
+      "recall": 91.61,
+      "all_found": 395,
+      "extra": 17,
+      "nonempty": 453
+    },
+    "no_proxy": {
+      "n": 174,
+      "positive": 0,
+      "hits": 0,
+      "needed": 0,
+      "recall": null,
+      "all_found": 0,
+      "extra": 89,
+      "nonempty": 82
+    },
+    "en": {
+      "n": 208,
+      "positive": 179,
+      "hits": 244,
+      "needed": 258,
+      "recall": 94.57,
+      "all_found": 167,
+      "extra": 23,
+      "nonempty": 191
+    },
+    "fr": {
+      "n": 208,
+      "positive": 179,
+      "hits": 240,
+      "needed": 258,
+      "recall": 93.02,
+      "all_found": 163,
+      "extra": 26,
+      "nonempty": 193
+    },
+    "ja": {
+      "n": 205,
+      "positive": 176,
+      "hits": 230,
+      "needed": 252,
+      "recall": 91.27,
+      "all_found": 156,
+      "extra": 30,
+      "nonempty": 185
+    },
+    "ru": {
+      "n": 208,
+      "positive": 179,
+      "hits": 242,
+      "needed": 258,
+      "recall": 93.8,
+      "all_found": 166,
+      "extra": 27,
+      "nonempty": 196
+    },
+    "th": {
+      "n": 208,
+      "positive": 179,
+      "hits": 238,
+      "needed": 258,
+      "recall": 92.25,
+      "all_found": 162,
+      "extra": 24,
+      "nonempty": 185
+    },
+    "zh": {
+      "n": 208,
+      "positive": 179,
+      "hits": 242,
+      "needed": 258,
+      "recall": 93.8,
+      "all_found": 165,
+      "extra": 26,
+      "nonempty": 190
+    },
+    "all_quote_False": {
+      "hits": 37,
+      "needed": 76,
+      "recall": 48.68
+    },
+    "all_quote_True": {
+      "hits": 1399,
+      "needed": 1466,
+      "recall": 95.43
+    },
+    "common4_quote_False": {
+      "hits": 19,
+      "needed": 42,
+      "recall": 45.24
+    },
+    "common4_quote_True": {
+      "hits": 935,
+      "needed": 984,
+      "recall": 95.02
+    }
+  },
+  "MPR": {
+    "all": {
+      "n": 2193,
+      "positive": 2019,
+      "hits": 2360,
+      "needed": 2490,
+      "recall": 94.78,
+      "all_found": 1903,
+      "extra": 183,
+      "nonempty": 2074
+    },
+    "common4": {
+      "n": 1461,
+      "positive": 1345,
+      "hits": 1568,
+      "needed": 1658,
+      "recall": 94.57,
+      "all_found": 1264,
+      "extra": 132,
+      "nonempty": 1388
+    },
+    "quoted": {
+      "n": 1943,
+      "positive": 1943,
+      "hits": 2303,
+      "needed": 2387,
+      "recall": 96.48,
+      "all_found": 1861,
+      "extra": 78,
+      "nonempty": 1931
+    },
+    "not_all_quoted": {
+      "n": 76,
+      "positive": 76,
+      "hits": 57,
+      "needed": 103,
+      "recall": 55.34,
+      "all_found": 42,
+      "extra": 16,
+      "nonempty": 61
+    },
+    "single": {
+      "n": 1560,
+      "positive": 1560,
+      "hits": 1508,
+      "needed": 1560,
+      "recall": 96.67,
+      "all_found": 1508,
+      "extra": 77,
+      "nonempty": 1539
+    },
+    "multiple": {
+      "n": 459,
+      "positive": 459,
+      "hits": 852,
+      "needed": 930,
+      "recall": 91.61,
+      "all_found": 395,
+      "extra": 17,
+      "nonempty": 453
+    },
+    "no_proxy": {
+      "n": 174,
+      "positive": 0,
+      "hits": 0,
+      "needed": 0,
+      "recall": null,
+      "all_found": 0,
+      "extra": 89,
+      "nonempty": 82
+    },
+    "en": {
+      "n": 366,
+      "positive": 337,
+      "hits": 400,
+      "needed": 416,
+      "recall": 96.15,
+      "all_found": 323,
+      "extra": 25,
+      "nonempty": 347
+    },
+    "fr": {
+      "n": 366,
+      "positive": 337,
+      "hits": 393,
+      "needed": 416,
+      "recall": 94.47,
+      "all_found": 316,
+      "extra": 32,
+      "nonempty": 350
+    },
+    "ja": {
+      "n": 363,
+      "positive": 334,
+      "hits": 381,
+      "needed": 410,
+      "recall": 92.93,
+      "all_found": 307,
+      "extra": 40,
+      "nonempty": 339
+    },
+    "ru": {
+      "n": 366,
+      "positive": 337,
+      "hits": 399,
+      "needed": 416,
+      "recall": 95.91,
+      "all_found": 323,
+      "extra": 30,
+      "nonempty": 354
+    },
+    "th": {
+      "n": 366,
+      "positive": 337,
+      "hits": 392,
+      "needed": 416,
+      "recall": 94.23,
+      "all_found": 316,
+      "extra": 26,
+      "nonempty": 339
+    },
+    "zh": {
+      "n": 366,
+      "positive": 337,
+      "hits": 395,
+      "needed": 416,
+      "recall": 94.95,
+      "all_found": 318,
+      "extra": 30,
+      "nonempty": 345
+    },
+    "all_quote_False": {
+      "hits": 49,
+      "needed": 95,
+      "recall": 51.58
+    },
+    "all_quote_True": {
+      "hits": 2311,
+      "needed": 2395,
+      "recall": 96.49
+    },
+    "common4_quote_False": {
+      "hits": 25,
+      "needed": 52,
+      "recall": 48.08
+    },
+    "common4_quote_True": {
+      "hits": 1543,
+      "needed": 1606,
+      "recall": 96.08
+    }
+  },
+  "UGIF": {
+    "all": {
+      "n": 2664,
+      "positive": 2664,
+      "hits": 2933,
+      "needed": 3266,
+      "recall": 89.8,
+      "all_found": 2359,
+      "extra": 445,
+      "nonempty": 2578
+    },
+    "common4": {
+      "n": 2132,
+      "positive": 2132,
+      "hits": 2381,
+      "needed": 2614,
+      "recall": 91.09,
+      "all_found": 1918,
+      "extra": 354,
+      "nonempty": 2086
+    },
+    "quoted": {
+      "n": 1332,
+      "positive": 1332,
+      "hits": 1611,
+      "needed": 1633,
+      "recall": 98.65,
+      "all_found": 1311,
+      "extra": 13,
+      "nonempty": 1322
+    },
+    "not_all_quoted": {
+      "n": 1332,
+      "positive": 1332,
+      "hits": 1322,
+      "needed": 1633,
+      "recall": 80.96,
+      "all_found": 1048,
+      "extra": 432,
+      "nonempty": 1256
+    },
+    "single": {
+      "n": 2062,
+      "positive": 2062,
+      "hits": 1855,
+      "needed": 2062,
+      "recall": 89.96,
+      "all_found": 1855,
+      "extra": 257,
+      "nonempty": 1983
+    },
+    "multiple": {
+      "n": 602,
+      "positive": 602,
+      "hits": 1078,
+      "needed": 1204,
+      "recall": 89.53,
+      "all_found": 504,
+      "extra": 188,
+      "nonempty": 595
+    },
+    "fr": {
+      "n": 518,
+      "positive": 518,
+      "hits": 576,
+      "needed": 632,
+      "recall": 91.14,
+      "all_found": 467,
+      "extra": 66,
+      "nonempty": 508
+    },
+    "ja": {
+      "n": 538,
+      "positive": 538,
+      "hits": 555,
+      "needed": 662,
+      "recall": 83.84,
+      "all_found": 436,
+      "extra": 183,
+      "nonempty": 512
+    },
+    "ru": {
+      "n": 532,
+      "positive": 532,
+      "hits": 609,
+      "needed": 652,
+      "recall": 93.4,
+      "all_found": 496,
+      "extra": 60,
+      "nonempty": 526
+    },
+    "th": {
+      "n": 532,
+      "positive": 532,
+      "hits": 552,
+      "needed": 652,
+      "recall": 84.66,
+      "all_found": 441,
+      "extra": 91,
+      "nonempty": 492
+    },
+    "zh": {
+      "n": 544,
+      "positive": 544,
+      "hits": 641,
+      "needed": 668,
+      "recall": 95.96,
+      "all_found": 519,
+      "extra": 45,
+      "nonempty": 540
+    },
+    "all_quote_False": {
+      "hits": 1322,
+      "needed": 1633,
+      "recall": 80.96
+    },
+    "all_quote_True": {
+      "hits": 1611,
+      "needed": 1633,
+      "recall": 98.65
+    },
+    "common4_quote_False": {
+      "hits": 1094,
+      "needed": 1307,
+      "recall": 83.7
+    },
+    "common4_quote_True": {
+      "hits": 1287,
+      "needed": 1307,
+      "recall": 98.47
+    }
+  },
+  "gui": {
+    "all": {
+      "n": 240,
+      "positive": 132,
+      "hits": 36,
+      "needed": 189,
+      "recall": 19.05,
+      "all_found": 25,
+      "extra": 26,
+      "nonempty": 50
+    },
+    "common4": {
+      "n": 192,
+      "positive": 104,
+      "hits": 28,
+      "needed": 147,
+      "recall": 19.05,
+      "all_found": 19,
+      "extra": 20,
+      "nonempty": 38
+    },
+    "quoted": {
+      "n": 5,
+      "positive": 5,
+      "hits": 6,
+      "needed": 6,
+      "recall": 100.0,
+      "all_found": 5,
+      "extra": 0,
+      "nonempty": 5
+    },
+    "not_all_quoted": {
+      "n": 127,
+      "positive": 127,
+      "hits": 30,
+      "needed": 183,
+      "recall": 16.39,
+      "all_found": 20,
+      "extra": 11,
+      "nonempty": 32
+    },
+    "single": {
+      "n": 94,
+      "positive": 94,
+      "hits": 21,
+      "needed": 94,
+      "recall": 22.34,
+      "all_found": 21,
+      "extra": 11,
+      "nonempty": 28
+    },
+    "multiple": {
+      "n": 38,
+      "positive": 38,
+      "hits": 15,
+      "needed": 95,
+      "recall": 15.79,
+      "all_found": 4,
+      "extra": 0,
+      "nonempty": 9
+    },
+    "no_proxy": {
+      "n": 108,
+      "positive": 0,
+      "hits": 0,
+      "needed": 0,
+      "recall": null,
+      "all_found": 0,
+      "extra": 15,
+      "nonempty": 13
+    },
+    "en": {
+      "n": 48,
+      "positive": 28,
+      "hits": 8,
+      "needed": 42,
+      "recall": 19.05,
+      "all_found": 6,
+      "extra": 6,
+      "nonempty": 12
+    },
+    "fr": {
+      "n": 48,
+      "positive": 27,
+      "hits": 12,
+      "needed": 40,
+      "recall": 30.0,
+      "all_found": 8,
+      "extra": 5,
+      "nonempty": 14
+    },
+    "ja": {
+      "n": 48,
+      "positive": 30,
+      "hits": 4,
+      "needed": 42,
+      "recall": 9.52,
+      "all_found": 2,
+      "extra": 7,
+      "nonempty": 7
+    },
+    "ru": {
+      "n": 48,
+      "positive": 17,
+      "hits": 11,
+      "needed": 20,
+      "recall": 55.0,
+      "all_found": 9,
+      "extra": 8,
+      "nonempty": 16
+    },
+    "zh": {
+      "n": 48,
+      "positive": 30,
+      "hits": 1,
+      "needed": 45,
+      "recall": 2.22,
+      "all_found": 0,
+      "extra": 0,
+      "nonempty": 1
+    },
+    "Arithmetic": {
+      "n": 90,
+      "positive": 54,
+      "hits": 15,
+      "needed": 110,
+      "recall": 13.64,
+      "all_found": 5,
+      "extra": 4,
+      "nonempty": 11
+    },
+    "Comparison": {
+      "n": 30,
+      "positive": 7,
+      "hits": 1,
+      "needed": 7,
+      "recall": 14.29,
+      "all_found": 1,
+      "extra": 5,
+      "nonempty": 5
+    },
+    "Retrieval": {
+      "n": 120,
+      "positive": 71,
+      "hits": 20,
+      "needed": 72,
+      "recall": 27.78,
+      "all_found": 19,
+      "extra": 17,
+      "nonempty": 34
+    },
+    "all_quote_False": {
+      "hits": 29,
+      "needed": 182,
+      "recall": 15.93
+    },
+    "all_quote_True": {
+      "hits": 7,
+      "needed": 7,
+      "recall": 100.0
+    },
+    "common4_quote_False": {
+      "hits": 21,
+      "needed": 140,
+      "recall": 15.0
+    },
+    "common4_quote_True": {
+      "hits": 7,
+      "needed": 7,
+      "recall": 100.0
+    },
+    "parse_failed": 0,
+    "retries": 0,
+    "seconds": 96.23665553343017,
+    "all_five_proxy": {
+      "n": 80,
+      "positive": 80,
+      "hits": 33,
+      "needed": 102,
+      "recall": 32.35,
+      "all_found": 22,
+      "extra": 7,
+      "nonempty": 32
+    },
+    "outputs": {
+      "count": 62,
+      "digits": 5,
+      "no_letters": 1
+    },
+    "failure": {
+      "empty": 139,
+      "boundary": 4,
+      "other": 10
+    }
+  },
+  "chart": {
+    "all": {
+      "n": 240,
+      "positive": 132,
+      "hits": 106,
+      "needed": 189,
+      "recall": 56.08,
+      "all_found": 61,
+      "extra": 250,
+      "nonempty": 218
+    },
+    "common4": {
+      "n": 192,
+      "positive": 104,
+      "hits": 83,
+      "needed": 147,
+      "recall": 56.46,
+      "all_found": 49,
+      "extra": 200,
+      "nonempty": 172
+    },
+    "quoted": {
+      "n": 5,
+      "positive": 5,
+      "hits": 6,
+      "needed": 6,
+      "recall": 100.0,
+      "all_found": 5,
+      "extra": 1,
+      "nonempty": 5
+    },
+    "not_all_quoted": {
+      "n": 127,
+      "positive": 127,
+      "hits": 100,
+      "needed": 183,
+      "recall": 54.64,
+      "all_found": 56,
+      "extra": 110,
+      "nonempty": 118
+    },
+    "single": {
+      "n": 94,
+      "positive": 94,
+      "hits": 46,
+      "needed": 94,
+      "recall": 48.94,
+      "all_found": 46,
+      "extra": 96,
+      "nonempty": 87
+    },
+    "multiple": {
+      "n": 38,
+      "positive": 38,
+      "hits": 60,
+      "needed": 95,
+      "recall": 63.16,
+      "all_found": 15,
+      "extra": 15,
+      "nonempty": 36
+    },
+    "no_proxy": {
+      "n": 108,
+      "positive": 0,
+      "hits": 0,
+      "needed": 0,
+      "recall": null,
+      "all_found": 0,
+      "extra": 139,
+      "nonempty": 95
+    },
+    "en": {
+      "n": 48,
+      "positive": 28,
+      "hits": 23,
+      "needed": 42,
+      "recall": 54.76,
+      "all_found": 12,
+      "extra": 50,
+      "nonempty": 46
+    },
+    "fr": {
+      "n": 48,
+      "positive": 27,
+      "hits": 29,
+      "needed": 40,
+      "recall": 72.5,
+      "all_found": 17,
+      "extra": 40,
+      "nonempty": 44
+    },
+    "ja": {
+      "n": 48,
+      "positive": 30,
+      "hits": 24,
+      "needed": 42,
+      "recall": 57.14,
+      "all_found": 13,
+      "extra": 48,
+      "nonempty": 41
+    },
+    "ru": {
+      "n": 48,
+      "positive": 17,
+      "hits": 13,
+      "needed": 20,
+      "recall": 65.0,
+      "all_found": 11,
+      "extra": 58,
+      "nonempty": 44
+    },
+    "zh": {
+      "n": 48,
+      "positive": 30,
+      "hits": 17,
+      "needed": 45,
+      "recall": 37.78,
+      "all_found": 8,
+      "extra": 54,
+      "nonempty": 43
+    },
+    "Arithmetic": {
+      "n": 90,
+      "positive": 54,
+      "hits": 64,
+      "needed": 110,
+      "recall": 58.18,
+      "all_found": 20,
+      "extra": 86,
+      "nonempty": 79
+    },
+    "Comparison": {
+      "n": 30,
+      "positive": 7,
+      "hits": 4,
+      "needed": 7,
+      "recall": 57.14,
+      "all_found": 4,
+      "extra": 24,
+      "nonempty": 25
+    },
+    "Retrieval": {
+      "n": 120,
+      "positive": 71,
+      "hits": 38,
+      "needed": 72,
+      "recall": 52.78,
+      "all_found": 37,
+      "extra": 140,
+      "nonempty": 114
+    },
+    "all_quote_False": {
+      "hits": 99,
+      "needed": 182,
+      "recall": 54.4
+    },
+    "all_quote_True": {
+      "hits": 7,
+      "needed": 7,
+      "recall": 100.0
+    },
+    "common4_quote_False": {
+      "hits": 76,
+      "needed": 140,
+      "recall": 54.29
+    },
+    "common4_quote_True": {
+      "hits": 7,
+      "needed": 7,
+      "recall": 100.0
+    },
+    "parse_failed": 0,
+    "retries": 0,
+    "seconds": 165.75288986437954,
+    "all_five_proxy": {
+      "n": 80,
+      "positive": 80,
+      "hits": 52,
+      "needed": 102,
+      "recall": 50.98,
+      "all_found": 36,
+      "extra": 62,
+      "nonempty": 73
+    },
+    "outputs": {
+      "count": 356,
+      "digits": 74,
+      "no_letters": 43
+    },
+    "failure": {
+      "boundary": 41,
+      "empty": 11,
+      "other": 31
+    }
+  },
+  "paired": {
+    "total": 189,
+    "chart_only": 71,
+    "neither": 82,
+    "both": 35,
+    "gui_only": 1,
+    "items": 31,
+    "ci_pp": [
+      25.714285714285715,
+      47.95918367346939
+    ]
+  }
+}
