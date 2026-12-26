@@ -1,0 +1,3076 @@
+{
+  "qwen3_vl_8b": {
+    "other_family": {
+      "n_items": 208,
+      "n_pairs": 6200,
+      "correct": [
+        4555,
+        4578,
+        4388
+      ],
+      "effects_pp": {
+        "V1-control": [
+          3.065,
+          1.881,
+          4.321
+        ],
+        "control-O": [
+          -2.694,
+          -3.547,
+          -1.918
+        ],
+        "V1-O": [
+          0.371,
+          -0.58,
+          1.287
+        ]
+      },
+      "same_positions": {
+        "n_items": 119,
+        "n_pairs": 418,
+        "correct": [
+          338,
+          339,
+          250
+        ],
+        "effects_pp": {
+          "V1-control": [
+            21.292,
+            14.355,
+            28.505
+          ]
+        }
+      },
+      "differing_text": {
+        "n_items": 184,
+        "n_pairs": 4096,
+        "correct": [
+          3081,
+          3105,
+          2913
+        ],
+        "effects_pp": {
+          "V1-control": [
+            4.688,
+            2.866,
+            6.531
+          ]
+        }
+      },
+      "shared_labels": 27,
+      "real_labels": 5045,
+      "counts": {
+        "v1_edits": 3933,
+        "control_edits": 908,
+        "wins": 342,
+        "losses": 152,
+        "v1_wins": 187,
+        "v1_losses": 164
+      }
+    },
+    "same_family": {
+      "n_items": 208,
+      "n_pairs": 6200,
+      "correct": [
+        4555,
+        4578,
+        4457
+      ],
+      "effects_pp": {
+        "V1-control": [
+          1.952,
+          0.858,
+          3.014
+        ],
+        "control-O": [
+          -1.581,
+          -2.448,
+          -0.695
+        ],
+        "V1-O": [
+          0.371,
+          -0.58,
+          1.287
+        ]
+      },
+      "same_positions": {
+        "n_items": 134,
+        "n_pairs": 1068,
+        "correct": [
+          808,
+          828,
+          767
+        ],
+        "effects_pp": {
+          "V1-control": [
+            5.712,
+            3.533,
+            8.369
+          ]
+        }
+      },
+      "differing_text": {
+        "n_items": 177,
+        "n_pairs": 3549,
+        "correct": [
+          2629,
+          2635,
+          2515
+        ],
+        "effects_pp": {
+          "V1-control": [
+            3.381,
+            1.528,
+            5.176
+          ]
+        }
+      },
+      "shared_labels": 1034,
+      "real_labels": 5045,
+      "counts": {
+        "v1_edits": 3933,
+        "control_edits": 1846,
+        "wins": 277,
+        "losses": 156,
+        "v1_wins": 187,
+        "v1_losses": 164
+      }
+    }
+  },
+  "internvl35_4b": {
+    "other_family": {
+      "n_items": 208,
+      "n_pairs": 6200,
+      "correct": [
+        4137,
+        4190,
+        3989
+      ],
+      "effects_pp": {
+        "V1-control": [
+          3.242,
+          2.081,
+          4.419
+        ],
+        "control-O": [
+          -2.387,
+          -3.234,
+          -1.579
+        ],
+        "V1-O": [
+          0.855,
+          -0.065,
+          1.773
+        ]
+      },
+      "same_positions": {
+        "n_items": 119,
+        "n_pairs": 418,
+        "correct": [
+          289,
+          291,
+          212
+        ],
+        "effects_pp": {
+          "V1-control": [
+            18.9,
+            12.009,
+            26.18
+          ]
+        }
+      },
+      "differing_text": {
+        "n_items": 184,
+        "n_pairs": 4096,
+        "correct": [
+          2763,
+          2820,
+          2615
+        ],
+        "effects_pp": {
+          "V1-control": [
+            5.005,
+            3.293,
+            6.747
+          ]
+        }
+      },
+      "shared_labels": 27,
+      "real_labels": 5045,
+      "counts": {
+        "v1_edits": 3933,
+        "control_edits": 908,
+        "wins": 392,
+        "losses": 191,
+        "v1_wins": 235,
+        "v1_losses": 182
+      }
+    },
+    "same_family": {
+      "n_items": 208,
+      "n_pairs": 6200,
+      "correct": [
+        4137,
+        4190,
+        4005
+      ],
+      "effects_pp": {
+        "V1-control": [
+          2.984,
+          2.016,
+          4.023
+        ],
+        "control-O": [
+          -2.129,
+          -3.021,
+          -1.318
+        ],
+        "V1-O": [
+          0.855,
+          -0.065,
+          1.773
+        ]
+      },
+      "same_positions": {
+        "n_items": 134,
+        "n_pairs": 1068,
+        "correct": [
+          687,
+          691,
+          619
+        ],
+        "effects_pp": {
+          "V1-control": [
+            6.742,
+            4.126,
+            9.747
+          ]
+        }
+      },
+      "differing_text": {
+        "n_items": 177,
+        "n_pairs": 3549,
+        "correct": [
+          2379,
+          2440,
+          2254
+        ],
+        "effects_pp": {
+          "V1-control": [
+            5.241,
+            3.565,
+            6.959
+          ]
+        }
+      },
+      "shared_labels": 1034,
+      "real_labels": 5045,
+      "counts": {
+        "v1_edits": 3933,
+        "control_edits": 1846,
+        "wins": 337,
+        "losses": 152,
+        "v1_wins": 235,
+        "v1_losses": 182
+      }
+    }
+  },
+  "spatial": {
+    "strict": {
+      "zoom_missing": [],
+      "zoom_known_hits": 578,
+      "all": {
+        "n": 1029,
+        "clusters": 754,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 515,
+            "acc": 50.049,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 378
+          },
+          "matched": {
+            "correct": 547,
+            "acc": 53.158,
+            "wins": 168,
+            "losses": 136,
+            "pp_ci": [
+              3.11,
+              -0.386,
+              6.634
+            ],
+            "invalid": 345
+          },
+          "proposed": {
+            "correct": 496,
+            "acc": 48.202,
+            "wins": 19,
+            "losses": 38,
+            "pp_ci": [
+              -1.846,
+              -3.33,
+              -0.479
+            ],
+            "invalid": 382
+          },
+          "quoted": {
+            "correct": 511,
+            "acc": 49.66,
+            "wins": 18,
+            "losses": 22,
+            "pp_ci": [
+              -0.389,
+              -1.595,
+              0.785
+            ],
+            "invalid": 376
+          },
+          "translation": {
+            "correct": 501,
+            "acc": 48.688,
+            "wins": 42,
+            "losses": 56,
+            "pp_ci": [
+              -1.361,
+              -3.198,
+              0.4
+            ],
+            "invalid": 397
+          },
+          "ocr": {
+            "correct": 226,
+            "acc": 21.963,
+            "wins": 14,
+            "losses": 303,
+            "pp_ci": [
+              -28.086,
+              -31.041,
+              -25.213
+            ],
+            "invalid": 748
+          },
+          "full_gui": {
+            "correct": 536,
+            "acc": 52.089,
+            "wins": 156,
+            "losses": 135,
+            "pp_ci": [
+              2.041,
+              -1.475,
+              5.55
+            ],
+            "invalid": 340
+          },
+          "translate_test_en": {
+            "correct": 620,
+            "acc": 60.253,
+            "wins": 132,
+            "losses": 27,
+            "pp_ci": [
+              10.204,
+              7.677,
+              12.682
+            ],
+            "invalid": 224
+          },
+          "zoomclick": {
+            "correct": 578,
+            "acc": 56.171,
+            "wins": 97,
+            "losses": 34,
+            "pp_ci": [
+              6.122,
+              3.916,
+              8.326
+            ]
+          }
+        }
+      },
+      "vs_proposed": {
+        "n": 1029,
+        "clusters": 754,
+        "baseline": "proposed",
+        "arms": {
+          "original": {
+            "correct": 515,
+            "acc": 50.049,
+            "wins": 38,
+            "losses": 19,
+            "pp_ci": [
+              1.846,
+              0.479,
+              3.33
+            ]
+          },
+          "matched": {
+            "correct": 547,
+            "acc": 53.158,
+            "wins": 181,
+            "losses": 130,
+            "pp_ci": [
+              4.956,
+              1.431,
+              8.484
+            ]
+          },
+          "proposed": {
+            "correct": 496,
+            "acc": 48.202,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "quoted": {
+            "correct": 511,
+            "acc": 49.66,
+            "wins": 19,
+            "losses": 4,
+            "pp_ci": [
+              1.458,
+              0.584,
+              2.411
+            ]
+          },
+          "translation": {
+            "correct": 501,
+            "acc": 48.688,
+            "wins": 52,
+            "losses": 47,
+            "pp_ci": [
+              0.486,
+              -1.365,
+              2.367
+            ]
+          },
+          "ocr": {
+            "correct": 226,
+            "acc": 21.963,
+            "wins": 28,
+            "losses": 298,
+            "pp_ci": [
+              -26.239,
+              -29.361,
+              -23.197
+            ]
+          },
+          "full_gui": {
+            "correct": 536,
+            "acc": 52.089,
+            "wins": 173,
+            "losses": 133,
+            "pp_ci": [
+              3.887,
+              0.282,
+              7.458
+            ]
+          },
+          "translate_test_en": {
+            "correct": 620,
+            "acc": 60.253,
+            "wins": 165,
+            "losses": 41,
+            "pp_ci": [
+              12.051,
+              9.275,
+              14.871
+            ]
+          },
+          "zoomclick": {
+            "correct": 578,
+            "acc": 56.171,
+            "wins": 132,
+            "losses": 50,
+            "pp_ci": [
+              7.969,
+              5.449,
+              10.553
+            ]
+          }
+        }
+      },
+      "en": {
+        "n": 517,
+        "clusters": 370,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 248,
+            "acc": 47.969,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 214
+          },
+          "matched": {
+            "correct": 357,
+            "acc": 69.052,
+            "wins": 131,
+            "losses": 22,
+            "pp_ci": [
+              21.083,
+              16.667,
+              25.605
+            ],
+            "invalid": 63
+          },
+          "proposed": {
+            "correct": 238,
+            "acc": 46.035,
+            "wins": 3,
+            "losses": 13,
+            "pp_ci": [
+              -1.934,
+              -3.502,
+              -0.551
+            ],
+            "invalid": 216
+          },
+          "quoted": {
+            "correct": 244,
+            "acc": 47.195,
+            "wins": 3,
+            "losses": 7,
+            "pp_ci": [
+              -0.774,
+              -1.988,
+              0.387
+            ],
+            "invalid": 213
+          },
+          "translation": {
+            "correct": 240,
+            "acc": 46.422,
+            "wins": 14,
+            "losses": 22,
+            "pp_ci": [
+              -1.547,
+              -3.839,
+              0.755
+            ],
+            "invalid": 215
+          },
+          "ocr": {
+            "correct": 111,
+            "acc": 21.47,
+            "wins": 6,
+            "losses": 143,
+            "pp_ci": [
+              -26.499,
+              -30.577,
+              -22.388
+            ],
+            "invalid": 392
+          },
+          "full_gui": {
+            "correct": 353,
+            "acc": 68.279,
+            "wins": 132,
+            "losses": 27,
+            "pp_ci": [
+              20.309,
+              15.697,
+              25.049
+            ],
+            "invalid": 60
+          },
+          "translate_test_en": {
+            "correct": 353,
+            "acc": 68.279,
+            "wins": 132,
+            "losses": 27,
+            "pp_ci": [
+              20.309,
+              15.697,
+              25.049
+            ],
+            "invalid": 60
+          },
+          "zoomclick": {
+            "correct": 289,
+            "acc": 55.899,
+            "wins": 55,
+            "losses": 14,
+            "pp_ci": [
+              7.93,
+              4.762,
+              11.173
+            ]
+          }
+        }
+      },
+      "zh": {
+        "n": 512,
+        "clusters": 384,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 267,
+            "acc": 52.148,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 164
+          },
+          "matched": {
+            "correct": 190,
+            "acc": 37.109,
+            "wins": 37,
+            "losses": 114,
+            "pp_ci": [
+              -15.039,
+              -19.574,
+              -10.476
+            ],
+            "invalid": 282
+          },
+          "proposed": {
+            "correct": 258,
+            "acc": 50.391,
+            "wins": 16,
+            "losses": 25,
+            "pp_ci": [
+              -1.758,
+              -4.211,
+              0.607
+            ],
+            "invalid": 166
+          },
+          "quoted": {
+            "correct": 267,
+            "acc": 52.148,
+            "wins": 15,
+            "losses": 15,
+            "pp_ci": [
+              0.0,
+              -2.161,
+              2.072
+            ],
+            "invalid": 163
+          },
+          "translation": {
+            "correct": 261,
+            "acc": 50.977,
+            "wins": 28,
+            "losses": 34,
+            "pp_ci": [
+              -1.172,
+              -4.097,
+              1.705
+            ],
+            "invalid": 182
+          },
+          "ocr": {
+            "correct": 115,
+            "acc": 22.461,
+            "wins": 8,
+            "losses": 160,
+            "pp_ci": [
+              -29.688,
+              -33.915,
+              -25.455
+            ],
+            "invalid": 356
+          },
+          "full_gui": {
+            "correct": 183,
+            "acc": 35.742,
+            "wins": 24,
+            "losses": 108,
+            "pp_ci": [
+              -16.406,
+              -20.623,
+              -12.257
+            ],
+            "invalid": 280
+          },
+          "translate_test_en": {
+            "correct": 267,
+            "acc": 52.148,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 164
+          },
+          "zoomclick": {
+            "correct": 289,
+            "acc": 56.445,
+            "wins": 42,
+            "losses": 20,
+            "pp_ci": [
+              4.297,
+              1.291,
+              7.341
+            ]
+          }
+        }
+      },
+      "edited": {
+        "n": 340,
+        "clusters": 300,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 171,
+            "acc": 50.294,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 134
+          },
+          "matched": {
+            "correct": 163,
+            "acc": 47.941,
+            "wins": 46,
+            "losses": 54,
+            "pp_ci": [
+              -2.353,
+              -8.14,
+              3.294
+            ],
+            "invalid": 145
+          },
+          "proposed": {
+            "correct": 152,
+            "acc": 44.706,
+            "wins": 19,
+            "losses": 38,
+            "pp_ci": [
+              -5.588,
+              -9.91,
+              -1.404
+            ],
+            "invalid": 138
+          },
+          "quoted": {
+            "correct": 167,
+            "acc": 49.118,
+            "wins": 17,
+            "losses": 21,
+            "pp_ci": [
+              -1.176,
+              -4.734,
+              2.339
+            ],
+            "invalid": 131
+          },
+          "translation": {
+            "correct": 158,
+            "acc": 46.471,
+            "wins": 18,
+            "losses": 31,
+            "pp_ci": [
+              -3.824,
+              -7.903,
+              0.282
+            ],
+            "invalid": 146
+          },
+          "ocr": {
+            "correct": 78,
+            "acc": 22.941,
+            "wins": 5,
+            "losses": 98,
+            "pp_ci": [
+              -27.353,
+              -32.558,
+              -22.287
+            ],
+            "invalid": 247
+          },
+          "full_gui": {
+            "correct": 157,
+            "acc": 46.176,
+            "wins": 40,
+            "losses": 54,
+            "pp_ci": [
+              -4.118,
+              -9.821,
+              1.729
+            ],
+            "invalid": 143
+          },
+          "translate_test_en": {
+            "correct": 199,
+            "acc": 58.529,
+            "wins": 33,
+            "losses": 5,
+            "pp_ci": [
+              8.235,
+              4.733,
+              12.034
+            ],
+            "invalid": 93
+          },
+          "zoomclick": {
+            "correct": 190,
+            "acc": 55.882,
+            "wins": 21,
+            "losses": 2,
+            "pp_ci": [
+              5.588,
+              2.959,
+              8.286
+            ]
+          }
+        }
+      }
+    },
+    "formats": {
+      "original": {
+        "center": 183,
+        "strict": 651,
+        "point": 178,
+        "invalid": 17
+      },
+      "matched": {
+        "strict": 684,
+        "center": 190,
+        "point": 133,
+        "invalid": 22
+      },
+      "proposed": {
+        "center": 188,
+        "strict": 647,
+        "point": 182,
+        "invalid": 12
+      },
+      "quoted": {
+        "center": 190,
+        "strict": 653,
+        "point": 172,
+        "invalid": 14
+      },
+      "translation": {
+        "center": 176,
+        "strict": 632,
+        "point": 195,
+        "invalid": 26
+      },
+      "ocr": {
+        "center": 299,
+        "strict": 281,
+        "point": 413,
+        "invalid": 36
+      },
+      "full_gui": {
+        "center": 168,
+        "strict": 689,
+        "invalid": 21,
+        "point": 151
+      },
+      "translate_test_en": {
+        "center": 120,
+        "strict": 805,
+        "invalid": 30,
+        "point": 74
+      }
+    },
+    "point": {
+      "zoom_missing": [
+        "0",
+        "9",
+        "16",
+        "26",
+        "27",
+        "32",
+        "37",
+        "40",
+        "43",
+        "45",
+        "47",
+        "49",
+        "54",
+        "57",
+        "59",
+        "60",
+        "66",
+        "69",
+        "80",
+        "82",
+        "90",
+        "97",
+        "105",
+        "117",
+        "122",
+        "124",
+        "133",
+        "137",
+        "139",
+        "146",
+        "158",
+        "159",
+        "161",
+        "163",
+        "164",
+        "165",
+        "168",
+        "171",
+        "172",
+        "179",
+        "182",
+        "183",
+        "186",
+        "189",
+        "190",
+        "191",
+        "192",
+        "193",
+        "201",
+        "203",
+        "206",
+        "210",
+        "212",
+        "218",
+        "221",
+        "223",
+        "224",
+        "226",
+        "228",
+        "230",
+        "231",
+        "232",
+        "238",
+        "243",
+        "245",
+        "247",
+        "250",
+        "261",
+        "263",
+        "266",
+        "267",
+        "273",
+        "276",
+        "279",
+        "284",
+        "287",
+        "292",
+        "297",
+        "300",
+        "301",
+        "312",
+        "314",
+        "316",
+        "327",
+        "328",
+        "330",
+        "332",
+        "341",
+        "345",
+        "352",
+        "353",
+        "358",
+        "372",
+        "377",
+        "378",
+        "379",
+        "380",
+        "381",
+        "383",
+        "396",
+        "401",
+        "403",
+        "404",
+        "408",
+        "414",
+        "415",
+        "416",
+        "418",
+        "420",
+        "424",
+        "426",
+        "430",
+        "444",
+        "450",
+        "456",
+        "459",
+        "460",
+        "461",
+        "463",
+        "466",
+        "467",
+        "470",
+        "476",
+        "477",
+        "479",
+        "492",
+        "493",
+        "500",
+        "501",
+        "502",
+        "504",
+        "509",
+        "515",
+        "516",
+        "518",
+        "519",
+        "524",
+        "526",
+        "527",
+        "529",
+        "531",
+        "537",
+        "539",
+        "544",
+        "545",
+        "558",
+        "566",
+        "568",
+        "580",
+        "583",
+        "589",
+        "597",
+        "600",
+        "601",
+        "608",
+        "610",
+        "611",
+        "612",
+        "613",
+        "617",
+        "621",
+        "625",
+        "626",
+        "630",
+        "639",
+        "641",
+        "645",
+        "648",
+        "657",
+        "660",
+        "664",
+        "673",
+        "674",
+        "675",
+        "676",
+        "677",
+        "680",
+        "688",
+        "690",
+        "691",
+        "692",
+        "693",
+        "694",
+        "695",
+        "700",
+        "712",
+        "714",
+        "722",
+        "728",
+        "734",
+        "736",
+        "742",
+        "750",
+        "751",
+        "753",
+        "758",
+        "762",
+        "765",
+        "767",
+        "777",
+        "780",
+        "781",
+        "785",
+        "786",
+        "789",
+        "791",
+        "800",
+        "807",
+        "809",
+        "819",
+        "820",
+        "823",
+        "824",
+        "829",
+        "832",
+        "833",
+        "837",
+        "840",
+        "844",
+        "846",
+        "852",
+        "853",
+        "854",
+        "862",
+        "865",
+        "871",
+        "872",
+        "876",
+        "878",
+        "884",
+        "897",
+        "900",
+        "911",
+        "912",
+        "934",
+        "935",
+        "942",
+        "943",
+        "948",
+        "952",
+        "954",
+        "956",
+        "962",
+        "966",
+        "969",
+        "975",
+        "983",
+        "986",
+        "988",
+        "992",
+        "994",
+        "1000",
+        "1001",
+        "1003",
+        "1009",
+        "1010",
+        "1013",
+        "1017",
+        "1018",
+        "1025",
+        "1026",
+        "1028"
+      ],
+      "zoom_known_hits": 520,
+      "all": {
+        "n": 1029,
+        "clusters": 754,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 643,
+            "acc": 62.488,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 200
+          },
+          "matched": {
+            "correct": 646,
+            "acc": 62.779,
+            "wins": 111,
+            "losses": 108,
+            "pp_ci": [
+              0.292,
+              -2.515,
+              3.116
+            ],
+            "invalid": 212
+          },
+          "proposed": {
+            "correct": 618,
+            "acc": 60.058,
+            "wins": 15,
+            "losses": 40,
+            "pp_ci": [
+              -2.43,
+              -3.898,
+              -1.053
+            ],
+            "invalid": 200
+          },
+          "quoted": {
+            "correct": 630,
+            "acc": 61.224,
+            "wins": 11,
+            "losses": 24,
+            "pp_ci": [
+              -1.263,
+              -2.439,
+              -0.188
+            ],
+            "invalid": 204
+          },
+          "translation": {
+            "correct": 636,
+            "acc": 61.808,
+            "wins": 35,
+            "losses": 42,
+            "pp_ci": [
+              -0.68,
+              -2.332,
+              0.953
+            ],
+            "invalid": 202
+          },
+          "ocr": {
+            "correct": 530,
+            "acc": 51.506,
+            "wins": 50,
+            "losses": 163,
+            "pp_ci": [
+              -10.982,
+              -13.731,
+              -8.243
+            ],
+            "invalid": 335
+          },
+          "full_gui": {
+            "correct": 643,
+            "acc": 62.488,
+            "wins": 104,
+            "losses": 104,
+            "pp_ci": [
+              0.0,
+              -2.799,
+              2.734
+            ],
+            "invalid": 189
+          },
+          "translate_test_en": {
+            "correct": 673,
+            "acc": 65.403,
+            "wins": 60,
+            "losses": 30,
+            "pp_ci": [
+              2.915,
+              1.092,
+              4.744
+            ],
+            "invalid": 150
+          }
+        }
+      },
+      "vs_proposed": {
+        "n": 1029,
+        "clusters": 754,
+        "baseline": "proposed",
+        "arms": {
+          "original": {
+            "correct": 643,
+            "acc": 62.488,
+            "wins": 40,
+            "losses": 15,
+            "pp_ci": [
+              2.43,
+              1.053,
+              3.898
+            ]
+          },
+          "matched": {
+            "correct": 646,
+            "acc": 62.779,
+            "wins": 130,
+            "losses": 102,
+            "pp_ci": [
+              2.721,
+              -0.098,
+              5.638
+            ]
+          },
+          "proposed": {
+            "correct": 618,
+            "acc": 60.058,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "quoted": {
+            "correct": 630,
+            "acc": 61.224,
+            "wins": 18,
+            "losses": 6,
+            "pp_ci": [
+              1.166,
+              0.287,
+              2.122
+            ]
+          },
+          "translation": {
+            "correct": 636,
+            "acc": 61.808,
+            "wins": 50,
+            "losses": 32,
+            "pp_ci": [
+              1.749,
+              0.095,
+              3.469
+            ]
+          },
+          "ocr": {
+            "correct": 530,
+            "acc": 51.506,
+            "wins": 71,
+            "losses": 159,
+            "pp_ci": [
+              -8.552,
+              -11.409,
+              -5.753
+            ]
+          },
+          "full_gui": {
+            "correct": 643,
+            "acc": 62.488,
+            "wins": 129,
+            "losses": 104,
+            "pp_ci": [
+              2.43,
+              -0.484,
+              5.294
+            ]
+          },
+          "translate_test_en": {
+            "correct": 673,
+            "acc": 65.403,
+            "wins": 97,
+            "losses": 42,
+            "pp_ci": [
+              5.345,
+              3.143,
+              7.594
+            ]
+          }
+        }
+      },
+      "en": {
+        "n": 517,
+        "clusters": 370,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 344,
+            "acc": 66.538,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 82
+          },
+          "matched": {
+            "correct": 376,
+            "acc": 72.727,
+            "wins": 59,
+            "losses": 27,
+            "pp_ci": [
+              6.19,
+              2.667,
+              9.816
+            ],
+            "invalid": 36
+          },
+          "proposed": {
+            "correct": 333,
+            "acc": 64.41,
+            "wins": 3,
+            "losses": 14,
+            "pp_ci": [
+              -2.128,
+              -3.755,
+              -0.589
+            ],
+            "invalid": 81
+          },
+          "quoted": {
+            "correct": 338,
+            "acc": 65.377,
+            "wins": 1,
+            "losses": 7,
+            "pp_ci": [
+              -1.161,
+              -2.286,
+              -0.193
+            ],
+            "invalid": 82
+          },
+          "translation": {
+            "correct": 339,
+            "acc": 65.571,
+            "wins": 8,
+            "losses": 13,
+            "pp_ci": [
+              -0.967,
+              -2.724,
+              0.775
+            ],
+            "invalid": 73
+          },
+          "ocr": {
+            "correct": 307,
+            "acc": 59.381,
+            "wins": 17,
+            "losses": 54,
+            "pp_ci": [
+              -7.157,
+              -10.345,
+              -3.976
+            ],
+            "invalid": 118
+          },
+          "full_gui": {
+            "correct": 374,
+            "acc": 72.34,
+            "wins": 60,
+            "losses": 30,
+            "pp_ci": [
+              5.803,
+              2.303,
+              9.419
+            ],
+            "invalid": 32
+          },
+          "translate_test_en": {
+            "correct": 374,
+            "acc": 72.34,
+            "wins": 60,
+            "losses": 30,
+            "pp_ci": [
+              5.803,
+              2.303,
+              9.419
+            ],
+            "invalid": 32
+          }
+        }
+      },
+      "zh": {
+        "n": 512,
+        "clusters": 384,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 299,
+            "acc": 58.398,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 118
+          },
+          "matched": {
+            "correct": 270,
+            "acc": 52.734,
+            "wins": 52,
+            "losses": 81,
+            "pp_ci": [
+              -5.664,
+              -9.981,
+              -1.344
+            ],
+            "invalid": 176
+          },
+          "proposed": {
+            "correct": 285,
+            "acc": 55.664,
+            "wins": 12,
+            "losses": 26,
+            "pp_ci": [
+              -2.734,
+              -5.176,
+              -0.382
+            ],
+            "invalid": 119
+          },
+          "quoted": {
+            "correct": 292,
+            "acc": 57.031,
+            "wins": 10,
+            "losses": 17,
+            "pp_ci": [
+              -1.367,
+              -3.484,
+              0.596
+            ],
+            "invalid": 122
+          },
+          "translation": {
+            "correct": 297,
+            "acc": 58.008,
+            "wins": 27,
+            "losses": 29,
+            "pp_ci": [
+              -0.391,
+              -3.282,
+              2.372
+            ],
+            "invalid": 129
+          },
+          "ocr": {
+            "correct": 223,
+            "acc": 43.555,
+            "wins": 33,
+            "losses": 109,
+            "pp_ci": [
+              -14.844,
+              -19.342,
+              -10.454
+            ],
+            "invalid": 217
+          },
+          "full_gui": {
+            "correct": 269,
+            "acc": 52.539,
+            "wins": 44,
+            "losses": 74,
+            "pp_ci": [
+              -5.859,
+              -9.922,
+              -1.734
+            ],
+            "invalid": 157
+          },
+          "translate_test_en": {
+            "correct": 299,
+            "acc": 58.398,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 118
+          }
+        }
+      },
+      "edited": {
+        "n": 340,
+        "clusters": 300,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 217,
+            "acc": 63.824,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 67
+          },
+          "matched": {
+            "correct": 194,
+            "acc": 57.059,
+            "wins": 29,
+            "losses": 52,
+            "pp_ci": [
+              -6.765,
+              -12.048,
+              -1.719
+            ],
+            "invalid": 104
+          },
+          "proposed": {
+            "correct": 192,
+            "acc": 56.471,
+            "wins": 15,
+            "losses": 40,
+            "pp_ci": [
+              -7.353,
+              -11.628,
+              -3.143
+            ],
+            "invalid": 67
+          },
+          "quoted": {
+            "correct": 204,
+            "acc": 60.0,
+            "wins": 10,
+            "losses": 23,
+            "pp_ci": [
+              -3.824,
+              -7.229,
+              -0.583
+            ],
+            "invalid": 70
+          },
+          "translation": {
+            "correct": 204,
+            "acc": 60.0,
+            "wins": 17,
+            "losses": 30,
+            "pp_ci": [
+              -3.824,
+              -7.918,
+              0.291
+            ],
+            "invalid": 78
+          },
+          "ocr": {
+            "correct": 179,
+            "acc": 52.647,
+            "wins": 20,
+            "losses": 58,
+            "pp_ci": [
+              -11.176,
+              -16.28,
+              -6.122
+            ],
+            "invalid": 121
+          },
+          "full_gui": {
+            "correct": 200,
+            "acc": 58.824,
+            "wins": 23,
+            "losses": 40,
+            "pp_ci": [
+              -5.0,
+              -9.65,
+              -0.573
+            ],
+            "invalid": 84
+          },
+          "translate_test_en": {
+            "correct": 220,
+            "acc": 64.706,
+            "wins": 10,
+            "losses": 7,
+            "pp_ci": [
+              0.882,
+              -1.475,
+              3.274
+            ],
+            "invalid": 60
+          }
+        }
+      }
+    },
+    "center": {
+      "diagnostics": {
+        "all_in_matched": {
+          "n": 214,
+          "clusters": 193,
+          "baseline": "original",
+          "arms": {
+            "original": {
+              "correct": 166,
+              "acc": 77.57,
+              "wins": 0,
+              "losses": 0,
+              "pp_ci": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "matched": {
+              "correct": 184,
+              "acc": 85.981,
+              "wins": 23,
+              "losses": 5,
+              "pp_ci": [
+                8.411,
+                3.81,
+                13.182
+              ]
+            },
+            "proposed": {
+              "correct": 171,
+              "acc": 79.907,
+              "wins": 16,
+              "losses": 11,
+              "pp_ci": [
+                2.336,
+                -2.37,
+                7.042
+              ]
+            },
+            "quoted": {
+              "correct": 172,
+              "acc": 80.374,
+              "wins": 12,
+              "losses": 6,
+              "pp_ci": [
+                2.804,
+                -0.957,
+                6.667
+              ]
+            }
+          }
+        },
+        "diff_quoted": {
+          "n": 79,
+          "clusters": 75,
+          "baseline": "original",
+          "arms": {
+            "original": {
+              "correct": 59,
+              "acc": 74.684,
+              "wins": 0,
+              "losses": 0,
+              "pp_ci": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "matched": {
+              "correct": 67,
+              "acc": 84.81,
+              "wins": 8,
+              "losses": 0,
+              "pp_ci": [
+                10.127,
+                3.896,
+                16.883
+              ]
+            },
+            "proposed": {
+              "correct": 44,
+              "acc": 55.696,
+              "wins": 5,
+              "losses": 20,
+              "pp_ci": [
+                -18.987,
+                -30.864,
+                -7.5
+              ]
+            },
+            "quoted": {
+              "correct": 59,
+              "acc": 74.684,
+              "wins": 1,
+              "losses": 1,
+              "pp_ci": [
+                0.0,
+                -3.797,
+                3.797
+              ]
+            }
+          }
+        },
+        "same_as_quoted": {
+          "n": 261,
+          "clusters": 237,
+          "baseline": "original",
+          "arms": {
+            "original": {
+              "correct": 209,
+              "acc": 80.077,
+              "wins": 0,
+              "losses": 0,
+              "pp_ci": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "matched": {
+              "correct": 221,
+              "acc": 84.674,
+              "wins": 25,
+              "losses": 13,
+              "pp_ci": [
+                4.598,
+                0.0,
+                9.195
+              ]
+            },
+            "proposed": {
+              "correct": 197,
+              "acc": 75.479,
+              "wins": 12,
+              "losses": 24,
+              "pp_ci": [
+                -4.598,
+                -9.057,
+                0.0
+              ]
+            },
+            "quoted": {
+              "correct": 197,
+              "acc": 75.479,
+              "wins": 12,
+              "losses": 24,
+              "pp_ci": [
+                -4.598,
+                -9.057,
+                0.0
+              ]
+            }
+          }
+        },
+        "not_all_in_matched": {
+          "n": 126,
+          "clusters": 121,
+          "baseline": "original",
+          "arms": {
+            "original": {
+              "correct": 102,
+              "acc": 80.952,
+              "wins": 0,
+              "losses": 0,
+              "pp_ci": [
+                0.0,
+                0.0,
+                0.0
+              ]
+            },
+            "matched": {
+              "correct": 104,
+              "acc": 82.54,
+              "wins": 10,
+              "losses": 8,
+              "pp_ci": [
+                1.587,
+                -4.8,
+                8.065
+              ]
+            },
+            "proposed": {
+              "correct": 70,
+              "acc": 55.556,
+              "wins": 1,
+              "losses": 33,
+              "pp_ci": [
+                -25.397,
+                -33.333,
+                -17.6
+              ]
+            },
+            "quoted": {
+              "correct": 84,
+              "acc": 66.667,
+              "wins": 1,
+              "losses": 19,
+              "pp_ci": [
+                -14.286,
+                -20.8,
+                -8.0
+              ]
+            }
+          }
+        }
+      },
+      "zoom_missing": [
+        "0",
+        "2",
+        "7",
+        "9",
+        "10",
+        "14",
+        "15",
+        "16",
+        "18",
+        "19",
+        "22",
+        "25",
+        "26",
+        "27",
+        "28",
+        "31",
+        "32",
+        "35",
+        "37",
+        "38",
+        "39",
+        "40",
+        "41",
+        "43",
+        "44",
+        "45",
+        "46",
+        "47",
+        "48",
+        "49",
+        "54",
+        "57",
+        "58",
+        "59",
+        "60",
+        "66",
+        "69",
+        "72",
+        "74",
+        "80",
+        "82",
+        "83",
+        "84",
+        "85",
+        "87",
+        "88",
+        "90",
+        "95",
+        "97",
+        "101",
+        "104",
+        "105",
+        "106",
+        "107",
+        "109",
+        "112",
+        "113",
+        "117",
+        "119",
+        "122",
+        "124",
+        "126",
+        "127",
+        "129",
+        "133",
+        "136",
+        "137",
+        "139",
+        "141",
+        "145",
+        "146",
+        "150",
+        "158",
+        "159",
+        "160",
+        "161",
+        "163",
+        "164",
+        "165",
+        "168",
+        "169",
+        "170",
+        "171",
+        "172",
+        "174",
+        "176",
+        "179",
+        "180",
+        "182",
+        "183",
+        "184",
+        "186",
+        "187",
+        "189",
+        "190",
+        "191",
+        "192",
+        "193",
+        "195",
+        "197",
+        "199",
+        "200",
+        "201",
+        "202",
+        "203",
+        "205",
+        "206",
+        "209",
+        "210",
+        "211",
+        "212",
+        "214",
+        "218",
+        "221",
+        "223",
+        "224",
+        "225",
+        "226",
+        "228",
+        "230",
+        "231",
+        "232",
+        "234",
+        "237",
+        "238",
+        "243",
+        "244",
+        "245",
+        "246",
+        "247",
+        "248",
+        "250",
+        "254",
+        "255",
+        "256",
+        "258",
+        "260",
+        "261",
+        "263",
+        "265",
+        "266",
+        "267",
+        "269",
+        "273",
+        "274",
+        "276",
+        "279",
+        "281",
+        "282",
+        "284",
+        "287",
+        "288",
+        "292",
+        "293",
+        "297",
+        "300",
+        "301",
+        "302",
+        "310",
+        "312",
+        "313",
+        "314",
+        "316",
+        "319",
+        "323",
+        "324",
+        "326",
+        "327",
+        "328",
+        "329",
+        "330",
+        "332",
+        "333",
+        "338",
+        "339",
+        "341",
+        "343",
+        "345",
+        "347",
+        "352",
+        "353",
+        "354",
+        "356",
+        "358",
+        "362",
+        "363",
+        "372",
+        "373",
+        "374",
+        "375",
+        "377",
+        "378",
+        "379",
+        "380",
+        "381",
+        "383",
+        "384",
+        "386",
+        "391",
+        "396",
+        "399",
+        "400",
+        "401",
+        "403",
+        "404",
+        "408",
+        "409",
+        "411",
+        "414",
+        "415",
+        "416",
+        "418",
+        "420",
+        "423",
+        "424",
+        "425",
+        "426",
+        "427",
+        "430",
+        "432",
+        "435",
+        "438",
+        "440",
+        "442",
+        "444",
+        "448",
+        "449",
+        "450",
+        "456",
+        "457",
+        "459",
+        "460",
+        "461",
+        "463",
+        "466",
+        "467",
+        "468",
+        "470",
+        "473",
+        "476",
+        "477",
+        "478",
+        "479",
+        "480",
+        "487",
+        "489",
+        "492",
+        "493",
+        "495",
+        "499",
+        "500",
+        "501",
+        "502",
+        "504",
+        "507",
+        "509",
+        "513",
+        "515",
+        "516",
+        "518",
+        "519",
+        "524",
+        "526",
+        "527",
+        "529",
+        "531",
+        "534",
+        "535",
+        "536",
+        "537",
+        "539",
+        "541",
+        "542",
+        "543",
+        "544",
+        "545",
+        "547",
+        "550",
+        "554",
+        "556",
+        "557",
+        "558",
+        "562",
+        "564",
+        "565",
+        "566",
+        "567",
+        "568",
+        "580",
+        "583",
+        "587",
+        "588",
+        "589",
+        "594",
+        "597",
+        "600",
+        "601",
+        "606",
+        "607",
+        "608",
+        "610",
+        "611",
+        "612",
+        "613",
+        "614",
+        "617",
+        "620",
+        "621",
+        "622",
+        "625",
+        "626",
+        "630",
+        "634",
+        "635",
+        "639",
+        "641",
+        "643",
+        "644",
+        "645",
+        "648",
+        "649",
+        "657",
+        "659",
+        "660",
+        "664",
+        "666",
+        "669",
+        "671",
+        "672",
+        "673",
+        "674",
+        "675",
+        "676",
+        "677",
+        "679",
+        "680",
+        "684",
+        "688",
+        "690",
+        "691",
+        "692",
+        "693",
+        "694",
+        "695",
+        "697",
+        "700",
+        "701",
+        "702",
+        "705",
+        "707",
+        "708",
+        "711",
+        "712",
+        "714",
+        "715",
+        "716",
+        "722",
+        "728",
+        "733",
+        "734",
+        "736",
+        "739",
+        "742",
+        "745",
+        "750",
+        "751",
+        "753",
+        "758",
+        "759",
+        "762",
+        "765",
+        "766",
+        "767",
+        "777",
+        "780",
+        "781",
+        "783",
+        "785",
+        "786",
+        "787",
+        "789",
+        "791",
+        "794",
+        "795",
+        "800",
+        "801",
+        "807",
+        "808",
+        "809",
+        "816",
+        "819",
+        "820",
+        "823",
+        "824",
+        "829",
+        "830",
+        "832",
+        "833",
+        "837",
+        "840",
+        "843",
+        "844",
+        "845",
+        "846",
+        "852",
+        "853",
+        "854",
+        "855",
+        "856",
+        "857",
+        "861",
+        "862",
+        "865",
+        "870",
+        "871",
+        "872",
+        "876",
+        "878",
+        "881",
+        "884",
+        "888",
+        "890",
+        "892",
+        "894",
+        "897",
+        "900",
+        "901",
+        "910",
+        "911",
+        "912",
+        "914",
+        "918",
+        "920",
+        "922",
+        "923",
+        "927",
+        "932",
+        "933",
+        "934",
+        "935",
+        "936",
+        "941",
+        "942",
+        "943",
+        "947",
+        "948",
+        "949",
+        "950",
+        "952",
+        "954",
+        "956",
+        "957",
+        "958",
+        "962",
+        "964",
+        "966",
+        "969",
+        "970",
+        "974",
+        "975",
+        "977",
+        "983",
+        "986",
+        "988",
+        "991",
+        "992",
+        "994",
+        "1000",
+        "1001",
+        "1003",
+        "1005",
+        "1009",
+        "1010",
+        "1013",
+        "1016",
+        "1017",
+        "1018",
+        "1025",
+        "1026",
+        "1027",
+        "1028"
+      ],
+      "zoom_known_hits": 440,
+      "all": {
+        "n": 1029,
+        "clusters": 754,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 781,
+            "acc": 75.899,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 17
+          },
+          "matched": {
+            "correct": 812,
+            "acc": 78.912,
+            "wins": 87,
+            "losses": 56,
+            "pp_ci": [
+              3.013,
+              0.754,
+              5.359
+            ],
+            "invalid": 22
+          },
+          "proposed": {
+            "correct": 754,
+            "acc": 73.275,
+            "wins": 17,
+            "losses": 44,
+            "pp_ci": [
+              -2.624,
+              -4.126,
+              -1.168
+            ],
+            "invalid": 12
+          },
+          "quoted": {
+            "correct": 771,
+            "acc": 74.927,
+            "wins": 15,
+            "losses": 25,
+            "pp_ci": [
+              -0.972,
+              -2.153,
+              0.196
+            ],
+            "invalid": 14
+          },
+          "translation": {
+            "correct": 774,
+            "acc": 75.219,
+            "wins": 29,
+            "losses": 36,
+            "pp_ci": [
+              -0.68,
+              -2.159,
+              0.851
+            ],
+            "invalid": 26
+          },
+          "ocr": {
+            "correct": 756,
+            "acc": 73.469,
+            "wins": 39,
+            "losses": 64,
+            "pp_ci": [
+              -2.43,
+              -4.39,
+              -0.48
+            ],
+            "invalid": 36
+          },
+          "full_gui": {
+            "correct": 785,
+            "acc": 76.288,
+            "wins": 68,
+            "losses": 64,
+            "pp_ci": [
+              0.389,
+              -1.758,
+              2.614
+            ],
+            "invalid": 21
+          },
+          "translate_test_en": {
+            "correct": 771,
+            "acc": 74.927,
+            "wins": 28,
+            "losses": 38,
+            "pp_ci": [
+              -0.972,
+              -2.516,
+              0.58
+            ],
+            "invalid": 30
+          }
+        },
+        "flips": {
+          "win": [
+            "27",
+            "143",
+            "235",
+            "246",
+            "253",
+            "266",
+            "303",
+            "305",
+            "310",
+            "400",
+            "416",
+            "477",
+            "508",
+            "545",
+            "570",
+            "680",
+            "967"
+          ],
+          "loss": [
+            "26",
+            "54",
+            "61",
+            "84",
+            "100",
+            "114",
+            "141",
+            "158",
+            "168",
+            "172",
+            "200",
+            "203",
+            "263",
+            "282",
+            "291",
+            "313",
+            "344",
+            "349",
+            "363",
+            "370",
+            "372",
+            "378",
+            "452",
+            "454",
+            "463",
+            "489",
+            "529",
+            "541",
+            "547",
+            "600",
+            "613",
+            "650",
+            "670",
+            "732",
+            "734",
+            "740",
+            "814",
+            "819",
+            "825",
+            "856",
+            "883",
+            "941",
+            "962",
+            "997"
+          ]
+        }
+      },
+      "vs_proposed": {
+        "n": 1029,
+        "clusters": 754,
+        "baseline": "proposed",
+        "arms": {
+          "original": {
+            "correct": 781,
+            "acc": 75.899,
+            "wins": 44,
+            "losses": 17,
+            "pp_ci": [
+              2.624,
+              1.168,
+              4.126
+            ]
+          },
+          "matched": {
+            "correct": 812,
+            "acc": 78.912,
+            "wins": 110,
+            "losses": 52,
+            "pp_ci": [
+              5.637,
+              3.235,
+              8.076
+            ]
+          },
+          "proposed": {
+            "correct": 754,
+            "acc": 73.275,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ]
+          },
+          "quoted": {
+            "correct": 771,
+            "acc": 74.927,
+            "wins": 21,
+            "losses": 4,
+            "pp_ci": [
+              1.652,
+              0.766,
+              2.619
+            ]
+          },
+          "translation": {
+            "correct": 774,
+            "acc": 75.219,
+            "wins": 51,
+            "losses": 31,
+            "pp_ci": [
+              1.944,
+              0.287,
+              3.645
+            ]
+          },
+          "ocr": {
+            "correct": 756,
+            "acc": 73.469,
+            "wins": 69,
+            "losses": 67,
+            "pp_ci": [
+              0.194,
+              -2.033,
+              2.437
+            ]
+          },
+          "full_gui": {
+            "correct": 785,
+            "acc": 76.288,
+            "wins": 99,
+            "losses": 68,
+            "pp_ci": [
+              3.013,
+              0.587,
+              5.462
+            ]
+          },
+          "translate_test_en": {
+            "correct": 771,
+            "acc": 74.927,
+            "wins": 67,
+            "losses": 50,
+            "pp_ci": [
+              1.652,
+              -0.386,
+              3.685
+            ]
+          }
+        }
+      },
+      "en": {
+        "n": 517,
+        "clusters": 370,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 397,
+            "acc": 76.789,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 5
+          },
+          "matched": {
+            "correct": 389,
+            "acc": 75.242,
+            "wins": 29,
+            "losses": 37,
+            "pp_ci": [
+              -1.547,
+              -4.752,
+              1.728
+            ],
+            "invalid": 19
+          },
+          "proposed": {
+            "correct": 381,
+            "acc": 73.694,
+            "wins": 3,
+            "losses": 19,
+            "pp_ci": [
+              -3.095,
+              -4.912,
+              -1.37
+            ],
+            "invalid": 3
+          },
+          "quoted": {
+            "correct": 387,
+            "acc": 74.855,
+            "wins": 1,
+            "losses": 11,
+            "pp_ci": [
+              -1.934,
+              -3.295,
+              -0.75
+            ],
+            "invalid": 5
+          },
+          "translation": {
+            "correct": 388,
+            "acc": 75.048,
+            "wins": 4,
+            "losses": 13,
+            "pp_ci": [
+              -1.741,
+              -3.327,
+              -0.194
+            ],
+            "invalid": 2
+          },
+          "ocr": {
+            "correct": 380,
+            "acc": 73.501,
+            "wins": 14,
+            "losses": 31,
+            "pp_ci": [
+              -3.288,
+              -5.906,
+              -0.758
+            ],
+            "invalid": 5
+          },
+          "full_gui": {
+            "correct": 387,
+            "acc": 74.855,
+            "wins": 28,
+            "losses": 38,
+            "pp_ci": [
+              -1.934,
+              -5.041,
+              1.156
+            ],
+            "invalid": 18
+          },
+          "translate_test_en": {
+            "correct": 387,
+            "acc": 74.855,
+            "wins": 28,
+            "losses": 38,
+            "pp_ci": [
+              -1.934,
+              -5.041,
+              1.156
+            ],
+            "invalid": 18
+          }
+        },
+        "flips": {
+          "win": [
+            "27",
+            "545",
+            "680"
+          ],
+          "loss": [
+            "26",
+            "61",
+            "141",
+            "158",
+            "168",
+            "203",
+            "263",
+            "282",
+            "349",
+            "363",
+            "372",
+            "378",
+            "529",
+            "547",
+            "600",
+            "613",
+            "670",
+            "825",
+            "962"
+          ]
+        }
+      },
+      "zh": {
+        "n": 512,
+        "clusters": 384,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 384,
+            "acc": 75.0,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 12
+          },
+          "matched": {
+            "correct": 423,
+            "acc": 82.617,
+            "wins": 58,
+            "losses": 19,
+            "pp_ci": [
+              7.617,
+              4.483,
+              10.861
+            ],
+            "invalid": 3
+          },
+          "proposed": {
+            "correct": 373,
+            "acc": 72.852,
+            "wins": 14,
+            "losses": 25,
+            "pp_ci": [
+              -2.148,
+              -4.536,
+              0.198
+            ],
+            "invalid": 9
+          },
+          "quoted": {
+            "correct": 384,
+            "acc": 75.0,
+            "wins": 14,
+            "losses": 14,
+            "pp_ci": [
+              0.0,
+              -2.02,
+              2.045
+            ],
+            "invalid": 9
+          },
+          "translation": {
+            "correct": 386,
+            "acc": 75.391,
+            "wins": 25,
+            "losses": 23,
+            "pp_ci": [
+              0.391,
+              -2.052,
+              2.857
+            ],
+            "invalid": 24
+          },
+          "ocr": {
+            "correct": 376,
+            "acc": 73.438,
+            "wins": 25,
+            "losses": 33,
+            "pp_ci": [
+              -1.562,
+              -4.528,
+              1.346
+            ],
+            "invalid": 31
+          },
+          "full_gui": {
+            "correct": 398,
+            "acc": 77.734,
+            "wins": 40,
+            "losses": 26,
+            "pp_ci": [
+              2.734,
+              -0.38,
+              5.837
+            ],
+            "invalid": 3
+          },
+          "translate_test_en": {
+            "correct": 384,
+            "acc": 75.0,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 12
+          }
+        },
+        "flips": {
+          "win": [
+            "143",
+            "235",
+            "246",
+            "253",
+            "266",
+            "303",
+            "305",
+            "310",
+            "400",
+            "416",
+            "477",
+            "508",
+            "570",
+            "967"
+          ],
+          "loss": [
+            "54",
+            "84",
+            "100",
+            "114",
+            "172",
+            "200",
+            "291",
+            "313",
+            "344",
+            "370",
+            "452",
+            "454",
+            "463",
+            "489",
+            "541",
+            "650",
+            "732",
+            "734",
+            "740",
+            "814",
+            "819",
+            "856",
+            "883",
+            "941",
+            "997"
+          ]
+        }
+      },
+      "edited": {
+        "n": 340,
+        "clusters": 300,
+        "baseline": "original",
+        "arms": {
+          "original": {
+            "correct": 268,
+            "acc": 78.824,
+            "wins": 0,
+            "losses": 0,
+            "pp_ci": [
+              0.0,
+              0.0,
+              0.0
+            ],
+            "invalid": 9
+          },
+          "matched": {
+            "correct": 288,
+            "acc": 84.706,
+            "wins": 33,
+            "losses": 13,
+            "pp_ci": [
+              5.882,
+              2.059,
+              9.827
+            ],
+            "invalid": 9
+          },
+          "proposed": {
+            "correct": 241,
+            "acc": 70.882,
+            "wins": 17,
+            "losses": 44,
+            "pp_ci": [
+              -7.941,
+              -12.426,
+              -3.519
+            ],
+            "invalid": 4
+          },
+          "quoted": {
+            "correct": 256,
+            "acc": 75.294,
+            "wins": 13,
+            "losses": 25,
+            "pp_ci": [
+              -3.529,
+              -7.101,
+              0.0
+            ],
+            "invalid": 6
+          },
+          "translation": {
+            "correct": 259,
+            "acc": 76.176,
+            "wins": 14,
+            "losses": 23,
+            "pp_ci": [
+              -2.647,
+              -6.176,
+              0.88
+            ],
+            "invalid": 17
+          },
+          "ocr": {
+            "correct": 266,
+            "acc": 78.235,
+            "wins": 15,
+            "losses": 17,
+            "pp_ci": [
+              -0.588,
+              -3.944,
+              2.727
+            ],
+            "invalid": 15
+          },
+          "full_gui": {
+            "correct": 273,
+            "acc": 80.294,
+            "wins": 18,
+            "losses": 13,
+            "pp_ci": [
+              1.471,
+              -1.749,
+              4.692
+            ],
+            "invalid": 8
+          },
+          "translate_test_en": {
+            "correct": 263,
+            "acc": 77.353,
+            "wins": 4,
+            "losses": 9,
+            "pp_ci": [
+              -1.471,
+              -3.582,
+              0.585
+            ],
+            "invalid": 13
+          }
+        },
+        "flips": {
+          "win": [
+            "27",
+            "143",
+            "235",
+            "246",
+            "253",
+            "266",
+            "303",
+            "305",
+            "310",
+            "400",
+            "416",
+            "477",
+            "508",
+            "545",
+            "570",
+            "680",
+            "967"
+          ],
+          "loss": [
+            "26",
+            "54",
+            "61",
+            "84",
+            "100",
+            "114",
+            "141",
+            "158",
+            "168",
+            "172",
+            "200",
+            "203",
+            "263",
+            "282",
+            "291",
+            "313",
+            "344",
+            "349",
+            "363",
+            "370",
+            "372",
+            "378",
+            "452",
+            "454",
+            "463",
+            "489",
+            "529",
+            "541",
+            "547",
+            "600",
+            "613",
+            "650",
+            "670",
+            "732",
+            "734",
+            "740",
+            "814",
+            "819",
+            "825",
+            "856",
+            "883",
+            "941",
+            "962",
+            "997"
+          ]
+        }
+      }
+    }
+  }
+}
