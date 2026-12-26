@@ -11,7 +11,8 @@ import sqlite3
 import sys
 import time
 
-from .phase_b_inputs import CONFIG, a, p, q
+from . import archive as a, additional_prep as p, qgo_baseline as q
+CONFIG = q.read_json(a.ROOT/"followup_rel_4lang/artifacts/mpr_gui_6x6_margin010_20261201/inputs/manifest.json")["config"]
 from .diagnostics import mappings, stem_spans
 
 OUT = a.ARTIFACTS/"poly_extract_v1"

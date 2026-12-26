@@ -6,7 +6,8 @@ import os
 import time
 
 from . import poly_extract as pe
-from .phase_b_inputs import CONFIG, a, p, q, w
+from .poly_extract import CONFIG, a, p, q
+from ..stem_only import worker as w
 from ..stem_only import pipeline as pp
 
 OUT=a.ARTIFACTS/"poly_match_v1"
