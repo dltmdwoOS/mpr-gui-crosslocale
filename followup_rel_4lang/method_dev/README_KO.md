@@ -6,6 +6,7 @@
 - [최종 보고서와 재현 정보](reports/SELECTIVE_ALIGNMENT_FINAL_REPORT_KO.md)
 - [동결 방법 실행과 평가 번들 준비](stem_only/README_KO.md)
 - [6×6 전체 평가](../artifacts/mpr_gui_6x6_margin010_20261201/README_KO.md) · [REL 7개 모델 및 기존 held-out 비교](../artifacts/mpr_gui_rel_margin010_20261201/README_KO.md)
+- [대규모 후속 실험 확정안](reports/REL_ADDITIONAL_EXPERIMENT_PLAN_KO.md) · [외부 QGO-8B 평가](reports/QGO_MPR_GUI_PROTOCOL_KO.md)
 
 아래는 최종 설정을 선택하기 전의 개발 기록이다. 6언어 held-out 후속 진단과 occurrence 보정 절차는 [개발 실행 안내](heldout_followup/RUNBOOK_KO.md)에 있다.
 
