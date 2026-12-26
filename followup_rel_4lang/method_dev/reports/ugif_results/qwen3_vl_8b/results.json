@@ -1,0 +1,1297 @@
+{
+  "arms": [
+    "original",
+    "proposed",
+    "translation",
+    "quoted",
+    "reference",
+    "matched",
+    "masked"
+  ],
+  "groups": {
+    "all": {
+      "n_pairs": 2664,
+      "correct": [
+        2322,
+        2388,
+        2257,
+        2356,
+        2471,
+        2609,
+        839
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.477,
+          1.432,
+          3.6
+        ],
+        "V1-T": [
+          4.917,
+          3.213,
+          6.654
+        ],
+        "V1-quoted": [
+          1.201,
+          0.541,
+          1.889
+        ],
+        "R-O": [
+          5.593,
+          3.912,
+          7.327
+        ],
+        "R-V1": [
+          3.116,
+          1.891,
+          4.496
+        ],
+        "matched-O": [
+          10.773,
+          8.459,
+          13.256
+        ],
+        "O-masked": [
+          55.668,
+          51.905,
+          59.434
+        ],
+        "R-masked": [
+          61.261,
+          57.412,
+          65.105
+        ]
+      },
+      "n_screens": 104,
+      "accuracy": {
+        "original": 87.162,
+        "proposed": 89.64,
+        "translation": 84.722,
+        "quoted": 88.438,
+        "reference": 92.755,
+        "matched": 97.935,
+        "masked": 31.494
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          111,
+          45
+        ],
+        "V1-T": [
+          176,
+          45
+        ],
+        "V1-quoted": [
+          61,
+          29
+        ],
+        "R-O": [
+          188,
+          39
+        ],
+        "R-V1": [
+          101,
+          18
+        ],
+        "matched-O": [
+          300,
+          13
+        ],
+        "O-masked": [
+          1525,
+          42
+        ],
+        "R-masked": [
+          1664,
+          32
+        ]
+      }
+    },
+    "common_five": {
+      "n_pairs": 2470,
+      "correct": [
+        2149,
+        2219,
+        2087,
+        2188,
+        2289,
+        2415,
+        764
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.834,
+          1.736,
+          3.992
+        ],
+        "V1-T": [
+          5.344,
+          3.58,
+          7.183
+        ],
+        "V1-quoted": [
+          1.255,
+          0.544,
+          1.968
+        ],
+        "R-O": [
+          5.668,
+          3.867,
+          7.447
+        ],
+        "R-V1": [
+          2.834,
+          1.632,
+          4.18
+        ],
+        "matched-O": [
+          10.769,
+          8.32,
+          13.388
+        ],
+        "O-masked": [
+          56.073,
+          52.137,
+          60.0
+        ],
+        "R-masked": [
+          61.741,
+          57.683,
+          65.691
+        ]
+      },
+      "n_screens": 97,
+      "accuracy": {
+        "original": 87.004,
+        "proposed": 89.838,
+        "translation": 84.494,
+        "quoted": 88.583,
+        "reference": 92.672,
+        "matched": 97.773,
+        "masked": 30.931
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          111,
+          41
+        ],
+        "V1-T": [
+          169,
+          37
+        ],
+        "V1-quoted": [
+          60,
+          29
+        ],
+        "R-O": [
+          176,
+          36
+        ],
+        "R-V1": [
+          86,
+          16
+        ],
+        "matched-O": [
+          279,
+          13
+        ],
+        "O-masked": [
+          1426,
+          41
+        ],
+        "R-masked": [
+          1555,
+          30
+        ]
+      }
+    },
+    "source_language=fr": {
+      "n_pairs": 518,
+      "correct": [
+        483,
+        496,
+        460,
+        492,
+        506,
+        507,
+        143
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.51,
+          0.577,
+          4.545
+        ],
+        "V1-T": [
+          6.95,
+          3.586,
+          10.647
+        ],
+        "V1-quoted": [
+          0.772,
+          -0.558,
+          2.115
+        ],
+        "R-O": [
+          4.44,
+          2.107,
+          7.117
+        ],
+        "R-V1": [
+          1.931,
+          0.38,
+          4.151
+        ],
+        "matched-O": [
+          4.633,
+          2.381,
+          7.143
+        ],
+        "O-masked": [
+          65.637,
+          59.349,
+          71.512
+        ],
+        "R-masked": [
+          70.077,
+          63.962,
+          75.883
+        ]
+      },
+      "n_screens": 100,
+      "accuracy": {
+        "original": 93.243,
+        "proposed": 95.753,
+        "translation": 88.803,
+        "quoted": 94.981,
+        "reference": 97.683,
+        "matched": 97.876,
+        "masked": 27.606
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          18,
+          5
+        ],
+        "V1-T": [
+          40,
+          4
+        ],
+        "V1-quoted": [
+          8,
+          4
+        ],
+        "R-O": [
+          25,
+          2
+        ],
+        "R-V1": [
+          10,
+          0
+        ],
+        "matched-O": [
+          27,
+          3
+        ],
+        "O-masked": [
+          347,
+          7
+        ],
+        "R-masked": [
+          369,
+          6
+        ]
+      }
+    },
+    "source_language=ja": {
+      "n_pairs": 538,
+      "correct": [
+        443,
+        446,
+        435,
+        444,
+        466,
+        527,
+        187
+      ],
+      "effects_pp": {
+        "V1-O": [
+          0.558,
+          -1.818,
+          2.952
+        ],
+        "V1-T": [
+          2.045,
+          -0.57,
+          4.78
+        ],
+        "V1-quoted": [
+          0.372,
+          -1.316,
+          2.068
+        ],
+        "R-O": [
+          4.275,
+          1.301,
+          7.38
+        ],
+        "R-V1": [
+          3.717,
+          1.654,
+          5.978
+        ],
+        "matched-O": [
+          15.613,
+          11.808,
+          19.768
+        ],
+        "O-masked": [
+          47.584,
+          42.066,
+          53.03
+        ],
+        "R-masked": [
+          51.859,
+          45.785,
+          57.812
+        ]
+      },
+      "n_screens": 103,
+      "accuracy": {
+        "original": 82.342,
+        "proposed": 82.9,
+        "translation": 80.855,
+        "quoted": 82.528,
+        "reference": 86.617,
+        "matched": 97.955,
+        "masked": 34.758
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          22,
+          19
+        ],
+        "V1-T": [
+          28,
+          17
+        ],
+        "V1-quoted": [
+          12,
+          10
+        ],
+        "R-O": [
+          36,
+          13
+        ],
+        "R-V1": [
+          26,
+          6
+        ],
+        "matched-O": [
+          86,
+          2
+        ],
+        "O-masked": [
+          259,
+          3
+        ],
+        "R-masked": [
+          283,
+          4
+        ]
+      }
+    },
+    "source_language=ru": {
+      "n_pairs": 532,
+      "correct": [
+        442,
+        474,
+        425,
+        452,
+        496,
+        521,
+        179
+      ],
+      "effects_pp": {
+        "V1-O": [
+          6.015,
+          3.448,
+          8.696
+        ],
+        "V1-T": [
+          9.211,
+          5.114,
+          13.514
+        ],
+        "V1-quoted": [
+          4.135,
+          2.273,
+          6.061
+        ],
+        "R-O": [
+          10.15,
+          6.324,
+          14.147
+        ],
+        "R-V1": [
+          4.135,
+          1.273,
+          7.443
+        ],
+        "matched-O": [
+          14.85,
+          10.687,
+          19.355
+        ],
+        "O-masked": [
+          49.436,
+          43.158,
+          55.699
+        ],
+        "R-masked": [
+          59.586,
+          53.788,
+          65.242
+        ]
+      },
+      "n_screens": 103,
+      "accuracy": {
+        "original": 83.083,
+        "proposed": 89.098,
+        "translation": 79.887,
+        "quoted": 84.962,
+        "reference": 93.233,
+        "matched": 97.932,
+        "masked": 33.647
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          39,
+          7
+        ],
+        "V1-T": [
+          58,
+          9
+        ],
+        "V1-quoted": [
+          27,
+          5
+        ],
+        "R-O": [
+          65,
+          11
+        ],
+        "R-V1": [
+          28,
+          6
+        ],
+        "matched-O": [
+          83,
+          4
+        ],
+        "O-masked": [
+          278,
+          15
+        ],
+        "R-masked": [
+          325,
+          8
+        ]
+      }
+    },
+    "source_language=th": {
+      "n_pairs": 532,
+      "correct": [
+        463,
+        478,
+        463,
+        475,
+        502,
+        521,
+        151
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.82,
+          0.73,
+          5.166
+        ],
+        "V1-T": [
+          2.82,
+          0.0,
+          5.741
+        ],
+        "V1-quoted": [
+          0.564,
+          -0.923,
+          2.107
+        ],
+        "R-O": [
+          7.331,
+          4.307,
+          10.646
+        ],
+        "R-V1": [
+          4.511,
+          2.045,
+          7.443
+        ],
+        "matched-O": [
+          10.902,
+          7.401,
+          14.639
+        ],
+        "O-masked": [
+          58.647,
+          52.713,
+          64.51
+        ],
+        "R-masked": [
+          65.977,
+          60.114,
+          71.591
+        ]
+      },
+      "n_screens": 102,
+      "accuracy": {
+        "original": 87.03,
+        "proposed": 89.85,
+        "translation": 87.03,
+        "quoted": 89.286,
+        "reference": 94.361,
+        "matched": 97.932,
+        "masked": 28.383
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          23,
+          8
+        ],
+        "V1-T": [
+          26,
+          11
+        ],
+        "V1-quoted": [
+          10,
+          7
+        ],
+        "R-O": [
+          46,
+          7
+        ],
+        "R-V1": [
+          26,
+          2
+        ],
+        "matched-O": [
+          61,
+          3
+        ],
+        "O-masked": [
+          320,
+          8
+        ],
+        "R-masked": [
+          357,
+          6
+        ]
+      }
+    },
+    "source_language=zh": {
+      "n_pairs": 544,
+      "correct": [
+        491,
+        494,
+        474,
+        493,
+        501,
+        533,
+        179
+      ],
+      "effects_pp": {
+        "V1-O": [
+          0.551,
+          -0.752,
+          1.825
+        ],
+        "V1-T": [
+          3.676,
+          1.625,
+          5.914
+        ],
+        "V1-quoted": [
+          0.184,
+          -0.76,
+          1.111
+        ],
+        "R-O": [
+          1.838,
+          -0.183,
+          3.971
+        ],
+        "R-V1": [
+          1.287,
+          -0.549,
+          3.43
+        ],
+        "matched-O": [
+          7.721,
+          4.647,
+          11.112
+        ],
+        "O-masked": [
+          57.353,
+          51.642,
+          62.782
+        ],
+        "R-masked": [
+          59.191,
+          53.571,
+          64.643
+        ]
+      },
+      "n_screens": 104,
+      "accuracy": {
+        "original": 90.257,
+        "proposed": 90.809,
+        "translation": 87.132,
+        "quoted": 90.625,
+        "reference": 92.096,
+        "matched": 97.978,
+        "masked": 32.904
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          9,
+          6
+        ],
+        "V1-T": [
+          24,
+          4
+        ],
+        "V1-quoted": [
+          4,
+          3
+        ],
+        "R-O": [
+          16,
+          6
+        ],
+        "R-V1": [
+          11,
+          4
+        ],
+        "matched-O": [
+          43,
+          1
+        ],
+        "O-masked": [
+          321,
+          9
+        ],
+        "R-masked": [
+          330,
+          8
+        ]
+      }
+    },
+    "quoted=False": {
+      "n_pairs": 1332,
+      "correct": [
+        1153,
+        1185,
+        1130,
+        1153,
+        1234,
+        1302,
+        416
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.402,
+          1.04,
+          3.823
+        ],
+        "V1-T": [
+          4.129,
+          2.226,
+          6.026
+        ],
+        "V1-quoted": [
+          2.402,
+          1.056,
+          3.797
+        ],
+        "R-O": [
+          6.081,
+          4.129,
+          8.072
+        ],
+        "R-V1": [
+          3.679,
+          2.333,
+          5.14
+        ],
+        "matched-O": [
+          11.186,
+          8.358,
+          14.144
+        ],
+        "O-masked": [
+          55.33,
+          51.433,
+          59.326
+        ],
+        "R-masked": [
+          61.411,
+          57.489,
+          65.317
+        ]
+      },
+      "n_screens": 104,
+      "accuracy": {
+        "original": 86.562,
+        "proposed": 88.964,
+        "translation": 84.835,
+        "quoted": 86.562,
+        "reference": 92.643,
+        "matched": 97.748,
+        "masked": 31.231
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          58,
+          26
+        ],
+        "V1-T": [
+          79,
+          24
+        ],
+        "V1-quoted": [
+          58,
+          26
+        ],
+        "R-O": [
+          102,
+          21
+        ],
+        "R-V1": [
+          60,
+          11
+        ],
+        "matched-O": [
+          161,
+          12
+        ],
+        "O-masked": [
+          760,
+          23
+        ],
+        "R-masked": [
+          834,
+          16
+        ]
+      }
+    },
+    "quoted=True": {
+      "n_pairs": 1332,
+      "correct": [
+        1169,
+        1203,
+        1127,
+        1203,
+        1237,
+        1307,
+        423
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.553,
+          1.172,
+          4.079
+        ],
+        "V1-T": [
+          5.706,
+          3.747,
+          7.755
+        ],
+        "V1-quoted": [
+          0.0,
+          -0.373,
+          0.374
+        ],
+        "R-O": [
+          5.105,
+          3.2,
+          7.159
+        ],
+        "R-V1": [
+          2.553,
+          1.185,
+          4.097
+        ],
+        "matched-O": [
+          10.36,
+          7.982,
+          12.938
+        ],
+        "O-masked": [
+          56.006,
+          52.048,
+          59.927
+        ],
+        "R-masked": [
+          61.111,
+          57.028,
+          65.227
+        ]
+      },
+      "n_screens": 104,
+      "accuracy": {
+        "original": 87.763,
+        "proposed": 90.315,
+        "translation": 84.61,
+        "quoted": 90.315,
+        "reference": 92.868,
+        "matched": 98.123,
+        "masked": 31.757
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          53,
+          19
+        ],
+        "V1-T": [
+          97,
+          21
+        ],
+        "V1-quoted": [
+          3,
+          3
+        ],
+        "R-O": [
+          86,
+          18
+        ],
+        "R-V1": [
+          41,
+          7
+        ],
+        "matched-O": [
+          139,
+          1
+        ],
+        "O-masked": [
+          765,
+          19
+        ],
+        "R-masked": [
+          830,
+          16
+        ]
+      }
+    },
+    "relation=above": {
+      "n_pairs": 1028,
+      "correct": [
+        915,
+        939,
+        882,
+        926,
+        968,
+        1023,
+        309
+      ],
+      "effects_pp": {
+        "V1-O": [
+          2.335,
+          0.854,
+          3.984
+        ],
+        "V1-T": [
+          5.545,
+          3.131,
+          8.233
+        ],
+        "V1-quoted": [
+          1.265,
+          0.193,
+          2.39
+        ],
+        "R-O": [
+          5.156,
+          2.772,
+          7.573
+        ],
+        "R-V1": [
+          2.821,
+          1.054,
+          4.678
+        ],
+        "matched-O": [
+          10.506,
+          7.379,
+          13.84
+        ],
+        "O-masked": [
+          58.949,
+          53.495,
+          64.326
+        ],
+        "R-masked": [
+          64.105,
+          58.381,
+          69.612
+        ]
+      },
+      "n_screens": 104,
+      "accuracy": {
+        "original": 89.008,
+        "proposed": 91.342,
+        "translation": 85.798,
+        "quoted": 90.078,
+        "reference": 94.163,
+        "matched": 99.514,
+        "masked": 30.058
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          35,
+          11
+        ],
+        "V1-T": [
+          71,
+          14
+        ],
+        "V1-quoted": [
+          22,
+          9
+        ],
+        "R-O": [
+          66,
+          13
+        ],
+        "R-V1": [
+          37,
+          8
+        ],
+        "matched-O": [
+          109,
+          1
+        ],
+        "O-masked": [
+          614,
+          8
+        ],
+        "R-masked": [
+          664,
+          5
+        ]
+      }
+    },
+    "relation=below": {
+      "n_pairs": 1034,
+      "correct": [
+        864,
+        903,
+        844,
+        879,
+        934,
+        1004,
+        335
+      ],
+      "effects_pp": {
+        "V1-O": [
+          3.772,
+          1.834,
+          5.969
+        ],
+        "V1-T": [
+          5.706,
+          3.162,
+          8.513
+        ],
+        "V1-quoted": [
+          2.321,
+          1.262,
+          3.531
+        ],
+        "R-O": [
+          6.77,
+          4.224,
+          9.519
+        ],
+        "R-V1": [
+          2.998,
+          1.476,
+          4.697
+        ],
+        "matched-O": [
+          13.54,
+          9.168,
+          18.252
+        ],
+        "O-masked": [
+          51.161,
+          44.027,
+          57.451
+        ],
+        "R-masked": [
+          57.93,
+          50.952,
+          63.965
+        ]
+      },
+      "n_screens": 104,
+      "accuracy": {
+        "original": 83.559,
+        "proposed": 87.331,
+        "translation": 81.625,
+        "quoted": 85.01,
+        "reference": 90.329,
+        "matched": 97.099,
+        "masked": 32.398
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          53,
+          14
+        ],
+        "V1-T": [
+          74,
+          15
+        ],
+        "V1-quoted": [
+          30,
+          6
+        ],
+        "R-O": [
+          84,
+          14
+        ],
+        "R-V1": [
+          36,
+          5
+        ],
+        "matched-O": [
+          145,
+          5
+        ],
+        "O-masked": [
+          557,
+          28
+        ],
+        "R-masked": [
+          618,
+          19
+        ]
+      }
+    },
+    "relation=between": {
+      "n_pairs": 602,
+      "correct": [
+        543,
+        546,
+        531,
+        551,
+        569,
+        582,
+        195
+      ],
+      "effects_pp": {
+        "V1-O": [
+          0.498,
+          -1.833,
+          2.97
+        ],
+        "V1-T": [
+          2.492,
+          -0.168,
+          5.351
+        ],
+        "V1-quoted": [
+          -0.831,
+          -2.542,
+          0.845
+        ],
+        "R-O": [
+          4.319,
+          0.654,
+          8.418
+        ],
+        "R-V1": [
+          3.821,
+          1.299,
+          6.856
+        ],
+        "matched-O": [
+          6.478,
+          2.632,
+          11.0
+        ],
+        "O-masked": [
+          57.807,
+          47.01,
+          67.705
+        ],
+        "R-masked": [
+          62.126,
+          50.503,
+          72.575
+        ]
+      },
+      "n_screens": 62,
+      "accuracy": {
+        "original": 90.199,
+        "proposed": 90.698,
+        "translation": 88.206,
+        "quoted": 91.528,
+        "reference": 94.518,
+        "matched": 96.678,
+        "masked": 32.392
+      },
+      "unparsed": {
+        "original": 0,
+        "proposed": 0,
+        "translation": 0,
+        "quoted": 0,
+        "reference": 0,
+        "matched": 0,
+        "masked": 0
+      },
+      "recovery_regression": {
+        "V1-O": [
+          23,
+          20
+        ],
+        "V1-T": [
+          31,
+          16
+        ],
+        "V1-quoted": [
+          9,
+          14
+        ],
+        "R-O": [
+          38,
+          12
+        ],
+        "R-V1": [
+          28,
+          5
+        ],
+        "matched-O": [
+          46,
+          7
+        ],
+        "O-masked": [
+          354,
+          6
+        ],
+        "R-masked": [
+          382,
+          8
+        ]
+      }
+    }
+  }
+}
