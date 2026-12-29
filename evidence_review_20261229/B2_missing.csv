@@ -1,0 +1,41 @@
+pair,reason
+rel::1/booking_5.jpg::en::fr,GUI 이상
+rel::1/booking_5.jpg::zh::fr,GUI 이상
+rel::1/booking_5.jpg::th::fr,GUI 이상
+rel::1/booking_5.jpg::ru::fr,GUI 이상
+rel::1/booking_5.jpg::ja::fr,GUI 이상
+rel::2/setting_8.png::en::ja,JA 대응 없음
+rel::2/setting_8.png::zh::ja,JA 대응 없음
+rel::2/setting_8.png::th::ja,JA 대응 없음
+rel::2/setting_8.png::ru::ja,JA 대응 없음
+rel::2/setting_8.png::fr::ja,JA 대응 없음
+rel::2/setting_8.png::ja::en,JA 대응 없음
+rel::2/setting_8.png::ja::zh,JA 대응 없음
+rel::2/setting_8.png::ja::th,JA 대응 없음
+rel::2/setting_8.png::ja::ru,JA 대응 없음
+rel::2/setting_8.png::ja::fr,JA 대응 없음
+rel::3/note_8.jpg::en::ja,JA 대응 없음
+rel::3/note_8.jpg::zh::ja,JA 대응 없음
+rel::3/note_8.jpg::th::ja,JA 대응 없음
+rel::3/note_8.jpg::ru::ja,JA 대응 없음
+rel::3/note_8.jpg::fr::ja,JA 대응 없음
+rel::3/note_8.jpg::ja::en,JA 대응 없음
+rel::3/note_8.jpg::ja::zh,JA 대응 없음
+rel::3/note_8.jpg::ja::th,JA 대응 없음
+rel::3/note_8.jpg::ja::ru,JA 대응 없음
+rel::3/note_8.jpg::ja::fr,JA 대응 없음
+rel::5/forest_5.jpg::en::th,GUI 이상
+rel::5/forest_5.jpg::zh::th,GUI 이상
+rel::5/forest_5.jpg::ru::th,GUI 이상
+rel::5/forest_5.jpg::fr::th,GUI 이상
+rel::5/forest_5.jpg::ja::th,GUI 이상
+rel::6/health_9.jpg::en::ja,JA 대응 없음
+rel::6/health_9.jpg::zh::ja,JA 대응 없음
+rel::6/health_9.jpg::th::ja,JA 대응 없음
+rel::6/health_9.jpg::ru::ja,JA 대응 없음
+rel::6/health_9.jpg::fr::ja,JA 대응 없음
+rel::6/health_9.jpg::ja::en,JA 대응 없음
+rel::6/health_9.jpg::ja::zh,JA 대응 없음
+rel::6/health_9.jpg::ja::th,JA 대응 없음
+rel::6/health_9.jpg::ja::ru,JA 대응 없음
+rel::6/health_9.jpg::ja::fr,JA 대응 없음

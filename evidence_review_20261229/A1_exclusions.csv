@@ -1,0 +1,12 @@
+item,n,directions,issue
+rel::1/booking_3.jpg,10,en-zh fr-zh ja-zh ru-zh th-zh zh-en zh-fr zh-ja zh-ru zh-th,숙소 이름과 평점 차이
+rel::2/home_9.png,18,en-ja en-th fr-ja fr-th ja-en ja-fr ja-ru ja-th ja-zh ru-ja ru-th th-en th-fr th-ja th-ru th-zh zh-ja zh-th,방해 금지와 재생 상태 항목의 불일치
+rel::2/setting_8.png,10,en-ja fr-ja ja-en ja-fr ja-ru ja-th ja-zh ru-ja th-ja zh-ja,JA 대응 스팬 없음
+rel::3/calendar_5.jpg,10,en-fr fr-en fr-ja fr-ru fr-th fr-zh ja-fr ru-fr th-fr zh-fr,새로고침과 연도별 일정 불일치
+rel::3/map_1.jpg,30,en-fr en-ja en-ru en-th en-zh fr-en fr-ja fr-ru fr-th fr-zh ja-en ja-fr ja-ru ja-th ja-zh ru-en ru-fr ru-ja ru-th ru-zh th-en th-fr th-ja th-ru th-zh zh-en zh-fr zh-ja zh-ru zh-th,언어별로 다른 기준 메뉴
+rel::3/note_8.jpg,10,en-ja fr-ja ja-en ja-fr ja-ru ja-th ja-zh ru-ja th-ja zh-ja,JA 대응 스팬 없음
+rel::3/settings_6.jpg,10,en-zh fr-zh ja-zh ru-zh th-zh zh-en zh-fr zh-ja zh-ru zh-th,앱 보관과 홈 레이아웃 불일치
+rel::4/Youtube_1.jpg,10,en-th fr-th ja-th ru-th th-en th-fr th-ja th-ru th-zh zh-th,내 동영상과 좋아요 목록 불일치
+rel::5/record_3.jpg,10,en-ru fr-ru ja-ru ru-en ru-fr ru-ja ru-th ru-zh th-ru zh-ru,녹음 번호 불일치
+rel::6/health_3.jpg,10,en-th fr-th ja-th ru-th th-en th-fr th-ja th-ru th-zh zh-th,요일 선택지 불일치
+rel::6/health_9.jpg,10,en-ja fr-ja ja-en ja-fr ja-ru ja-th ja-zh ru-ja th-ja zh-ja,JA 대응 스팬 없음

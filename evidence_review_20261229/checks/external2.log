@@ -1,0 +1,4 @@
+2026-12-29T22:24:53+09:00 UGIF 2664 16
+2026-12-29T22:24:54+09:00 Venus raw 1029 strict failures 760
+2026-12-29T22:24:54+09:00 TT and CLP [{'model': 'qwen3_vl_8b', 'phase': 'old4', 'arm': 'O', 'n': 1895, 'correct': 1330, 'invalid': 0}, {'model': 'qwen3_vl_8b', 'phase': 'old4', 'arm': 'E1_M0', 'n': 1895, 'correct': 1404, 'invalid': 0}, {'model': 'qwen3_vl_8b', 'phase': 'old4', 'arm': 'CLP_GUI_LM_VLM', 'n': 1895, 'correct': 1250, 'invalid': 396}, {'model': 'qwen3_vl_8b', 'phase': 'old4', 'arm': 'TRANSLATE_TEST_EN_QWEN3', 'n': 1895, 'correct': 1348, 'invalid': 0}]
+2026-12-29T22:25:13+09:00 prior runs 55

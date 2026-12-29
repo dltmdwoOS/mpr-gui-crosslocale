@@ -1,0 +1,4 @@
+2026-12-29T22:18:28+09:00 annotations {'dimension': 'rel', 'sample_size': 366, 'blind_to_model_outputs': True, 'gold_in_manifest': False, 'gold_in_ui': True} Counter({'dependent': 302, 'independent': 64}) consensus ID count 1 different columns ['annotation_seconds', 'created_at', 'updated_at']
+2026-12-29T22:18:29+09:00 boxes Counter({'screens': 716, 'valid': 713, 'iou>=.5': 546, 'role_agree': 398, 'iou<.1': 50}) consensus 52
+2026-12-29T22:18:30+09:00 linked raw invalids Counter({3: 2, 1: 1, 2: 1, 0: 0})
+2026-12-29T22:18:33+09:00 followup Counter({'hash_ok': 6200}) [('all', 6200), ('pilot', 360), ('dependent', 4280), ('clean', 5974), ('drop_excluded', 5930), ('drop_noncandidate', 630), ('noncandidate', 5570), ('drop_pilot', 5840), ('source_issue', 226), ('independent', 1920), ('excluded', 270)]

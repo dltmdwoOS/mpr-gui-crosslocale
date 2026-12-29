@@ -1,0 +1,17 @@
+2026-12-29T22:08:41+09:00 Python 3.11.11 | packaged by conda-forge | (main, Mar  3 2025, 20:43:55) [GCC 13.3.0] numpy 1.26.4 git git version 2.34.1 Rscript None
+2026-12-29T22:08:41+09:00 SHA 0bc7e2de05b30befca035cda4c6b4b8b3b081bfe
+2026-12-29T22:08:41+09:00 SHA e312f66fd906d40cb456f36c24887cb3caa161d9
+2026-12-29T22:08:41+09:00 SHA 5213236afdaf666a430a477587a420a81dac7b5e
+2026-12-29T22:08:41+09:00 scope DEV HEAD 0bc7e2de05b30befca035cda4c6b4b8b3b081bfe shallow false
+2026-12-29T22:08:43+09:00 dev python -B followup_rel_4lang/method_dev/reports/paper/manuscript_tables.py --check
+2026-12-29T22:08:43+09:00 stdout Manuscript tables verified. stderr  exit 0 seconds 0.07
+2026-12-29T22:08:43+09:00 dev git cat-file -e e312f66fd906d40cb456f36c24887cb3caa161d9^{commit}
+2026-12-29T22:08:43+09:00 stdout  stderr  exit 0 seconds 0.01
+2026-12-29T22:08:43+09:00 dev python -B followup_rel_4lang/method_dev/reports/paper/manuscript_tables.py --check --replay
+2026-12-29T22:08:50+09:00 stdout Manuscript tables verified. stderr  exit 0 seconds 7.22
+2026-12-29T22:08:50+09:00 dist python reproduce.py
+2026-12-29T22:08:59+09:00 stdout Verified 152 files.
+Checking language grids, consensus annotations and controls...
+Replaying archived edits, REL decisions and capability scores...
+Checking paired model contrasts, coordinates and UGIF geometry...
+PASS. See build/tables.md and build/metrics.json. stderr  exit 0 seconds 8.22

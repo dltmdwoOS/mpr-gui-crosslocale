@@ -1,0 +1,15 @@
+pair,type,T_duplicated
+rel::2/calendar_6.png::fr::zh,T new duplicate,True
+rel::2/note_6.png::zh::en,O already duplicated,True
+rel::2/note_6.png::zh::fr,O already duplicated,True
+rel::2/note_6.png::zh::ja,O already duplicated,True
+rel::2/note_6.png::zh::ru,O already duplicated,True
+rel::2/note_6.png::zh::th,O already duplicated,True
+rel::3/clock_9.jpg::th::ja,T new duplicate,True
+rel::4/twitter_7.jpg::ru::en,O already duplicated,True
+rel::4/twitter_7.jpg::ru::fr,O already duplicated,True
+rel::4/twitter_7.jpg::ru::ja,O already duplicated,True
+rel::4/twitter_7.jpg::ru::th,O already duplicated,True
+rel::4/twitter_7.jpg::ru::zh,O already duplicated,True
+rel::5/forest_9.jpg::zh::ru,T new duplicate,True
+rel::6/phone_5.jpg::fr::ru,T new duplicate,True

@@ -1,0 +1,3 @@
+model,mode,pair,condition,gold,batch,size,generated,parsed,first,prompt_sha256
+internvl25_8b,expa,rel::2/setting_1.png::zh::en,T,A,6c065f19e2f5bc629829d4620b543e0a925d980bf90debabd278a5a993d4627b,1,A,A,A,797973f14bfadeaf0fc7d1da325a0ba8a2a4f8e5ae138007b9e4c863f31915e0
+internvl25_8b,expa,rel::2/setting_1.png::zh::en,R,A,a07fc1ba54923e2269e43a8a8890457f50fadc9cc058b813041b39140abb9277,1,C,C,A,797973f14bfadeaf0fc7d1da325a0ba8a2a4f8e5ae138007b9e4c863f31915e0

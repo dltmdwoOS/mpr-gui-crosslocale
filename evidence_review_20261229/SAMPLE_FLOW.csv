@@ -1,0 +1,59 @@
+experiment,initial,excluded,exclusion_or_ids,items_retained,analyzed,unit,overlap_reference,items_overlap,pairs_overlap
+A3 6×6,2195,0,"6과제, 질문·화면 언어 일치 포함",2195,79020,격자 행,REL,366,13176
+A4 REL,366,0,A4_selection.csv,366,366,문항,D / I,302 / 64,-
+A4 구조 후보,366,187,"A4_selection.csv noncandidate. 4언어 12방향 모든 조건, 본문 참조 1개, 양쪽 변경",179,179,문항,개발,158,-
+A4 상자 확정,179,9,A4_selection.csv excluded. 원본 excluded_items.json,170,170,문항,개발,158,-
+A4 상자 main,170,12,A4_selection.csv pilot,158,158,문항,개발,158,-
+A4 양측 상자,716,3,"유효 상자 두 개 필요, 주분석과 독립적인 감사",179,713,화면,-,-,-
+A1 ORCF,9060,138,A1_exclusions.csv,301,8922,방향쌍,개발,158,4730
+A1 ORCF vs OTR,9060,138,동일 문항이라도 방향 필터가 다름,301,8922,방향쌍,OTR,158,4726
+A1 ORCF vs 후속,9060,138,source_issue와 화면 제외 기준 차이,301,8922,방향쌍,후속,143,4182
+A1 OTR,4740,4,"A1_duplicates.csv 신규만, 기존 10 유지",158,4736,방향쌍,A2,158,4736
+A2,4740,0,보기 중복 및 source_issue 유지,158,4740,방향쌍,후속,0,0
+B1,1896,0,4언어만,158,1896,방향쌍,A2,158,1896
+B1 vs OTR,1896,0,"입력 키 교집합, 실행은 별개",158,1896,방향쌍,OTR,158,1895
+B2,6240,40,B2_missing.csv. B2_source_issue_ids.csv는 포함,208,6200,방향쌍,개발,0,0
+A1_OTR primary_full,4736,0,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,4736,방향쌍,A1_OTR 전체,158,4736
+A1_OTR audited_drop_error_uncertain,4736,129,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,4607,방향쌍,A1_OTR 전체,158,4607
+A1_OTR sub2_meaning_preserved,4736,2989,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",155,1747,방향쌍,A1_OTR 전체,155,1747
+A1_OTR sens_drop_source_issue_pairs,4736,10,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,4726,방향쌍,A1_OTR 전체,158,4726
+A1_OTR drop_en,4736,1580,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,3156,방향쌍,A1_OTR 전체,158,3156
+A1_OTR drop_zh,4736,1578,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,3158,방향쌍,A1_OTR 전체,158,3158
+A1_OTR drop_th,4736,1579,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,3157,방향쌍,A1_OTR 전체,158,3157
+A1_OTR drop_ru,4736,1578,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,3158,방향쌍,A1_OTR 전체,158,3158
+A1_OTR drop_fr,4736,1578,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,3158,방향쌍,A1_OTR 전체,158,3158
+A1_OTR drop_ja,4736,1579,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",158,3157,방향쌍,A1_OTR 전체,158,3157
+A1_OTR T_R_both,4736,1628,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",154,3108,방향쌍,A1_OTR 전체,154,3108
+A1_OTR T_R_opts,4736,3576,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",141,1160,방향쌍,A1_OTR 전체,141,1160
+A1_OTR T_R_same,4736,4465,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",58,271,방향쌍,A1_OTR 전체,58,271
+A1_OTR T_R_stem,4736,4539,"A1_filter_ids.csv, 언어 양측 제외 또는 문자열 사후 분할",56,197,방향쌍,A1_OTR 전체,56,197
+B2_followup all,6200,0,"A4_selection.csv, B2_source_issue_ids.csv",208,6200,방향쌍,B2_followup 전체,208,6200
+B2_followup pilot,6200,5840,"A4_selection.csv, B2_source_issue_ids.csv",12,360,방향쌍,B2_followup 전체,12,360
+B2_followup dependent,6200,1920,"A4_selection.csv, B2_source_issue_ids.csv",144,4280,방향쌍,B2_followup 전체,144,4280
+B2_followup clean,6200,226,"A4_selection.csv, B2_source_issue_ids.csv",207,5974,방향쌍,B2_followup 전체,207,5974
+B2_followup drop_excluded,6200,270,"A4_selection.csv, B2_source_issue_ids.csv",199,5930,방향쌍,B2_followup 전체,199,5930
+B2_followup drop_noncandidate,6200,5570,"A4_selection.csv, B2_source_issue_ids.csv",21,630,방향쌍,B2_followup 전체,21,630
+B2_followup noncandidate,6200,630,"A4_selection.csv, B2_source_issue_ids.csv",187,5570,방향쌍,B2_followup 전체,187,5570
+B2_followup drop_pilot,6200,360,"A4_selection.csv, B2_source_issue_ids.csv",196,5840,방향쌍,B2_followup 전체,196,5840
+B2_followup source_issue,6200,5974,"A4_selection.csv, B2_source_issue_ids.csv",15,226,방향쌍,B2_followup 전체,15,226
+B2_followup independent,6200,4280,"A4_selection.csv, B2_source_issue_ids.csv",64,1920,방향쌍,B2_followup 전체,64,1920
+B2_followup excluded,6200,5930,"A4_selection.csv, B2_source_issue_ids.csv",9,270,방향쌍,B2_followup 전체,9,270
+B1 all,1896,0,"언어 방향 또는 큰 상자 제외, checks/lineage.log",158,1896,방향쌍,B1,158,1896
+B1 no_TH_query,1896,474,"언어 방향 또는 큰 상자 제외, checks/lineage.log",158,1422,방향쌍,B1,158,1422
+B1 no_TH_screen,1896,474,"언어 방향 또는 큰 상자 제외, checks/lineage.log",158,1422,방향쌍,B1,158,1422
+B1 no_TH_both,1896,948,"언어 방향 또는 큰 상자 제외, checks/lineage.log",158,948,방향쌍,B1,158,948
+B1 no_large8,1896,96,"언어 방향 또는 큰 상자 제외, checks/lineage.log",150,1800,방향쌍,B1,150,1800
+B3 IV35 O,13176,1500,"B3_O_missing.csv. 일치 1467, 불일치 33",366,11676,격자 행,V1,366,11676
+B3 공통,10980,33,B3_O_missing.csv 언어 불일치만. B3_common_extras.csv 7쌍은 포함,366,10947,방향쌍,개발 ∪ 후속,366,10940
+B3 검색,10980,0,B3_recovered.csv 30쌍 CPU 캐시 대조,366,10980,방향쌍,공통,366,10947
+B4 UGIF,1647,화면 기록에서 목록 구성,"265개 과제, 104화면 106목록, 인용 변형 포함",274,2664,언어·인용 행,-,-,-
+B4 UGIF all,2664,0,원본 items.jsonl.gz 필드로 하위 집합 지정,274,2664,언어·인용 행,UGIF,274,2664
+B4 UGIF quoted,2664,1332,원본 items.jsonl.gz 필드로 하위 집합 지정,274,1332,언어·인용 행,UGIF,274,1332
+B4 UGIF unquoted,2664,1332,원본 items.jsonl.gz 필드로 하위 집합 지정,274,1332,언어·인용 행,UGIF,274,1332
+B4 UGIF no_RU,2664,532,원본 items.jsonl.gz 필드로 하위 집합 지정,274,2132,언어·인용 행,UGIF,274,2132
+B4 UGIF no_settings,2664,1818,원본 items.jsonl.gz 필드로 하위 집합 지정,86,846,언어·인용 행,UGIF,86,846
+B4 Venus spatial,1029,0,형식 오류는 오답,1029,1029,문제,-,-,-
+B4 TT CLP,1896,1,rel::5/forest_9.jpg::zh::ru,158,1895,방향쌍,B1,158,1895
+B4 L 개발,4740,0,11월 L 전용,158,4740,방향쌍,A2,158,4740
+B4 L 당시 held-out,6240,40,B2_missing.csv,208,6200,방향쌍,B2,208,6200
+B4 occurrence,12400,0,"S와 H 합산 조건 행, 재추론 각 2134행",208,12400,조건 행,B4 당시 held-out,208,6200

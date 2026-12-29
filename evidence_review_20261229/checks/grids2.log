@@ -1,0 +1,17 @@
+2026-12-29T22:22:03+09:00 qwen Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:06+09:00 internvl Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:08+09:00 qwen3_vl_8b Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:11+09:00 qwen3_vl_8b Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:11+09:00 qwen3_vl_8b checked 13176
+2026-12-29T22:22:14+09:00 qwen3_vl_4b Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:15+09:00 qwen3_vl_4b checked 13176
+2026-12-29T22:22:19+09:00 InternVL3.5 composite 11676 6551
+2026-12-29T22:22:20+09:00 internvl35_8b checked 11676
+2026-12-29T22:22:22+09:00 internvl35_4b Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:23+09:00 internvl35_4b checked 13176
+2026-12-29T22:22:26+09:00 internvl25_8b Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:27+09:00 internvl25_8b checked 13176
+2026-12-29T22:22:30+09:00 uitars_15_7b Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:31+09:00 uitars_15_7b checked 13176
+2026-12-29T22:22:34+09:00 minicpm_v45 Counter({'n': 79020, 'gold': 0, 'label': 0, 'correct': 0})
+2026-12-29T22:22:35+09:00 minicpm_v45 checked 13176

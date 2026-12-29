@@ -1,0 +1,7 @@
+scope,n,gold_diff,label_diff,first_diff,wins,losses
+all,79020,0,1183,1172,444,462
+REL,13176,0,309,296,116,94
+D matched,1812,0,32,30,14,9
+D mismatch,9060,0,218,211,82,62
+I matched,384,0,14,13,5,6
+I mismatch,1920,0,45,42,15,17

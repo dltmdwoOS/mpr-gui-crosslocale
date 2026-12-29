@@ -1,0 +1,24 @@
+# 질문, 선택지와 생성 원문은 로컬에만 보관한다.
+/B1_clock.csv
+/B4_Venus_invalid.csv
+
+# 검토에 사용한 결과 로그만 포함한다.
+/checks/*.log
+!/checks/controls2.log
+!/checks/deliverables.log
+!/checks/external2.log
+!/checks/external3.log
+!/checks/extra2.log
+!/checks/follow2.log
+!/checks/grids2.log
+!/checks/lineage.log
+!/checks/newline.log
+!/checks/orcf3.log
+!/checks/phase_b.log
+!/checks/provenance.log
+!/checks/recovery_guard.log
+!/checks/remote.log
+!/checks/retrieval.log
+!/checks/roundtrip.log
+!/checks/table.log
+!/checks/verify2.log

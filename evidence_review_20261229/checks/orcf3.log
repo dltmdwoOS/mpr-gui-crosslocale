@@ -1,0 +1,8 @@
+2026-12-29T22:46:18+09:00 O/R/C/F Counter({'image_hash_match': 8922, 'cross_locale_gold_diff': 0}) distinct F 1795 excluded [('rel::1/booking_3.jpg', 10), ('rel::3/settings_6.jpg', 10), ('rel::2/home_9.png', 18), ('rel::3/map_1.jpg', 30), ('rel::5/record_3.jpg', 10), ('rel::4/Youtube_1.jpg', 10), ('rel::3/calendar_5.jpg', 10), ('rel::6/health_3.jpg', 10), ('rel::2/setting_8.png', 10), ('rel::3/note_8.jpg', 10), ('rel::6/health_9.jpg', 10)]
+2026-12-29T22:46:23+09:00 qwen3_vl_8b 35688 raw conditions checked
+2026-12-29T22:46:26+09:00 qwen3_vl_4b 35688 raw conditions checked
+2026-12-29T22:46:28+09:00 internvl35_8b 21384 raw conditions checked
+2026-12-29T22:46:31+09:00 internvl35_4b 35688 raw conditions checked
+2026-12-29T22:46:33+09:00 internvl25_8b 35688 raw conditions checked
+2026-12-29T22:46:37+09:00 uitars_15_7b 35688 raw conditions checked
+2026-12-29T22:46:40+09:00 minicpm_v45 35688 raw conditions checked

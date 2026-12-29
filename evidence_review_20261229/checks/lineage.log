@@ -1,0 +1,8 @@
+2026-12-29T22:34:03+09:00 copies 1 Counter({True: 1})
+2026-12-29T22:34:03+09:00 missing old provenance 23424 Counter({'02a7b013bf869e422c43bd44579b513a600b8aafe68f0b973c2d4b9a015bc77a': 23424})
+2026-12-29T22:34:03+09:00 partial recovery 3792 Counter({'O': 1896, 'R': 1896})
+2026-12-29T22:34:03+09:00 mapping_audit_review 176 107 Counter({'ok_localization': 135, 'mapping_error': 22, 'uncertain': 11, 'annotation_artifact': 8})
+2026-12-29T22:34:03+09:00 mapping_audit_review_rest196 156 82 Counter({'ok_localization': 129, 'mapping_error': 21, 'uncertain': 6})
+2026-12-29T22:34:06+09:00 IV35 RTX4090 batch1 26057 754.124767471313 ms
+2026-12-29T22:34:06+09:00 broad item IDs ['rel::3/backend_1.jpg', 'rel::4/Youtube_9.jpg', 'rel::4/google_play_8.jpg', 'rel::5/file_10.jpg', 'rel::5/manager_10.jpg', 'rel::5/message_2.jpg', 'rel::5/phone_9.jpg', 'rel::5/record_5.jpg']
+2026-12-29T22:34:06+09:00 B2 source_issue 226

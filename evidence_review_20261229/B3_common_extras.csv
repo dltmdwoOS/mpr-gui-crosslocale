@@ -1,0 +1,8 @@
+pair,issue
+rel::1/booking_5.jpg::en::fr,B2 excluded GUI
+rel::1/booking_5.jpg::ja::fr,B2 excluded GUI
+rel::1/booking_5.jpg::ru::fr,B2 excluded GUI
+rel::1/booking_5.jpg::th::fr,B2 excluded GUI
+rel::1/booking_5.jpg::zh::fr,B2 excluded GUI
+rel::5/forest_5.jpg::fr::th,B2 excluded GUI
+rel::5/forest_5.jpg::ja::th,B2 excluded GUI

@@ -1,0 +1,6 @@
+2026-12-29T22:30:16+09:00
+GitHub compare_commits (repo, base, head, status, ahead, behind)
+mpr-gui-crosslocale,0bc7e2de05b30befca035cda4c6b4b8b3b081bfe,method-selective-alignment-dev,identical,0,0
+mpr-gui-crosslocale,e312f66fd906d40cb456f36c24887cb3caa161d9,results-6lang-method-heldout-20261128,identical,0,0
+mpr-reproduction,5213236afdaf666a430a477587a420a81dac7b5e,main,identical,0,0
+Google Drive project metadata only. any name contains server_archive_20261121|rel_annotations|rstem6|6x6|MPR-GUI|mpr_gui|02-mpr|rel_textdep|6x6_rest|internvl35|qwen3_single4090|MPRGUI|mpr-reproduction|full_rel = 0 returned, no next token.

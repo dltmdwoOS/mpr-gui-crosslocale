@@ -1,0 +1,12 @@
+2026-12-29T22:14:22+09:00 old/new rows 1896 mismatch 0
+2026-12-29T22:14:22+09:00 old/new rows 8532 mismatch 0
+2026-12-29T22:14:26+09:00 Counter({'image_ok': 4740}) new duplicates ['rel::2/calendar_6.png::fr::zh', 'rel::3/clock_9.jpg::th::ja', 'rel::5/forest_9.jpg::zh::ru', 'rel::6/phone_5.jpg::fr::ru'] pre 10 T vs R Counter({'both': 3108, 'opts': 1160, 'same': 271, 'stem': 197}) overlap Counter({(True, True, True): 2903, (True, False, False): 1260, (True, True, False): 549, (False, False, True): 27, (False, True, False): 1})
+2026-12-29T22:14:27+09:00 OCR [Counter({'n': 4736, 'in_field': 4736, 'ocr': 4092}), Counter({'n': 4736, 'in_field': 4736, 'ocr': 1464}), Counter({'n': 16665, 'in_field': 16665, 'ocr': 12698}), Counter({'n': 16665, 'in_field': 16665, 'ocr': 6009})] unverified targets 4284 differences 0 []
+2026-12-29T22:14:29+09:00 qwen3_vl_8b item means and raw inputs verified
+2026-12-29T22:14:31+09:00 qwen3_vl_4b item means and raw inputs verified
+2026-12-29T22:14:33+09:00 internvl35_8b item means and raw inputs verified
+2026-12-29T22:14:35+09:00 internvl35_4b item means and raw inputs verified
+2026-12-29T22:14:37+09:00 internvl25_8b item means and raw inputs verified
+2026-12-29T22:14:39+09:00 uitars_15_7b item means and raw inputs verified
+2026-12-29T22:14:41+09:00 minicpm_v45 item means and raw inputs verified
+2026-12-29T22:14:41+09:00 differences 0 []

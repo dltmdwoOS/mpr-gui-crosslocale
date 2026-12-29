@@ -1,0 +1,14 @@
+2026-12-29T22:32:07+09:00 mapping flags 302 0 Counter({(False, False): 1812})
+2026-12-29T22:32:07+09:00 review_6pairs_p12 Counter({'unreviewed': 237})
+2026-12-29T22:32:07+09:00 review_en_zh Counter({'unreviewed': 366})
+2026-12-29T22:32:07+09:00 audit 176 [('verdict', Counter({'ok_localization': 135, 'mapping_error': 22, 'uncertain': 11, 'annotation_artifact': 8}))]
+2026-12-29T22:32:07+09:00 mapping Counter({('parallel_qas_text_proxy', False, False): 366})
+2026-12-29T22:32:09+09:00 legacy input lock e5aa6cd0c426cc648322c8c7702b1b6985fddb09ad895d70a85d86c6a3de38ce
+2026-12-29T22:32:10+09:00 rebuild all O fields from mappings and replace R/T Counter({('R', True): 23700, ('T', True): 23700})
+2026-12-29T22:32:10+09:00 expA_translation_6lang_20261115/work/translations_gemma_meta.json {'model_id': 'mlx-community/gemma-3-12b-it-4bit', 'revision': '86cc6a8dedbc456dd0e4af01a9d09f396f77e558', 'mlx_lm': '0.32.2', 'max_tokens': 512, 'decoding': 'greedy (temp 0)'}
+2026-12-29T22:32:10+09:00 followup_rel_4lang/artifacts/new_models_expA_20261115/translation/work/translations_gemma_meta.json {'model_id': 'mlx-community/gemma-3-12b-it-4bit', 'revision': '86cc6a8dedbc456dd0e4af01a9d09f396f77e558', 'mlx_lm': '0.32.2', 'max_tokens': 512, 'decoding': 'greedy (temp 0)'}
+2026-12-29T22:32:10+09:00 fits saved logs 23 7
+2026-12-29T22:32:10+09:00 expected rel_old SHA256 e4d2715b024e6ec7c2b18e44f78f43f2bb5178218a04b720230676bc176d03dd
+2026-12-29T22:32:15+09:00 JSONL results candidates checked 11 hits []
+2026-12-29T22:32:15+09:00 B1 clock files & B2 published counts OK
+2026-12-29T22:32:15+09:00 A2 summaries parsed 7
