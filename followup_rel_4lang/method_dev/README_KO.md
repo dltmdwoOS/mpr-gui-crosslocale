@@ -1,5 +1,7 @@
 # 교차언어 본문 참조 정렬 · 개발 기록
 
+> 논문 작성 시 [원고용 근거 목록](reports/paper/README_KO.md)을 우선한다. 아래는 개발 이력을 포함한다. [내부 범위 결정 기록](reports/MANUSCRIPT_SCOPE_INTERNAL_KO.md)은 원고 및 부록에서 제외한다.
+
 최종 방법은 **Gemma 3 12B 본문 추출 + PP-OCRv5 Mobile + LaBSE Top-1(1·2위 점수차 0.10)**이다. Qwen3-VL-8B로 6차원 전체를 평가했고, REL은 7개 풀이 모델에서 평가했다. T는 Gemma 3 12B로 주석 참조 표현을 번역한 기존 대조군이다.
 
 - [Phase B 실행 설계](reports/PHASE_B_PLAN_KO.md) · [결과와 원시 예측 검증](reports/phase_b/README_KO.md)
