@@ -1,0 +1,90 @@
+{
+  "runs": [
+    {
+      "run_id": "run_20261230_125342_2rju",
+      "parent_run": null,
+      "started": "2026-12-30T12:53:42+09:00",
+      "finished": "2026-12-30T12:55:42+09:00",
+      "elapsed_seconds": 120,
+      "exit_code": 0,
+      "git": "3bfe73cf2a9137604fe823543cb7100be2743369",
+      "dirty": true,
+      "batches": 24,
+      "snapshot_max_cgroup_gib": 15.41,
+      "snapshot_max_reserved_gib": 32.521,
+      "metrics_sha256": "5e56cb65dc0f8e8bd8bebdf86774205f5961dd46d7a5223a64e5fa2727d25003"
+    },
+    {
+      "run_id": "run_20261230_125612_wBEx",
+      "parent_run": "run_20261230_125342_2rju",
+      "started": "2026-12-30T12:56:12+09:00",
+      "finished": "2026-12-30T12:57:06+09:00",
+      "elapsed_seconds": 53,
+      "exit_code": 0,
+      "git": "3bfe73cf2a9137604fe823543cb7100be2743369",
+      "dirty": true,
+      "batches": 12,
+      "snapshot_max_cgroup_gib": 15.364,
+      "snapshot_max_reserved_gib": 38.143,
+      "metrics_sha256": "12e2d86714d5b5fcd508345461b1ebb0fa48bac738ba3048487ab5bde1229455"
+    },
+    {
+      "run_id": "run_20261230_125729_2pmg",
+      "parent_run": "run_20261230_125612_wBEx",
+      "started": "2026-12-30T12:57:29+09:00",
+      "finished": "2026-12-30T22:05:54+09:00",
+      "elapsed_seconds": 32905,
+      "exit_code": 0,
+      "git": "3bfe73cf2a9137604fe823543cb7100be2743369",
+      "dirty": true,
+      "batches": 11500,
+      "snapshot_max_cgroup_gib": 23.222,
+      "snapshot_max_reserved_gib": 19.168,
+      "metrics_sha256": "f162d7aefe9c7ab8995c2dcea27427af9b1e7a1c77b47feff95aa86cbf5556b3"
+    }
+  ],
+  "stages": {
+    "internvl35_4b/pilot": {
+      "batches": 24,
+      "rows": 96,
+      "rows_per_s": 0.914,
+      "first_batch_completed": "2026-12-30T12:54:01+09:00",
+      "completed": "2026-12-30T12:55:41+09:00"
+    },
+    "internvl35_4b/pilot_point": {
+      "batches": 12,
+      "rows": 48,
+      "rows_per_s": 1.136,
+      "first_batch_completed": "2026-12-30T12:56:27+09:00",
+      "completed": "2026-12-30T12:57:05+09:00"
+    },
+    "internvl35_4b/ground": {
+      "batches": 1896,
+      "rows": 7584,
+      "rows_per_s": 1.158,
+      "first_batch_completed": "2026-12-30T12:57:45+09:00",
+      "completed": "2026-12-30T14:46:47+09:00"
+    },
+    "internvl35_4b/factorial": {
+      "batches": 3660,
+      "rows": 14637,
+      "rows_per_s": 1.263,
+      "first_batch_completed": "2026-12-30T14:46:50+09:00",
+      "completed": "2026-12-30T17:59:55+09:00"
+    },
+    "internvl35_4b/scope": {
+      "batches": 2284,
+      "rows": 9136,
+      "rows_per_s": 1.368,
+      "first_batch_completed": "2026-12-30T17:59:58+09:00",
+      "completed": "2026-12-30T19:51:16+09:00"
+    },
+    "qwen3_vl_8b/factorial": {
+      "batches": 3660,
+      "rows": 14637,
+      "rows_per_s": 1.887,
+      "first_batch_completed": "2026-12-30T19:56:28+09:00",
+      "completed": "2026-12-30T22:05:43+09:00"
+    }
+  }
+}

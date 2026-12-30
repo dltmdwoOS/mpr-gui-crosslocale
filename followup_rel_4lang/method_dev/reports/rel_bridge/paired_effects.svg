@@ -1,0 +1,159 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1140 942" width="1140" height="942" role="img">
+<title>Paired changes in multilingual GUI performance</title>
+<desc>Effects in percentage points and unadjusted 95% item bootstrap intervals.</desc>
+<rect width="1140" height="942" fill="#fff"/>
+<g font-family="DejaVu Sans,Arial,sans-serif">
+<text x="28" y="37" fill="#17283c" font-size="26" font-weight="700" text-anchor="start">Reference alignment in multilingual GUI reasoning</text>
+<text x="28" y="71" fill="#17283c" font-size="17" font-weight="400" text-anchor="start">Paired changes in percentage points</text>
+<circle cx="663" cy="65" r="5.5" fill="#006a77"/>
+<text x="678" y="71" fill="#006a77" font-size="17" font-weight="700" text-anchor="start">Qwen3-VL-8B</text>
+<rect x="869" y="60" width="10" height="10" fill="#a74a12"/>
+<text x="889" y="71" fill="#a74a12" font-size="17" font-weight="700" text-anchor="start">InternVL3.5-4B</text>
+<rect x="22" y="92" width="1096" height="40" rx="4" fill="#eaf1f5"/>
+<text x="32" y="118" fill="#17283c" font-size="18" font-weight="700" text-anchor="start">A   Locating the reference and answering the question</text>
+<text x="1106" y="118" fill="#17283c" font-size="16" font-weight="400" text-anchor="end">158 items  /  1,896 pairs</text>
+<path d="M 312 132 v 165" stroke="#e5ebef"/>
+<text x="312" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">-4</text>
+<path d="M 364 132 v 165" stroke="#e5ebef"/>
+<text x="364" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">-2</text>
+<path d="M 416 132 v 165" stroke="#667687"/>
+<text x="416" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M 468 132 v 165" stroke="#e5ebef"/>
+<text x="468" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">2</text>
+<path d="M 520 132 v 165" stroke="#e5ebef"/>
+<text x="520" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<path d="M 572 132 v 165" stroke="#e5ebef"/>
+<text x="572" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">6</text>
+<path d="M 624 132 v 165" stroke="#e5ebef"/>
+<text x="624" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<path d="M 676 132 v 165" stroke="#e5ebef"/>
+<text x="676" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<path d="M 728 132 v 165" stroke="#e5ebef"/>
+<text x="728" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">12</text>
+<path d="M 780 132 v 165" stroke="#e5ebef"/>
+<text x="780" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">14</text>
+<path d="M 832 132 v 165" stroke="#e5ebef"/>
+<text x="832" y="314" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">16</text>
+<text x="32" y="165" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Location hit rate, V1 − O</text>
+<path d="M 646.38 149 H 786.25 M 646.38 145 v 8 M 786.25 145 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="714.95" cy="149" r="5.5" fill="#006a77"/>
+<text x="1106" y="154" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+11.50   [+8.86, +14.24]</text>
+<path d="M 583.3 170 H 701.23 M 583.3 166 v 8 M 701.23 166 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="635.89" y="165" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="175" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+8.65   [+6.43, +10.97]</text>
+<text x="32" y="220" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">MCQ accuracy, V1 − O</text>
+<path d="M 451.65 204 H 538.05 M 451.65 200 v 8 M 538.05 200 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="494.16" cy="204" r="5.5" fill="#006a77"/>
+<text x="1106" y="209" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+3.01   [+1.37, +4.69]</text>
+<path d="M 426.97 225 H 517.48 M 426.97 221 v 8 M 517.48 221 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="467.22" y="220" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="230" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+2.16   [+0.42, +3.90]</text>
+<text x="32" y="275" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Difference in gains</text>
+<path d="M 565.47 259 H 710.87 M 565.47 255 v 8 M 710.87 255 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="636.78" cy="259" r="5.5" fill="#006a77"/>
+<text x="1106" y="264" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+8.49   [+5.75, +11.34]</text>
+<path d="M 517.48 280 H 653.24 M 517.48 276 v 8 M 653.24 276 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="579.67" y="275" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="285" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+6.49   [+3.90, +9.12]</text>
+<rect x="22" y="327" width="1096" height="40" rx="4" fill="#eaf1f5"/>
+<text x="32" y="353" fill="#17283c" font-size="18" font-weight="700" text-anchor="start">B   Parallel names versus translated names</text>
+<text x="1106" y="353" fill="#17283c" font-size="16" font-weight="400" text-anchor="end">143 items  /  4,174 pairs</text>
+<path d="M 312 367 v 220" stroke="#e5ebef"/>
+<text x="312" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">-4</text>
+<path d="M 364 367 v 220" stroke="#e5ebef"/>
+<text x="364" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">-2</text>
+<path d="M 416 367 v 220" stroke="#667687"/>
+<text x="416" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M 468 367 v 220" stroke="#e5ebef"/>
+<text x="468" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">2</text>
+<path d="M 520 367 v 220" stroke="#e5ebef"/>
+<text x="520" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<path d="M 572 367 v 220" stroke="#e5ebef"/>
+<text x="572" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">6</text>
+<path d="M 624 367 v 220" stroke="#e5ebef"/>
+<text x="624" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<path d="M 676 367 v 220" stroke="#e5ebef"/>
+<text x="676" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<path d="M 728 367 v 220" stroke="#e5ebef"/>
+<text x="728" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">12</text>
+<path d="M 780 367 v 220" stroke="#e5ebef"/>
+<text x="780" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">14</text>
+<path d="M 832 367 v 220" stroke="#e5ebef"/>
+<text x="832" y="604" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">16</text>
+<text x="32" y="400" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Both locations, RR − TT</text>
+<path d="M 526.97 384 H 638.07 M 526.97 380 v 8 M 638.07 380 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="580.45" cy="384" r="5.5" fill="#006a77"/>
+<text x="1106" y="389" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+6.32   [+4.27, +8.54]</text>
+<path d="M 520.78 405 H 628.59 M 520.78 401 v 8 M 628.59 401 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="567.97" y="400" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="410" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+6.04   [+4.03, +8.18]</text>
+<text x="32" y="455" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Stem main effect</text>
+<path d="M 441.16 439 H 514.7 M 441.16 435 v 8 M 514.7 435 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="477.67" cy="439" r="5.5" fill="#006a77"/>
+<text x="1106" y="444" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+2.37   [+0.97, +3.80]</text>
+<path d="M 466.36 460 H 534.3 M 466.36 456 v 8 M 534.3 456 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="495.09" y="455" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="465" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+3.23   [+1.94, +4.55]</text>
+<text x="32" y="510" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Options main effect</text>
+<path d="M 475.16 494 H 566.5 M 475.16 490 v 8 M 566.5 490 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="518.78" cy="494" r="5.5" fill="#006a77"/>
+<text x="1106" y="499" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+3.95   [+2.28, +5.79]</text>
+<path d="M 447.71 515 H 533.16 M 447.71 511 v 8 M 533.16 511 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="483.88" y="510" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="520" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+2.80   [+1.22, +4.51]</text>
+<text x="32" y="565" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Stem × options interaction</text>
+<path d="M 421.71 549 H 461.93 M 421.71 545 v 8 M 461.93 545 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="440.92" cy="549" r="5.5" fill="#006a77"/>
+<text x="1106" y="554" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+0.96   [+0.22, +1.77]</text>
+<path d="M 406.5 570 H 456.19 M 406.5 566 v 8 M 456.19 566 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="424.7" y="565" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="575" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+0.53   [-0.37, +1.55]</text>
+<rect x="22" y="617" width="1096" height="40" rx="4" fill="#eaf1f5"/>
+<text x="32" y="643" fill="#17283c" font-size="18" font-weight="700" text-anchor="start">C   Automatic edits on the development set</text>
+<text x="1106" y="643" fill="#17283c" font-size="16" font-weight="400" text-anchor="end">158 items  /  4,740 pairs</text>
+<path d="M 312 657 v 165" stroke="#e5ebef"/>
+<text x="312" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">-4</text>
+<path d="M 364 657 v 165" stroke="#e5ebef"/>
+<text x="364" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">-2</text>
+<path d="M 416 657 v 165" stroke="#667687"/>
+<text x="416" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">0</text>
+<path d="M 468 657 v 165" stroke="#e5ebef"/>
+<text x="468" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">2</text>
+<path d="M 520 657 v 165" stroke="#e5ebef"/>
+<text x="520" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">4</text>
+<path d="M 572 657 v 165" stroke="#e5ebef"/>
+<text x="572" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">6</text>
+<path d="M 624 657 v 165" stroke="#e5ebef"/>
+<text x="624" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">8</text>
+<path d="M 676 657 v 165" stroke="#e5ebef"/>
+<text x="676" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">10</text>
+<path d="M 728 657 v 165" stroke="#e5ebef"/>
+<text x="728" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">12</text>
+<path d="M 780 657 v 165" stroke="#e5ebef"/>
+<text x="780" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">14</text>
+<path d="M 832 657 v 165" stroke="#e5ebef"/>
+<text x="832" y="839" fill="#40586b" font-size="13" font-weight="400" text-anchor="middle">16</text>
+<text x="32" y="690" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Stem only, V1 − O</text>
+<path d="M 431.36 674 H 503.22 M 431.36 670 v 8 M 503.22 670 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="467.56" cy="674" r="5.5" fill="#006a77"/>
+<text x="1106" y="679" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+1.98   [+0.59, +3.35]</text>
+<path d="M 452.75 695 H 520.22 M 452.75 691 v 8 M 520.22 691 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="480.66" y="690" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="700" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+2.68   [+1.41, +4.01]</text>
+<text x="32" y="745" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Options only − O</text>
+<path d="M 356.21 729 H 438.49 M 356.21 725 v 8 M 438.49 725 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="397.35" cy="729" r="5.5" fill="#006a77"/>
+<text x="1106" y="734" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">-0.72   [-2.30, +0.86]</text>
+<path d="M 425.87 750 H 506.51 M 425.87 746 v 8 M 506.51 746 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="460.92" y="745" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="755" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+1.92   [+0.38, +3.48]</text>
+<text x="32" y="800" fill="#17283c" font-size="16" font-weight="400" text-anchor="start">Stem and options − V1</text>
+<path d="M 382.54 784 H 473.61 M 382.54 780 v 8 M 473.61 780 v 8" stroke="#006a77" stroke-width="2.6"/>
+<circle cx="426.97" cy="784" r="5.5" fill="#006a77"/>
+<text x="1106" y="789" fill="#006a77" font-size="15" font-weight="400" text-anchor="end">+0.42   [-1.29, +2.22]</text>
+<path d="M 412.16 805 H 489.5 M 412.16 801 v 8 M 489.5 801 v 8" stroke="#a74a12" stroke-width="2.6"/>
+<rect x="445.56" y="800" width="10" height="10" fill="#a74a12"/>
+<text x="1106" y="810" fill="#a74a12" font-size="15" font-weight="400" text-anchor="end">+1.33   [-0.15, +2.83]</text>
+<text x="28" y="883" fill="#17283c" font-size="15" font-weight="400" text-anchor="start">O is the original input. V1 aligns stem references. RR and TT use parallel and translated names, respectively.</text>
+<text x="28" y="909" fill="#17283c" font-size="15" font-weight="400" text-anchor="start">Bars show unadjusted 95% intervals from 10,000 item-cluster bootstrap draws. Panels use different tasks or samples.</text>
+</g></svg>

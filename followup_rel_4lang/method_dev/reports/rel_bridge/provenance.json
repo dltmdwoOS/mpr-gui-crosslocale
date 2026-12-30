@@ -1,0 +1,628 @@
+{
+  "stages": {
+    "internvl35_4b/factorial": {
+      "contract": {
+        "software": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "model": {
+          "model_id": "OpenGVLab/InternVL3_5-4B",
+          "model_family": "internvl3_5",
+          "revision": "481f6e32467eab4e922ccd7fd6cf420441a62331",
+          "dtype": "bfloat16",
+          "quantization": null,
+          "trust_remote_code": true,
+          "attn_implementation": "eager",
+          "use_flash_attn": false,
+          "device_strategy": "cuda:0",
+          "processor_profile": "internvl_dynamic_448_max8_2304",
+          "input_size": 448,
+          "min_num": 1,
+          "max_num": 8,
+          "use_thumbnail": true,
+          "vision_token_limit": 2304,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          }
+        },
+        "seed": 42,
+        "batch": 4,
+        "stage": "factorial",
+        "input_sha256": "c34b191234909a00768e8eaec8ed04ab50d4d71aa10e8f85e9fb6380d9c7c48c",
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 2,
+          "temperature": null
+        },
+        "system": "You are a GUI reasoning assistant. Inspect the GUI image and answer the multiple-choice question. Respond with exactly one label: A, B, C, or D.",
+        "coordinate_rule": null,
+        "prompt": "mpr_label_only_v1",
+        "source": {
+          "followup_rel_4lang/method_dev/rel_bridge/models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+          "followup_rel_4lang/method_dev/rel_bridge/prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+          "followup_rel_4lang/method_dev/rel_bridge/queue.py": "bed5530110371a0468eaa7b42d79f94ce5358087aef159096dc045186185218b",
+          "followup_rel_4lang/method_dev/rel_bridge/runner.py": "08794ad76add882c2b1ccba62cb674c8e45c4469b8f2558c53494a9545cc8898",
+          "followup_rel_4lang/method_dev/rel_bridge/protocol.py": "eec9633bcfdc7dcf6f9870c1b027cab05cea1483368ef54a47b9d2488e88fa6d",
+          "followup_rel_4lang/grounding_eval/run_qwen3_prompt_pilot.py": "2ff9b2df162b125e504b12db4b0cadd0b5956862175807a73c8c2b8fb37aca4c",
+          "followup_rel_4lang/grounding_eval/point_format.py": "9f1d2efd4c8ffede36308bcaae62c6feac964c502d920e63831d5deaa41b726b",
+          "01_code/src/mpr_crosslocale/inference/answer_parser.py": "f13ffd717563ddc41f085c87b8dfceba9cf80c8151c8c3aed6da66a7523817a0",
+          "01_code/src/mpr_crosslocale/inference/prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+          "01_code/src/mpr_crosslocale/inference/system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+          "01_code/src/mpr_crosslocale/inference/run_cross_locale.py": "31b31c3269f7bad0a366cafc384f8735d9f2262924e256f8e03ec73b3eba3e77",
+          "01_code/src/mpr_crosslocale/models/internvl25.py": "13453a1df84dde64f20525fbd1f9b4d26b1344ef2d2bd959f389f88d44c604a3",
+          "01_code/src/mpr_crosslocale/models/qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a"
+        }
+      },
+      "receipt": {
+        "n": 4174,
+        "fresh_plan": 14637,
+        "sha256": "a594e89c888a7e6c9eadde613d847be30b87762fbf8d5cc7fe71d1210e9dca02",
+        "contract": "f70f4bc17d2905a2093b1f351a71792077cf83fa7fe9f67978d166dcddde88b4",
+        "completed": "2026-12-30T17:59:55+09:00"
+      }
+    },
+    "internvl35_4b/ground": {
+      "contract": {
+        "software": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "model": {
+          "model_id": "OpenGVLab/InternVL3_5-4B",
+          "model_family": "internvl3_5",
+          "revision": "481f6e32467eab4e922ccd7fd6cf420441a62331",
+          "dtype": "bfloat16",
+          "quantization": null,
+          "trust_remote_code": true,
+          "attn_implementation": "eager",
+          "use_flash_attn": false,
+          "device_strategy": "cuda:0",
+          "processor_profile": "internvl_dynamic_448_max8_2304",
+          "input_size": 448,
+          "min_num": 1,
+          "max_num": 8,
+          "use_thumbnail": true,
+          "vision_token_limit": 2304,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          }
+        },
+        "seed": 42,
+        "batch": 4,
+        "stage": "ground",
+        "input_sha256": "35ad7b4b6a49cc6e462b947dc6aabafb2942d861ba76f276d7d83e953d2447e4",
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 64
+        },
+        "system": "checkpoint_default",
+        "coordinate_rule": "pilot_point",
+        "prompt": "Locate the GUI reference element between START_TARGET and END_TARGET in the text below. Use surrounding words to identify it. Do not answer a relation question.\nText: {text}\nReturn only one point as (x, y), with integer x and y from 0 to 1000 relative to the full screenshot. (0, 0) is the top-left and (1000, 1000) is the bottom-right. No explanation or code fence.",
+        "source": {
+          "followup_rel_4lang/method_dev/rel_bridge/models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+          "followup_rel_4lang/method_dev/rel_bridge/prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+          "followup_rel_4lang/method_dev/rel_bridge/queue.py": "bed5530110371a0468eaa7b42d79f94ce5358087aef159096dc045186185218b",
+          "followup_rel_4lang/method_dev/rel_bridge/runner.py": "08794ad76add882c2b1ccba62cb674c8e45c4469b8f2558c53494a9545cc8898",
+          "followup_rel_4lang/method_dev/rel_bridge/protocol.py": "eec9633bcfdc7dcf6f9870c1b027cab05cea1483368ef54a47b9d2488e88fa6d",
+          "followup_rel_4lang/grounding_eval/run_qwen3_prompt_pilot.py": "2ff9b2df162b125e504b12db4b0cadd0b5956862175807a73c8c2b8fb37aca4c",
+          "followup_rel_4lang/grounding_eval/point_format.py": "9f1d2efd4c8ffede36308bcaae62c6feac964c502d920e63831d5deaa41b726b",
+          "01_code/src/mpr_crosslocale/inference/answer_parser.py": "f13ffd717563ddc41f085c87b8dfceba9cf80c8151c8c3aed6da66a7523817a0",
+          "01_code/src/mpr_crosslocale/inference/prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+          "01_code/src/mpr_crosslocale/inference/system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+          "01_code/src/mpr_crosslocale/inference/run_cross_locale.py": "31b31c3269f7bad0a366cafc384f8735d9f2262924e256f8e03ec73b3eba3e77",
+          "01_code/src/mpr_crosslocale/models/internvl25.py": "13453a1df84dde64f20525fbd1f9b4d26b1344ef2d2bd959f389f88d44c604a3",
+          "01_code/src/mpr_crosslocale/models/qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a"
+        }
+      },
+      "receipt": {
+        "n": 1896,
+        "fresh_plan": 7584,
+        "sha256": "72972b3d1b169804799473e2fc84182a11323e51d3e5aa2d14bee99c1046e10c",
+        "contract": "eca3936244f386c19852dbd6a63ccd9d05082901d1639f30ad121fc204275132",
+        "completed": "2026-12-30T14:46:47+09:00"
+      }
+    },
+    "internvl35_4b/pilot": {
+      "contract": {
+        "software": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "model": {
+          "model_id": "OpenGVLab/InternVL3_5-4B",
+          "model_family": "internvl3_5",
+          "revision": "481f6e32467eab4e922ccd7fd6cf420441a62331",
+          "dtype": "bfloat16",
+          "quantization": null,
+          "trust_remote_code": true,
+          "attn_implementation": "eager",
+          "use_flash_attn": false,
+          "device_strategy": "cuda:0",
+          "processor_profile": "internvl_dynamic_448_max8_2304",
+          "input_size": 448,
+          "min_num": 1,
+          "max_num": 8,
+          "use_thumbnail": true,
+          "vision_token_limit": 2304,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          }
+        },
+        "seed": 42,
+        "batch": 4,
+        "stage": "pilot",
+        "input_sha256": "99a36ffdf18e560bf45d89a4193fb72d84f5658b95bc0607b58be9932a48c96e",
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 64
+        },
+        "system": "checkpoint_default",
+        "prompt": "Locate the GUI reference element marked by <ref>...</ref> in the text below. Use surrounding words to identify it. Do not answer a relation question.\nText: {text}\nReturn only one point as (x, y), with integer x and y from 0 to 1000 relative to the full screenshot. (0, 0) is the top-left and (1000, 1000) is the bottom-right. No explanation or code fence.",
+        "source": {
+          "followup_rel_4lang/method_dev/rel_bridge/models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+          "followup_rel_4lang/method_dev/rel_bridge/prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+          "followup_rel_4lang/method_dev/rel_bridge/queue.py": "bdfb5f4579483ae46c9f341c47c5ba6d433013db5ad78f6dad3a7a92ff46d996",
+          "followup_rel_4lang/method_dev/rel_bridge/runner.py": "eb417c64acc9e7099ec20f2ce248d7211c54641c4013203b5660008836f4f6b6",
+          "followup_rel_4lang/grounding_eval/run_qwen3_prompt_pilot.py": "2ff9b2df162b125e504b12db4b0cadd0b5956862175807a73c8c2b8fb37aca4c",
+          "followup_rel_4lang/grounding_eval/point_format.py": "9f1d2efd4c8ffede36308bcaae62c6feac964c502d920e63831d5deaa41b726b",
+          "01_code/src/mpr_crosslocale/inference/answer_parser.py": "f13ffd717563ddc41f085c87b8dfceba9cf80c8151c8c3aed6da66a7523817a0",
+          "01_code/src/mpr_crosslocale/inference/prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+          "01_code/src/mpr_crosslocale/inference/system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+          "01_code/src/mpr_crosslocale/inference/run_cross_locale.py": "31b31c3269f7bad0a366cafc384f8735d9f2262924e256f8e03ec73b3eba3e77",
+          "01_code/src/mpr_crosslocale/models/internvl25.py": "13453a1df84dde64f20525fbd1f9b4d26b1344ef2d2bd959f389f88d44c604a3",
+          "01_code/src/mpr_crosslocale/models/qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a"
+        }
+      },
+      "receipt": {
+        "n": 48,
+        "fresh_plan": 96,
+        "sha256": "f76996d9af0cdd61cc0d481819f007e1812705d69d0048648e6d1fef58783b1f",
+        "contract": "52a8d7ba9c0103cae31f79eafb0a56b372d839abec0e98d8711309e333885e48",
+        "completed": "2026-12-30T12:55:41+09:00",
+        "query_informed": {
+          "n": 48,
+          "valid": 0,
+          "hit": 0,
+          "distinct_points": 0,
+          "most_common_count": 0
+        },
+        "element_only": {
+          "n": 48,
+          "valid": 3,
+          "hit": 0,
+          "distinct_points": 3,
+          "most_common_count": 1
+        },
+        "proceed": false
+      }
+    },
+    "internvl35_4b/pilot_point": {
+      "contract": {
+        "software": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "model": {
+          "model_id": "OpenGVLab/InternVL3_5-4B",
+          "model_family": "internvl3_5",
+          "revision": "481f6e32467eab4e922ccd7fd6cf420441a62331",
+          "dtype": "bfloat16",
+          "quantization": null,
+          "trust_remote_code": true,
+          "attn_implementation": "eager",
+          "use_flash_attn": false,
+          "device_strategy": "cuda:0",
+          "processor_profile": "internvl_dynamic_448_max8_2304",
+          "input_size": 448,
+          "min_num": 1,
+          "max_num": 8,
+          "use_thumbnail": true,
+          "vision_token_limit": 2304,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          }
+        },
+        "seed": 42,
+        "batch": 4,
+        "stage": "pilot_point",
+        "input_sha256": "99a36ffdf18e560bf45d89a4193fb72d84f5658b95bc0607b58be9932a48c96e",
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 64
+        },
+        "system": "checkpoint_default",
+        "coordinate_rule": "pilot_point",
+        "prompt": "Locate the GUI reference element between START_TARGET and END_TARGET in the text below. Use surrounding words to identify it. Do not answer a relation question.\nText: {text}\nReturn only one point as (x, y), with integer x and y from 0 to 1000 relative to the full screenshot. (0, 0) is the top-left and (1000, 1000) is the bottom-right. No explanation or code fence.",
+        "source": {
+          "followup_rel_4lang/method_dev/rel_bridge/models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+          "followup_rel_4lang/method_dev/rel_bridge/prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+          "followup_rel_4lang/method_dev/rel_bridge/queue.py": "bed5530110371a0468eaa7b42d79f94ce5358087aef159096dc045186185218b",
+          "followup_rel_4lang/method_dev/rel_bridge/runner.py": "08794ad76add882c2b1ccba62cb674c8e45c4469b8f2558c53494a9545cc8898",
+          "followup_rel_4lang/method_dev/rel_bridge/protocol.py": "eec9633bcfdc7dcf6f9870c1b027cab05cea1483368ef54a47b9d2488e88fa6d",
+          "followup_rel_4lang/grounding_eval/run_qwen3_prompt_pilot.py": "2ff9b2df162b125e504b12db4b0cadd0b5956862175807a73c8c2b8fb37aca4c",
+          "followup_rel_4lang/grounding_eval/point_format.py": "9f1d2efd4c8ffede36308bcaae62c6feac964c502d920e63831d5deaa41b726b",
+          "01_code/src/mpr_crosslocale/inference/answer_parser.py": "f13ffd717563ddc41f085c87b8dfceba9cf80c8151c8c3aed6da66a7523817a0",
+          "01_code/src/mpr_crosslocale/inference/prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+          "01_code/src/mpr_crosslocale/inference/system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+          "01_code/src/mpr_crosslocale/inference/run_cross_locale.py": "31b31c3269f7bad0a366cafc384f8735d9f2262924e256f8e03ec73b3eba3e77",
+          "01_code/src/mpr_crosslocale/models/internvl25.py": "13453a1df84dde64f20525fbd1f9b4d26b1344ef2d2bd959f389f88d44c604a3",
+          "01_code/src/mpr_crosslocale/models/qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a"
+        }
+      },
+      "receipt": {
+        "n": 48,
+        "fresh_plan": 48,
+        "sha256": "6c8830eabb6fea8dccb9e9fd0f24b39678228f0f37f178e0390f88ba6be7790e",
+        "contract": "cbf558c9516561db83ff68b121ee271cb47e1cdee54219046456c59ac131aed4",
+        "completed": "2026-12-30T12:57:05+09:00",
+        "element_only": {
+          "n": 48,
+          "valid": 48,
+          "hit": 37,
+          "distinct_points": 46,
+          "most_common_count": 2
+        },
+        "proceed": true
+      }
+    },
+    "internvl35_4b/scope": {
+      "contract": {
+        "software": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "model": {
+          "model_id": "OpenGVLab/InternVL3_5-4B",
+          "model_family": "internvl3_5",
+          "revision": "481f6e32467eab4e922ccd7fd6cf420441a62331",
+          "dtype": "bfloat16",
+          "quantization": null,
+          "trust_remote_code": true,
+          "attn_implementation": "eager",
+          "use_flash_attn": false,
+          "device_strategy": "cuda:0",
+          "processor_profile": "internvl_dynamic_448_max8_2304",
+          "input_size": 448,
+          "min_num": 1,
+          "max_num": 8,
+          "use_thumbnail": true,
+          "vision_token_limit": 2304,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          }
+        },
+        "seed": 42,
+        "batch": 4,
+        "stage": "scope",
+        "input_sha256": "e36a0f8d6ec407632e44bf7bff3410c0694fa493a965f6ed956e081e15fc5595",
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 2,
+          "temperature": null
+        },
+        "system": "You are a GUI reasoning assistant. Inspect the GUI image and answer the multiple-choice question. Respond with exactly one label: A, B, C, or D.",
+        "coordinate_rule": null,
+        "prompt": "mpr_label_only_v1",
+        "source": {
+          "followup_rel_4lang/method_dev/rel_bridge/models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+          "followup_rel_4lang/method_dev/rel_bridge/prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+          "followup_rel_4lang/method_dev/rel_bridge/queue.py": "bed5530110371a0468eaa7b42d79f94ce5358087aef159096dc045186185218b",
+          "followup_rel_4lang/method_dev/rel_bridge/runner.py": "08794ad76add882c2b1ccba62cb674c8e45c4469b8f2558c53494a9545cc8898",
+          "followup_rel_4lang/method_dev/rel_bridge/protocol.py": "eec9633bcfdc7dcf6f9870c1b027cab05cea1483368ef54a47b9d2488e88fa6d",
+          "followup_rel_4lang/grounding_eval/run_qwen3_prompt_pilot.py": "2ff9b2df162b125e504b12db4b0cadd0b5956862175807a73c8c2b8fb37aca4c",
+          "followup_rel_4lang/grounding_eval/point_format.py": "9f1d2efd4c8ffede36308bcaae62c6feac964c502d920e63831d5deaa41b726b",
+          "01_code/src/mpr_crosslocale/inference/answer_parser.py": "f13ffd717563ddc41f085c87b8dfceba9cf80c8151c8c3aed6da66a7523817a0",
+          "01_code/src/mpr_crosslocale/inference/prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+          "01_code/src/mpr_crosslocale/inference/system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+          "01_code/src/mpr_crosslocale/inference/run_cross_locale.py": "31b31c3269f7bad0a366cafc384f8735d9f2262924e256f8e03ec73b3eba3e77",
+          "01_code/src/mpr_crosslocale/models/internvl25.py": "13453a1df84dde64f20525fbd1f9b4d26b1344ef2d2bd959f389f88d44c604a3",
+          "01_code/src/mpr_crosslocale/models/qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a"
+        }
+      },
+      "receipt": {
+        "n": 4740,
+        "fresh_plan": 9136,
+        "sha256": "b7ae7e6a2b388b33e193140026d52b75ebfa3fbf35bea9351528e9d3b4f7f209",
+        "contract": "71d28c3d10950a5630b3f57d0cc9dc9c7becf5e3123989ea3101c65c6b1413c6",
+        "completed": "2026-12-30T19:51:16+09:00"
+      }
+    },
+    "qwen3_vl_8b/factorial": {
+      "contract": {
+        "software": {
+          "python": "3.11.11",
+          "platform": "Linux-6.8.0-87-generic-x86_64-with-glibc2.35",
+          "torch": "2.9.1+cu130",
+          "transformers": "4.57.6",
+          "accelerate": "1.15.0",
+          "qwen-vl-utils": "0.0.14",
+          "torchvision": "0.24.1+cu130",
+          "timm": "1.0.30",
+          "protobuf": "6.33.2",
+          "sentencepiece": "0.2.0",
+          "flash-attn": null
+        },
+        "hardware": {
+          "cuda_available": true,
+          "cuda_runtime_version": "13.0",
+          "gpu_count": 1,
+          "gpus": [
+            {
+              "index": 0,
+              "name": "NVIDIA B200 MIG 2g.45gb",
+              "compute_capability": "10.0",
+              "total_memory_bytes": 47513075712
+            }
+          ]
+        },
+        "model": {
+          "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+          "model_family": "qwen3_vl",
+          "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+          "dtype": "bfloat16",
+          "quantization": null,
+          "attn_implementation": "sdpa",
+          "device_strategy": "cuda:0",
+          "patch_embed_memory_format": "channels_last_3d",
+          "processor_profile": "qwen_4090_2mp",
+          "min_pixels": 262144,
+          "max_pixels": 2097152,
+          "prompt_profile": "mpr_label_only_v1",
+          "generation": {
+            "do_sample": false,
+            "num_beams": 1,
+            "max_new_tokens": 2,
+            "temperature": null
+          }
+        },
+        "seed": 42,
+        "batch": 4,
+        "stage": "factorial",
+        "input_sha256": "c34b191234909a00768e8eaec8ed04ab50d4d71aa10e8f85e9fb6380d9c7c48c",
+        "generation": {
+          "do_sample": false,
+          "num_beams": 1,
+          "max_new_tokens": 2,
+          "temperature": null
+        },
+        "system": "You are a GUI reasoning assistant. Inspect the GUI image and answer the multiple-choice question. Respond with exactly one label: A, B, C, or D.",
+        "coordinate_rule": null,
+        "prompt": "mpr_label_only_v1",
+        "source": {
+          "followup_rel_4lang/method_dev/rel_bridge/models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+          "followup_rel_4lang/method_dev/rel_bridge/prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+          "followup_rel_4lang/method_dev/rel_bridge/queue.py": "bed5530110371a0468eaa7b42d79f94ce5358087aef159096dc045186185218b",
+          "followup_rel_4lang/method_dev/rel_bridge/runner.py": "08794ad76add882c2b1ccba62cb674c8e45c4469b8f2558c53494a9545cc8898",
+          "followup_rel_4lang/method_dev/rel_bridge/protocol.py": "eec9633bcfdc7dcf6f9870c1b027cab05cea1483368ef54a47b9d2488e88fa6d",
+          "followup_rel_4lang/grounding_eval/run_qwen3_prompt_pilot.py": "2ff9b2df162b125e504b12db4b0cadd0b5956862175807a73c8c2b8fb37aca4c",
+          "followup_rel_4lang/grounding_eval/point_format.py": "9f1d2efd4c8ffede36308bcaae62c6feac964c502d920e63831d5deaa41b726b",
+          "01_code/src/mpr_crosslocale/inference/answer_parser.py": "f13ffd717563ddc41f085c87b8dfceba9cf80c8151c8c3aed6da66a7523817a0",
+          "01_code/src/mpr_crosslocale/inference/prompts.py": "5db5085c28e4f7b4495992008bdebe30f47f4809c307bacd47ffd22c91d73ba9",
+          "01_code/src/mpr_crosslocale/inference/system_prompts.py": "afbfe2dc4ea3e69c6d90bb2b9f65490e266343ef6533468857b36fbb843bf554",
+          "01_code/src/mpr_crosslocale/inference/run_cross_locale.py": "31b31c3269f7bad0a366cafc384f8735d9f2262924e256f8e03ec73b3eba3e77",
+          "01_code/src/mpr_crosslocale/models/internvl25.py": "13453a1df84dde64f20525fbd1f9b4d26b1344ef2d2bd959f389f88d44c604a3",
+          "01_code/src/mpr_crosslocale/models/qwen25vl.py": "76485637ec7e2c908f0b00f372c111f5c70ccca275d8484d7ca4f49f17c14d0a"
+        }
+      },
+      "receipt": {
+        "n": 4174,
+        "fresh_plan": 14637,
+        "sha256": "8507db5bc060d36f1fabdad18179b68aa446445e33e512c350c753bec59d2034",
+        "contract": "540ce2b5d798a1e55a8e65c8ebe250d94db74bb0de8aa8475a5162c9448a60b8",
+        "completed": "2026-12-30T22:05:43+09:00"
+      }
+    }
+  },
+  "plan": {
+    "files": {
+      "followup_rel_4lang/method_dev/artifacts/rel_additional_v1_recovered/development/original.jsonl.gz": "703d436d8883ff5ec93215412c4a63487889e9c1dba13abacca6564798192e3a",
+      "followup_rel_4lang/method_dev/reports/phase_b/ground.json.gz": "d411fd6ea655c4f8c284a770948b9a89fb0e46476772d5169155c4f8438ee1fb",
+      "followup_rel_4lang/method_dev/artifacts/rel_phase_b_v1/ground.jsonl.gz": "3817c32a6902afd1f09002f92a73e1afa4cc281bb07ead7525571f038ec2dc5a",
+      "followup_rel_4lang/method_dev/artifacts/rel_additional_v1_recovered/heldout/original.jsonl.gz": "8e19cd518696469638b8591a91f86521f5a1a3462da73a0416883517ad91eaca",
+      "e312f66fd906d40cb456f36c24887cb3caa161d9:followup_20261115_20261128/expA_translation_heldout_20261125/work/pairs_new.jsonl.gz": "e7e3f124dd1453a53d25965864dbc497b8fcfc295bc2417ebc9b16d5a3aa3f88",
+      "e312f66fd906d40cb456f36c24887cb3caa161d9:followup_20261115_20261128/followup_rel_6lang/data/rel_all_366/conditions_6lang.jsonl.gz": "3b95b8bc001d1927ce043f81bcbebfe6039e6f9e54e1bbb734ecb389892f4e9f",
+      "e312f66fd906d40cb456f36c24887cb3caa161d9:followup_20261115_20261128/expA_translation_heldout_20261125/work/T_gemma_report.json": "f455d5187a5964533175dcb30638a7884ecd5f8d8d70a9b54f1b34c8b0646a81",
+      "e312f66fd906d40cb456f36c24887cb3caa161d9:followup_20261115_20261128/expA_translation_heldout_20261125/work/OR_gemma_conditions.jsonl.gz": "dd018a45664eb7de1237238ee6fbcadd3abbff74404d1c8ab3155dc1c3768ec3",
+      "e312f66fd906d40cb456f36c24887cb3caa161d9:followup_20261115_20261128/expA_translation_heldout_20261125/work/T_gemma_conditions.jsonl.gz": "532af88b2521a017db582c10e8ceefe900672326e4674fa72597774a87ffac61",
+      "followup_rel_4lang/method_dev/artifacts/rel_additional_v1_recovered/development/proposed.jsonl.gz": "2dfd467972b2050a5cbea130bfc61a0c9fed41b4911d39aa2e1eca5fdad27307",
+      "followup_rel_4lang/method_dev/artifacts/rel_additional_v1_recovered/development/options_only.jsonl.gz": "bf9c820a35bbd616e6c67152fa259fc97dc6f69bead69c5711ba8f0fe9e1e8d4",
+      "followup_rel_4lang/method_dev/artifacts/rel_additional_v1_recovered/development/stem_options.jsonl.gz": "3e245170319d411b5b116b5601468a4f3a9e1be93ce37b79de8719af99a130c4",
+      "followup_rel_4lang/method_dev/reports/phase_b/internvl35_4b_development.json.gz": "f5e21f98183dc143fe598a967425b74867cfd40a21d311bbc6a3fc8712ac548e",
+      "followup_rel_4lang/method_dev/reports/phase_b/qwen3_vl_8b_development.json.gz": "737a7de79363468be1cd1472ba6eb218aa1713f068f39a543320c8c85186f4db"
+    },
+    "stage_hashes": {
+      "pilot": "99a36ffdf18e560bf45d89a4193fb72d84f5658b95bc0607b58be9932a48c96e",
+      "ground": "35ad7b4b6a49cc6e462b947dc6aabafb2942d861ba76f276d7d83e953d2447e4",
+      "factorial": "c34b191234909a00768e8eaec8ed04ab50d4d71aa10e8f85e9fb6380d9c7c48c",
+      "scope": "e36a0f8d6ec407632e44bf7bff3410c0694fa493a965f6ed956e081e15fc5595"
+    },
+    "jobs": {
+      "pilot": 96,
+      "ground": 7584,
+      "factorial": 14637,
+      "scope": 9136
+    },
+    "total": 46090,
+    "factorial": {
+      "input": 6200,
+      "independent": 1920,
+      "ineligible": 98,
+      "new_duplicate": 8,
+      "n": 4174,
+      "items": 143,
+      "changed": {
+        "both": 1367,
+        "same": 538,
+        "options": 1000,
+        "stem": 1269
+      },
+      "duplicates": {},
+      "symmetric": 4174,
+      "per_model": 14637
+    },
+    "scope": {
+      "original": 4740,
+      "proposed": 4496,
+      "options_only": 4684,
+      "stem_options": 4452
+    },
+    "image_count": 1842
+  },
+  "analysis": {
+    "__init__.py": "c37a9bab3415230138efab1e5aa4552eea2c23d37b413f738bf521b81cbad00a",
+    "analyze.py": "009d85c5ed51ae28ed5573515a9780fdc58bf6f1b09543b45ef1146432917d1c",
+    "archive_results.py": "ee5bb0c0242894f825e9eceabf0da2830f86cbb026796ce1af6bf13142a8833d",
+    "campaign.py": "6b7d61592d31ac1dfa04f0a60ab6ecf9109cbd9facb30bed4bb48d2087cb3855",
+    "estimates.py": "6dd48ff5a09838d3516e0a40ac59f4f67f374a44b74da9f045d1f67a514b2b72",
+    "ground_direction.py": "4518d4bd561ff1a91927abc849c619c012ac1a5d339148164ee3ccf339f25c1c",
+    "history.py": "56974f95e203b63eee419655f6dfe345d8398336674182e52039c4b662c6ba3d",
+    "models.py": "fd23d404a5734a26a3a1598238d78ae8693ec1e2a4e2f4bf399507bba409ae5c",
+    "prepare.py": "859b19fb240f148def48429d88baac25acfcc4dc4b33610cdedc88bf0e628890",
+    "protocol.py": "eec9633bcfdc7dcf6f9870c1b027cab05cea1483368ef54a47b9d2488e88fa6d",
+    "queue.py": "bed5530110371a0468eaa7b42d79f94ce5358087aef159096dc045186185218b",
+    "runner.py": "08794ad76add882c2b1ccba62cb674c8e45c4469b8f2558c53494a9545cc8898",
+    "stability.py": "4d3f6c29ce77edc3a09bf6c97a59c89c4a01fe6b980b06486215a4405406c4ba",
+    "status.py": "4798eb214a71f371f9ee9ddc01ada4eb8b2a19255353519bbb541445d2706614",
+    "summarize_history.py": "459bbc45e7f23edc502b50746a0c89e2aecb3621927d10c32249fc2ffbeacf1f",
+    "test_replay.py": "18e7162919e9733731fbecfa63992bbc9dc219045d25cb027b2af9eaca90bafc",
+    "verify_archive.py": "e58a70d1dcca8ab1ee4a32fd5c58feaf8e518422453e5cb59304334e763e02ed"
+  },
+  "decisions": "e6754083ac084ef52fd5e85ae844dd3ff562d47bfc3326e44dcfd49042054df4",
+  "summary": "baa6008eafeb514fc43f6afb910b03b3cbb42ed46393af913106c1dcb3b48e30"
+}
