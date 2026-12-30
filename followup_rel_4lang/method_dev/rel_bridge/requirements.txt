@@ -1,0 +1,13 @@
+accelerate==1.15.0
+av==18.1.0
+einops==0.8.2
+hf-xet==1.6.0
+huggingface-hub==0.36.2
+protobuf==6.33.2
+qwen-vl-utils==0.0.14
+regex==2026.9.29
+safetensors==0.8.0
+sentencepiece==0.2.0
+timm==1.0.30
+tokenizers==0.22.2
+transformers==4.57.6
