@@ -20,7 +20,7 @@
 | 구 원고와 배포본의 어떤 파일에 반영할까 | [집필 및 이관표](reviewed/primary/DIST_KO.md), [배포본 대조](reviewed/primary/dist_trace.csv) |
 | 주요 차이를 한 화면에서 확인하려면 | [검수 전후 대조](reviewed/primary/compare.html) · 파일을 내려받아 로컬 브라우저에서 연다. |
 | 수치가 왜 달라졌는가 | [비교 결과](reviewed/primary/results_delta.csv), [표본과 같은 문항 내 변화 분리](reviewed/primary/sample_decomposition.csv), [상세 표](reviewed/tables/) |
-| 독립 검산에 쓰인 기록은 무엇인가 | [입력과 응답 증거](reviewed/predictions/), [추론용 입력 묶음](reviewed/resume/), [원본 재집계](v1_checks.csv) |
+| 독립 검산에 쓰인 기록은 무엇인가 | [입력과 응답 증거](reviewed/predictions/), [추론용 입력 묶음](reviewed/resume/), [처음 검산한 32개 표](v1_checks.csv), [확장 재집계 39개 표](reviewed/primary/archive_replay.csv) |
 
 확정판 파일은 **reviewed/primary**에 모았다. 이 디렉터리의 상위에 있는 동명 파일은 검수 진행 중 기록이다. 루트는 2.3, reviewed는 2.4의 패치를 보존한다. 중간 판의 결과를 확정판과 합산하지 않는다. 원래 실험을 가리키는 v1과 교정판 v2, 자동 본문 정렬 V1을 따로 읽는다.
 

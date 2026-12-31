@@ -67,6 +67,16 @@ def verify_core(partial,checkpoint=False):
         assert abs(float(r['endpoint_shift'])-sum(float(r[z])for z in ('removal_shift','entry_shift','paired_change')))<1e-5
     checks=list(read(ROOT/'v1_checks.csv'))
     assert len(checks)==32 and all(x['same_rows']=='True'for x in checks)
+    archive=DELIVER/'archive_replay.csv'
+    if archive.exists() or not (partial or checkpoint):
+        fresh=list(read(archive))
+        assert len(fresh)==len(set(r['name'] for r in fresh))==39
+        assert Counter(r['source'] for r in fresh)=={'DEV':37,'sealed_local_v1':2}
+        assert {r['name'] for r in fresh if r['source']=='sealed_local_v1'}=={'B1_clock.csv','B4_Venus_invalid.csv'}
+        assert all(re.fullmatch(r'[a-f0-9]{64}',r['sha256']) for r in fresh)
+        sizes={r['name']:(r['n'],r['sha256']) for r in fresh}
+        for r in checks:
+            assert sizes[r['name']]==(r['n'],r['original'])==(r['n'],r['current'])
     if partial or checkpoint:return
     assert not any(x['status']=='pending'for x in rows)
     for name in ('coverage.csv','audit.jsonl','review_pending.csv','patches.jsonl','impact.csv','rerun_plan.json',

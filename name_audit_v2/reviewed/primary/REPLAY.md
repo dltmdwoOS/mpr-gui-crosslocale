@@ -52,7 +52,9 @@ diff -ru "$KIT/screen_v1" "$OUT/replay"
 "$P" -B "$KIT/verify_links.py" --repo "$PWD" --screen "$OUT/replay"
 ```
 
-원본 저장소의 근거가 전부 있는 연구자 환경에서는 `bash name_audit_v2/check_archive.sh`를 추가한다. 분리한 재집계와 원본 CSV를 비교하고 기존 evidence_review_20261229를 갱신하지 않는다. 판정 직전의 366문항, 원문 2,196개, 약식 화면 카드와 가려진 답안 대조에는 cards.py, overview.py, compare_view.py를 썼다. 진단용 OCR, 임베딩과 보조 모델을 정답으로 사용하지 않았다. 검토한 판단을 재현하는 기준은 보존된 판정 원장과 영상의 SHA다. 새로운 검수자 판단까지 자동 재생할 수는 없다.
+원본 저장소의 근거가 전부 있는 연구자 환경에서는 `bash name_audit_v2/check_archive.sh`를 추가한다. 실행마다 비어 있는 하위 디렉터리를 만들고 12단계 중 한 단계라도 실패하면 종료한다. [39개 표의 파일명·행 수·해시](archive_replay.csv)를 다시 확인한다. 이 중 37개는 DEV 기준 커밋과 바이트가 같고, Git에서 제외한 B1_clock.csv와 B4_Venus_invalid.csv는 [기존 32개 표 검산 기록](../../v1_checks.csv)에 있는 SHA-256과 일치해야 한다. 32개는 39개에 포함된다. 이전 작업의 16개 REL 정오 파일이 있으면 행과 중복 횟수를 대조한다. 원격이나 과거 분석 폴더를 갱신하지 않는다. 기존 표가 재생되는지는 당시 명칭의 대응이 맞는지와 별도로 판단한다.
+
+판정 직전의 366문항, 원문 2,196개, 약식 화면 카드와 가려진 답안 대조에는 cards.py, overview.py, compare_view.py를 썼다. 진단용 OCR, 임베딩과 보조 모델을 정답으로 사용하지 않았다. 검토한 판단을 재현하는 기준은 보존된 판정 원장과 영상의 SHA다. 새로운 검수자 판단까지 자동 재생할 수는 없다.
 
 ## 3. CPU에서 생성기와 실행 경로 검사
 
