@@ -1,0 +1,27 @@
+{
+  "analysis": "retired_quality_audit_only",
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "n": 710,
+  "old_changed": 233,
+  "old_settings": {
+    "id": "google/gemma-3-12b-it",
+    "revision": "96b6f1eccf38110c56df3a15bffe176da04bfd80",
+    "attention": "eager",
+    "max_new_tokens": 512,
+    "do_sample": false,
+    "num_beams": 1,
+    "seed": 42,
+    "parse_failure": "use_original_pair"
+  },
+  "old_hash": "c2d56114d01e89042de5b11a94c7747a85ce792e2a982d1db3c6c3458e8f1670",
+  "jobs": 78,
+  "change": {
+    "job_change": 35,
+    "old_db_reused_new_site": 25
+  },
+  "translator": "75197602e80b222f87ed9646de6bc3c29a9f92793698dee6d26cfe51c2d5c0ea",
+  "legacy": "4d2393987f3a077cec0afbc5d9efb04c070418e182cc2078bea3fd715cd41379",
+  "weight_spec": "ea2d939f21d8150a5a8aeccef5bbebbd281f1561b55513f1ca45ba8343247cd8",
+  "history": "da0a1deb3375d51c8edd26791938df9477c914809e62f2c241ca23662a8f0809",
+  "queue": "d2059ba84cdb3b4cb70b2c5f579f0de9a66d0b19a6fb0da12db3539f39f445a8"
+}

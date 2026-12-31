@@ -1,0 +1,54 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "screens": 2191,
+  "slots": 55372,
+  "changed_groups": 317,
+  "probe_n": 160,
+  "probe_groups": 137,
+  "ordered_sha": "ae92285471148aa9ef94201bd63a90e370ab98fa2f2755fee4b22c612963f760",
+  "old": {
+    "qwen3_vl_8b": {
+      "old_checked": 51924,
+      "old_sha": "56d65ff28bea2ae910418a1b63d1c452580b08b57b2afaf985bf667d43879499",
+      "prompts_sha": "95410d3c84474a9d47909353eaa22db950c890f96c7c2adf7f0da079035a71b4",
+      "native": 50
+    },
+    "qwen3_vl_4b": {
+      "old_checked": 51924,
+      "old_sha": "a7da278e446bf29a030d5f235a1d9270c6a82d44a2bcbd582d6cb968fd74ee74",
+      "prompts_sha": "95410d3c84474a9d47909353eaa22db950c890f96c7c2adf7f0da079035a71b4",
+      "native": 48
+    },
+    "internvl35_8b": {
+      "old_checked": 46047,
+      "old_sha": "21ff9f28c0b8bf82c1bcf6d5cb97a02a35a5dfd8d4cec7adab17dbe6be772c70",
+      "prompts_sha": "28f400d272b9517fedb4f689a5e254a22e12a6482c30448af67d8eae2eb6c324",
+      "native": 40
+    },
+    "internvl35_4b": {
+      "old_checked": 51924,
+      "old_sha": "8ec8b36bc7f0df64b67bfc8f69508ccd1c4c0f9fa83be936a3bbda862fc3ba53",
+      "prompts_sha": "61dfa014c99735f2b5ea45c045623011c56d142a757531b391c335fe3b864821",
+      "native": 48
+    },
+    "internvl25_8b": {
+      "old_checked": 51924,
+      "old_sha": "ef360c1dfad79182d524d14cf35bdb12e8dbec950dd3f5a8bc1f427ebeaf82ce",
+      "prompts_sha": "61dfa014c99735f2b5ea45c045623011c56d142a757531b391c335fe3b864821",
+      "native": 32
+    },
+    "uitars_15_7b": {
+      "old_checked": 51924,
+      "old_sha": "f7fe8644deed04f3a84f50c1a12a26317aaf2eb34ad4ec44e1b867a2337f7a0f",
+      "prompts_sha": "95410d3c84474a9d47909353eaa22db950c890f96c7c2adf7f0da079035a71b4",
+      "native": 48
+    },
+    "minicpm_v45": {
+      "old_checked": 51924,
+      "old_sha": "03a7debf054ecda8bf9b33090560ac85749be282c5524fe15e544b0addefa3f3",
+      "prompts_sha": "19262566d0f02a949f529ee67ef5e1f970e7a0a1003b201768722955f5f48519",
+      "native": 48
+    }
+  },
+  "preflight": "a0163c44613adf332e4644b8a62164abc117c55f7c5c48f69882de397bb69a41"
+}

@@ -1,0 +1,104 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "model": "qwen3_vl_8b",
+  "model_spec": {
+    "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+    "model_family": "qwen3_vl",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "dtype": "bfloat16",
+    "quantization": null,
+    "attn_implementation": "sdpa",
+    "device_strategy": "cuda:0",
+    "patch_embed_memory_format": "channels_last_3d",
+    "processor_profile": "qwen_4090_2mp",
+    "min_pixels": 262144,
+    "max_pixels": 2097152,
+    "prompt_profile": "mpr_label_only_v1",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 2,
+      "temperature": null
+    }
+  },
+  "system": "You are a GUI reasoning assistant. Inspect the GUI image and answer the multiple-choice question. Respond with exactly one label: A, B, C, or D.",
+  "requests_sha": "0511df601e5789440ed1adf6221b528df085851c24837eba0c1511bb6329233b",
+  "aliases_sha": "a5174e836d3434b7a69f0eb74e1aaa24cab2af33f37e4304a9ba14f3df103d17",
+  "linux_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "old_queues": {
+    "early_rstem": "7024cd02e83dc757bddee8c8804839c87ef881d4aa1051a1fb2b34749d953164",
+    "early_matching": "acdb0d5d7ee1c9e7e0b1eb8f66c347f1e17a025228e772dd816364b7ad9b00d3",
+    "early_no_margin": "6a9412dac7453449659441b41e2e2410d0f9f41b2fe4dd0cb3b0b28fc8d7940b"
+  },
+  "old_labels_in_new": 0,
+  "slots": 10741,
+  "total": 23415,
+  "changed": {
+    "total": 168,
+    "kept": 156
+  },
+  "inputs": [
+    "O",
+    "R_stem",
+    "F_stem",
+    "LaBSE",
+    "Gemma_D",
+    "Hybrid",
+    "LaBSE_no_margin"
+  ],
+  "comparisons": [
+    [
+      "R_stem",
+      "O"
+    ],
+    [
+      "F_stem",
+      "R_stem"
+    ],
+    [
+      "LaBSE",
+      "O"
+    ],
+    [
+      "LaBSE",
+      "R_stem"
+    ],
+    [
+      "Gemma_D",
+      "O"
+    ],
+    [
+      "LaBSE",
+      "Gemma_D"
+    ],
+    [
+      "Hybrid",
+      "O"
+    ],
+    [
+      "Hybrid",
+      "LaBSE"
+    ],
+    [
+      "Hybrid",
+      "Gemma_D"
+    ],
+    [
+      "Hybrid",
+      "R_stem"
+    ],
+    [
+      "LaBSE_no_margin",
+      "O"
+    ],
+    [
+      "LaBSE_no_margin",
+      "LaBSE"
+    ],
+    [
+      "LaBSE_no_margin",
+      "R_stem"
+    ]
+  ],
+  "code": "3b6becd47954ea2705b70b57571d6f2a107ffa4350c96b100f0765e347a7a6fc"
+}

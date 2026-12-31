@@ -1,0 +1,12 @@
+{
+  "time": "2026-12-31T01:03:19+09:00",
+  "chain": {
+    "previous": "d58e2fccc669ca73c4f27f050bdd9ced70a2ea17a6e255ff3be89bb3cc23eb89",
+    "sources": {
+      "screen_overlay.py": "5238486b75a56e6e7efc029a149554d3fd8919075d4613bf7508bcc9a4cd5dcd",
+      "ground_view.py": "eb81294b5c93217f201d687e730652220453558b37b14484a3e2a022efdbdafc",
+      "screen_changes.csv": "4461425930ab30d6bba90a5f064082233cce6a5b22fab00a6390d0a4c616c4d8",
+      "SCREEN_KO.md": "e26b823bc7c0b8c47bb4d72eb85eca2ea195c4a04a3f77e92e829c8edcedd53c"
+    }
+  }
+}

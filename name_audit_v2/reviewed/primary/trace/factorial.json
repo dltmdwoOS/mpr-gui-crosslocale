@@ -1,0 +1,38 @@
+[
+  {
+    "model": "qwen3_vl_8b",
+    "version": "final inputs",
+    "mapping": "32e66d430194e962e888571277bfdcf0cea914fc4fdf1ddf2a099cf95df3718a",
+    "counts": {
+      "b23": 17702,
+      "b1": 2146,
+      "b23_alt0": 714,
+      "b23_alt1": 251,
+      "b1_alt0": 52,
+      "b1_alt1": 2,
+      "b23_alt2": 2,
+      "b23_alt3": 1
+    },
+    "tasks": 2800,
+    "batches": 700,
+    "plan": "1ba012f82de1af3580dd73639362932d3671a53400c51808454e37fa6de33276"
+  },
+  {
+    "model": "internvl35_4b",
+    "version": "final inputs",
+    "mapping": "32e66d430194e962e888571277bfdcf0cea914fc4fdf1ddf2a099cf95df3718a",
+    "counts": {
+      "b23": 17702,
+      "b1": 2146,
+      "b23_alt0": 714,
+      "b23_alt1": 251,
+      "b1_alt0": 52,
+      "b1_alt1": 2,
+      "b23_alt2": 2,
+      "b23_alt3": 1
+    },
+    "tasks": 2800,
+    "batches": 700,
+    "plan": "a812bb0907baa484426a73126db5b0f13dea5a0b52801149e35176ecee11eea5"
+  }
+]

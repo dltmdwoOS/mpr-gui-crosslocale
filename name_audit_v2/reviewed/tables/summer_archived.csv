@@ -1,0 +1,17 @@
+model,experiment,text_dependency,intervention,n_rows,n_items,n_pairs,correct,accuracy,verified
+qwen,contextual_v4_itt,independent,original,1920,64,1920,1289,0.6713541666666667,raw grid
+qwen,contextual_v4_itt,independent,contextual,1920,64,1920,1251,0.6515625,published counts only
+qwen,contextual_v4_itt,dependent,original,9060,302,9060,5425,0.5987858719646799,raw grid
+qwen,contextual_v4_itt,dependent,contextual,9060,302,9060,5161,0.5696467991169978,published counts only
+qwen,gui_lexical_v3,independent,original,1920,64,1920,1289,0.6713541666666667,raw grid
+qwen,gui_lexical_v3,independent,gui_lexical,1920,64,1920,1257,0.6546875,published counts only
+qwen,gui_lexical_v3,dependent,original,9060,302,9060,5425,0.5987858719646799,raw grid
+qwen,gui_lexical_v3,dependent,gui_lexical,9060,302,9060,5823,0.6427152317880794,published counts only
+internvl,contextual_v4_itt,independent,original,1920,64,1920,1156,0.6020833333333333,raw grid
+internvl,contextual_v4_itt,independent,contextual,1920,64,1920,1074,0.559375,published counts only
+internvl,contextual_v4_itt,dependent,original,9060,302,9060,4414,0.48719646799117,raw grid
+internvl,contextual_v4_itt,dependent,contextual,9060,302,9060,4654,0.5136865342163356,published counts only
+internvl,gui_lexical_v3,independent,original,1920,64,1920,1156,0.6020833333333333,raw grid
+internvl,gui_lexical_v3,independent,gui_lexical,1920,64,1920,1114,0.5802083333333333,published counts only
+internvl,gui_lexical_v3,dependent,original,9060,302,9060,4414,0.48719646799117,raw grid
+internvl,gui_lexical_v3,dependent,gui_lexical,9060,302,9060,5250,0.5794701986754967,published counts only

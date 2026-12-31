@@ -1,0 +1,18 @@
+{
+  "time": "2026-12-31T02:40:51+09:00",
+  "chain": {
+    "previous": "43612006124ae41a37404e976b2fabda423bf52d5732cdc696f8db180e410b41",
+    "sources": {
+      "topup.py": "5439392a6eb3a9c77a510822cf7a8dff4d65f8116288d329137a29ebb3381b69",
+      "cross_name.py": "24dc2a3b5e4368a68cac5d0c7d5c47958550ce5cae527a2685af9bbd0beea6bb",
+      "RESIDUAL_KO.md": "f4403bff069cf64596ce22bda1f3e94a6b154c60bbe656b15bd7570de0b3ad22"
+    },
+    "evidence": {
+      "omission_screen.csv": "d1fab12c8b12c5f32d2b01e3c478671c75423deae3947badca8b91192e6e5e68",
+      "ocr_residual.csv": "37b7d854177ac392b379fc01475d4bd12a02e1f0f9977f77354d03bd7c123307",
+      "mappings_v2.jsonl": "aad391765950c90aedc1bb1389402b04e56e728302329a9fa51f44c445a28a6d",
+      "translator_jobs.jsonl": "bd40948cd247bacbc9f14ce5737f9cc6e5b2ef09c07c9d9f66ac228984021f9f"
+    },
+    "patches": "b4f8e89fe88fdf6e3d8c09103ad0258845f672437e436f9be28388dabcffa90b"
+  }
+}

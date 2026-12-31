@@ -1,0 +1,14 @@
+experiment,condition,logical,text,extension,pending,rescored
+OT,O,6200,0,0,0,30
+OT,T,6200,311,226,0,30
+expa,O,4740,0,0,0,78
+expa,R,4740,432,150,0,78
+expa,T,4740,311,150,0,78
+rel,C,13143,938,378,0,135
+rel,F,13143,0,0,0,135
+rel,O,13143,0,0,0,135
+rel,R,13143,938,378,0,135
+stem,O,4740,0,0,0,78
+stem,R,4740,432,150,0,78
+stem,R_opts,4740,352,90,0,78
+stem,R_stem,4740,80,60,0,78

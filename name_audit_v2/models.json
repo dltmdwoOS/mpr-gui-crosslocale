@@ -1,0 +1,645 @@
+{
+  "qwen3_vl_4b": {
+    "model": "Qwen/Qwen3-VL-4B-Instruct",
+    "revision": "ebb281ec70b05090aa6165b016eac8ec08e71b17",
+    "files": {
+      "chat_template.json": [
+        5502,
+        null,
+        "e49e75bdda104c8de941eb20e0b3765184fb27bc"
+      ],
+      "config.json": [
+        1505,
+        null,
+        "22be8bb79043d39840ca5e70d7a2dab80311602c"
+      ],
+      "generation_config.json": [
+        269,
+        null,
+        "e116347d7ef42621c7a5957f82c015c38d939c1f"
+      ],
+      "merges.txt": [
+        1671839,
+        null,
+        "20024bfe7c83998e9aeaf98a0cd6a2ce6306c2f0"
+      ],
+      "model-00001-of-00002.safetensors": [
+        4967229296,
+        "30a01a0556622645a3cce87b655bbbbbc1f170c196099f1b666c93202c3339a9",
+        "c76bab650cbb4864c0f85f6d3af26ba3fe857165"
+      ],
+      "model-00002-of-00002.safetensors": [
+        3908490048,
+        "046296a2a387efb43b0c997d5833c789604d168834f6e0d3064bf7bb13d002a6",
+        "e2792feb019e73e6f15d89bc62295fd424807583"
+      ],
+      "model.safetensors.index.json": [
+        64742,
+        null,
+        "3b52de97496e2f4501dfa92a87642f60db3e22a1"
+      ],
+      "preprocessor_config.json": [
+        390,
+        null,
+        "2ea84a437d448ff71b08df68fdd949d5cc4ebb64"
+      ],
+      "tokenizer.json": [
+        7032403,
+        null,
+        "c6cc1014128b19d1fc46b1d30a23e3b1d35db421"
+      ],
+      "tokenizer_config.json": [
+        10868,
+        null,
+        "d3d3763207692c78780f4bf42d4dadf49a5c8012"
+      ],
+      "video_preprocessor_config.json": [
+        385,
+        null,
+        "3ba673a5ad7d4d13f54155ecd38b2a94a6dac8fe"
+      ],
+      "vocab.json": [
+        2776833,
+        null,
+        "4783fe10ac3adce15ac8f358ef5462739852c569"
+      ]
+    }
+  },
+  "internvl35_8b": {
+    "model": "OpenGVLab/InternVL3_5-8B",
+    "revision": "9bb6a56ad9cc69db95e2d4eeb15a52bbcac4ef79",
+    "files": {
+      "added_tokens.json": [
+        892,
+        null,
+        "eab196639fbd4e8a5297c208d58b44f5ef6b93dc"
+      ],
+      "chat_template.jinja": [
+        475,
+        null,
+        "2e5dcf6ad9edfd8c89a52da19c23bd8a8d87a7f2"
+      ],
+      "config.json": [
+        2481,
+        null,
+        "7fbdf9266086240875fb786e1e6fa6515822e1b5"
+      ],
+      "configuration_intern_vit.py": [
+        5546,
+        null,
+        "32f469c4bbfee021fe19e622245d16fd9ba0aae6"
+      ],
+      "configuration_internvl_chat.py": [
+        4700,
+        null,
+        "a3105708ef1462b3a467ed24b10afe2c5d08fd2c"
+      ],
+      "conversation.py": [
+        15309,
+        null,
+        "5a771766f21ce3aeeb99b286fb8d188b0038a547"
+      ],
+      "generation_config.json": [
+        69,
+        null,
+        "539bd252b6a4c0a5447aab4fc3853b2120d60e1b"
+      ],
+      "merges.txt": [
+        1671853,
+        null,
+        "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+      ],
+      "model-00001-of-00004.safetensors": [
+        4982437672,
+        "8948bf3bae28444c3a5f9120429acff1121ff3716b5f5e4a5041d511cab0bd12",
+        "d926443f17d92ce7025035979891f0aa61c15a6b"
+      ],
+      "model-00002-of-00004.safetensors": [
+        3848612416,
+        "0646e5f2b3a811150998a7cb47bbbd38d5e812b2f2be365a2f6fe52c5c789c13",
+        "42190888a37a81df89dcbdd2cd3ce7b051dd927a"
+      ],
+      "model-00003-of-00004.safetensors": [
+        4999903176,
+        "e834ec95e94830b3da4a23df06abc296ba48756589eec359bdbfcc541358721a",
+        "a296e4b30742df856795722905a17ae628ed96a8"
+      ],
+      "model-00004-of-00004.safetensors": [
+        3225776168,
+        "8c33a67f6ea2cc5c35fd631a763d70b52e4b132e12ca331c1767c0a95326840e",
+        "5dee52e1c634e2d753593c514ede9d4f4c973871"
+      ],
+      "model.safetensors.index.json": [
+        68446,
+        null,
+        "44dfc932a5ca1650d192c2306f683f10e6c92530"
+      ],
+      "modeling_intern_vit.py": [
+        18151,
+        null,
+        "6d72917a7806261841f603e8ef48ff782d39f2d2"
+      ],
+      "modeling_internvl_chat.py": [
+        16518,
+        null,
+        "09256882ddf97c60c9ff44f72f0cb4cab27ae7fa"
+      ],
+      "preprocessor_config.json": [
+        666,
+        null,
+        "a7b376e0a83f26eaa784db792ef61be7aac5494f"
+      ],
+      "processor_config.json": [
+        72,
+        null,
+        "e543bcb3b7550029f450d28cf138706d7f9a5ef5"
+      ],
+      "special_tokens_map.json": [
+        744,
+        null,
+        "74ea6ef5bd52e11d45791fbab7cca3dc984942fa"
+      ],
+      "tokenizer.json": [
+        11424300,
+        "6581c44164d273d4222df982905a7e0450dcf3a4a7ebe98f9ec53e4de05beffe",
+        "de249ee3c7b21b365aa6c1715efcfdf1a0b8d507"
+      ],
+      "tokenizer_config.json": [
+        7164,
+        null,
+        "e05990d7f1a8ed760debaf667bac42a58b8f9d0f"
+      ],
+      "video_preprocessor_config.json": [
+        1345,
+        null,
+        "312440223df86c67a0794043b915a0422a685971"
+      ],
+      "vocab.json": [
+        2776833,
+        null,
+        "4783fe10ac3adce15ac8f358ef5462739852c569"
+      ]
+    }
+  },
+  "internvl25_8b": {
+    "model": "OpenGVLab/InternVL2_5-8B",
+    "revision": "e9e4c0dc1db56bfab10458671519b7fa3dd29463",
+    "files": {
+      "added_tokens.json": [
+        179,
+        null,
+        "35f5893c8e29d6102945a953529819a2d56c62a9"
+      ],
+      "config.json": [
+        4052,
+        null,
+        "90be7fce58a2f69f59fb06159c8de0cfa5507888"
+      ],
+      "configuration_intern_vit.py": [
+        5548,
+        null,
+        "7e630c456eb9cf350e55bf850c3ff72f445a7e17"
+      ],
+      "configuration_internlm2.py": [
+        7005,
+        null,
+        "282b13b1e2066ecc074ecae87b35a19d251f0ed7"
+      ],
+      "configuration_internvl_chat.py": [
+        4088,
+        null,
+        "50d3ee82772f8abb4fa1ae6a7c80899df7ddd941"
+      ],
+      "conversation.py": [
+        15309,
+        null,
+        "5a771766f21ce3aeeb99b286fb8d188b0038a547"
+      ],
+      "generation_config.json": [
+        115,
+        null,
+        "d45dc4fdf649b1096e6d30f54fa59c1366ddecfb"
+      ],
+      "model-00001-of-00004.safetensors": [
+        4939944336,
+        "c9815f2a1c042cb4b6db939063a7b3ea6533c2ed0ffa3b4d79ac3c7d5cb5be9c",
+        "0ef9f1f9f01b38c715d91432bb506f002a0c37ca"
+      ],
+      "model-00002-of-00004.safetensors": [
+        4915914584,
+        "fbc4b8d534056f7b700276ddc2e52a407767a7803d788144c620a357df799d6f",
+        "9405aa6985dfb3fe6929de6f07466ae821a61dea"
+      ],
+      "model-00003-of-00004.safetensors": [
+        4915914592,
+        "0b5544a5021413d7b7e16f3a53800806474293df5c705101926634122c6c4103",
+        "b587b95f70c0b675844ccd8cc8716f188f9d58f9"
+      ],
+      "model-00004-of-00004.safetensors": [
+        1379026920,
+        "304352082d3656f355ccac2833ab1faef475788e1d14973c5629d5721bd09b72",
+        "130886a2244e9570939b4037f96c5e2935e0e767"
+      ],
+      "model.safetensors.index.json": [
+        51167,
+        null,
+        "8b024ee06fb58c2607a1c54a04b8ee0749d14f2c"
+      ],
+      "modeling_intern_vit.py": [
+        18106,
+        null,
+        "233b0293451a13c7b5211d65633deb73a13b240c"
+      ],
+      "modeling_internlm2.py": [
+        61208,
+        null,
+        "7c8c24d873f6ecd152d00fd65371e23ead981e1d"
+      ],
+      "modeling_internvl_chat.py": [
+        15988,
+        null,
+        "6dd05026716317d3483b2abd4a573e61cf1048c7"
+      ],
+      "preprocessor_config.json": [
+        287,
+        null,
+        "dfd7e50d9d4e67cd679b16b337b419a0c6cfa849"
+      ],
+      "special_tokens_map.json": [
+        844,
+        null,
+        "cbf34a50d27c43ed8d1e2823b800b4e6f66e637a"
+      ],
+      "tokenization_internlm2.py": [
+        8791,
+        null,
+        "1be581da37ef678de65f2737493fc0ed7160446e"
+      ],
+      "tokenization_internlm2_fast.py": [
+        7788,
+        null,
+        "aa0fccbd0f1d029d79e19821f2edcb01b594537c"
+      ],
+      "tokenizer.model": [
+        1477754,
+        "f868398fc4e05ee1e8aeba95ddf18ddcc45b8bce55d5093bead5bbf80429b48b",
+        "6600712949ca9c4ffb50f25275993a21fba0b408"
+      ],
+      "tokenizer_config.json": [
+        4006,
+        null,
+        "c8e0cbeffaa659a63b960b3649d6a3360239b697"
+      ]
+    }
+  },
+  "uitars_15_7b": {
+    "model": "ByteDance-Seed/UI-TARS-1.5-7B",
+    "revision": "683d002dd99d8f95104d31e70391a39348857f4e",
+    "files": {
+      "added_tokens.json": [
+        605,
+        null,
+        "482ced4679301bf287ebb310bdd1790eb4514232"
+      ],
+      "chat_template.json": [
+        1050,
+        null,
+        "732bd68bc5427d1fb6c06a59b3bf2456b2155d24"
+      ],
+      "config.json": [
+        1374,
+        null,
+        "58ee12a9fb3d8708a1e41e49cb9aa5ac5017b6a6"
+      ],
+      "merges.txt": [
+        1671853,
+        null,
+        "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+      ],
+      "model-00001-of-00007.safetensors": [
+        4952311608,
+        "791690d15fbd7cb35c5024562a333b6962b4f399e8e00c1d039d516744fd8a9c",
+        "cee16388346179b6b6a76ab1efab4033790d9a1a"
+      ],
+      "model-00002-of-00007.safetensors": [
+        4984124272,
+        "63fdb5528959e72f74516d7e4a5e66337e129428ad49ed82acef03ef648991ca",
+        "197a984a4cccb8ce2e3af23bbab9242bc2a20dd6"
+      ],
+      "model-00003-of-00007.safetensors": [
+        4932743936,
+        "8cd4f439df9219991790e0bd557176445165bfcdcae6b98acd4b2a4e70b4adfb",
+        "2b8335600f7f35133b834c84725be27b29ab9aff"
+      ],
+      "model-00004-of-00007.safetensors": [
+        4998852296,
+        "8cd5267eecb26fd6c77a88cf76a52805b887f2c571c424eb244b97464d3071f2",
+        "ee329f0205daf1f06afc69618180bc166f800cef"
+      ],
+      "model-00005-of-00007.safetensors": [
+        4984124336,
+        "68774baed4c0324a411f21b30d3a9e69959f0ac0713eef456dbaaa798d0076d0",
+        "263a00ef33ac65e56c0553932c8d497cabeb97ca"
+      ],
+      "model-00006-of-00007.safetensors": [
+        4932743992,
+        "4fce8e78b8af34aa378ab2e6b627711a2527a4de66256d81d444b5e95b956c05",
+        "2389daa2e873024994399ac63033840f299d888b"
+      ],
+      "model-00007-of-00007.safetensors": [
+        3383846800,
+        "7b9c3b8638e8cab6cacf3315f2326816ceef2afc0706647d71be37494b462d9c",
+        "3ef826bcd4e88c410b1443f8508cf271932dd98e"
+      ],
+      "model.safetensors.index.json": [
+        57619,
+        null,
+        "80f386c21099e316f5547a1449bc642dd3694a03"
+      ],
+      "preprocessor_config.json": [
+        350,
+        null,
+        "7f3b746825e5eef53ed8ed57a91df9e86ee62c0a"
+      ],
+      "special_tokens_map.json": [
+        613,
+        null,
+        "ac23c0aaa2434523c494330aeb79c58395378103"
+      ],
+      "tokenizer.json": [
+        11421896,
+        "9c5ae00e602b8860cbd784ba82a8aa14e8feecec692e7076590d014d7b7fdafa",
+        "51ebb3ba93988c73bbd83a3c163a14343fbc5b06"
+      ],
+      "tokenizer_config.json": [
+        7253,
+        null,
+        "d24b2b81da60e4e29f925c292a0d77bd4ddf935c"
+      ],
+      "vocab.json": [
+        2776833,
+        null,
+        "4783fe10ac3adce15ac8f358ef5462739852c569"
+      ]
+    }
+  },
+  "minicpm_v45": {
+    "model": "openbmb/MiniCPM-V-4_5",
+    "revision": "14a2004908140699317e2109e90573c1e6323c36",
+    "files": {
+      "added_tokens.json": [
+        2862,
+        null,
+        "4238f03344983475055a3487e654be7f5bbd5e15"
+      ],
+      "config.json": [
+        1461,
+        null,
+        "126378bbec97e713ebbb7d2bb2b389543107fff1"
+      ],
+      "configuration_minicpm.py": [
+        3288,
+        null,
+        "5bfd3f4d7c2a00ded7f8c7d40e9433ea0dbd6370"
+      ],
+      "generation_config.json": [
+        268,
+        null,
+        "233aece9d4f5ae3a524de27c8bab1bf74d25c1dc"
+      ],
+      "image_processing_minicpmv.py": [
+        20757,
+        null,
+        "7ae14cf95bda781e178f9543a1635b02e3605939"
+      ],
+      "merges.txt": [
+        1671853,
+        null,
+        "31349551d90c7606f325fe0f11bbb8bd5fa0d7c7"
+      ],
+      "model-00001-of-00004.safetensors": [
+        5286612176,
+        "22643c1760b755c3c83b8631cd767fd667cb8aaababee5e4b3113210cd6177f0",
+        "07249848673af4f922d6dfc05fada1ce693053bd"
+      ],
+      "model-00002-of-00004.safetensors": [
+        5301855088,
+        "8be1ef2c54e913ef8824520cfa9b4e604c2afcf089907992b340048bf502896a",
+        "8081279c437b5468109d7c16aeaba79b76a17de8"
+      ],
+      "model-00003-of-00004.safetensors": [
+        4546851120,
+        "9a2bd9a7b254f0671bccb84953876111fa64b889507dc12e22e98a1143b64fd7",
+        "fe78157ba94e94968562161cdca5d722c920064e"
+      ],
+      "model-00004-of-00004.safetensors": [
+        2256571800,
+        "f425aa9a351f9e9f600d1235e9a583ff6931a5225e7b2b02a159248b32bd522e",
+        "a32a968b978ba56ea304917c05202dfb19b0debc"
+      ],
+      "model.safetensors.index.json": [
+        72172,
+        null,
+        "6091053aca66160ee87b9433b444d6cc2fc6332b"
+      ],
+      "modeling_minicpmv.py": [
+        18583,
+        null,
+        "d10cfc05681c8e19f33292c49f8a317658d1aed5"
+      ],
+      "modeling_navit_siglip.py": [
+        41835,
+        null,
+        "6fe732cf0d5884613003c00bccea0c5ae64a1905"
+      ],
+      "preprocessor_config.json": [
+        714,
+        null,
+        "7111b617df9ae1127d9383c0983b996af98ff957"
+      ],
+      "processing_minicpmv.py": [
+        11026,
+        null,
+        "cefc24566249cd47da7b3d2ee3f936941455f4e4"
+      ],
+      "resampler.py": [
+        11732,
+        null,
+        "d7d1756294deb0f5a9e083a086392c786eda6f5a"
+      ],
+      "special_tokens_map.json": [
+        12103,
+        null,
+        "b0204ae49160c057726f8e0eb1eec485129bc87e"
+      ],
+      "tokenization_minicpmv_fast.py": [
+        1647,
+        null,
+        "c8411fa70c616474142442f883fc88b40363e0f2"
+      ],
+      "tokenizer.json": [
+        11437868,
+        "c5a94a2c3913b8aa2175fffb5fd6cf4301958f323d06475bfd91037c13bdd74b",
+        "f655efc3ba23a4eaca6bbec6113cd7b7617470fd"
+      ],
+      "tokenizer_config.json": [
+        25786,
+        null,
+        "aaf1d40a5ce6edc302b3c5f8de9e6074b643ce59"
+      ],
+      "vocab.json": [
+        2776833,
+        null,
+        "4783fe10ac3adce15ac8f358ef5462739852c569"
+      ]
+    }
+  },
+  "qwen3_vl_8b": {
+    "model": "Qwen/Qwen3-VL-8B-Instruct",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "files": {
+      "chat_template.json": [
+        5499,
+        null
+      ],
+      "config.json": [
+        1474,
+        null
+      ],
+      "generation_config.json": [
+        269,
+        null
+      ],
+      "merges.txt": [
+        1671839,
+        null
+      ],
+      "model-00001-of-00004.safetensors": [
+        4902275944,
+        "d5d0aef0eb170fc7453a296c43c0849a56f510555d3588e4fd662bb35490aefa"
+      ],
+      "model-00002-of-00004.safetensors": [
+        4915962496,
+        "8be88fb5501e4d5719a6d4cc212e6a13480330e74f3e8c77daa1a68f199106b5"
+      ],
+      "model-00003-of-00004.safetensors": [
+        4999831048,
+        "83de00eafe6e0d57ccd009dbcf71c9974d74df2f016c27afb7e95aafd16b2192"
+      ],
+      "model-00004-of-00004.safetensors": [
+        2716270024,
+        "0a88b98e9f96270973f567e6a2c103ede6ccdf915ca3075e21c755604d0377a5"
+      ],
+      "model.safetensors.index.json": [
+        67759,
+        null
+      ],
+      "preprocessor_config.json": [
+        390,
+        null
+      ],
+      "tokenizer.json": [
+        7032403,
+        null
+      ],
+      "tokenizer_config.json": [
+        10868,
+        null
+      ],
+      "video_preprocessor_config.json": [
+        385,
+        null
+      ],
+      "vocab.json": [
+        2776833,
+        null
+      ]
+    }
+  },
+  "internvl35_4b": {
+    "model": "OpenGVLab/InternVL3_5-4B",
+    "revision": "481f6e32467eab4e922ccd7fd6cf420441a62331",
+    "files": {
+      "added_tokens.json": [
+        892,
+        null
+      ],
+      "chat_template.jinja": [
+        475,
+        null
+      ],
+      "config.json": [
+        2480,
+        null
+      ],
+      "configuration_intern_vit.py": [
+        5546,
+        null
+      ],
+      "configuration_internvl_chat.py": [
+        4700,
+        null
+      ],
+      "conversation.py": [
+        15309,
+        null
+      ],
+      "generation_config.json": [
+        69,
+        null
+      ],
+      "merges.txt": [
+        1671853,
+        null
+      ],
+      "model-00001-of-00002.safetensors": [
+        4986248720,
+        "f016e7037e1cc969554ba06ea926973722db1a12776901cf021e8ffcf75fe9b3"
+      ],
+      "model-00002-of-00002.safetensors": [
+        4478822080,
+        "4cad3fc258ba52992a084a3a78e521bafbbc20618c7a2ecf01598d59a2439350"
+      ],
+      "model.safetensors.index.json": [
+        68445,
+        null
+      ],
+      "modeling_intern_vit.py": [
+        18151,
+        null
+      ],
+      "modeling_internvl_chat.py": [
+        16518,
+        null
+      ],
+      "preprocessor_config.json": [
+        666,
+        null
+      ],
+      "processor_config.json": [
+        72,
+        null
+      ],
+      "special_tokens_map.json": [
+        744,
+        null
+      ],
+      "tokenizer.json": [
+        11424300,
+        "6581c44164d273d4222df982905a7e0450dcf3a4a7ebe98f9ec53e4de05beffe"
+      ],
+      "tokenizer_config.json": [
+        7164,
+        null
+      ],
+      "video_preprocessor_config.json": [
+        1345,
+        null
+      ],
+      "vocab.json": [
+        2776833,
+        null
+      ]
+    }
+  }
+}

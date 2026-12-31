@@ -1,0 +1,38 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "partial": false,
+  "joins": {
+    "outside": 12864,
+    "matched": 2193,
+    "review_matched": 2193,
+    "eligible": 10714,
+    "review_open_included": 2068,
+    "review_confirmed_exclusion": 1148,
+    "review_retained": 7498,
+    "source_issue": 236,
+    "review_source_issue": 236,
+    "extra212": 212,
+    "edited_R": 938,
+    "edited_C": 938,
+    "seed100": 100,
+    "edited_T": 622,
+    "missing": 33,
+    "review_missing": 33
+  },
+  "roles": {
+    "fields": 10980,
+    "roles": 9027,
+    "fields_multiple": 603
+  },
+  "ledger": {
+    "open": 423,
+    "text_ambiguity": 21,
+    "mapping_missing": 3,
+    "excluded": 6
+  },
+  "files": {
+    "review_pending.csv": "3f392843c47cfac0071544ea989d72fc061b44631d211899bc60e5ba25ca9737",
+    "audit.jsonl": "d075d688a79a8de3ce77381c7a63475bc999a6c5d7df42e712dfbaa6000bd0b9",
+    "items24.jsonl": "005233673ac34121a07e107ff15ba5e891caa6f35462df33dbffccdc51b6703f"
+  }
+}

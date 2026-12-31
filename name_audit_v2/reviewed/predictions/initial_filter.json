@@ -1,0 +1,12 @@
+{
+  "source": "55be3d27272fb1af9ee98a28fc9ac05aa0a40bf79711fb6c6c3fdb09084a8876",
+  "fields": [
+    "id",
+    "eligible2",
+    "primary2",
+    "keep",
+    "gold2"
+  ],
+  "keys": 13143,
+  "sha": "71500ba1f65e5812f9a04328beb0e842a31782a3b19928f068f4ebe5811fdf6c"
+}

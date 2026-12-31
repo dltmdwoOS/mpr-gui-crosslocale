@@ -1,0 +1,108 @@
+{
+  "all": {
+    "rows": 9027,
+    "items": 357,
+    "screens": 2137,
+    "actions": {
+      "unchanged": 8814,
+      "boundary": 62,
+      "unquoted": 114,
+      "roles": 37
+    },
+    "source": {
+      "retained": 6717,
+      "open": 1572,
+      "exclude": 738
+    },
+    "same_string_other_role": 1041,
+    "nested_text": 301
+  },
+  "A1": {
+    "rows": 4284,
+    "items": 158,
+    "screens": 948,
+    "actions": {
+      "unchanged": 4243,
+      "boundary": 37,
+      "roles": 4
+    },
+    "source": {
+      "retained": 3567,
+      "open": 537,
+      "exclude": 180
+    },
+    "same_string_other_role": 127,
+    "nested_text": 144
+  },
+  "outside_A1": {
+    "rows": 4743,
+    "items": 204,
+    "screens": 1219,
+    "actions": {
+      "unchanged": 4571,
+      "unquoted": 114,
+      "boundary": 25,
+      "roles": 33
+    },
+    "source": {
+      "open": 1035,
+      "retained": 3150,
+      "exclude": 558
+    },
+    "same_string_other_role": 914,
+    "nested_text": 157
+  },
+  "changes": {
+    "rows": 213,
+    "items": 53,
+    "screens": 146,
+    "actions": {
+      "boundary": 62,
+      "unquoted": 114,
+      "roles": 37
+    },
+    "source": {
+      "retained": 126,
+      "open": 80,
+      "exclude": 7
+    },
+    "same_string_other_role": 25,
+    "nested_text": 6
+  },
+  "stem": {
+    "rows": 2514,
+    "items": 337,
+    "screens": 2017,
+    "actions": {
+      "unchanged": 2457,
+      "boundary": 6,
+      "roles": 27,
+      "unquoted": 24
+    },
+    "source": {
+      "retained": 1888,
+      "open": 424,
+      "exclude": 202
+    },
+    "same_string_other_role": 224,
+    "nested_text": 94
+  },
+  "options": {
+    "rows": 6513,
+    "items": 297,
+    "screens": 1777,
+    "actions": {
+      "unchanged": 6357,
+      "boundary": 56,
+      "unquoted": 90,
+      "roles": 10
+    },
+    "source": {
+      "retained": 4829,
+      "open": 1148,
+      "exclude": 536
+    },
+    "same_string_other_role": 817,
+    "nested_text": 207
+  }
+}

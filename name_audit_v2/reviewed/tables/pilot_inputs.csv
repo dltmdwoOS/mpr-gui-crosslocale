@@ -1,0 +1,13 @@
+source,split,arm,n,diff,keep
+grounding_protocol_inputs,main,R_stem,1896,24,1744
+grounding_protocol_inputs,main,R_opts,1896,142,1744
+grounding_protocol_inputs,pilot,R_stem,48,0,40
+grounding_protocol_inputs,pilot,R_opts,48,7,40
+grounding_protocol_inputs_v2,main,R_stem,1896,24,1744
+grounding_protocol_inputs_v2,main,R_opts,1896,142,1744
+grounding_protocol_inputs_v2,pilot,R_stem,48,0,40
+grounding_protocol_inputs_v2,pilot,R_opts,48,7,40
+grounding_protocol_inputs_v3,main,R_stem,1896,24,1744
+grounding_protocol_inputs_v3,main,R_opts,1896,142,1744
+grounding_protocol_inputs_v3,pilot,R_stem,48,0,40
+grounding_protocol_inputs_v3,pilot,R_opts,48,7,40

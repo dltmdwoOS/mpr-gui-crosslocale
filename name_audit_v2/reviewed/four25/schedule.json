@@ -1,0 +1,16 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "preflight": "392f55b45aae183f8d5cb80ca35c424da020d647467578a1bb912ac7c5c17f77",
+  "slots": 14682,
+  "screens": 1464,
+  "ordered_sha": "faac14edf2bd51916abe88268f074bbfcb5e0ffad86a4b1636b551e12fd843d6",
+  "probe_n": 160,
+  "probe_groups": 127,
+  "old": {
+    "qwen25_vl_7b": {
+      "native": 32,
+      "old_sha": "ed0221369281af4f46b9102eeadeab71561484b070bdbd01db44a56ba604d153",
+      "prompts_sha": "136106b893a39664d878b6712b653b1b352b77b65975f0c6bcdb34b6532ac71b"
+    }
+  }
+}

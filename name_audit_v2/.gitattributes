@@ -1,0 +1,10 @@
+# Keep sealed bytes independent of platform CRLF settings.
+*.csv -text whitespace=cr-at-eol
+*.jsonl -text
+*.tsv -text
+*.gz -text -diff
+*.json -text
+*.md text eol=lf
+*.py text eol=lf
+*.R text eol=lf
+*.sh text eol=lf

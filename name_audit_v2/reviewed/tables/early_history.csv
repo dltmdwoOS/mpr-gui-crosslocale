@@ -1,0 +1,6 @@
+model,kind,sha,path,cases,rows,physical,batch_ids,complete
+qwen2_5_vl_7b_batch32,rel,d999c64a0a9ab32677bf7b19fbfea308b4a154338e9ec8559efe772d0eb0bd2b,followup_rel_4lang/results/full/qwen2_5_vl_7b_batch32/results.jsonl.gz,5856,23424,18432,576,True
+qwen2_5_vl_7b,rel,8c0c6a8622a4f4437ddadafb360df84541db2ae4f5ecff7ab9a8d930decb7af8,followup_rel_4lang/results/full/qwen2_5_vl_7b/results.jsonl.gz,607,2428,1951,1,False
+internvl2_5_8b,rel,8ac6851b98cb4c1c422dd76fdf27aad6d583bcd6cfd8682f38597c974fddb167,followup_rel_4lang/results/full/internvl2_5_8b/results.jsonl.gz,5856,23424,18432,18432,True
+qwen3,stem,6b9d07d95efcdddb93e345544e7df4a72c1c6374444848b3e1e210412b594575,followup_rel_4lang/results/rstem_ropts_20261110/qwen3/raw/predictions.jsonl.gz,1896,7584,7584,1896,True
+internvl35,stem,0eaa1705e3b8b95277ab4f6e0915471233e11793d368b2aafeb65dc923a4a900,followup_rel_4lang/results/rstem_ropts_20261110/internvl35/raw/predictions.jsonl.gz,1896,7584,7584,7584,True

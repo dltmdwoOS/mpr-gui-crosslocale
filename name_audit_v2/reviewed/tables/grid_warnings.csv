@@ -1,0 +1,22 @@
+parallel_id,locale,flags,source,gold
+ael::2/setting_1.png,en,"raw duplicate, kept for auto",70c1cf79f09081fddf6a077002618bbe354004574ea944ed035f6569b766751e,C
+ael::2/setting_1.png,zh,"raw duplicate, kept for auto",9028c8cbbe7de81609febb8fea1c071c6b6070ac4512e0857c82923643464457,C
+ael::2/setting_1.png,fr,"raw duplicate, kept for auto",31b02e71e0ba8ce2f49df84ff468149bf8b696755f496971828ef2ff997a764c,C
+ael::2/setting_1.png,ru,"raw duplicate, kept for auto",3fb16cf7eff736be162f33be2c1943148feb5ad8984f37737e439ff98cd20aa4,C
+ael::2/setting_1.png,ja,"raw duplicate, kept for auto",c24c03f84856fa2207e8760c281cfdec656adc9772ed1fce39dcf7f05fda2012,C
+ael::2/setting_1.png,th,"raw duplicate, kept for auto",874404f2a8d2d2d2c2e396831e776704ace99846360e918b50d897ce3dd9ba83,C
+ael::5/manager_4.jpg,fr,"raw duplicate, kept for auto",9140686404b09b7f9b9c7827110071b43e2b50be1962ab9ac22ab41c0e678c94,C
+ael::5/manager_4.jpg,ru,"raw duplicate, kept for auto",f3c2588469dfc68ff25e784c1e5b93467030cd11de047135ba552f8b53ce08e7,C
+ael::5/manager_4.jpg,ja,"raw duplicate, kept for auto",719a62276e18fe10b3083dd5e753166dd0037edd9a00d6d4fa19f553d92ab0c2,C
+ael::5/manager_4.jpg,th,"raw duplicate, kept for auto",9daf8c9f2ff02070c81f0ea98b7b4b98b91927cff56413705f87cfd79b2cef63,C
+ap::1/booking_6.jpg,ja,"raw duplicate, kept for auto",ac0cef842cb747db2ac2cc0f739715b7d66a05347705fce4d71463c62966bfdd,D
+ap::2/note_5.png,ja,"raw duplicate, kept for auto",7e116f62663f2acb3c73e16e4f0a61f034da2ae2b7e0c8ae1a114d38ccc619e0,A
+ap::5/record_4.jpg,fr,preserve original option order,b71e80ff9b16a5954d7ab7fdd119526fd93b60c9cde7c27cf7877125801851a2,B
+ap::5/record_4.jpg,ru,preserve original option order,b79ef21e7d854eeee4f55599b9d665b81c8cc6cb2965751d75502b51903b0234,B
+rel::2/note_5.png,ja,"raw duplicate, kept for auto",d489ba8cfd28cbe3974ec299d422394338ad5308f31b36bae5a85e7bee509d9e,B
+rel::2/note_6.png,zh,"raw duplicate, kept for auto",7f4cb66a3577b5b64f5e5181efb1094248230872a587e8df7695df84468b8a40,D
+rel::4/twitter_7.jpg,ru,"raw duplicate, kept for auto",2e7c3f670e951e2f0a8702cca539488f1ebb4942f08d7a08cf6d19fae8e1c91a,C
+wf::2/note_6.png,zh,"raw duplicate, kept for auto",643c5d9d7e97fd6c03f534ba0c8ab80fef9c80d875b67678dac35a4123593309,C
+wf::2/note_6.png,ru,"raw duplicate, kept for auto",1523ab77b7d84377057c787bfabbcb882eb0630d85c237af8255ed97ac4164de,C
+wf::2/note_6.png,th,"raw duplicate, kept for auto",a4772dd8bc35e8164df32977030de07b3debfac6b5a58dff25d947b5bafc1c81,C
+wi::2/note_3.png,th,"raw duplicate, kept for auto",1cd779af6f73930afcdb4e52e7b5ee02c43161d899d012dd6848c502fff20bc7,B

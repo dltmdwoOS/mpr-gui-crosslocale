@@ -1,0 +1,23 @@
+{
+  "time": "2026-12-31T00:54:56+09:00",
+  "dev": "138039839477f6728547e13d484bcf92a1076281",
+  "arc": "e312f66fd906d40cb456f36c24887cb3caa161d9",
+  "dist": "5213236afdaf666a430a477587a420a81dac7b5e",
+  "inputs": {
+    "PROTOCOL_KO.md": "73d07b98d1f62eabc96aabac0dd22129b0f8a26000b731f6743f59e3125549b9",
+    "patches.jsonl": "bca819beaecc0a3e6213b862683ad9a8d85c53000a4b2d153d6cff7bdc7ffdd0",
+    "source_decisions.csv": "b87f336dabfd5e3f27724bce143f704739fd231f2bbbf9c392194c5bebc4722b",
+    "gold_overlay.csv": "13671d8a9af3be5b4b32ca3ac01ff7c6cec6631f3d82772f1ee19cda43b3d7cd",
+    "source_index.json": "bc0f572a59612e898f92f24ef7a7eb098812e5bf9664ae468dc262283396702e",
+    "correct.py": "ca0a2c7624f1c151947ca67b85b745ad966e8f758625e649e1aed21861f46de9",
+    "decisions.py": "2f4569b4b83ea95723e643360d1b38e08f2ceea0b3568bbb2d4d57d4490509c6",
+    "KIT.sha256": "24d80ed22bd233253d32cc91449780e6f4da758cb86f9dd4b6b8936019c03ec5",
+    "wrappers.py": "28ebbff8859e30570bda028b654fd60e735ccd9c769f1cb4edc4732d0ea6ed71",
+    "ADDENDUM_KO.md": "95bfce364be13c7de4df0ad3c56b619468550a3f8e78274eb02dcbb1c0cc8a0e",
+    "map1": "caffd602e362f349121e5e21e9cc72282624752a9ccba5a48c08d90fcc2a02ad",
+    "sources.jsonl": "c00277e0f3cf5a12577afb96fc482013cb560cc74264b3ad505b6a7167ad39d4",
+    "keys.jsonl": "3a451d910fcb520eeb405db2705305c9b7a9b372a30771f14c52ab5d08da943c",
+    "mappings_v2.jsonl": "dbd516c29b41e3e7c4f5f6c800be4540563c5eb9b248b44fe4da0a531776cdba",
+    "translator_jobs.jsonl": "12d8dcc9330143bf10630c6f6a51f0eb80513124fc3d94a749bc77378d95d69c"
+  }
+}

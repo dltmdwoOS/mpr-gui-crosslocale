@@ -1,0 +1,43 @@
+{
+  "suite": "four25",
+  "table": {
+    "requests.jsonl": {
+      "content": "b4d8ab128f2357090778e01b71730f84cb6f3402fbd5c5145ea77a0a12e8b63d",
+      "stored": "b4d8ab128f2357090778e01b71730f84cb6f3402fbd5c5145ea77a0a12e8b63d"
+    },
+    "aliases.jsonl": {
+      "content": "9238ff67e9fb40784dcd6312442c437db2b31af112d11cdc7417ebe5eb9d8312",
+      "stored": "9238ff67e9fb40784dcd6312442c437db2b31af112d11cdc7417ebe5eb9d8312"
+    },
+    "linux.jsonl": {
+      "content": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+      "stored": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855"
+    },
+    "screens.jsonl": {
+      "content": "faac14edf2bd51916abe88268f074bbfcb5e0ffad86a4b1636b551e12fd843d6",
+      "stored": "faac14edf2bd51916abe88268f074bbfcb5e0ffad86a4b1636b551e12fd843d6"
+    },
+    "layers.jsonl": {
+      "content": "8c6136b2f6a6acb1cf6a04f95112652718764c80f66f5e8c2f9a58dcf79a089f",
+      "stored": "8c6136b2f6a6acb1cf6a04f95112652718764c80f66f5e8c2f9a58dcf79a089f"
+    },
+    "choice.jsonl": {
+      "content": "2e6f9fdbdd06673ceac459963679bce4517df6a98be223b4f2316b01add84934",
+      "stored": "2e6f9fdbdd06673ceac459963679bce4517df6a98be223b4f2316b01add84934"
+    },
+    "qwen25_vl_7b/plan.json": {
+      "content": "392f55b45aae183f8d5cb80ca35c424da020d647467578a1bb912ac7c5c17f77",
+      "stored": "392f55b45aae183f8d5cb80ca35c424da020d647467578a1bb912ac7c5c17f77"
+    },
+    "qwen25_vl_7b/historic_checks.json": {
+      "content": "ed0221369281af4f46b9102eeadeab71561484b070bdbd01db44a56ba604d153",
+      "stored": "ed0221369281af4f46b9102eeadeab71561484b070bdbd01db44a56ba604d153"
+    },
+    "qwen25_vl_7b/historic_prompts.jsonl": {
+      "content": "136106b893a39664d878b6712b653b1b352b77b65975f0c6bcdb34b6532ac71b",
+      "stored": "136106b893a39664d878b6712b653b1b352b77b65975f0c6bcdb34b6532ac71b"
+    }
+  },
+  "schedule": "8f5efbdaaefe6e50eee26aa4a2cc7558289707c8f3bb143338d8a1173108b833",
+  "plan": "392f55b45aae183f8d5cb80ca35c424da020d647467578a1bb912ac7c5c17f77"
+}

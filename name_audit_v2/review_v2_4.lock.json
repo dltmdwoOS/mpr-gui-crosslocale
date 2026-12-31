@@ -1,0 +1,20 @@
+{
+  "time": "2026-12-31T02:04:41+09:00",
+  "chain": {
+    "previous": "76571fb13c4a34d9812ca592c34653f18bbefa1f0c86c48f8484b0e66ae15e9b",
+    "inputs": {
+      "revise.py": "04c4fe5193b271311ae5d503aa165aeebb1b176b54d015d18500a9da9610b247",
+      "crosscheck.tsv": "c4c9be1cf6b507338dfffaaa30e6b74a74256b365bf6a96e3d58f2be3ca2d18d",
+      "compare_view.py": "7aeb4493fe793911585dd0925e80d0b85a044e2e830fd17b090f9bf5f1372112",
+      "CROSSCHECK_KO.md": "81b511770ea737c0bb3b75ee2a25a75a7f180fbb8f000b58815ee9e712afd3bc",
+      "REVISION_KO.md": "b7d2c34961c039929767c0f76ce134b11d60c191659a6d903ba3a4b7fd0019a1",
+      "reviewed/source_checks.csv": "916f9fb753dcd32620cd1ec65c868ccdae90cf3432f99b98fe3fb244d7ed44dd",
+      "reviewed/patches.jsonl": "0e60517117d26c927cbccd000528ecc4588a7fd112174264acb6e82698304ceb"
+    },
+    "evidence": {
+      "mappings_v2.jsonl": "0978bb70b7c5c21188db7bebabd3fe575869baf6cc9191bd941bda303aa885ce",
+      "boundary.jsonl": "fa7f5a7b737c7b3a59384272966f5d95e10ef360f04f11d9293e44d1f300ef9c",
+      "translator_jobs.jsonl": "f30cf37169e9aaeb873ffa9c3a4f18f8d0253d6f53897aa750be8ada7f82aa4d"
+    }
+  }
+}

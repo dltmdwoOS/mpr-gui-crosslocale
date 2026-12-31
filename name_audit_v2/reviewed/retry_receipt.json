@@ -1,0 +1,26 @@
+{
+  "groups": {
+    "pilot": 264,
+    "main": 4740
+  },
+  "retry_calls": 451,
+  "old_reused": 434,
+  "new": 14,
+  "counts": {
+    "main_old_diff": 262,
+    "main_new_diff": 259,
+    "main_corrected": 316,
+    "main_missing": 0,
+    "pilot_old_diff": 14,
+    "pilot_new_diff": 13,
+    "pilot_corrected": 33,
+    "pilot_missing": 0
+  },
+  "runs": {
+    "20261231T060256_translate24_zWSu": 14
+  },
+  "control": "c5396a7cb8f09a833a45709cab892a5f0a772130bb155db610f9f1e5423dd923",
+  "prompt": "299d2866fac50f3981d0a7bd08e2c207d0230b8f93c5f3212c3ab2bc31568739",
+  "raw_extra": "e7ac7dde802f5c0a9edc6c7c37668e55b4862ee4e8439066dd9956a8df43db24",
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d"
+}

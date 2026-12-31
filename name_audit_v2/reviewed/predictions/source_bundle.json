@@ -1,0 +1,90 @@
+{
+  "version": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "partial": false,
+  "mapping_sha": "caffd602e362f349121e5e21e9cc72282624752a9ccba5a48c08d90fcc2a02ad",
+  "input_groups": {
+    "original": 10680,
+    "Linux": 1245,
+    "fallback": 3,
+    "retry": 465
+  },
+  "extensions": {
+    "rel::5/forest_10.jpg": {
+      "languages": [
+        "ja"
+      ],
+      "reason": "Japanese option D is 始める (start), not Plant (6-language extension).",
+      "path": "followup_rel_6lang/generate_independent.py",
+      "script_sha": "66956976e3958bf3fa21e7cc2b318c888960102c3da21c2a595322d442358487",
+      "variable": "FRJA_ISSUES",
+      "index": 22
+    },
+    "rel::3/backend_3.jpg": {
+      "languages": [
+        "fr",
+        "ja"
+      ],
+      "reason": "Close all is only an x mark in French/Japanese (6-language extension).",
+      "path": "followup_rel_6lang/generate_independent.py",
+      "script_sha": "66956976e3958bf3fa21e7cc2b318c888960102c3da21c2a595322d442358487",
+      "variable": "FRJA_ISSUES",
+      "index": 27
+    },
+    "rel::6/health_4.jpg": {
+      "languages": [
+        "fr",
+        "ja"
+      ],
+      "reason": "Number differs across locales: EN 72, FR 77, JA 74 (6-language extension).",
+      "path": "followup_rel_6lang/generate_independent.py",
+      "script_sha": "66956976e3958bf3fa21e7cc2b318c888960102c3da21c2a595322d442358487",
+      "variable": "FRJA_ISSUES",
+      "index": 56
+    },
+    "rel::2/home_9.png": {
+      "languages": [
+        "ja"
+      ],
+      "reason": "Japanese option D is 再生停止中 (not playing), not Do Not Disturb (6-language extension).",
+      "path": "followup_rel_6lang/generate_variants.py",
+      "script_sha": "02204bfcd4b901ccbe7f0556d9c5d7dd6ba553036533ad35f3d3d751af7f158c",
+      "variable": "FRJA_SOURCE_ISSUES",
+      "index": 87
+    },
+    "rel::3/map_1.jpg": {
+      "languages": [
+        "fr",
+        "ja"
+      ],
+      "reason": "Home/Transit option labels are not straightforward translation equivalents; Japanese 交通状況 means traffic conditions (6-language extension).",
+      "path": "followup_rel_6lang/generate_variants.py",
+      "script_sha": "02204bfcd4b901ccbe7f0556d9c5d7dd6ba553036533ad35f3d3d751af7f158c",
+      "variable": "FRJA_SOURCE_ISSUES",
+      "index": 99
+    },
+    "rel::3/calendar_5.jpg": {
+      "languages": [
+        "fr"
+      ],
+      "reason": "French option A is Actualiser (refresh), not Load events from 2027 (6-language extension).",
+      "path": "followup_rel_6lang/generate_variants.py",
+      "script_sha": "02204bfcd4b901ccbe7f0556d9c5d7dd6ba553036533ad35f3d3d751af7f158c",
+      "variable": "FRJA_SOURCE_ISSUES",
+      "index": 221
+    }
+  },
+  "compiled_sha": {
+    "original": "540e70d6d3c44226051bc060469ecb97bf009db600509a47fc686f9a8422db04",
+    "2.3": "3a7035e2f69dee676b1817561f9ec84a2ac3fb7101f76cfe80722aaf08a82411",
+    "boundary": "bc1574eca273b0fb014d52c909a32ea7f88a9cbc5fd2f2fe824906c61bd45b9c",
+    "final": "ab7566a8c716127c8bc2bc0279ef04830737e1be0b3dd886c1d9e9fe1236bb10"
+  },
+  "files": {
+    "original_mapping": "64173a0ac441a5e82751c8feb6e67c9ecc380af4cb6192e8723cd8420045e91c",
+    "translations": "633887b4f9f00d3d49846d81e727625cfb68a4ca0d2e02379608a5c516a96242",
+    "inclusion": "76314c972b4128f7247580702ac18949ce997efeb170dd83981eafa1e2f4af3b",
+    "slots": "a9ed38c133844e87861ff24a3475036fe0bd27b4bb4af8949e419c5dd00aa432",
+    "retry_slots": "005bdedba3e999726769c6fb5966037d7de810734027f15e0b029f2b1d3ada8b",
+    "inputs": "642646e5203571b36f702ac167e6e08b4952071f371075e62c2bab4f24510fec"
+  }
+}

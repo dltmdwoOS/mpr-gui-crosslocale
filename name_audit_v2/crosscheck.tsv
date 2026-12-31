@@ -1,0 +1,366 @@
+0	C	Recents in left list → adjacent note preview. All Boards and Shared in that list.	JA omits sidebar, repeated heading
+1	?	Title fragment world → perpendicular to dates and children fields. EN right, FR/JA near center.	world fragment vs whole title JA, FR A/B values. Do not assume same line
+2	A	New Guide heading → right Create in sheet, left Cancel. Map sits outside.	RU visible truncation
+3	C	Anti-fraud toggle → Blocklist before Allowlist. RU nested quotes preserved.	FR spaces inside guillemets delimit text
+4	C	Grid view popup right and slightly above 5783829. RU has extra sync row.	TH uses English, upper-right
+5	?	Skating tab → immediate left changes. EN Running, ZH/FR/JA Badminton, RU/TH Cycling.	confirm order and original filter
+6	B	Nearby heading → Jilin directly below. China farther down. RU Скоро and FR Bientôt visible despite different literal meaning.	Beijing offscreen in multiple locales. TH D has two classifiers
+7	C	Countdown title → star at right end of row underneath. RU title and placeholder share text.	right vs below-right of text
+8	B	By album → Shuffle above in main view. Sorting sheet has songs, artists above album.	directly vs separated rows
+9	D	Right of bilibili → Freeform, on row below WeChat, two columns away.	under does not mean vertically aligned, ZH Freeform name differs
+10	D	Inbox type → Inbox categories, Notifications appears farther down.	-
+11	B	Sharing bottom tab → Summary left. Calendar at top, charts above.	JA Calendar icon descriptive
+12	B	Languages → Display above. ZH screenshot is messaging inbox.	confirm ZH screenshot filter
+13	B	Distance heading of blue chart below Count heading of purple. COUNT preserved in all choices.	-
+14	D	Central My Files → Version. JA title About My Files → folder icon above app name.	JA C not D, distinct anchor
+15	A	Lock in context menu → closed padlock to right, pencil below.	-
+16	A	Premium → Chat except ZH missing Chat, Bookmarks immediately below.	ZH B
+17	A	Private checked → above New Empty Tab Group, below 175 Tabs. FR internal apostrophe intact.	-
+18	C	Last in Help before Inspiration → Partner dispute row. Contact above, deals below.	-
+19	A	Recent tab → Shuffle below in Music preview, left card.	tiny preview
+20	?	Hide details → Badge row directly above, Lock screen another row above. Categories at bottom.	D is Badges in FR and RU, Categories elsewhere. Different visible options
+21	C	Blocklist → display settings header, then unnamed devices toggle. Connection settings above both.	JA D refers to display header below instead of connection above
+22	?	First suggested currency varies. AUD absent from EN choices, FR CAD, others EUR.	different lists
+23	A	Spaces → Lists above it in EN/JA. Other languages reference Chat, Jobs or Bookmarks through overlay.	ZH/RU/FR/TH anchor differs
+24	?	Tokyo rating → equivalent height in Seoul card. EN/RU/TH Local Stitch 7.8, ZH/FR/JA Mondrian 8.6.	FR/JA Q names absent property, ZH different entity, B or C height and RU axis
+25	B	Hide Played Episodes at upper right of centered No Latest Episodes. Two names bound to option and empty view.	-
+26	C	Maximum recordings → Record all calls above. View calls below.	-
+27	A	Clock ribbon London → Paris on right before Moscow.	-
+28	B	Close on right of Sunrise title, offset from digits and no element directly right of time.	JA D Last Light 20:05 instead of First Light 03:05
+29	A	App vault toggle above navigation section and row.	ZH Q cites 桌面布局 below navigation instead of 智能助理 above
+30	A	Selected Skiing → Walking in EN and JA, Swimming to right in ZH/RU/TH/FR with Walking on left.	absent correct choice in four locales
+31	C	Identification switch → its own description on same tile. Quick actions on next tile, About last.	A contains unquoted label
+32	B	Dialog Don't save below Save and above Cancel. Negative part and repeated Save anchor preserved.	-
+33	D	Compose email placeholder → Subject field above it. To then From farther above.	ZH exchanges A and C
+34	D	Username in Notifications → Filters first menu below explanatory text, Preferences next.	ZH Jobs screen
+35	A	Dark option above selected System default in pop-up.	JA sentence particle awkward
+36	A	Free cancellation chip sits below Sort and Filter. JA anchors first, tab last. Choices attach correct axes.	FR uses JA screenshot and labels. D also spatially plausible
+37	?	Project Manager → Account Manager. Account Executive one item higher and not equivalent.	FR C, ZH wrong app pane, others lack immediate answer
+38	A	Add to Maps header → Send on right, Cancel left. Prompt text below.	JA partial label マップ only. Need enclose full add action including brackets
+39	B	Options over app icons on share sheet.	RU Options page has no app icons
+40	?	Edit top of sidebar is above-right of Saved menu entry but above-left of Saved pane heading.	duplicate anchors JA word order resolved
+41	A	Add at right end of New Event heading. Other fields below.	heading called text box
+42	A	Alarm Sound → Snooze toggle row below, Label and Repeat above.	RU A left in English
+43	C	Bottom right playlist 1 → playlist 3 above. Song totals and IDs aligned.	-
+44	A	Location → Privacy above between Accounts and Services.	-
+45	C	Favorites → Block & filter above Settings and next to count bubble.	-
+46	A	PANO right of Portrait and above capture. Zoom higher.	-
+47	A	Optimize button above grid including lower-right App management.	intervening tile
+48	A	I'll be there soon → penultimate reply. EN/RU/TH A.	ZH FR JA exchanged A and C, local C
+49	B	Downloaded under Saved under Library. JA role recovered.	-
+50	B	Clear 202MB below Cache Junk and unit preserved.	-
+51	B	Cleaner above Maps in first column, Settings to right.	-
+52	C	How you commute has blue transport selector directly underneath.	-
+53	A/C	evolve aligned at left with multiple region labels only in EN.	other screens lack literal evolve, some lack Europe entirely, B Asia-Pacific component unmarked
+54	B	Timestamp Tomorrow 20:00 above &513 in group 9.	identifier prefixes vary C D
+55	B	Forest immediately left of night in sound carousel.	-
+56	C	Profile Born line then Joined line. C translated to June date in JA FR.	ZH settings screenshot missing profile
+57	B	Conversation view checked directly above Density.	FR B missing Vue in exact full title, JA omits enabled
+58	D	Single blue bar over Monday slot, visible localized abbreviation.	-
+59	D	All files tile centered left above Videos, ends beyond its center.	offset versus Cloud drive
+60	C	Aperture closest upper-left icon of video. Night label actually left.	imprecise, RU English query
+61	C	Speaker toast aligned directly beneath recording card.	icon above could confuse with toast
+62	C	Display below Accessibility in EN RU FR JA.	ZH profile, TH different menu and anchor, RU screen French, FR Q English
+63	C	About Phone Manager header over logo, version below.	-
+64	A	Electric vehicle settings then Notifications then distance.	-
+65	A	Depth of field below f2.8 dial with locale decimal separator.	C AI invariant unmarked
+66	B	Cancel at end of search box. Trash on line below.	-
+67	C	Storage usage bar directly beneath Clean.	C information treated as label EN unlike FR, B paraphrase
+68	C	No ringtone above selected blue weather alarm.	-
+69	A	Power button row below grayed Delay auto answer.	TH English wrapper
+70	C	Microphone inside right edge of search field before Cancel.	JA Search quoted, others generic
+71	B	Get occupies card edge above Find apps action sheet.	additional card peeks through for RU TH FR JA
+72	B	Third column DND above Mi Share.	-
+73	?	Text Home right of icon, Browse below, Podcasts above.	none literally to right in vertical sidebar
+74	C	Grid icon aligned with Lines & Grids, delete underneath in popover.	-
+75	A	Done right edge of Customize header. Reset to left.	-
+76	B/D	When Timer Ends row below countdown contains Radar on right. Both labels off-center.	FR B English, two possible readings
+77	B	SIM import first below cloud View.	TH C import from device not sync. JA View English
+78	A	Security and account access above Premium X row.	-
+79	B	Emergency contacts button above red Block Caller.	RU B D swapped
+80	B	Markup icon in action row right, Print below, Copy above.	ZH A D swapped, C only app name across locales
+81	B	Seems accurate is in Temperature group under blue/red scale prompts.	another row intervenes
+82	D	Main note canvas right of Tags in sidebar, Drawings below.	-
+83	A	Visibility distance right of Wind compass before air quality map.	-
+84	B	Upgrade below full status inside My cloud, above details.	TH A says full instead of section, B swaps text and section. A contradictory
+85	A	Contacts one slot right of Procreate, lower row than QQ.	not same column as QQ
+86	A/B	Bottom two buttons Cancel and Delete all equally off-center.	FR stacked Cancel at bottom center. simultaneous A B ambiguity elsewhere
+87	A	Focus left of brightness before volume.	D Not playing TH JA instead of DND
+88	A	All recordings then Call then Recently deleted.	D text generic suffix included EN ZH RU FR JA
+89	A	Recording file format row MP3 behind dialog.	TH source English
+90	A	Weather above Game Center Continue Playing, not podcast.	FR 27 vs 26 changes embedded number
+91	C	iCloud heading over All iCloud, Gmail next group.	-
+92	?	Top up data beside minutes same height, right only.	no horizontal-only option across screens
+93	D	Left chevron under time range, X at top left.	JA B 年 cut from 年間
+94	A	iCloud Photos over Recently Deleted album, preceding app list.	FR A spans Album wrapper
+95	A	Messages left of Notices in bottom tabs. Repeated header disambiguated.	-
+96	A	Region immediately below Languages & input. JA textual order inverted, roles consistent.	-
+97	A	LAP NO then split then total, Start at right edge.	C generic button wrapper EN ZH RU TH FR, A FR English
+98	B	First import source SIM, followed by stored vCards.	-
+99	C	Default type upper left below search bar, transit further below.	B commute ZH RU, Start TH vs Home. D JA Traffic
+100	B	6.81 total directly below heading above day chart.	-
+101	A	Play Protect status below Overview before Updates.	-
+102	B	Pause symbol between flag Mark and Photo mark.	TH word for pause odd
+103	A	Multiple users repeated beside toggle below description.	B FR TH full paragraph vs prefix
+104	B	Movie then panorama in left column.	ZH A D Macro Sticker exchanged
+105	B	Cloud sync status immediately below dimmed Contacts header.	-
+106	C	Thumbs up Liked videos above Create new.	FR C Vidéos excluded from displayed name
+107	B	Pre-alarm notification between Ascending and Snooze.	RU Snooze text matches volume-button value literally, heading gloss different
+108	C	997 hPa confirmed in six lower-right gauges below map.	C unit untagged, FR Q map ambiguous
+109	D	No same-line element right of Sessions, not Badminton below.	ZH Q 摘要 points to Summary back button instead of heading 训练与练习
+110	B	Recent Harbin listing before Guides separator.	-
+111	A	Shuffle below Delete but above first song.	-
+112	A	Interview last recording mode before Cancel.	-
+113	C	Store illustration above loading error.	TH asset French
+114	B	Preauthorized Payments middle row above Settings.	-
+115	B	Continue Playing widget directly under weather in edit mode.	FR temperature differs, template near-repeat of 90
+116	A	Choose on map above-left of blue dialog mic, not top mic.	-
+117	A	Text Size then Bold Text under Display & Brightness. ZH order corrected.	JA Q missing menu and source mapping
+118	C	WeChat between QQ and Douyin cleaners.	-
+119	A	Tap to capture toggle above Show palm, below instructional text.	-
+120	A	Alarm tile directly below Ringtone on right.	-
+121	B	Groups tab between Calls and Contacts.	-
+122	A	Purple monthly count chart above Distance. D/W/M/Y roles consistent.	-
+123	C	Local horizontally near #2 title, Recent centered on container.	other playlists intervene
+124	A	Receiver mode toast below sole recording.	RU 2 vs 1, ZH receiver paraphrased
+125	B	Recorder center, Screen Recorder to right in tools folder.	-
+126	D	Manage apps over Calculator at rightmost top position.	-
+127	B	Blue latest 96% strip before Show More.	FR JA D glossary differs
+128	A	Lightning under Rainbow confirmed. JA reversed question roles aligned.	B Fog EN TH vs Hail ZH RU vs Smoke FR JA, C D RU different
+129	C	Creative effects between shooting mode and Pro settings.	TH JA A untranslated
+130	B	Map right of Wind popup and over pressure gauge.	JA D quoted generic
+131	A	Ringtone followed by Text Tone in Sounds list.	Sounds heading unmarked, absent JA Q
+132	A	Green Thumb fifth row after Expert (water).	ZH and TH Q actually row 3, TH B equals fifth, ZH English choices
+133	B	Personalized recommendations under services.	D only Phone Manager in full link title
+134	B	Photos between Reminders and Bluetooth.	Privacy & Security title unmarked across all
+135	C	Descriptive Maps paragraph below Add License Plate, plate icon above.	XXX - XX invariant icon, TH C different paraphrase
+136	A	Negated Do not withdraw above Withdraw.	ZH filter dialog, Cancel instead of Withdraw
+137	C	GET right of app collection text in Wallet card footer.	-
+138	A	Repeat below end time.	TH A B C shifted B C A, JA B English
+139	B	Once immediately below Ringtone in dialog, default beside.	-
+140	C	Change password below Account information above download.	RU B=C, ZH B password subtitle not Deactivate
+141	A	Travel Time under Ends in Edit Event. JA window first.	-
+142	B	Children centered between Adults and Rooms above search.	FR D English
+143	B	Flip selfie immediately above Location tags.	-
+144	A	Video to left of Photo, Cinematic further left.	-
+145	B	Recorder Privacy Notice first under Privacy, withdrawal second.	B only app token, remaining literal title
+146	C	Deep Clean third, Security Scan second.	-
+147	B	Personalization and history under blue Learn more link.	-
+148	A	Top checkmark closest on right of Birthday, star down-right.	no same-line icon
+149	C	Location services immediately below personal information, licenses last.	-
+150	A	Guides next section below Recents in left pane.	TH options English
+151	A	Next setting after certificates WiFi Direct under connection type heading.	-
+152	A	General above Control Center in left pane.	TH D Wallpaper instead of Display
+153	?	ADD PLACE has pin inside, pencil first in separate list below.	no direct same-column match
+154	C	View diagonal to Apartments only EN.	ZH TH JA air conditioning, RU kitchen, FR no 2x2 or View
+155	D	0.6 1x 2 scale directly over Night text.	JA D untagged quoted numeric scale
+156	D	Add from Contacts second after Schedule send in popup.	-
+157	B	Mi Remote logo above app preview containing Add remote.	-
+158	A	Private below numbered tabs in bottom sheet. JA anchor first correctly.	-
+159	B	Wed 11 sole purple entry at start of visible day.	-
+160	B	Third days value aligned with third number at right of row.	ZH 8 vs 7, duplicated days disambiguated by ordinal
+161	A	Storage cleanup below Cloud drive before Private Safe.	-
+162	B	Portrait right of Photo in carousel. Wand higher.	-
+163	B	Quick notes previous selectable row before reminders.	Reminders section heading intervenes
+164	C	Third period Month highlighted.	TH displayed name in parenthesis, FR English abbreviations except M
+165	B	Hidden files under file handler.	RU English, D full displayed toggle represented by Recents only
+166	A	Roaming between Flash and Dialpad. Flash setting and its toggle distinct text.	RU D English wrapper
+167	A	Description under upper Wreath name, cost below lower name.	A C repeated Mistletoe Wreath not marked
+168	A	Starred places last selectable row before Timeline heading.	visited places heading intervenes
+169	B	Reward text below Novice and before Share.	4h caption intervenes, D varying time inaccurate ZH JA
+170	A	Security Scan right of Cleaner in top row.	-
+171	B	Map chip right of Choose on map.	-
+172	A	Date and time picker above Repeat under Set reminder.	JA no interface title and unmatched, FR different hour
+173	B	Second space row follows Floating window.	-
+174	A	Delete segment after Handwrite, confirmed enlarged.	-
+175	A	Stopwatch third tab after Alarm.	Edit not displayed
+176	C	Pencil right of Handle.	FR Nom points at Name instead of Identifiant, both have pencil
+177	A	Start time field in row following all-day switch.	-
+178	B	Private first option after description. Placeholder inside field.	List type heading intervenes
+179	C	Summary tab left of Sharing tab.	Also back link above left
+180	D	WeChat row above Douyin, Go on right. ZH JA button and owner reversed in syntax.	-
+181	C	Autofill from Google follows Show passwords.	-
+182	A	Report Place follows Report Street in Maps sidebar.	B Maps only marked, same pattern as idx38?
+183	D	Cancel left of Save in New Folder. JA context precedes target.	-
+184	A	Month after Week top segmented selector.	-
+185	A	Screen Time under Focus in settings sidebar.	JA possessive awkward
+186	C	Camera pictogram on right edge of Camera item.	-
+187	A	Version row above Update automatically.	-
+188	?	Aspect ratio label above left of centered Photo. A says right, B direct.	No above-left option all locales
+189	D	Budget and history below Subscriptions.	-
+190	A	Picture in Picture last row in AirPlay group.	General omitted menu context, JA asks where
+191	B	Deep clean third icon after Security scan.	TH FR visible truncation
+192	A	Profile below Manage accounts after divider.	-
+193	A	Recently scanned apps section after Scan.	RU inflected
+194	D	17days nearest named element below tree_type_121_title.	Description placeholder and progress bar intervene, A specifically lower bar
+195	A	Take Photo below Scan Text.	TH enlarged no Scan Text. Q=Scan Documents as C, local D
+196	A	Avoid Highways below Avoid Tolls.	TH enlarged Q and A reversed, below is stairs
+197	B	Virus database updates below cleanup rules.	ZH block list includes white list
+198	A	Track 0 with second line metadata under Repeat all.	RU truncated. B partly cropped
+199	C	Edit high right near Voice Memos heading.	Not same y
+200	B	Add apps centered underneath illustration.	-
+201	C	Bell only centered icon above Turn on Notifications.	B search not written
+202	B	Social below Utilities right of Productivity, enlarged.	-
+203	C	Phone diagram framed by grey rectangle above Banner.	Circles embedded, RU text wraps
+204	A	Notifications after Edit List.	-
+205	A	Pencil Settings after Draw with Finger.	-
+206	C	Color indicator followed by Calendar name on right of Calendar field.	Check time and date strings
+207	C	App security under Verification code even with extra ZH WLAN check.	D UnionPay offscreen ZH
+208	A	Shield attribution immediately above Scan Again, B denotes status bar clock.	Different literal times and partial captions across locales
+209	D	Sync below Pro, only D answers relative to named anchor.	A also true but refers to Gift Box
+210	A	Back control left of Sound title in popover.	ZH title and section same
+211	A	Subtask instruction above Reminder.	A ZH JA whole caption vs others Enter key only, must align unit
+212	A	Plus floating higher right of Notices. No adjacent tab on right.	Triangle below right, ambiguity
+213	B	All recordings below status time.	Clock anchor values ZH FR 16:01 missing and vary by locale
+214	B	Grid area right of Hide Grid at bottom of zoom list.	-
+215	A	Vibrate row under Repeat.	-
+216	D	Header back arrow higher than Privacy Notice, Privacy is heading.	-
+217	A	Sharing info row before Location parsing.	RU D English distractor. JA A ellipsis
+218	C	History above Playlists.	TH D liked not Your videos
+219	A	Books below Wishlist.	EN B typo iconAn
+220	B	Year tab right of 6M.	Non-EN A B use D and Y even when localized
+221	D	Calendar dates directly under Events tab, load 2027 below those dates.	A alternate if dates considered part of header. FR actual Refresh 2027
+222	B	Show More Data below blue Exposure button.	-
+223	B	Wednesday 11 event one day before Thursday 12 confirmed enlarged.	RU names include dates, extra cue
+224	D	Latest Episodes under Library from Home.	Some distractors also subsequences, RU Library shortened
+225	B	Portable hotspot before VPN.	TH untranslated distractors
+226	C	Cinematic at right edge from time lapse.	Truncated more in RU
+227	A	Alert below Repeat in form.	TH asks All day instead of Repeat, A Repeat not Alert
+228	B	Auto Download MMS above Allow flash messages.	RU text all EN, TH D SIM messages instead of center number
+229	B	Learn More centered below heading. JA orientation checked.	Body text intervenes
+230	B	Deep clean over app icon of Via.	C also above right half of tile
+231	A	Purchases second below Subscriptions in sharing dialog.	-
+232	C	Company above add phone.	JA Company Kana extra line
+233	D	Cancel left of Greeting, Save further right.	No left of Save option. ZH C D Play not Greeting, FR Enregistrer dots to Record not Save
+234	B	Recording entry below All recordings, play at far right of entry. JA reversed syntax.	C true relative to track label
+235	?	Toggle vertically aligned under 5x6. A if relative to layout caption.	No straight below option
+236	C	Location above Restricted Mode.	-
+237	C	Photo between Video and Portrait.	-
+238	A	Highest bar Monday third of seven.	TH FR shift 2 days to Sat start local C
+239	B	Map right of air quality header.	JA D quoted Search cities or airports vs EN generic, unmarked
+240	A	Selected 07 over Additional settings.	Faint 08 in between
+241	A	Shortcuts beneath Podcasts to right of Find My.	-
+242	C	Done at top right of History sheet.	Sheet starts halfway down screen
+243	A	Motion row beneath text size, above spoken content.	-
+244	?	Green check below and left of Exposure label, info right not listed.	No right answer all. JA dropped title, ZH B Show more not Back, TH Exposure English
+245	A	No Data centered below illustration.	RU FR actual English label
+246	B	Plant slightly lower right of phrase at bottom.	ZH Q1 refers to heading 种植真树 far above instead of bottom 种下一棵树苗
+247	D	Search then box then No Orders then Learn More. Order C reversed in all.	-
+248	A	Play Store directly above Security in second column.	-
+249	A	Notes header in column next to Folders over list.	-
+250	B	No separate item above Cleaner top row.	-
+251	C	Deep focus heading and icon above current list caption.	ZH Q Deep focus, B Timer above it. C unmarked Deep focus, TH A B nonliteral, RU English
+252	BC	SLO-MO and red button both centered below time, SLO-MO closer.	B parenthetical mode unmarked
+253	A	Volume row above Auto-silence behind popup.	TH partially obscured, JA volume paraphrase
+254	A	Watermark toggle row above Add watermark to.	-
+255	A	Achievements follows Friends.	-
+256	C	Ringtone editor before Edit song info.	-
+257	C	Card view toggle second below Smart recognition.	-
+258	A	Search to right of Select at top.	-
+259	B	Star illustration above No favorites.	-
+260	A	Swipe left lower same column than malicious site toggle.	Another toggle intervenes, JA poor syntax
+261	C	Contacts above data services menu entry.	ZH fourth item carrier management instead of data services
+262	D	Cellular data label left of toggle. RU FR use English.	ZH TH FR distractor clock times differ
+263	B	Mobile sync second toggle under Auto sync.	JA A untranslated, TH A paraphrase
+264	B	Video precedes Photo.	RU JA FLASH untranslated
+265	C	Preview subtitle below right of 1 after left aligned time.	Check timestamps
+266	D	Add Data right of Swimming Strokes in title bar.	-
+267	B	Dark mode below Location in col2.	JA A Lock orientation not Lock
+268	B	PDF just above Web Archive.	ZH FR English distractor
+269	A	Chimes below By the Seaside en fr, confirmed enlarged.	ZH different titles local A. RU no option. TH B JA C with different candidates
+270	B	Step Count tile directly above Sessions.	-
+271	A	In-App Content after updates.	Automatic Downloads unmarked section, JA yes-no vs which
+272	B	Hide Apps below Privacy protection in first column.	-
+273	A	Turn on to right of Cancel.	-
+274	C	Zoom controls closest above Photo.	AI button also aligned, B includes mode and RU D includes On
+275	B	TXT last unassigned item.	TH JA English abbreviation
+276	?	Edit is last upper right aligned. Time below it. Confirmed enlarged.	No item to right of Edit
+277	B	Counter 1 right of Recents, confirmed enlarged.	-
+278	B	Radar same line as When Timer Ends.	-
+279	D	OK right of Cancel. JA reversed order fixed.	-
+280	A	Incoming Calls before Reply with SMS.	-
+281	A	Exclusive to right of Classic.	RU MCQ English
+282	B	Connection password below remote access.	RU D refers to Provision of information instead of Privacy
+283	A	Done on right of Set up card.	C multiple addresses inside caption, only Maps marked
+284	A	More sleep data above Your Schedule.	JA references Next Schedule inside card instead of outer title
+285	B	Version above Recorder info.	JA whole MCQ English
+286	C	Seated figure level with free cancellation phrase.	RU FR D vacation heading not Bungalows, card label below fold
+287	A	1x at far left of Natural Light. JA reversed syntax.	Also lower left
+288	C	Contact ringtone after Alarm ringtone.	TH anchor Call, options Message Alarm displaced local A
+289	A	Purchase verification above Family.	-
+290	BC	Settings last, recording row and play button below.	Row contains play, play more vertically aligned
+291	A	Pencil Settings under Draw with Finger.	JA D Back vs Undo generic unmarked
+292	B	Air quality map right of Visibility modal and over pressure.	JA quoted options unlike others, mostly descriptions
+293	B	Favorites right of Recent.	-
+294	B	Uninstalled system apps above Dual Apps.	RU D App Lock instead of System apps
+295	A	Feedback immediately before Use device location.	-
+296	A	Moscow follows Paris in clock row.	-
+297	D	Notifications next after Family Center.	-
+298	AD	Yesterday below Move text, to right of rings and slightly low.	Meaning of circle vs caption
+299	A	Voicemail in slot 1 above Add at 4.	Repeated Add resolved by number
+300	A	News below Recommended same alignment.	-
+301	D	Default first item on right submenu for Sort By.	ZH duplicated C and D, B Attachments instead of Select
+302	B	Bluetooth under Wi-Fi.	TH C shortened
+303	B	Chevron near right edge of gift. JA D nested order fixed.	JA D wording diverges from screen, RU C offscreen
+304	AC	Payment protection row below clock, switch itself on right.	Element vs row
+305	AB	Plus on left and paper airplane on right of Message.	B send mail icon double reading
+306	D	Up arrow left of RAW in top row.	-
+307	D	0 directly before purple active title 3.	-
+308	D	Delete at far right of action strip.	-
+309	A	Find after Favorite.	TH C Hide Grid instead of Duplicate, D Export PDF
+310	C	Second numbered row before last contact.	-
+311	A	Play below preset row, between 10 and 15.	A not centered on 15, no below-left option
+312	C	White cloud tree immediately left of orange tree, bottom row.	-
+313	A	Arrow between circle above and bubble below in third column.	RU quotes shapes
+314	A	July immediately to right of highlighted June.	-
+315	B	Cross follows 1:1 confirmed enlarged.	-
+316	B	Music app on right of Calendar tile.	-
+317	C	June 10 the green bar, fifth day. Date formats differ but same calendar value.	-
+318	A	#178 directly above +800.	TH MCQ English
+319	B	Checklist immediately right of Aa.	JA B C D all empty name
+320	B	RAW right of 0.0.	FR different interface no RAW
+321	B	QQ penguin third icon after Mail.	JA yes-no location instead of which
+322	B	0.0 centered over record.	-
+323	A	08:00 before 09:30.	-
+324	A	Study tag above timer.	A called language switch but tag, JA kanji differs, coin amounts 569 or 589
+325	B	Open source licenses right below Version.	-
+326	A	Recently Deleted directly below unread, JA reverses syntax.	-
+327	B	Map to right of Choose a Place, Reports on left.	RU text reports differs from panel header
+328	A	Books orange icon between Mail and Weather, enlarged.	-
+329	C	Circle with X close all bottom center above OS bar.	ZH EN TH function, RU FR JA literal glyph, TH D Cleaner vs Deep clean
+330	C	Blue bookmark to right of grey candle cake.	FR option A in English
+331	BC	Yellow LIVE below left of RAW, toggle icon directly right of RAW.	LIVE label and button distinct spatial answers
+332	A	Search history directly above thumbnail of probability fact.	-
+333	B	QQ left of WeChat behind search keyboard.	ZH C,D English
+334	C	Note #3 below #5 left column.	-
+335	B	Target voicemail directly below reference, same two last-four sequences across locales.	-
+336	B	Music note only icon above the progress bar.	RU quotes numeric range and symbols, others describe
+337	C	Third Sinus Rhythm report 59 below 96,77.	-
+338	C	Open source licenses below Messages app.	-
+339	B	Location toggle and its description to the left.	-
+340	B	Checkbox on right of recording 1 text.	-
+341	A	First toolbar icon above underlined number is back arrow.	#4 intervenes
+342	A	Number ending 7079 immediately above 0018.	-
+343	A	Short voicemail entry below number ending 5448.	-
+344	A	X at right end of Temperature header above dates.	JA Q simplifies and D quoted
+345	A	Remove Card below card, message between.	-
+346	B	Notes yellow pencil to left of Calendar.	-
+347	C	Plus button at bottom right relative to person with box.	Diagonal, JA quotes Add with prompt text
+348	A	0.90KM above 375M Pool Swim, JA reverses unit and activity order across Q+ABCD.	-
+349	A	.aaa below .7934039a across browser modes.	EN ZH RU D missing leading dot
+350	A	Formatting selector above Double-tap to enter text.	ZH syntax attachment ambiguous
+351	BC	5 key with smaller JKL text above 8.	Element can mean key or its text
+352	A	Play Store up-left two rows from Chrome.	No direct alignment
+353	C	Messages right of AirDrop, before Mail.	TH C typo จัดความ
+354	C	Plus to right of Alarm in top header.	D contains literal 19:51 in parentheses, invariant
+355	B	First numeric example closest above Calls icon at left is 2 except ZH is 6.	ZH B=9 other digit and role, A Calls title above or label below
+356	B	Recipient field below New Message.	-
+357	B	Camera to right of Clock except JA Settings at right.	JA C different app
+358	AD	Battery top right system bar, Add Data top right app bar.	All D numbers differ across locales
+359	C	Blue Favorites tab lower left, No Favorites center.	-
+360	C	WAV directly under AAC.	Recording file format title generic and absent JA
+361	?	No window to right of Calculator, Notes is to its left.	All locales inverted prompt
+362	?	Top bar icons to left of search bar.	TH JA options B and C empty, RU B Notes
+363	?	Book icon upper left, three icons above, only magnifier inside left edge.	No icon left of bar
+364	C	Second voicemail number below first.	-
+365	A	Share icon left of three dots with shirt between.	ZH Q asks inverted relation options keep original

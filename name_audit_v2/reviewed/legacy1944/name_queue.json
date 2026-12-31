@@ -1,0 +1,65 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "source": {
+    "name_audit_v2/LEGACY_KO.md": "7c48955901b7f499e3bc0eb8bbd61dd4cde0d708fdcdb80fe6ccb9ee224ca45f",
+    "name_audit_v2/legacy_lm.json": "74afa271015a19c385a893a54ceb2d1adaefd291976ebf7d9b541d1470bedde3",
+    "name_audit_v2/old_search.py": "6425601d24259189c2b104814dbd693d83f559dde91e0b4195976108a2efb7e7",
+    "name_audit_v2/legacy_translation.py": "05f51b581c4a7b979639ec98b4efc55e94f43f5720665b65c90a898ee206bdfd",
+    "followup_rel_4lang/method_dev/scripts/run_oracle_exact.py": "bc07479b6b7d7ed6dfa379d7c6f08f82160286136c945563d84b0593e7c0e329",
+    "followup_rel_4lang/method_dev/two_stage_v2/backend.py": "e3d3e5f4c73b6a4e3d72e3e83b72682304d25282e9f3235171a7b34556e9ffce",
+    "followup_rel_4lang/method_dev/two_stage_v2/pipeline.py": "c712136315b7629325b3307ea92035dc49bba2e230d395800f4ff59fdfa1e50b",
+    "followup_rel_4lang/method_dev/two_stage_v2/prompts.py": "e8bb96278ea87cc0eea27e97e3b874106f3e5e84458e7107fbdbc0e0a1a9d482",
+    "followup_rel_4lang/method_dev/scripts/run_search_trial.py": "94f7256c31308eec543d61f98413ebadc3d3417e248c5d8b33af172bb14f171c",
+    "followup_rel_4lang/method_dev/scripts/backend.py": "632d3cf733182ab7abe075c269b8709f387664b91fd064f652adebe098b17a30",
+    "01_code/src/mpr_crosslocale/methods/selective_alignment/search.py": "762243aeb40a51772bbd7334e9a5d0f611b64a03b1b146988a99a70dbd7cb796"
+  },
+  "archive": {
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/screen/plan.json": "b315db079f1ebb90bbb6db502eafe9a2fc80bb99348c2484987f532e201db515",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/screen/inputs.jsonl": "54357eb6778dc4b545924fb4ceba380a8b696a98c0612a8d7a985d720d2f7a8a",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/screen/oracle_source_spans.jsonl": "fbc0fb48f5b1323ff3772cc9738f720582e468bc1cefc278c9055c70fabb5a53",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/screen/rewrite/attempt_0001/rewritten.jsonl": "3f953d037bb0f934a6e32b81ba2b6496f7b1f1fcb99bd4fd7306695390b2ea11",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/screen/frozen_inventories.json": "bdf280742ca36156918edc18c79db393ded3eb1587cf4fb7aac0ff67d92e0847",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/screen/rewrite/attempt_0001/calls.json": "f4c3aae7e6698d5978541e85a95f5213d14dac1a657f8bd6e2ea15e24dc676e2",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/selection/plan.json": "21ee863843800746fc1451311cab6175108d13167b3a70cbf45987ecdf00b147",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/selection/inputs.jsonl": "7ab2900470258d91f877f3e309953ea24a8289830293bc408fbc57396a33be9a",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/selection/oracle_source_spans.jsonl": "de40030e0c9c8f45f0d9d1ca59036e6b9bbd3c040dae012e2553f9807cd75314",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/selection/rewrite/attempt_0001/rewritten.jsonl": "7248cd3e5b39e9d36af1660b5c2ba4a5aeed7cd9e0ec2c4fe6d9c295e0f6303e",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/selection/frozen_inventories.json": "c7a51cfcafd8d985ab7f4d9ec81f231966621d9eef05a420207faf38a15ca7ea",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/selection/rewrite/attempt_0001/calls.json": "f4e92078548699b4c8694a27b9cc52ba07b9d97b2166f3f07de5b84361216839",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/internal_evaluation/plan.json": "87eefdd0ea1fe4dd72b89741161c4e099b3f1abd11fb7653a599bc2346bafee8",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/internal_evaluation/inputs.jsonl": "1003321a9b8775e17ee8122cfd2f6dc6f0c474679cf45b553472461b1650302d",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/internal_evaluation/oracle_source_spans.jsonl": "5a4c5a218557a381992cc0fdf63b7688330aad273e89607bcd2e1ff1575655b8",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/internal_evaluation/rewrite/attempt_0001/rewritten.jsonl": "9c5c3b983dff6ce041432c8ae17853e553b813735f980eb420fe01832077082c",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/internal_evaluation/frozen_inventories.json": "d1810dbf966eb1386cf526c1ceb958c1450e4394e1b13cd6b3bf447f681dfb8a",
+    "followup_rel_4lang/method_dev/artifacts/oracle_span_exact_v1/internal_evaluation/rewrite/attempt_0001/calls.json": "fef095553181ff5a7c3af466e592eaefa6cedaa24f899af65eddc7cf2f88200a",
+    "followup_rel_4lang/method_dev/artifacts/two_stage_v2_hybrid/contract.json": "39198ddddfbdb54660d29f40e5974c9ba6614ede44a7110d5fa06333452ba366",
+    "followup_rel_4lang/method_dev/artifacts/two_stage_v2_hybrid/screen/inputs.jsonl": "54357eb6778dc4b545924fb4ceba380a8b696a98c0612a8d7a985d720d2f7a8a",
+    "followup_rel_4lang/method_dev/artifacts/two_stage_v2_hybrid/screen/rewrite/attempt_0001/TS_SEL_GUI_ORACLE.jsonl": "4c576feda2caded2c69018bc7e28d959eb8da8449c29bd89db888540055a16e3",
+    "followup_rel_4lang/method_dev/artifacts/two_stage_v2_hybrid/screen/rewrite/attempt_0001/TS_SEL_TXT_ORACLE.jsonl": "058465ce2ec78ea99974fdc54cf6e037fdba7729565c6e685405061d287c15b0"
+  },
+  "all_records": 2520,
+  "arm_counts": {
+    "oracle_span_selective": {
+      "prior": 138,
+      "corrected": 138,
+      "control": 8
+    },
+    "TS_SEL_GUI_ORACLE": {
+      "control": 8,
+      "prior": 15,
+      "corrected": 15
+    },
+    "TS_SEL_TXT_ORACLE": {
+      "control": 8,
+      "prior": 15,
+      "corrected": 15
+    }
+  },
+  "queue": "3e628545b9aec0927d858039dd0fcf73a972454ca9df8978a716de03ba228db0",
+  "jobs": 360,
+  "oracle_kinds": [
+    "oracle_span_selective",
+    "TS_SEL_GUI_ORACLE",
+    "TS_SEL_TXT_ORACLE"
+  ]
+}

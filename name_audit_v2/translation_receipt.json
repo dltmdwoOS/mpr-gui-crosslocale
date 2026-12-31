@@ -1,0 +1,41 @@
+{
+  "verified": {
+    "contract": {
+      "mlx": "0.32.2",
+      "mlx_lm": "0.32.2",
+      "transformers": "4.57.6",
+      "model": "mlx-community/gemma-3-12b-it-4bit",
+      "revision": "86cc6a8dedbc456dd0e4af01a9d09f396f77e558",
+      "device": "Device(gpu, 0)",
+      "platform": "Linux-x86_64",
+      "prompt_sha": "ed775edab48af810a81b94451a586d63b7d4b007c345b3a5d069f489f649b79a",
+      "decoding": "greedy",
+      "max_tokens": 512,
+      "job_hash": "12d8dcc9330143bf10630c6f6a51f0eb80513124fc3d94a749bc77378d95d69c",
+      "weights": "d37c95721fe1a565a6b789844026b10270552e1adc8ab399c9996ca8ec2f7330"
+    },
+    "calls": 270,
+    "unique": 135,
+    "counts": {
+      "same_list": 116,
+      "same_raw": 110,
+      "pre_parsed": 135,
+      "post_parsed": 135
+    },
+    "input": "12d8dcc9330143bf10630c6f6a51f0eb80513124fc3d94a749bc77378d95d69c",
+    "raw": "576cbec02e7a3a6082d8a8be92c2d1a587aa5b2585870ac7b98ed66e94b813a2"
+  },
+  "review": "76571fb13c4a34d9812ca592c34653f18bbefa1f0c86c48f8484b0e66ae15e9b",
+  "runs": [
+    "20261231T012305_translation_r91D"
+  ],
+  "checks": {
+    "prompt": 270,
+    "failed": 0,
+    "name_uses": 575,
+    "same_name_uses": 550
+  },
+  "code": "1ad9e45a6d240e9d18d843d73d7d2fb2d142089affae217c5adc35af66c9eb1d",
+  "prior_platform": "macOS-26.6.2-arm64-arm-64bit",
+  "first_attempts_only": true
+}
