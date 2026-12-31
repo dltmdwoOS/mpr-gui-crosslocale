@@ -58,6 +58,17 @@ def design(kind,arms):
     if kind=='phase':
         items={arms[j]+'_O':basis[j]-basis[0] for j in range(1,len(arms))}
         items.update({'V1_'+arms[j]:basis[1]-basis[j]for j in range(2,len(arms))})
+    elif kind=='stem112':
+        pairs=[(1,0),(2,1),(3,0),(3,1),(4,0),(3,4),(5,0),(5,3),(5,4),(5,1),(6,0),(6,3),(6,1)]
+        items={arms[j]+'_'+arms[k]:basis[j]-basis[k]for j,k in pairs}
+    elif kind=='span_exact':
+        items={'oracle_'+arms[j]:basis[2]-basis[j] for j in (1,0,4,3,5)}
+    elif kind=='span_ts':
+        items={'TS_GUI_O':basis[3]-basis[0],'TS_TXT_O':basis[4]-basis[0],
+               'TS_GUI_auto':basis[3]-basis[1],'TS_TXT_auto':basis[4]-basis[2]}
+    elif kind=='retired':
+        items={'BF16_minus_MLX':basis[2]-basis[1],'V1_minus_BF16':basis[3]-basis[2],
+               'V1_minus_MLX':basis[3]-basis[1]}
     else:items=defs[{'follow':'expa','points':'rel'}.get(kind,kind)]
     items.update({'accuracy_'+k:v for k,v in zip(arms,basis,strict=True)})
     return list(items),np.stack(list(items.values())).T
@@ -98,6 +109,7 @@ def check(tab,exp,m,metric,sample,ids,kind,arms,correct,bad=None,weight='pair',*
     point=100*totals.sum(0)/size.sum()
     rawp={}
     effect_seed=42 if kind=='rel' else 20261113 if weight=='item' and kind!='stem' else 20261109
+    if kind in ('span_exact','span_ts'):effect_seed=20261115
     seeds=[20261109 if kind=='rel' and stat=='interaction' and not diff else effect_seed for stat in stats]
     for seed in set(seeds):
         wr=draws(len(a),seed)
@@ -348,11 +360,83 @@ def panel(m,folder):
         for k,split,i,j in read("retry_slots",folder):used.update(u for u in (i,j) if u is not None)
         if folder==P:verify_frozen(m,slot,labels)
     assert used==set(range(len(raw))),(len(used),len(raw))
+def supplement(tab,m):
+    """Independently resolve all aliases, including the original, device replay and revised span."""
+    stem=tab=='stem_supplement112'
+    label='Qwen3_112' if stem else tab
+    suite='supplement112' if stem else tab
+    req=P.parent/'resume'/suite
+    ls=[]
+    for i,y,z,raw,*_ in read(label+'_panel'):
+        assert len(ls)==i and y==parse(raw) and z in 'ABCD'
+        ls.append((y,z))
+    answers=np.array(ls,dtype=object)
+    a112='O R_stem F_stem LaBSE Gemma_D Hybrid LaBSE_no_margin'.split()
+    span='O GUI_EXACT oracle_span_selective T R F'.split()
+    ts='O TS_SEL_GUI_AUTO TS_SEL_TXT_AUTO TS_SEL_GUI_ORACLE TS_SEL_TXT_ORACLE'.split()
+    retired='O T_MLX T_BF16 Current'.split()
+    defs={'trials112':('stem112',a112),'TS_screen':('span_ts',ts),'retired_precision':('retired',retired)}
+    by=defaultdict(dict)
+    aliases={}
+    index=json.loads((req/'files.json').read_text())['table']['aliases.jsonl']
+    key=index['stored']
+    assert len(key)==64 and all(c in '0123456789abcdef' for c in key)
+    body=gzip.decompress((req/(key+'.gz')).read_bytes())
+    assert hashlib.sha256(body).hexdigest()==key==index['content']
+    for k,t,a,*values in map(json.loads,body.splitlines()):
+        assert (k,t,a) not in aliases and k in audit
+        aliases[k,t,a]=values
+        assert a in defs.get(t,('span_exact',span))[1]
+        assert len(values)==(2 if stem else 3)
+        by[t].setdefault(k,{})[a]=values
+        if t.startswith('GUI_EXACT_'):
+            assert a not in by['exact'].setdefault(k,{})
+            by['exact'][k][a]=values
+    evidence=({(k,'trials112',a):v for k,pairs in read('slots112')for a,v in zip(a112,pairs,strict=True)}
+        if stem else {(k,t,a):v for k,t,a,v in read('slot_'+tab)})
+    assert evidence==aliases and len(aliases)==(3345*7 if stem else 15800 if m==M[0] else 2840)
+    assert {i for row in aliases.values() for i in row}==set(range(len(ls)))
+    if stem:
+        edits=Counter(a for (_,_,a),(i,j)in aliases.items() if i!=j)
+        assert edits=={'R_stem':168}and len(ls)==10741
+    for t,g in by.items():
+        kind,arms=defs.get(t,('span_exact',span))
+        basic=kind in ('span_ts','span_exact')
+        exp=tab if stem else 'diagnostic_'+t if basic else 'retired_710'
+        if basic:
+            assert all(set(arms)==set(g[k]) for k in g if audit[k]['split']=='dev')
+        ids=sorted(k for k in g if not basic or (audit[k]['split']=='dev'and k!='rel::5/forest_9.jpg::zh::ru'))
+        assert ids
+        curr=[k for k in ids if audit[k]['keep']]
+        if stem:assert (len(ids),len(curr))==(3345,2938)
+        if kind=='retired':
+            assert len(ids)==710 and sum(g[k]['T_BF16'][0]!=g[k]['T_MLX'][0] for k in ids)==233
+        def cells(seq,j,version):
+            return answers[[[g[k][a][version]for a in arms]for k in seq],j]
+        for j,metric in enumerate(['generation','first_label']):
+            def test(step,seq,arr,invalid=None):
+                check(tab,exp,m,metric,step,seq,kind,arms,arr,invalid,diff=invalid is None)
+            p=cells(ids,j,0)
+            test('v1',ids,matrix(ids,p,1),np.equal(p,None))
+            first,last=cells(curr,j,0),cells(curr,j,-1)
+            x,y=matrix(curr,first,1),matrix(curr,last,2)
+            test('common_v1',curr,x,np.equal(first,None))
+            for sample in ('v2','common_v2'):test(sample,curr,y,np.equal(last,None))
+            test('change',curr,y-x)
+            if stem:
+                test('prompt_change',curr,matrix(curr,last,1)-x)
+            else:
+                keyed=matrix(curr,first,2)
+                replay=matrix(curr,cells(curr,j,1),2)
+                test('key_only',curr,keyed-x)
+                test('text_replay',curr,replay-keyed)
+                test('span_only',curr,y-replay)
+    assert sum(map(len,tables[tab].values()))==fixed[tab]
 def main():
     args=argparse.ArgumentParser()
     args.add_argument('--partial',action='store_true',help='interim inclusion file with T pending')
     args.add_argument('--available',action='store_true',help='allow incomplete GPU experiments')
-    args.add_argument('--only',choices=['static','bridge','panel'])
+    args.add_argument('--only',choices=['static','bridge','panel','supplement'])
     args.add_argument('--model')
     args.add_argument('--write',action='store_true')
     cfg=args.parse_args()
@@ -378,6 +462,12 @@ def main():
             if cfg.available and not (D/('panel_'+m+'.csv.gz')).exists():continue
             panel(m,folder)
             print('Paired panel',m,'OK',flush=True)
+    if not cfg.partial and cfg.only in ('supplement',None):
+        for tab,m in [('stem_supplement112',M[0]),('extra_'+M[0],M[0]),('extra_'+M[1],M[1])]:
+            if cfg.model and m!=cfg.model:continue
+            if cfg.available and not (D/(tab+'.csv.gz')).exists():continue
+            supplement(tab,m)
+            print('Historical supplement',tab,'OK',flush=True)
     assert fixed
     print('Verified',sum(fixed.values()),'estimates and intervals',dict(fixed))
     if cfg.write:

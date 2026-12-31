@@ -1,0 +1,180 @@
+{
+  "grid": {
+    "qwen": {
+      "source": "data/diagnosis/qwen.csv.gz",
+      "source_sha": "e5d9ea4c2ff79645aa010a42cfcba24cac9a0d93af22f14cb62094c23a5e4e77",
+      "frame": "d4b8602920e0ecf46fae1c55e89911a56d02e2c54c1fa7e5497640ca77691bcb",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 74
+    },
+    "internvl": {
+      "source": "data/diagnosis/internvl.csv.gz",
+      "source_sha": "a09988e53f2ef38eb4afcb1c8496d4a8855d0fec8b2a3eb0cff718710d3277c6",
+      "frame": "63a0cead0d753c77a71297d7737eb0029d2745560d552c7a30a8dc55fdd161a0",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 76
+    },
+    "qwen3_vl_8b": {
+      "source": "data/rel/original.csv.gz",
+      "source_sha": "f53d4e9af4a6fb7f2162ce1a68e11dd462e79e89264598a53cb0aad3a5a3246b",
+      "frame": "0b1aac1bf59bd238e95d578d076a2615e960ccf858a7e70ca354351f1468cec1",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 95
+    },
+    "qwen3_vl_4b": {
+      "source": "analysis_6x6_rest_20261122/derived/qwen3_vl_4b_glmm.csv.gz",
+      "source_sha": "c9495435b0e958a5d603fe338e09b027258fe103a9ed5c8a69cc8e72cb9dc0b4",
+      "frame": "632d4d659588ebf47716d2bfa569250a1f9f149fb0ac27de1a847fb64eededfb",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 81
+    },
+    "internvl35_4b": {
+      "source": "analysis_6x6_rest_20261122/derived/internvl35_4b_glmm.csv.gz",
+      "source_sha": "e242900c01b714e01f5736e3bb51f2c0aa1f88a5dfca3887bb518d2d9ec1bdd9",
+      "frame": "a86262b3427905c0db52bb477d1597fe225c20b7e281b65ccd44a324f2e23023",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 81
+    },
+    "internvl25_8b": {
+      "source": "analysis_6x6_rest_20261122/derived/internvl25_8b_glmm.csv.gz",
+      "source_sha": "72f94ddb1491383aa86afd1daf54a62db3ed0f8cd612f9c9c35348c547705065",
+      "frame": "7a756fac12bc715a2040df6e2a08a23736aa911c3e6c76b18d9faf9e34dc5576",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 75
+    },
+    "uitars_15_7b": {
+      "source": "analysis_uitars_6x6_20261116/derived/uitars_glmm.csv.gz",
+      "source_sha": "b1bc22fae72d66faff0c0b8129a46773e1adb4ef1f05a9246232806b2ffe57c9",
+      "frame": "648e6379021cbc0b508001af9a5255e89e33d1b1ed51d5b7c1e8326a20a5c2a7",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 88
+    },
+    "minicpm_v45": {
+      "source": "analysis_6x6_rest_20261122/derived/minicpm_v45_glmm.csv.gz",
+      "source_sha": "024c41cc3962895161b1ebc59433dff67f341a555364f86d1678648285bad5f9",
+      "frame": "de1f3d86059d6f143739793443e8f1c304341efedb407f7ff76ecc497a40f457",
+      "n": 79020,
+      "kept": 77578,
+      "changed": 79
+    }
+  },
+  "setup": {
+    "contract": "7811b953b7bb069db1b728f1db645f066dbf0e90d7a56d9af2d79727ac8a7052",
+    "config": {
+      "script": "ef6003ed3a8a620c6a4d718ef55c991a448843080c80781bbd3554977cbcd60e",
+      "helper": "be906d33b34d8596f7b6611db0e8046f57147ede51ce9e8fa0ba48521e64e3b2",
+      "frames": "56ef9504027371fef14622bc803731fc891297c8b54468090b518a1f6909ae1f",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "packages": "assertthat,backports,base,bit,bit64,boot,broom,broom.mixed,cli,clipr,coda,codetools,colorspace,compiler,cpp11,crayon,datasets,digest,dplyr,ellipsis,emmeans,estimability,fansi,farver,forcats,furrr,future,gbRd,geepack,generics,ggplot2,globals,glue,graphics,grDevices,grid,gtable,hms,isoband,labeling,lattice,lifecycle,listenv,lme4,magrittr,MASS,Matrix,methods,minqa,munsell,mvtnorm,nlme,nloptr,numDeriv,parallel,parallelly,pillar,pkgconfig,prettyunits,progress,purrr,R6,rbibutils,RColorBrewer,Rcpp,Rdpack,readr,reformulas,rlang,S7,scales,splines,stats,stats4,stringi,stringr,tcltk,tibble,tidyr,tidyselect,tools,tzdb,utf8,utils,vctrs,viridisLite,vroom,withr0.2.1,1.5.1,4.4.3,4.6.0,4.8.6,1.3-32,1.0.13,0.2.9.7,3.6.6,0.8.1,0.19-4.1,0.2-20,2.1-3,4.4.3,0.5.5,1.5.3,4.4.3,0.6.39,1.2.1,0.3.3,2.0.5,2.0.0,1.0.7,2.1.2,1.0.1,0.4.0,1.83.0,0.4.12,1.3.13,0.1.4,4.0.5,0.20.0,1.8.1,4.4.3,4.4.3,4.4.3,0.3.6,1.1.4,0.3.0,0.4.3,0.23-1,1.0.5,1.1.0,2.0-6,2.0.5,7.3-66,1.7-5,4.4.3,1.2.8,0.5.1,1.4-2,3.1-170,2.2.1,2016.8-1.1,4.4.3,1.50.0,1.11.1,2.0.3,1.2.0,1.2.3,1.2.2,2.6.1,2.4.1,1.1-3,1.1.2,2.6.6,2.2.0,0.4.4,1.3.0,1.0.1,1.4.0,4.4.3,4.4.3,4.4.3,1.8.9,1.6.0,4.4.3,3.3.1,1.3.2,1.2.1,4.4.3,0.5.0,1.2.6,4.4.3,0.7.3,0.4.3,1.7.1,3.0.3"
+    }
+  },
+  "controls": [
+    {
+      "v": "historical",
+      "study": "expa",
+      "tag": "internvl25_8b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "7e5c0a63d8df5a2ae5da01ef4161c8f2bcde9e96234281e3c717ff429d8e894a",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "expa",
+      "tag": "internvl35_4b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "8bbfd1c074744969d674908d5161ea6830c8ffb1b31a4682f3781cb8b53cef0b",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "expa",
+      "tag": "internvl35_8b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "ecd7e60dfbeec669b7492ac65aabf5270a18071c9e97f47f7c7a2e832abd3fc5",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "expa",
+      "tag": "qwen3_vl_4b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "15a2ec5bd2cef5ec02a9252f8d6f9a408aeceb6b4b45a8593adbd4d078a66c12",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "expa",
+      "tag": "qwen3_vl_8b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "7c3852dd62199562b3e5be01a72598d0db981d2b550e602698a6805172ee0b20",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "expa",
+      "tag": "uitars_15_7b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "fac4ece7313f9f80324145d536a231055db1dfd97cca6a17a09c123f29d3af0d",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "rel",
+      "tag": "internvl",
+      "pairs": 4292,
+      "source": "fd80b4adba54a38e9255079fc3d693833b83b44d891f3a4a3f1205c7bb9a2b1e",
+      "input": "eb3fe2021529a80c72b2319bdf40dacfed50d199c892a1ecc4a8ac5d99c6f0f2",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "rel",
+      "tag": "qwen",
+      "pairs": 4292,
+      "source": "fd80b4adba54a38e9255079fc3d693833b83b44d891f3a4a3f1205c7bb9a2b1e",
+      "input": "149e616c5c88ea12c2620e7e0d16db40ebc02ec25087f75b2a2d0b8bd4b205f7",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "stem",
+      "tag": "internvl35",
+      "pairs": 1896,
+      "source": "5d6d9c4b9c85f29c44ad11584659bfc60b6b65ede466c6618775a6e950e1729d",
+      "input": "06074a38c1ae32d895e264a9b0fc125aac8377569c43b7c9747c36287c92dc4b",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "historical",
+      "study": "stem",
+      "tag": "qwen3",
+      "pairs": 1896,
+      "source": "5d6d9c4b9c85f29c44ad11584659bfc60b6b65ede466c6618775a6e950e1729d",
+      "input": "0e40fbc616d76c1298b47a7a5815cbd8dfd1491893c41aa920d2cf5617420f51",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    }
+  ]
+}

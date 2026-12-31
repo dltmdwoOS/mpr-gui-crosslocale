@@ -3,6 +3,7 @@ from __future__ import annotations
 import argparse
 from collections import Counter
 import hashlib
+import gzip
 import csv
 import json
 from pathlib import Path
@@ -10,16 +11,21 @@ from pathlib import Path
 N=Path(__file__).resolve().parent
 T=N/'reviewed/primary/trace'
 X=N/'work/v24/panel'
+EXTRA={'supplement112':'qwen3_vl_8b','four25':'qwen25_vl_7b',
+       'extra_qwen3_vl_8b':'qwen3_vl_8b','extra_qwen3_vl_4b':'qwen3_vl_4b'}
 
 def read(p):
     return json.loads(p.read_bytes())
 def filehash(p):
     with p.open('rb')as f:return hashlib.file_digest(f,'sha256').hexdigest()
 
-def export(model,edition='p01'):
+def export(model,edition='p01',suite='panel'):
     from panel_replay import prepare,readonly,closing,scan,calibration,validate
-    z=prepare(model,X,N/'reviewed')
-    folder=X/model/edition
+    if suite=='panel':z=prepare(model,X,N/'reviewed')
+    else:
+        assert EXTRA[suite]==model
+        z=prepare(model,X.parent/suite,N/'reviewed'/suite,known=(model,))
+    folder=z.target/model/edition
     gate=read(folder/'probe.json')
     assert not gate['pass_gate'] and not (folder/'complete.json').exists()
     dbfile=folder/'predictions.sqlite'
@@ -46,16 +52,42 @@ def export(model,edition='p01'):
         assert len(checks)==160 and not native
     obj=dict(model=model,edition=edition,contract_sha=filehash(folder/'contract.json'),sha256=filehash(dbfile),
              gate=gate,checks=checks,excluded_from_scores=True)
-    path=T/f'rejected_{model}_{edition}.json'
+    suffix=model
+    if suite!='panel':
+        obj['suite']=suite
+        suffix=suite
+    path=T/f'rejected_{suffix}_{edition}.json'
     text=json.dumps(obj,ensure_ascii=False,separators=(',',':'),allow_nan=False)+'\n'
     if path.exists():assert path.read_text()==text
     else:path.write_text(text)
     verify(path)
 
+def extra_slots(suite):
+    assert suite in EXTRA
+    d=N/'reviewed/resume'/suite
+    info=read(d/'files.json')
+    assert info['suite']==suite
+    ref=info['table']['screens.jsonl']
+    key=ref['stored']
+    assert len(key)==64 and set(key)<=set('0123456789abcdef')
+    raw=gzip.decompress((d/(key+'.gz')).read_bytes())
+    assert hashlib.sha256(raw).hexdigest()==key==ref['content']==read(N/'reviewed'/suite/'schedule.json')['ordered_sha']
+    slots={}
+    for r in map(json.loads,raw.splitlines()):
+        for j in r['checks']:
+            assert j in r['slots'] and j not in slots
+            slots[j]=r['n']
+    assert len(slots)==160
+    return slots
+
 def verify(path):
     obj=read(path)
-    with (T/'probe_design.csv').open(newline='') as f:
-        slots={int(x['slot']):int(x['screen_group'])for x in csv.DictReader(f)}
+    if 'suite' in obj:
+        assert EXTRA[obj['suite']]==obj['model']
+        slots=extra_slots(obj['suite'])
+    else:
+        with (T/'probe_design.csv').open(newline='') as f:
+            slots={int(x['slot']):int(x['screen_group'])for x in csv.DictReader(f)}
     assert obj['excluded_from_scores'] and not obj['gate']['pass_gate']
     assert len(obj['checks'])==len(slots)==160
     c=Counter()
@@ -73,8 +105,9 @@ def verify(path):
     assert min(c['label'],c['first'])<157
     print(obj['model'],obj['edition'],'excluded from scoring',dict(c))
 
-def choose(model):
-    folder=X/model
+def choose(model,suite='panel'):
+    assert suite=='panel' or EXTRA[suite]==model
+    folder=X.parent/suite/model
     if not (folder/'p01/probe.json').exists()or read(folder/'p01/probe.json')['pass_gate']:
         return 'p01'
     if (folder/'p02/probe.json').exists()and not read(folder/'p02/probe.json')['pass_gate']:

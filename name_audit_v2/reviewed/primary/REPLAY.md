@@ -161,6 +161,9 @@ run_audit_module verify_results --write
 run_audit_module within_choice --write
 run_audit_module consolidate
 run_audit_module compare_results
+run_audit_module fit_replay --pack
+run_audit_module paper_diagnosis --write
+run_audit_module paper_panel --write
 ```
 
 원시 연계, 추가 진단 및 자동 편집 재채점의 별도 프로그램들은 각각 historical.py, history_stats.py, source_studies.py, auto_restore.py, autos24.py, linked24.py, baselines.py, early_studies.py, pilot_review.py, old_search.py, routing_review.py, margin_review.py, retrieval_review.py, ranking_review.py, external_review.py다. 이미 확보된 원본에만 적용한다. 실행하지 않았거나 원시 응답이 없는 범위는 coverage.csv의 상태와 누락 사유에 표시한다. 재실행 후에는 독립 검산과 원본 보존 검사를 먼저 마치고 별도 버전을 만든다. 기존 키나 매핑을 덮어쓰지 않는다.
@@ -185,3 +188,26 @@ bash name_audit_v2/recover_panel.sh panel internvl35_4b
 p02는 언어 입력의 묶음 크기가 1이다. 새 환경에서 같은 분석판을 돌릴 때는 portable.py의 panel에 `--edition p02 --limit 1`을 붙여야 한다. p01에서 실패했던 문항만 따로 바꿔 끼우지 않는다. 원래 작업 공간의 판을 결정할 때는 `python3 -B name_audit_v2/recovery.py 모델명 --choice`를 사용한다.
 
 `numerical_bounds.py`는 저장된 개별 로그확률을 이용한다. 결과 CSV의 observed는 동점 처리 전 원래 점수이며 min_pp, max_pp는 각 물리 입력마다 같은 답안을 함께 쓰면서 가능한 값의 최솟값과 최댓값이다. 해석 범위는 [동작 대조의 별도 기록](../../NUMERICS_KO.md)에 있다.
+
+## 9. 짧은 실험부터 실행할 때
+
+서버 종료 시각이 정해졌다면 각 단계를 따로 실행할 수 있다. 현재 실행 중인 같은 작업을 복제하지 않는다. 순서는 stem, bf, qa4, four, legacy, qa8이다. bf와 legacy는 각각 Gemma BF16 진단과 초기 Qwen 편집이다. qa4는 bf가 필요하고 qa8은 두 편집 기록이 모두 필요하다. four는 4언어 초기 패널이며 나머지 단계와 독립적이다. 이 순서로 실행해도 원래 분할과 대조 입력은 동일하다.
+
+- 독립 단계는 예를 들어 `bash name_audit_v2/extras.sh stem`으로 실행한다. 완료된 입력은 해시를 확인하고 사용한다. `MPR_CUTOFF`에 +09:00이 포함된 ISO 8601 시각을 설정하면 그 실행에 시간 제한을 적용한다.
+- `short`는 이번 서버의 InternVL3.5-8B p01 실행 뒤에만 연결하는 인계 모드다. 패널 실행 ID와 제한 시각을 차례로 준다. 먼저 실행한 작업이 보유한 잠금으로 대기하며 그 작업의 완료 영수증이 없으면 중단한다. 시각과 경로는 과거 기록이므로 새 세션에서 그대로 사용하지 않는다.
+- 일반 실행과의 대조가 실패하면 해당 실험의 p01 응답을 남기고 동일 입력 전체에 p02를 시도한다. 이때도 재검증에서 실패하면 점수를 산출하지 않는다. `supplement_gate.py`와 `recovery.py`는 검증 중에 정답률을 사용하지 않는다.
+- `verify_results.py --only supplement`는 112문항, 초기 진단과 번역 예비 실험의 압축 입력 지문, 별칭, 응답 및 표를 독립 검산한다. 초기 4언어 Qwen2.5는 별도로 `--only panel --model qwen25_vl_7b`를 사용한다. 원래 기준으로 채점한 값, 정답만 다시 적용한 값, 옛 입력을 새 장비로 재생한 값, 새 입력을 평가한 값을 구분한다.
+
+## 10. 통계 모형을 별도 화면과 모델 없이 재적합하기
+
+`fit_replay.py`는 여덟 원문 실행에서 나온 각 79,020행의 이진 정오 및 설계 변수를 읽는다. 하나의 InternVL2.5가 두 실행으로 들어 있으므로 8개 고유 모델로 세지 않는다. 통제 실험은 4언어 원본과 해당 장비에서 다시 푼 판본을 분리한다. [모형 입력 색인](../resume/fits/index.json)에 실험별 추적용 해시와 버전을 남겼다. 완성된 배포본은 아래 첫 명령으로 CPU 입력을 검사할 수 있다. 점검 중인 판본에서는 `--available`을 붙인다.
+
+```bash
+source name_audit_v2/env.sh
+"$P" -B "$N/fit_replay.py"
+R_BIN="$HOME/.cache/conda/envs/mpr-audit-r44/bin/Rscript"
+"$P" -B "$N/fit_replay.py" --rscript "$R_BIN" --refit qwen v2 GEE
+"$P" -B "$N/fit_replay.py" --rscript "$R_BIN" --refit qwen3_vl_8b historical expa
+```
+
+두 번째와 세 번째 Python 명령은 1개 적합을 임시 디렉터리에서 실행하고 저장 자료와 비교한다. 같은 방식으로 [진단 모형 표](../tables/glmm.csv)의 model, sample 및 작업명(REL_GLMM은 REL, new_GEE는 GEE, 나머지는 RQ1 또는 RQ2)을 지정한다. [통제 모형 표](../tables/control_glmm.csv)는 archive, version, experiment를 순서대로 쓴다. 해당 DEV의 R 코드와 격리 환경이 필요하다. 진단은 추정치와 구간 양끝의 허용 차이를 0.003%p, 4언어 통제는 Wald 로그 오즈비 차이를 0.0005로 두었다. 후자는 검산할 수 있는 모든 적합 진단을 대체하지 않는다. 적합을 요청하지 않으면 R 없이 검사한다. 대규모 RQ2 작업은 오래 걸리므로 원본과 같은 자료가 있을 때는 먼저 완료 표를 확인한다.

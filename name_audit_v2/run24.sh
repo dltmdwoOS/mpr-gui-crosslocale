@@ -6,7 +6,13 @@ source name_audit_v2/env.sh
 if [[ ${1:-} != worker ]]; then
   case "${1:-}" in prep|bridge|panel|full|probe) ;; *) echo 'use prep, bridge, panel, full or probe [model]'; exit 2;; esac
   seqdir=$(mktemp -d "$PWD/$X/$(date +%Y%m%dT%H%M%S)_series_XXXX")
-  nohup setsid bash "$N/run24.sh" worker "$seqdir" "$@" >"$seqdir/console.log" 2>&1 </dev/null &
+  limit=()
+  if [[ -n ${MPR_CUTOFF:-} ]];then
+    span=$(( $(date -d "$MPR_CUTOFF" +%s) - $(date +%s) ))
+    (( span > 300 ))
+    limit=(timeout --signal=TERM --kill-after=60s "${span}s")
+  fi
+  nohup setsid "${limit[@]}" bash "$N/run24.sh" worker "$seqdir" "$@" >"$seqdir/console.log" 2>&1 </dev/null &
   echo "$seqdir"
   exit
 fi
@@ -61,6 +67,22 @@ if [[ $action = panel || $action = full || $action = probe ]]; then
     set -- qwen3_vl_8b internvl35_4b qwen3_vl_4b internvl35_8b internvl25_8b uitars_15_7b minicpm_v45
   fi
   for m in "$@"; do
+    edition=$("$P" "$N/recovery.py" "$m" --choice)
+    if [[ -s $X/v24/panel/$m/$edition/complete.json ]];then
+      "$P" -B - "$m" "$edition" <<'PY'
+import sys
+from panel_replay import prepare,unpack
+from plan24 import TARGET,OUT
+from base import now
+m,ed=sys.argv[1:]
+print(now(),'revalidated, no model loaded',m,ed,len(unpack(prepare(m,TARGET,OUT),TARGET/m/ed)))
+PY
+      continue
+    fi
+    if [[ "$edition" != p01 ]];then
+      echo "$(date -Iseconds) prior equivalence gate failed, use recover_panel.sh panel $m"
+      exit 3
+    fi
     "$P" "$N/panel.py" "$m" --reviewed
     if [[ ! -s $X/v24/panel/$m/p01/complete.json ]]; then
       HF_HUB_OFFLINE=0 TRANSFORMERS_OFFLINE=0 HF_HUB_DISABLE_XET=1 HF_HUB_DISABLE_PROGRESS_BARS=1 HF_HUB_DISABLE_TELEMETRY=1 HF_HUB_DISABLE_IMPLICIT_TOKEN=1 \

@@ -9,7 +9,9 @@ def main():
     ap=argparse.ArgumentParser()
     ap.add_argument('--partial',action='store_true')
     ap.add_argument('--portable-only',action='store_true')
+    ap.add_argument('--checkpoint',action='store_true',help='validate all completed results while other models run')
     a=ap.parse_args()
+    assert not(a.partial and a.checkpoint)
     src=N.parent
     work=N/'work'
     work.mkdir(exist_ok=True)
@@ -46,20 +48,28 @@ def main():
                 print(result.stdout.decode()[-350:],file=sys.stderr)
                 raise SystemExit(result.returncode)
         if not(a.partial or a.portable_only):
-            run('package_check')
+            run('package_check',*(['--checkpoint'] if a.checkpoint else []))
             run('replay_inputs')
             run('cases','rel::3/clock_6.jpg::en::ja')
-            run('verify_results')
+            run('verify_results',*(['--available'] if a.checkpoint else []))
             run('within_choice')
             run('check_paper')
-            run('probe_trace','--verify')
             run('recovery','--verify')
-            run('numerical_bounds')
-            run('compare_results','--verify')
+            run('fit_replay',*(['--available'] if a.checkpoint else []))
+            run('paper_diagnosis',*(['--available'] if a.checkpoint else []))
+            run('paper_panel',*(['--available'] if a.checkpoint else []))
+            if not a.checkpoint:
+                run('probe_trace','--verify')
+                run('numerical_bounds')
+                run('compare_results','--verify')
         run('bridge_native',*(['--partial'] if a.partial else []))
         todo=['four25','supplement112']
         if not a.partial:todo+=['panel','extra_qwen3_vl_8b','extra_qwen3_vl_4b']
-        for item in todo:run('portable',item)
+        for item in todo:
+            if a.checkpoint and not (pkg/'reviewed/resume'/item/'files.json').exists():
+                assert item.startswith('extra_') and not (pkg/'reviewed/tables'/(item+'.csv.gz')).exists()
+                continue
+            run('portable',item)
         run('test_translation_resume')
         run('test_portable')
         print('Clean verification passed. No production work files used.',flush=True)

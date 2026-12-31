@@ -11,7 +11,13 @@ case "$1" in
   panel|probe)
      test "$#" = 2
      dir=$(mktemp -d "$PWD/$X/$(date +%Y%m%dT%H%M%S)_series_XXXX")
-     nohup setsid bash "$N/recover_panel.sh" worker "$dir" "$@" >"$dir/console.log" 2>&1 </dev/null &
+     limit=()
+     if [[ -n ${MPR_CUTOFF:-} ]];then
+       span=$(( $(date -d "$MPR_CUTOFF" +%s) - $(date +%s) ))
+       (( span > 300 ))
+       limit=(timeout --signal=TERM --kill-after=60s "${span}s")
+     fi
+     nohup setsid "${limit[@]}" bash "$N/recover_panel.sh" worker "$dir" "$@" >"$dir/console.log" 2>&1 </dev/null &
      echo "$dir"
      exit;;
   *) echo 'recover_panel.sh [dry|panel|probe] MODEL';exit 2;;

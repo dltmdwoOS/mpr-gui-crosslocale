@@ -8,6 +8,8 @@
 
 | 질문 | 파일 |
 |---|---|
+| 언어 일치 이득과 화면 글자 의존성 효과가 유지되는가 | [진단 모형과 민감도](reviewed/primary/DIAGNOSIS_KO.md) |
+| 명칭 수정, 정답 교정, 분석 대상 변화의 기여가 어떻게 다른가 | [동일 장비 비교](reviewed/primary/CONTROL_RESULTS_KO.md) |
 | 원문, R, T, C의 실제 차이는 무엇인가 | [정상 사례와 오류 사례](reviewed/primary/CASES_KO.md), [사례 출력](cases.py) |
 | 모든 실험에서 확인한 범위와 빠진 것은 무엇인가 | [실행·조건별 실재와 누락](reviewed/primary/coverage.csv) |
 | 검수 판단은 어디에 있는가 | [13,176개 이론 방향](reviewed/primary/audit.jsonl), [문항별 여섯 언어와 각 필드](reviewed/primary/items24.jsonl), [원문과 화면](reviewed/source_checks.csv) |
