@@ -13,7 +13,7 @@
 
 ## 1. 가장 작은 CPU 검산
 
-중간 커밋에서는 `python3 -B name_audit_v2/clean_replay.py --checkpoint`로 완료한 부분을 검산한다. `python3 -B name_audit_v2/seed_scope.py --available`는 후보 312방향과 그 밖의 효과를 완료 모델에 한해 계산하고 파일을 쓰지 않는다. 아래는 일곱 모델의 보고서와 해시 목록을 모두 확정한 뒤의 명령이다.
+전체 검산은 저장소 루트에서 `python3 -B name_audit_v2/clean_replay.py`로 실행한다. 별도 임시 디렉터리에 검산 자료를 복사하고 모델과 GPU를 사용하지 않는다. 아래 명령은 주요 검사를 따로 실행할 때 쓴다. 중간 커밋용 옵션 `--checkpoint`를 붙여도 해시 목록이 있는 확정판에서는 전체를 검산한다.
 
 Python 3.11과 NumPy 1.26.4를 사용했다. 원시 이미지, 과거 SQLite, 모델, ARC의 원격 접속은 필요 없다. 처음 두 검사와 사례 조회는 Python 표준 라이브러리만 사용한다. 저장소를 복사할 때 Git LFS 포인터나 비어 있는 압축 파일이 있으면 검사가 중단된다.
 
@@ -24,6 +24,7 @@ python3 -B "$N/package_check.py"
 python3 -B "$N/replay_inputs.py"
 python3 -B "$N/cases.py" 'rel::3/clock_6.jpg::en::ja'
 python3 -B "$N/verify_results.py"
+python3 -B "$N/verify_groups.py"
 python3 -B "$N/paper_supplement.py"
 python3 -B "$N/within_choice.py"
 python3 -B "$N/check_paper.py"
@@ -36,6 +37,7 @@ python3 -B "$N/seed_scope.py"
 - `package_check.py`는 work를 제외한 파일의 SHA-256, 13,176개 키의 유일성, 100/212/그 외의 구분, 모든 패치 번호, 영향과 분모의 합, 원자료 점검 32개, 결과표의 표본 변화량 항등식을 확인한다. `SHA256SUMS` 자체의 해시는 Git으로 확인한다.
 - `replay_inputs.py`는 저장한 원매핑으로부터 원문과 교정판을 따로 조립한다. 명칭의 필드·시작·끝·문구·역할·출처 해시와 표현 순서를 대조하고 원래 입력을 역복원한다. 명칭·문맥·보기·번역·단일 명칭 재시도, 중복 및 분석 대상, 물리 입력 해시와 사용 범위를 검산한다. `--emit`은 work/replayed_questions.jsonl.gz를 한 번만 만든다. 예전 파일이 있으면 덮어쓰지 않는다.
 - `verify_results.py`는 재실험 생성기와 통계 모듈을 가져오지 않는다. 저장된 라벨, 원시 응답과 위치 좌표, 새 정답과 제외 집합에서 별도 대조행렬과 문항 단위 복원추출로 주요 표를 재집계한다. 점검한 수치와 표 해시는 `../tables/independent_check.csv`에서 확인한다. GLMM 재적합과 모든 보조 추정치는 이 검사와 구분한다. 예를 들어 `--only bridge --model internvl35_4b`로 범위를 좁힐 수 있다.
+- `verify_groups.py`는 판정 원장·보기 중복·생성 라벨을 읽어 집단 대조 168개와 자동 정렬의 의존성 대조 56개를 별도로 계산한다. 문항별 정답 수와 쌍 수를 10,000회 직접 복원추출해 구간을 대조하고, 통제 비교에서 21개씩 묶은 8개 보정 집합의 양측 p값과 Holm 보정값을 확인한다. 보류 사례의 네 가지 가능한 정답을 각각 모든 조건에 적용해 [민감도 표](../tables/pending_bounds.csv)의 1,314개 추정치·구간·최솟값·최댓값도 대조한다.
 - `execution_review.py`는 추론 전 계획과 입력 번호표, 실행 기록, 조건별 응답을 대조한다. 동일한 4행 묶음 내부의 한 응답 위치가 다른 문항이나 문자열에 재사용되면 실패한다. `test_execution_review.py`에서 교정으로 입력이 갈라지거나 합쳐질 때를 검증한다.
 - `cases.py`의 기본값은 원문·역할·화면 해시와 조합을 열어본다. `--images`는 별도 제공한 실제 화면 해시를 확인하고, `--show-key`는 이차 확인 때만 사용한다. `--model qwen3_vl_8b` 선택 시 해당 평가가 있는지 확인한다.
 - 분모가 바뀌는 세 가지 경우를 구분한다. 전체 원본은 v1, 두 판에 모두 남는 것은 common_v1과 common_v2, 교정판 전체는 v2다. v2에서 v1을 뺀 수치는 표본 이동과 입력·키 교정이 합쳐진 기술통계다. 같은 키 변화의 신뢰구간만 paired_change에 붙인다.

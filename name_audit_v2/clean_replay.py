@@ -13,6 +13,9 @@ def main():
     ap.add_argument('--checkpoint',action='store_true',help='validate all completed results while other models run')
     a=ap.parse_args()
     assert not(a.partial and a.checkpoint)
+    if a.checkpoint and (N/'SHA256SUMS').is_file():
+        print('Release manifest found. Verifying the full release instead of interim tables.',flush=True)
+        a.checkpoint=False
     src=N.parent
     work=N/'work'
     work.mkdir(exist_ok=True)
@@ -67,6 +70,7 @@ def main():
             run('execution_review',*(['--available'] if a.checkpoint else []))
             run('seed_scope',*(['--available'] if a.checkpoint else []))
             if not a.checkpoint:
+                run('verify_groups')
                 run('probe_trace','--verify')
                 run('numerical_bounds')
                 run('compare_results','--verify')

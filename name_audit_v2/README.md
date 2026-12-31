@@ -1,6 +1,6 @@
 # 다국어 GUI 명칭 검수와 재실험
 
-**먼저 [중간 보고서](reviewed/primary/REPORT_KO.md)와 [검산 방법](reviewed/primary/REPLAY.md)을 읽는다.** 명칭의 뜻이 바뀌거나 일부가 잘린 실험 입력, 원문과 화면의 차이, 정답과 위치 상자 문제, 자동 편집 실패를 구분한다. 검수판 번호는 2.4.1이다. 자동 방법 이름 V1은 모든 버전에서 같은 정책이다.
+**먼저 [결과 보고서](reviewed/primary/REPORT_KO.md)와 [검산 방법](reviewed/primary/REPLAY.md)을 읽는다.** 명칭의 뜻이 바뀌거나 일부가 잘린 실험 입력, 원문과 화면의 차이, 정답과 위치 상자 문제, 자동 편집 실패를 구분한다. 검수판 번호는 2.4.1이다. 자동 방법 이름 V1은 모든 버전에서 같은 정책이다.
 
 ## 어떤 파일을 읽을까
 
@@ -8,8 +8,12 @@
 
 | 질문 | 파일 |
 |---|---|
+| 처음 제보된 312방향 이외에 발견한 오류는 무엇인가 | [후보 목록과 나머지 문항의 판정 및 성능 변화](reviewed/primary/CANDIDATES_KO.md) |
+| 모델마다 실제로 몇 번 풀었는가 | [조건별 입력·중복·호출 대조](reviewed/primary/EXECUTION_KO.md) |
 | 언어 일치 이득과 화면 글자 의존성 효과가 유지되는가 | [진단 모형과 민감도](reviewed/primary/DIAGNOSIS_KO.md) |
 | 명칭 수정, 정답 교정, 분석 대상 변화의 기여가 어떻게 다른가 | [동일 장비 비교](reviewed/primary/CONTROL_RESULTS_KO.md) |
+| 본문과 보기 중 어디에 쓰인 표현의 출처가 중요한가 | [후속 5조건](reviewed/primary/FACTORIAL_KO.md) |
+| 자동 편집과 기준 요소 위치 식별은 어떻게 바뀌었나 | [자동 정렬과 적용 범위](reviewed/primary/AUTOMATIC_KO.md) |
 | 초기 4언어·별도 112문항·번역 예비 실험은 어디서 확인할까 | [보조 실험의 독립 표](reviewed/primary/SUPPLEMENT_KO.md) |
 | 원문, R, T, C의 실제 차이는 무엇인가 | [정상 사례와 오류 사례](reviewed/primary/CASES_KO.md), [사례 출력](cases.py) |
 | 모든 실험에서 확인한 범위와 빠진 것은 무엇인가 | [실행·조건별 실재와 누락](reviewed/primary/coverage.csv) |

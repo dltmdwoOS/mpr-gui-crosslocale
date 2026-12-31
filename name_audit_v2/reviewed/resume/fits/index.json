@@ -128,6 +128,16 @@
     },
     {
       "v": "common_v1",
+      "study": "expa",
+      "tag": "uitars_15_7b",
+      "pairs": 1744,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "846ef82ac209c01e9edd13d3d5bd6e607b089fa508eeac181e62b08efe76debd",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "common_v1",
       "study": "rel",
       "tag": "internvl",
       "pairs": 3828,
@@ -213,6 +223,16 @@
       "pairs": 1744,
       "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
       "input": "84a0b231e24c04de26c18a72c0e8c34a2251401a2643803ecadf1a6845c8be57",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "common_v2",
+      "study": "expa",
+      "tag": "uitars_15_7b",
+      "pairs": 1744,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "4558c9a5b0702b1d350404571d068a1443fe63c41518458712cb8deb855ed534",
       "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
       "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
     },
@@ -408,6 +428,16 @@
     },
     {
       "v": "paired_v1",
+      "study": "expa",
+      "tag": "uitars_15_7b",
+      "pairs": 1895,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "775f31964d71b6d8b3564bc352184260e1f1af49e42185e5fa27ede12a262d1c",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "paired_v1",
       "study": "rel",
       "tag": "internvl",
       "pairs": 4292,
@@ -493,6 +523,16 @@
       "pairs": 1744,
       "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
       "input": "84a0b231e24c04de26c18a72c0e8c34a2251401a2643803ecadf1a6845c8be57",
+      "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
+      "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
+    },
+    {
+      "v": "v2",
+      "study": "expa",
+      "tag": "uitars_15_7b",
+      "pairs": 1744,
+      "source": "9e1fe951890a6869a10db7b8d9d0a5ef81f5e8f2afb23628d2fe00a3cd11965f",
+      "input": "4558c9a5b0702b1d350404571d068a1443fe63c41518458712cb8deb855ed534",
       "R": "4c97a3e8340a10c929befe9e1b6433259fdb1850e08778e21e30e9634e485c92",
       "R_lib": "R version 4.4.3 (2025-02-28) 2.0.6"
     },
