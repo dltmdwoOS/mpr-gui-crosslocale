@@ -56,8 +56,12 @@ def main():
             run('check_paper')
             run('recovery','--verify')
             run('fit_replay',*(['--available'] if a.checkpoint else []))
+            if not a.checkpoint or (pkg/'reviewed/tables/stem_optimizer.csv').exists():
+                run('stem_optimizer')
             run('paper_diagnosis',*(['--available'] if a.checkpoint else []))
             run('paper_panel',*(['--available'] if a.checkpoint else []))
+            if not a.checkpoint or (pkg/'reviewed/primary/SUPPLEMENT_KO.md').exists():
+                run('paper_supplement',*(['--available'] if a.checkpoint else []))
             if not a.checkpoint:
                 run('probe_trace','--verify')
                 run('numerical_bounds')

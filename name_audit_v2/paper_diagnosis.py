@@ -1,6 +1,6 @@
 """Derive the manuscript's language-adjusted diagnostic table without pooling the two InternVL2.5 runs."""
 import argparse
-from paper_panel import MODELS, read, keyed, same, ci, pp, TARGET
+from paper_panel import MODELS, read, keyed, same, ci, pp, TARGET, D
 DEST=TARGET.parent/'DIAGNOSIS_KO.md'
 DIAG={'qwen':'Qwen2.5-VL-7B 초기','internvl':'InternVL2.5-8B 초기',**MODELS}
 del DIAG['internvl35_8b']
@@ -67,8 +67,42 @@ def build(available):
         if r['version']!='v2' or r['name']not in selected[e]:continue
         title={**DIAG,**MODELS,'qwen':'Qwen2.5-VL-7B','internvl':'InternVL2.5-8B','qwen3':'Qwen3-VL-8B','internvl35':'InternVL3.5-8B'}[a]
         lines.append([title,selected[e][r['name']],f"{int(r['n_pairs']):,}",f"{float(r['OR']):.2f} [{float(r['lo']):.2f}, {float(r['hi']):.2f}]"])
-    if lines:table(['모델','대조','쌍','오즈비'],lines)
+    if lines:
+        table(['모델','대조','전체 적합 쌍','조건부 오즈비'],lines)
+        if any(r['version']=='v2'and r['experiment']=='rel' for r in controls):
+            assert {int(r['n_pairs']) for r in controls if r['version']=='v2' and r['experiment']=='rel'}=={3828}
+            put('초기 4언어 O/R/C/F 모형은 의존 3,148쌍과 비의존 680쌍을 합쳐 3,828쌍으로 적합했다. '
+                '의존 R−O는 이 모형에서 텍스트 의존형에 해당하는 계수들을 결합했다. '
+                '모형의 오즈비는 무작위 효과를 조건으로 한다. 정확도가 해당 배수로 오르거나 전체 문항에서 같은 배수로 오즈가 증가한다는 뜻으로 읽을 수 없다.\n')
     else:put('현재는 원래 4언어 모형의 검산까지 완료했다.\n')
+    flagged=sorted({(r['experiment'],r['archive'],r['version'])for r in controls if r['full_fit_flag']!='ok'})
+    if flagged:
+        put('**수렴·식별 경고**가 있는 통제 모형은 '+', '.join('/'.join(f)for f in flagged)+'이다. '
+            '원래 계수와 구간은 재현 자료로만 보존한다. 해당 모형의 Wald 구간과 p값을 논문의 근거로 쓰지 않는다. '
+            '문항별로 재표집한 정답률 차이의 계산은 이 적합을 사용하지 않는다.\n')
+    if (D/'stem_optimizer.csv').exists():
+        sens=list(read('stem_optimizer.csv'))
+        assert len(sens)==30 and len({(r['archive'],r['version'])for r in sens})==10
+        put('### 수렴 경고가 있던 본문·보기 모형의 별도 점검\n')
+        put('InternVL3.5-8B의 교정 전 입력을 새 기기에서 다시 푼 판(paired_v1)에서 경고가 발생했다. '
+            '결과를 확인한 뒤 두 모델의 다섯 판 전체를 동일한 식과 동일한 입력으로 다시 적합했다. '
+            'bobyqa에서 nloptwrap으로 최적화 방식과 해당 수치 설정만 변경했다. '
+            '아래 표는 처음 경고가 있었던 판의 보조 적합이다. 원래 판을 덮어쓰거나 주 분석으로 승격하지 않았다.\n')
+        review=[r for r in sens if r['original_flag']=='review']
+        assert len(review)==3 and all(r['archive']=='internvl35' and r['version']=='paired_v1'for r in review)
+        table(['항','기존 로그 오즈비','보조 로그 오즈비','보조 오즈비와 95% 구간','보조 진단'],[
+            [r['term'],f"{float(r['original_logOR']):.4f}",f"{float(r['logOR']):.4f}",
+             f"{float(r['OR']):.2f} [{float(r['lo']):.2f}, {float(r['hi']):.2f}]" if r['flag']=='ok' else '사용 보류',
+             r['flag']] for r in review])
+        marked={(r['archive'],r['version'])for r in sens if r['flag']!='ok'}
+        full={(r['archive'],r['version'])for r in sens if 'm_full ' in r['model_notes']}
+        assert full=={('internvl35','paired_v1')} and all(r['model_notes'] for r in sens if r['flag']!='ok')
+        stable=max(abs(float(r['delta']))for r in sens if r['original_flag']=='ok')
+        put(f"[열 개 모형 대조](../tables/stem_optimizer.csv)에서 경고가 난 보조 적합은 {len(marked)}개다. "
+            f"전체 모형의 수렴 경고가 반복된 것은 위 한 판이다. 나머지 {len(marked-full)}개는 "
+            "우도비 검정용 축소 모형에서만 경고가 발생했다. 이들 보조 적합의 우도비 검정을 근거로 삼지 않았다. "
+            f"원래 전체 모형에 경고가 없던 9개 판의 로그 오즈비 변화는 절댓값 최대 {stable:.6f}이었다.\n")
+    else:assert available
     put('[통제 모형의 추정값](../tables/control_glmm.csv)에는 명세와 적합 상태, 가능한 경우 원래 모형과의 차이를 남겼다. [재현 방법](REPLAY.md)의 마지막 절에서 지정한 한 모형씩 다시 적합할 수 있다. [원자료 위치와 검증 해시](../resume/fits/index.json)의 모형별 입력 해시도 함께 확인한다.')
     return '\n'.join(text)+'\n'
 if __name__=='__main__':

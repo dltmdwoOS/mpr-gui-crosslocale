@@ -63,18 +63,23 @@ def metrics(t,tag,d):
         diag,=csvrows(d/(tag+'_diagnostics.csv'))
         for a in csvrows(d/(tag+'_contrasts.csv')):
             yield dict(name=a['dependency']+'_'+a['contrast'],logOR=a['log_odds'],OR=a['odds_ratio'],lo=a['or_ci_low'],
-                 hi=a['or_ci_high'],p=a['p_value_wald'],method='Wald',singular=diag['singular'],warning=diag['convergence_message'])
+                 hi=a['or_ci_high'],p=a['p_value_wald'],method='Wald',singular=diag['singular'],
+                 specification='item + pair random intercepts',warning=diag['convergence_message'])
     if t=='stem':
         desc=(d/'glmm_diagnostics_correct.txt').read_text()
+        spec,=[v.split(': ',1)[1] for v in desc.splitlines() if v.startswith('random effects:')]
+        assert 'convergence messages:' in desc
+        status=dict(singular='TRUE'if 'singular: TRUE'in desc else 'FALSE',specification=spec,
+                    warning=' '.join(desc.split('convergence messages:',1)[1].split()))
         for a in csvrows(d/'glmm_terms_correct.csv'):
             yield dict(name=a['term'],logOR=a['log_or'],OR=a['or'],lo=a['or_lo'],hi=a['or_hi'],p=a['wald_p'],
-                method='Wald',singular='TRUE'if 'singular: TRUE'in desc else 'FALSE',warning=' '.join(desc.split()))
+                method='Wald',**status)
         for a in csvrows(d/'glmm_lrt_correct.csv'):
-            yield dict(name=a['test'],p=a['p'],method='LRT',chi=a['chisq'])
+            yield dict(name=a['test'],p=a['p'],method='LRT',chi=a['chisq'],**status)
     if t=='expa':
         for a in csvrows(d/'glmm_contrasts.csv'):
             yield dict(name=a['term'],logOR=a['log_or'],OR=a['or'],lo=a['lo'],hi=a['hi'],p=a['p'],method='Wald',
-                singular=a['singular'],warning=a['spec'])
+                singular=a['singular'],specification=a['spec'],warning='')
 def report():
     rows=[]
     for d in sorted(root.glob('*/*/ok.json')):
@@ -86,7 +91,8 @@ def report():
         for q in metrics(t,tag,d.parent):
             field='chi'if q['method']=='LRT'else 'logOR'
             drift=abs(float(q[field])-float(ref[q['name']][field]))if ref else ''
-            rows.append(dict(version=v,experiment=t,archive=tag,n_pairs=cfg['pairs'],input_sha=cfg['input'],**q,old_abs_delta=drift))
+            rows.append(dict(version=v,experiment=t,archive=tag,n_pairs=cfg['pairs'],input_sha=cfg['input'],**q,old_abs_delta=drift,
+                             full_fit_flag='review' if q['warning'] or q['singular']=='TRUE' else 'ok'))
     if not rows:return
     writecsv(D/'control_glmm.csv',rows,keys=list(dict.fromkeys(k for r in rows for k in r)))
     print(now(),'rows',len(rows),'largest old log-odds drift',max([r['old_abs_delta'] for r in rows if r['old_abs_delta']!=''and r['method']=='Wald']or[0]),flush=True)

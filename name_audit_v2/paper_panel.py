@@ -153,6 +153,7 @@ def build(partial):
     put('원자료는 [검산표](../tables/independent_check.csv)와 모델별 panel_*.csv.gz에 있다. [두 모델 4행 묶음 재실험](FACTORIAL_KO.md)에서만 RT와 TR까지 비교했다. 7모델의 후속 R−T는 그 실험의 RR−TT와 같은 효과를 겨냥하지만 수치를 한 표에 혼합하지 않는다.')
     source='\n'.join(out)+'\n'
     if partial:
+        source=source.replace('묶어 Holm 보정했다.', '묶고 일곱 모델이 모두 끝난 뒤 Holm 보정을 적용한다.')
         source=source.replace('correction_contributions.csv','correction_contributions_interim.csv')
         source=source.replace('execution_shift.csv','execution_shift_interim.csv')
         source=source.replace('[검산표](../tables/independent_check.csv)와 ','')

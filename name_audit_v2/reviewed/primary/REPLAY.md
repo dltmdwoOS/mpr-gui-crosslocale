@@ -22,6 +22,7 @@ python3 -B "$N/package_check.py"
 python3 -B "$N/replay_inputs.py"
 python3 -B "$N/cases.py" 'rel::3/clock_6.jpg::en::ja'
 python3 -B "$N/verify_results.py"
+python3 -B "$N/paper_supplement.py"
 python3 -B "$N/within_choice.py"
 python3 -B "$N/check_paper.py"
 python3 -B "$N/numerical_bounds.py"
@@ -162,8 +163,10 @@ run_audit_module within_choice --write
 run_audit_module consolidate
 run_audit_module compare_results
 run_audit_module fit_replay --pack
+run_audit_module stem_optimizer
 run_audit_module paper_diagnosis --write
 run_audit_module paper_panel --write
+run_audit_module paper_supplement --write
 ```
 
 원시 연계, 추가 진단 및 자동 편집 재채점의 별도 프로그램들은 각각 historical.py, history_stats.py, source_studies.py, auto_restore.py, autos24.py, linked24.py, baselines.py, early_studies.py, pilot_review.py, old_search.py, routing_review.py, margin_review.py, retrieval_review.py, ranking_review.py, external_review.py다. 이미 확보된 원본에만 적용한다. 실행하지 않았거나 원시 응답이 없는 범위는 coverage.csv의 상태와 누락 사유에 표시한다. 재실행 후에는 독립 검산과 원본 보존 검사를 먼저 마치고 별도 버전을 만든다. 기존 키나 매핑을 덮어쓰지 않는다.
@@ -191,6 +194,8 @@ p02는 언어 입력의 묶음 크기가 1이다. 새 환경에서 같은 분석
 
 ## 9. 짧은 실험부터 실행할 때
 
+[초기 및 보류 실험](SUPPLEMENT_KO.md)은 다른 실험과 문항이 겹친다. `paper_supplement.py`가 완료된 실험의 일반 생성 대조, 분모·승패, 교정 전후 차이를 다시 검사한다. 중간 보존판에는 `--available`을 사용한다.
+
 서버 종료 시각이 정해졌다면 각 단계를 따로 실행할 수 있다. 현재 실행 중인 같은 작업을 복제하지 않는다. 순서는 stem, bf, qa4, four, legacy, qa8이다. bf와 legacy는 각각 Gemma BF16 진단과 초기 Qwen 편집이다. qa4는 bf가 필요하고 qa8은 두 편집 기록이 모두 필요하다. four는 4언어 초기 패널이며 나머지 단계와 독립적이다. 이 순서로 실행해도 원래 분할과 대조 입력은 동일하다.
 
 - 독립 단계는 예를 들어 `bash name_audit_v2/extras.sh stem`으로 실행한다. 완료된 입력은 해시를 확인하고 사용한다. `MPR_CUTOFF`에 +09:00이 포함된 ISO 8601 시각을 설정하면 그 실행에 시간 제한을 적용한다.
@@ -211,3 +216,5 @@ R_BIN="$HOME/.cache/conda/envs/mpr-audit-r44/bin/Rscript"
 ```
 
 두 번째와 세 번째 Python 명령은 1개 적합을 임시 디렉터리에서 실행하고 저장 자료와 비교한다. 같은 방식으로 [진단 모형 표](../tables/glmm.csv)의 model, sample 및 작업명(REL_GLMM은 REL, new_GEE는 GEE, 나머지는 RQ1 또는 RQ2)을 지정한다. [통제 모형 표](../tables/control_glmm.csv)는 archive, version, experiment를 순서대로 쓴다. 해당 DEV의 R 코드와 격리 환경이 필요하다. 진단은 추정치와 구간 양끝의 허용 차이를 0.003%p, 4언어 통제는 Wald 로그 오즈비 차이를 0.0005로 두었다. 후자는 검산할 수 있는 모든 적합 진단을 대체하지 않는다. 적합을 요청하지 않으면 R 없이 검사한다. 대규모 RQ2 작업은 오래 걸리므로 원본과 같은 자료가 있을 때는 먼저 완료 표를 확인한다.
+
+4언어 본문·보기의 수렴 점검은 `"$P" -B "$N/stem_optimizer.py"`로 입력과 기존 모형을 대조한다. 보조 적합 자체는 `"$P" -B "$N/stem_optimizer.py" --refit --rscript "$R_BIN"`으로 10개를 순차 재실행한다. 10개 설계 자료를 모두 준비한 뒤 결과를 처음 만드는 경우에만 `--write`를 추가한다. 보조 표를 별도로 저장하고 기존 모형에는 손대지 않는다. 원래 수식의 입력과 고정·무작위 효과를 그대로 두고 임시 복사본의 최적화 방식과 수렴 제어 인자만 변경한다.

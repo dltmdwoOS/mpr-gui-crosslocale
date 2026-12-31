@@ -1,0 +1,17 @@
+model,experiment,metric,arm,common,input_change,flips,wins,losses,archived,same_label,same_correct,archive_n_correct,new_before_n_correct
+qwen25_vl_7b,rel_D,generation,O,3148,0,0,13,13,3576,3515,3532,2167,2163
+qwen25_vl_7b,rel_D,generation,R,3148,276,21,30,19,3576,3534,3542,2564,2558
+qwen25_vl_7b,rel_D,generation,C,3148,276,35,17,35,3576,3519,3529,2072,2081
+qwen25_vl_7b,rel_D,generation,F,3148,0,0,12,15,3576,3527,3533,2619,2626
+qwen25_vl_7b,rel_D,first_label,O,3148,0,0,13,13,3576,3515,3532,2167,2163
+qwen25_vl_7b,rel_D,first_label,R,3148,276,21,30,19,3576,3534,3542,2564,2558
+qwen25_vl_7b,rel_D,first_label,C,3148,276,35,17,35,3576,3519,3529,2073,2082
+qwen25_vl_7b,rel_D,first_label,F,3148,0,0,12,15,3576,3527,3533,2619,2626
+qwen25_vl_7b,rel_I,generation,O,680,0,0,0,0,716,709,710,491,487
+qwen25_vl_7b,rel_I,generation,R,680,12,1,0,1,716,710,711,502,497
+qwen25_vl_7b,rel_I,generation,C,680,12,0,0,0,716,700,708,478,472
+qwen25_vl_7b,rel_I,generation,F,680,0,0,0,0,716,703,711,495,494
+qwen25_vl_7b,rel_I,first_label,O,680,0,0,0,0,716,709,710,496,492
+qwen25_vl_7b,rel_I,first_label,R,680,12,1,0,1,716,709,710,511,505
+qwen25_vl_7b,rel_I,first_label,C,680,12,0,0,0,716,701,709,483,478
+qwen25_vl_7b,rel_I,first_label,F,680,0,0,0,0,716,703,711,498,497

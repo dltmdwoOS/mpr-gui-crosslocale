@@ -56,7 +56,8 @@ def collect(folder):
         data=read(x) if x.is_file()else {}
         out=read(st) if st.is_file() else {}
         code=int(exitcode.read_text())if exitcode.exists()else ''
-        stage=d.name.split('_')[1]
+        stage=d.name.split('_',1)[1].rsplit('_',1)[0]
+        if stage.startswith('solver_'):stage='solver'
         if stage in ('bridge','series','extra','evidence'):continue
         if stage=='survey'and code==2:
             assert out['rows']==2196
@@ -81,10 +82,11 @@ def collect(folder):
             settings=sha(pack(cfg)),run_sha=filehash(x)if x.is_file()else '',status_sha=filehash(st)if st.is_file()else ''))
         for name,pts in grouped.items():
             done,calls=groups(stage,name,pts)
-            seconds=sum(y.get('seconds',0)for y in pts)
-            events.append(dict(**ident,part=name,model=pts[0].get('model',model) if stage!='refit'else 'multiple',
+            refit=stage in ('refit','refit_tail')
+            seconds=sum(y.get('elapsed' if refit else 'seconds',0)for y in pts)
+            events.append(dict(**ident,part=name,model=pts[0].get('model',model) if not refit else 'multiple',
                  first_step=pts[0]['time'],last_step=pts[-1]['time'],intervals=len(pts),physical=done,generation_calls=calls,
-                 unit='fit'if stage=='refit'else'input',step_seconds=round(seconds,3)if seconds else '',
+                 unit='fit'if refit else'input',step_seconds=round(seconds,3)if seconds else '',
                  rows_per_s=round(done/seconds,4)if seconds else '',
                  min_ram_free_gib=resource(pts,('headroom_gib','ram_headroom')),
                  min_vram_free_gib=resource(pts,('vram_free_gib','vram_free')),

@@ -1,0 +1,48 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "model": "qwen3_vl_8b",
+  "model_spec": {
+    "model_id": "Qwen/Qwen3-VL-8B-Instruct",
+    "model_family": "qwen3_vl",
+    "revision": "0c351dd01ed87e9c1b53cbc748cba10e6187ff3b",
+    "dtype": "bfloat16",
+    "quantization": null,
+    "attn_implementation": "sdpa",
+    "device_strategy": "cuda:0",
+    "patch_embed_memory_format": "channels_last_3d",
+    "processor_profile": "qwen_4090_2mp",
+    "min_pixels": 262144,
+    "max_pixels": 2097152,
+    "prompt_profile": "mpr_label_only_v1",
+    "generation": {
+      "do_sample": false,
+      "num_beams": 1,
+      "max_new_tokens": 2,
+      "temperature": null
+    }
+  },
+  "system": "You are a GUI reasoning assistant. Inspect the GUI image and answer the multiple-choice question. Respond with exactly one label: A, B, C, or D.",
+  "draft": false,
+  "versions": [
+    "v1",
+    "before",
+    "after"
+  ],
+  "requests_sha": "f8b304b4b6c14c34017b6aaa0b5bed8da466206f9d0c79fca27250a87d01025b",
+  "aliases_sha": "82c730f7201111b467797633b39a70d1d0c2e4926cb5d0bba659ff970fedbd56",
+  "linux_sha": "e3b0c44298fc1c149afbf4c8996fb92427ae41e4649b934ca495991b7852b855",
+  "old_labels_in_new": 0,
+  "slots": 10819,
+  "conditions": {
+    "GUI_EXACT_screen": 1584,
+    "GUI_EXACT_selection": 1440,
+    "GUI_EXACT_internal_evaluation": 8496,
+    "TS_screen": 1440,
+    "retired_precision": 2840
+  },
+  "total": 15800,
+  "changed": 493,
+  "code": "b246c95b9e7a22a0d9d80d83e689b059d45d4a9f7c34e9cd0a8265240f5a9217",
+  "legacy": "3b1574150cf291a752ea9ce3361b5b5618a08cae631653e69606ab8d1c81e35e",
+  "retired": "c98eed095fbfdf2628bb0d711c9c5c8941c5d67c0272d27e72cc1f6771ba79ef"
+}

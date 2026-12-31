@@ -1,0 +1,16 @@
+{
+  "review": "a5602ea28f0e7b157cc21d31970951eaf7b5d74445ed2d184165a34aaf99b35d",
+  "slots": 1979,
+  "screens": 143,
+  "probe_n": 160,
+  "probe_groups": 75,
+  "ordered_sha": "cadb305e615e5245526434788e8e481ddb0338ad9d428360e7421f24af2aad28",
+  "preflight": "ea63d02e6aaaf103a2c5f9d979a714cce909571c7e43a236678ed5b874e83311",
+  "old": {
+    "qwen3_vl_4b": {
+      "native": 0,
+      "old_sha": "09bbe66d0aaacc158344511617b152241652b1c9ba9aa2cf1f297a09f81297c3",
+      "prompts_sha": "24ec475955b6344c9856473500ca34271e0a2b3b58b768b3f3d1f8377fa14de9"
+    }
+  }
+}
