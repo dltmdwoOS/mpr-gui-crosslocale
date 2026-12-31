@@ -74,6 +74,10 @@ def collect(folder):
         if (retry/'metrics.jsonl').is_file():grouped['repeat_untranslated'].extend(read_metrics(retry/'metrics.jsonl'))
         first=data.get('start',data.get('time',''))
         last=out.get('time','')
+        if stage.startswith('fetch_') and code==0 and not last:
+            end=(d/'console.log').read_text(encoding='utf-8').splitlines()[-1].split()
+            assert end[1:]==['finished','0'] and end[0].endswith('+09:00') and first<=end[0]
+            last=end[0]
         model=data.get('model','')
         if isinstance(model,dict):model=model.get('model_id','')
         cfg=meta_only(stage,data)

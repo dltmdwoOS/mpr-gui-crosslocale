@@ -94,6 +94,25 @@ def build(partial):
         rows.append([MODELS[m],ci(row(m,'expa')),ci(row(m,'follow')),pp(g['right']),ci(g,'delta'),prob(g)])
     table(['모델','개발 R−T','후속 R−T','후속 문항 균등','개발−후속 문항 균등','보정 p'],rows)
     put('집단 비교의 p는 같은 판본과 같은 가중 방식에서 모델 7개 × 대조 3개로 묶어 Holm 보정했다. 세 대조는 의존성에 따른 R−O 및 C−O 차이와 개발·후속 R−T 차이다. 두 집단에 공통 문항이 없음을 확인한 뒤 각 집단 안에서 따로 재표집했다. [전체 집단 대조](../tables/group_contrasts.csv)에 보조 가중 결과가 있다.\n')
+    put('### 번역 자체도 원문보다 나아졌는가\n')
+    put('첫 세 열은 생성 정확도(%)다. 개발은 문항마다 같은 가중치를 주고, 후속은 언어 방향별 한 쌍마다 같은 가중치를 준다. 각 행의 O·T·R은 동일한 문제와 정답을 쓴다. R−T가 양수일 때도 T가 O보다 좋은지 별도로 확인해야 한다.\n')
+    rows=[]
+    for m in codes:
+        for e,label in [('expa','개발'),('follow','후속')]:
+            acc=[row(m,e,'accuracy_'+x) for x in 'OTR']
+            diff=[row(m,e,s) for s in ('T_O','R_T','R_O')]
+            assert len({(x['keyset'],x['n'],x['weighting']) for x in acc+diff})==1
+            assert all(x['unit']=='%' for x in acc) and all(x['unit']=='pp' for x in diff)
+            for (i,j),effect in zip(((1,0),(2,1),(2,0)),diff,strict=True):
+                same(float(acc[i]['estimate'])-float(acc[j]['estimate']),effect['estimate'])
+                assert int(acc[i]['correct'])-int(acc[j]['correct'])==int(effect['wins'])-int(effect['losses'])
+            rows.append([MODELS[m],label,*[f"{float(x['estimate']):.2f}" for x in acc],
+                         ci(diff[0]),ci(diff[2])])
+    table(['모델','표본','O','T','R','T−O','R−O'],rows)
+    if 'internvl25_8b' in codes:
+        effects=[row('internvl25_8b',e,'T_O') for e in ('expa','follow')]
+        if all(float(x['lo'])>0 for x in effects):
+            put(f"InternVL2.5-8B에서 T−O는 개발 {pp(effects[0]['estimate'])}%p, 후속 {pp(effects[1]['estimate'])}%p로 두 개별 구간이 모두 양수다. 병렬 표현과 이 명칭 번역 설정의 차이를 근거로 번역이 항상 무효라고 일반화할 수 없다.\n")
     put('## 3. 본문과 보기\n')
     put(f"개발 {n('stem')}에서 원문 대비 각 위치만 병렬 표현으로 옮긴 효과를 문항 균등으로 계산했다. 자동 편집기 V1의 실험과 구분한다. 네 조건은 원문, 본문만 교정, 보기만 교정, 양쪽 교정이다. 상호작용은 양쪽 교정 이득에서 각 위치만의 이득을 모두 뺀 값이다.\n")
     rows=[]
