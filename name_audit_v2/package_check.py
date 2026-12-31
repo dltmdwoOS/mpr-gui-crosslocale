@@ -80,6 +80,7 @@ def verify_core(partial,checkpoint=False):
     if partial or checkpoint:return
     assert not any(x['status']=='pending'for x in rows)
     for name in ('coverage.csv','audit.jsonl','review_pending.csv','patches.jsonl','impact.csv','rerun_plan.json',
+                 'CANDIDATES_KO.md','EXECUTION_KO.md',
                  'REPLAY.md','REPORT_KO.md','compare.html','results_delta.csv','role_index.csv.gz','items24.jsonl','role_frames.csv.gz'):
         assert (DELIVER/name).stat().st_size>0,name
     for x in read(ROOT/'reviewed/tables/independent_check.csv'):

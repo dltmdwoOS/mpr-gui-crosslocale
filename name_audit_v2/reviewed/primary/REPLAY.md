@@ -28,12 +28,15 @@ python3 -B "$N/paper_supplement.py"
 python3 -B "$N/within_choice.py"
 python3 -B "$N/check_paper.py"
 python3 -B "$N/numerical_bounds.py"
+python3 -B "$N/execution_review.py"
+python3 -B "$N/test_execution_review.py"
 python3 -B "$N/seed_scope.py"
 ```
 
 - `package_check.py`는 work를 제외한 파일의 SHA-256, 13,176개 키의 유일성, 100/212/그 외의 구분, 모든 패치 번호, 영향과 분모의 합, 원자료 점검 32개, 결과표의 표본 변화량 항등식을 확인한다. `SHA256SUMS` 자체의 해시는 Git으로 확인한다.
 - `replay_inputs.py`는 저장한 원매핑으로부터 원문과 교정판을 따로 조립한다. 명칭의 필드·시작·끝·문구·역할·출처 해시와 표현 순서를 대조하고 원래 입력을 역복원한다. 명칭·문맥·보기·번역·단일 명칭 재시도, 중복 및 분석 대상, 물리 입력 해시와 사용 범위를 검산한다. `--emit`은 work/replayed_questions.jsonl.gz를 한 번만 만든다. 예전 파일이 있으면 덮어쓰지 않는다.
 - `verify_results.py`는 재실험 생성기와 통계 모듈을 가져오지 않는다. 저장된 라벨, 원시 응답과 위치 좌표, 새 정답과 제외 집합에서 별도 대조행렬과 문항 단위 복원추출로 주요 표를 재집계한다. 점검한 수치와 표 해시는 `../tables/independent_check.csv`에서 확인한다. GLMM 재적합과 모든 보조 추정치는 이 검사와 구분한다. 예를 들어 `--only bridge --model internvl35_4b`로 범위를 좁힐 수 있다.
+- `execution_review.py`는 추론 전 계획과 입력 번호표, 실행 기록, 조건별 응답을 대조한다. 동일한 4행 묶음 내부의 한 응답 위치가 다른 문항이나 문자열에 재사용되면 실패한다. `test_execution_review.py`에서 교정으로 입력이 갈라지거나 합쳐질 때를 검증한다.
 - `cases.py`의 기본값은 원문·역할·화면 해시와 조합을 열어본다. `--images`는 별도 제공한 실제 화면 해시를 확인하고, `--show-key`는 이차 확인 때만 사용한다. `--model qwen3_vl_8b` 선택 시 해당 평가가 있는지 확인한다.
 - 분모가 바뀌는 세 가지 경우를 구분한다. 전체 원본은 v1, 두 판에 모두 남는 것은 common_v1과 common_v2, 교정판 전체는 v2다. v2에서 v1을 뺀 수치는 표본 이동과 입력·키 교정이 합쳐진 기술통계다. 같은 키 변화의 신뢰구간만 paired_change에 붙인다.
 
@@ -166,6 +169,7 @@ run_audit_module seed_scope --write
 run_audit_module release_map
 run_audit_module verify_results --write
 run_audit_module within_choice --write
+run_audit_module execution_review --write
 run_audit_module consolidate
 run_audit_module compare_results
 run_audit_module fit_replay --pack

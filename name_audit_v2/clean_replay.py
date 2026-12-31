@@ -63,6 +63,8 @@ def main():
             run('paper_panel',*(['--available'] if a.checkpoint else []))
             if not a.checkpoint or (pkg/'reviewed/primary/SUPPLEMENT_KO.md').exists():
                 run('paper_supplement',*(['--available'] if a.checkpoint else []))
+            run('test_execution_review')
+            run('execution_review',*(['--available'] if a.checkpoint else []))
             run('seed_scope',*(['--available'] if a.checkpoint else []))
             if not a.checkpoint:
                 run('probe_trace','--verify')
