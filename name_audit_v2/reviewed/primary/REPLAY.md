@@ -13,6 +13,8 @@
 
 ## 1. 가장 작은 CPU 검산
 
+중간 커밋에서는 `python3 -B name_audit_v2/clean_replay.py --checkpoint`로 완료한 부분을 검산한다. `python3 -B name_audit_v2/seed_scope.py --available`는 후보 312방향과 그 밖의 효과를 완료 모델에 한해 계산하고 파일을 쓰지 않는다. 아래는 일곱 모델의 보고서와 해시 목록을 모두 확정한 뒤의 명령이다.
+
 Python 3.11과 NumPy 1.26.4를 사용했다. 원시 이미지, 과거 SQLite, 모델, ARC의 원격 접속은 필요 없다. 처음 두 검사와 사례 조회는 Python 표준 라이브러리만 사용한다. 저장소를 복사할 때 Git LFS 포인터나 비어 있는 압축 파일이 있으면 검사가 중단된다.
 
 ```bash
@@ -26,6 +28,7 @@ python3 -B "$N/paper_supplement.py"
 python3 -B "$N/within_choice.py"
 python3 -B "$N/check_paper.py"
 python3 -B "$N/numerical_bounds.py"
+python3 -B "$N/seed_scope.py"
 ```
 
 - `package_check.py`는 work를 제외한 파일의 SHA-256, 13,176개 키의 유일성, 100/212/그 외의 구분, 모든 패치 번호, 영향과 분모의 합, 원자료 점검 32개, 결과표의 표본 변화량 항등식을 확인한다. `SHA256SUMS` 자체의 해시는 Git으로 확인한다.
@@ -99,7 +102,7 @@ bash name_audit_v2/start.sh bridge_native --model qwen3_vl_8b --run
 bash name_audit_v2/start.sh portable panel --model qwen3_vl_8b --run
 ```
 
-후속 실험은 qwen3_vl_8b 또는 internvl35_4b다. 패널은 models.json에 있는 7개 모델 중 하나다. 초기 4언어 Qwen2.5-VL은 four25와 qwen25_vl_7b를 사용한다. 다른 실행에 필요한 모델명은 각 schedule.json에서 확인한다. 별도 후속 수치가 work/independent/factorial 아래에 만들어지며 패널은 work/independent/실험명 아래에 저장한다. 별도 실행의 응답을 원래 논문 표에 병합하지 않는다. 메모리 때문에 패널의 처리량을 바꿔야 한다면 `--edition p02 --limit 4 --budget 1024`와 같이 별도 판에서 처음부터 다시 실행한다. 같은 설정이면 동일 명령을 다시 실행했을 때 저장된 배치의 순서와 해시부터 검사한다. 출력이 잘렸거나 계약이 다르면 새 판에서 시작한다.
+후속 실험은 qwen3_vl_8b 또는 internvl35_4b다. 패널은 models.json에 있는 7개 모델 중 하나다. 초기 4언어 Qwen2.5-VL은 four25와 qwen25_vl_7b를 사용한다. 다른 실행에 필요한 모델명은 각 schedule.json에서 확인한다. 별도 후속 수치가 work/independent/factorial 아래에 만들어지며 패널은 work/independent/실험명 아래에 저장한다. 별도 실행의 응답을 원래 논문 표에 병합하지 않는다. 메모리 때문에 패널의 처리량을 바꿔야 한다면 `--edition p04 --limit 4 --budget 1024`와 같이 별도 판에서 처음부터 다시 실행한다. 같은 설정이면 동일 명령을 다시 실행했을 때 저장된 배치의 순서와 해시부터 검사한다. 출력이 잘렸거나 계약이 다르면 새 판에서 시작한다.
 
 ## 5. 현재 서버의 긴 실험 재개
 
@@ -115,7 +118,7 @@ bash "$N/run24.sh" full
 
 - 원 번역은 Gemma 3 12B의 MLX 4비트 리비전 86cc6a8dedbc456dd0e4af01a9d09f396f77e558이다. 첫 응답은 temperature 0, 최대 512토큰으로 남긴다. 별도 미번역 민감도만 최대 128토큰이며 원래 비교를 덮어쓰지 않는다. MLX와 mlx-lm은 각각 0.32.2다. 원래 Mac과 현재 Linux CUDA의 차이는 동일 목록으로 따로 비교한다. 예전 BF16 실험은 별도 보류 과제다.
 - 후속 5조건은 동일 B200, BF16, 원래 4행 순서와 GPU 설정이 일치해야 재사용한다. 입력이 바뀐 슬롯 외에 같은 배치의 동료도 갱신한다. 고정 16개 대조 응답이 다르면 해당 혼합 경로를 중단한다. 이때 4절의 전체 실행으로 검증한다.
-- 7모델 패널은 구별된 새 환경이다. 같은 모델에서 최종 지문과 실제 이미지 바이트가 같은 입력만 합치고 읽기 전용 화면 접두부를 공유한다. 160개 GPU 대조의 토큰·화면·프롬프트 일치와 생성·첫 라벨별 98% 이상 일치를 확인한 후 진행한다. 기존 장비의 답은 이 패널의 결과에 채워 넣지 않는다.
+- 7모델 패널은 구별된 새 환경이다. 같은 모델에서 최종 지문과 실제 이미지 바이트가 같은 입력만 합치고 화면 계산을 재사용한다. p01·p02에서는 읽기 전용 화면 접두부를 공유한다. InternVL2.5-8B의 p03에는 아래 8절의 별도 실행법을 쓴다. 160개 GPU 대조의 토큰·화면·프롬프트 일치와 생성·첫 라벨별 98% 이상 일치를 확인한 후 진행한다. 기존 장비의 답은 이 패널의 결과에 채워 넣지 않는다.
 - 앞선 절차가 끝난 뒤 `bash name_audit_v2/extras.sh all`로 112문항, 초기 4언어, 과거 진단용 편집기 두 개, 별도 문항 풀이를 이어간다. 필요하면 `stem`, `four`, `edit`, `qa` 중 하나만 선택한다. OOM이면 같은 입력을 같은 설정으로 반복하지 않는다. 프로세스가 종료됐는지를 먼저 확인하고 기록을 남긴 뒤 묶음을 줄인 별도 실행을 검증한다.
 - 진단은 `bash name_audit_v2/diagnosis.sh all`, 통제 모형은 `bash name_audit_v2/control_glmm.sh historical paired_v1 common_v1 common_v2 v2`로 진행한다. 원자료 프레임에는 diagnosis.py, legacy_frames.py를 사용한다. 격리된 R 환경 설치 계획은 r_env.sh에서 확인한다. 과거 분석과 검수판 결과를 별도의 버전과 추정 대상별로 비교한다.
 
@@ -157,6 +160,7 @@ run_audit_module stress
 run_audit_module cross_device
 run_audit_module decompose --design
 run_audit_module decompose
+run_audit_module seed_scope --write
 run_audit_module release_map
 run_audit_module verify_results --write
 run_audit_module within_choice --write
@@ -189,6 +193,19 @@ bash name_audit_v2/recover_panel.sh panel internvl35_4b
 ```
 
 p02는 언어 입력의 묶음 크기가 1이다. 새 환경에서 같은 분석판을 돌릴 때는 portable.py의 panel에 `--edition p02 --limit 1`을 붙여야 한다. p01에서 실패했던 문항만 따로 바꿔 끼우지 않는다. 원래 작업 공간의 판을 결정할 때는 `python3 -B name_audit_v2/recovery.py 모델명 --choice`를 사용한다.
+
+InternVL2.5-8B는 p01과 p02에서 모두 대조 기준에 미달했다. p03은 모델에서 제공하는 `visual_features`로 동일 화면의 영상 특징만 재사용한다. 한 번에 한 문항이며 각 문항에서 화면 토큰을 포함한 언어 입력 전체를 처리한다. `prefix`는 이미지 태그가 끝나는 위치다. 이 판의 질문 간 공유 언어 토큰 수는 항상 0이다. 실행 단계명인 `image_prefix_validation`은 137개 화면 검사를 가리키며 p03도 같은 160개 위치에서 대조한다. 자체 검증은 대조에서 탈락한 두 판을 보존한다. 아래 명령 중 마지막 두 줄은 **서로 다른 환경**을 위한 것이며 동시에 실행하지 않는다. 원래 작업 공간은 탈락한 두 DB가 있어야 하고, 배포본의 독립 실행은 중간에 탈락한 방식 자체를 재실행할 필요가 없다.
+
+```bash
+source name_audit_v2/env.sh
+CUDA_VISIBLE_DEVICES='' "$P" -B "$N/test_native_panel.py"
+bash "$N/native_panel.sh" dry
+"$P" -B "$N/portable.py" panel --model internvl25_8b --edition p03 --limit 1
+# 탈락 기록을 갖춘 원래 실행의 DB에서 재개
+bash "$N/native_panel.sh" panel
+# 별도 사본에서 4절의 모델 준비를 마친 후 새 DB에 실행
+bash "$N/start.sh" portable panel --model internvl25_8b --edition p03 --limit 1 --run
+```
 
 `numerical_bounds.py`는 저장된 개별 로그확률을 이용한다. 결과 CSV의 observed는 동점 처리 전 원래 점수이며 min_pp, max_pp는 각 물리 입력마다 같은 답안을 함께 쓰면서 가능한 값의 최솟값과 최댓값이다. 해석 범위는 [동작 대조의 별도 기록](../../NUMERICS_KO.md)에 있다.
 

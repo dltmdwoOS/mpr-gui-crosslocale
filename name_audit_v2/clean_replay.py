@@ -3,6 +3,7 @@ The temporary project is disposable and has no .git directory. No paid calls, GU
 """
 from pathlib import Path
 import argparse,subprocess,tempfile,os,shutil,sys
+from importlib.util import find_spec
 from package_check import ROOT as N,files
 
 def main():
@@ -62,6 +63,7 @@ def main():
             run('paper_panel',*(['--available'] if a.checkpoint else []))
             if not a.checkpoint or (pkg/'reviewed/primary/SUPPLEMENT_KO.md').exists():
                 run('paper_supplement',*(['--available'] if a.checkpoint else []))
+            run('seed_scope',*(['--available'] if a.checkpoint else []))
             if not a.checkpoint:
                 run('probe_trace','--verify')
                 run('numerical_bounds')
@@ -74,6 +76,12 @@ def main():
                 assert item.startswith('extra_') and not (pkg/'reviewed/tables'/(item+'.csv.gz')).exists()
                 continue
             run('portable',item)
+        if not a.partial:
+            run('portable','panel','--model','internvl25_8b','--edition','p03','--limit','1')
+            if find_spec('torch') is not None:
+                run('test_native_panel')
+            else:
+                print('Optional CPU adapter test skipped (PyTorch unavailable).', flush=True)
         run('test_translation_resume')
         run('test_portable')
         print('Clean verification passed. No production work files used.',flush=True)

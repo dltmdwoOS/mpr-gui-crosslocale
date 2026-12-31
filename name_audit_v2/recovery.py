@@ -111,6 +111,18 @@ def choose(model,suite='panel'):
     if not (folder/'p01/probe.json').exists()or read(folder/'p01/probe.json')['pass_gate']:
         return 'p01'
     if (folder/'p02/probe.json').exists()and not read(folder/'p02/probe.json')['pass_gate']:
+        if model=='internvl25_8b' and suite=='panel':
+            # This edition computes the complete language input on every call.
+            # A different prefix batch size cannot be substituted for it.
+            path=folder/'p03'
+            if (path/'contract.json').is_file():
+                cfg=read(path/'contract.json')
+                assert cfg['version']=='native_full_internvl25_v1'
+                assert cfg['language_cache_between_questions'] is False and cfg['upper_batch']==1
+                assert cfg['source']['native_panel.py']==filehash(N/'native_panel.py')
+            if (path/'probe.json').is_file() and not read(path/'probe.json')['pass_gate']:
+                raise RuntimeError('Native full-question control failed. No result may be scored.')
+            return 'p03'
         raise RuntimeError('Second probe rejected, preserve both and use a native run.')
     return 'p02'
 

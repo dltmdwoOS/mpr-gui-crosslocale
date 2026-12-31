@@ -79,7 +79,10 @@ print(now(),'revalidated, no model loaded',m,ed,len(unpack(prepare(m,TARGET,OUT)
 PY
       continue
     fi
-    if [[ "$edition" != p01 ]];then
+    if [[ "$edition" = p03 ]];then
+      echo "$(date -Iseconds) no cross-question language cache permitted, use bash name_audit_v2/native_panel.sh panel"
+      exit 3
+    elif [[ "$edition" != p01 ]];then
       echo "$(date -Iseconds) prior equivalence gate failed, use recover_panel.sh panel $m"
       exit 3
     fi

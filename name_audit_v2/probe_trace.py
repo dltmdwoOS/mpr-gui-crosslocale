@@ -126,7 +126,18 @@ def verify(m):
         assert int(row['raw_match'])==int(text==raw)
         assert int(row['tokens'])>int(row['prefix']) and float(row['logp_top2_gap'])>=0
         if (a,b,text)!=(y,z,raw):mismatched.append(j)
-    gate=json.loads((P/(m+'_receipt.json')).read_text())['gate']
+    receipt=json.loads((P/(m+'_receipt.json')).read_text())
+    gate=receipt['gate']
+    if receipt['edition']=='p03':
+        cfg=receipt['contract']
+        assert m=='internvl25_8b' and cfg['version']=='native_full_internvl25_v1'
+        assert cfg['language_cache_between_questions'] is False and cfg['upper_batch']==1
+        assert cfg['source']['native_panel.py']==digest(N/'native_panel.py')
+        assert all(t['suffix_batch']=='1' and t['padding']=='0' for t in test)
+        assert receipt['batches']==receipt['n']
+        slots=[part for *_,parts in lines(P/(m+'_batch.jsonl.gz')) for part in parts]
+        assert len(slots)==receipt['n'] and all(len(part)==1 for part in slots)
+        assert sorted(part[0] for part in slots)==list(range(receipt['n']))
     assert sorted(gate['different'])==sorted(mismatched)
     print(m,len(test),'matched token and image fingerprints, any difference',len(mismatched))
 

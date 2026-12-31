@@ -144,5 +144,10 @@ def main():
         for model in requested:
             args.model=model
             z=pp.prepare(model,target,index,known=models)
-            panel.go(args,z)
+            if args.edition=='p03':
+                import native_panel
+                assert args.suite=='panel' and model==native_panel.MODEL and args.limit==1
+                native_panel.run(args,z)
+            else:
+                panel.go(args,z)
 if __name__=='__main__':main()
