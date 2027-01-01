@@ -1,0 +1,24 @@
+% Working table only. Requires booktabs. Do not include in the analysis draft.
+\begin{table*}[t]
+\caption{Planned comparison on 194 REL items (5,213 mismatched pairs per solver). Accuracy in percent.}
+\label{tab:rel194-main}
+\centering\footnotesize\setlength{\tabcolsep}{4pt}
+\begin{tabular}{@{}lrrrrrrr@{}}\toprule
+Method & \multicolumn{2}{c}{Qwen3-VL} & \multicolumn{2}{c}{InternVL3.5} & InternVL2.5 & UI-TARS-1.5 & MiniCPM-V \\
+\cmidrule(lr){2-3}\cmidrule(lr){4-5}
+& 8B & 4B & 8B & 4B & 8B & 7B & 4.5 \\\midrule
+Original & 77.69 & 74.14 & 73.64 & 70.34 & 55.09 & 64.47 & 75.64 \\
+\midrule
+Full translation & 74.68 & - & - & 68.60 & - & - & - \\
+Stem translation & 73.68 & - & - & 66.83 & - & - & - \\
+Name translation (stem) & 76.52 & - & - & 70.17 & - & - & - \\
+Same-position translation (stem) & 77.08 & - & - & 69.98 & - & - & - \\
+\midrule
+Translate-Test (GUI adaptation) & - & - & - & - & - & - & - \\
+CLP (GUI adaptation) & - & - & - & - & - & - & - \\
+\midrule
+Selective alignment (replacement, both) & - & - & - & - & - & - & - \\
+\bottomrule\end{tabular}
+\par\smallskip\begin{minipage}{0.98\linewidth}\footnotesize
+A dash denotes an unavailable full-cohort result. Original uses Phase B for Qwen3-VL-8B and InternVL3.5-4B and the paired automatic archive elsewhere. Each comparison requires a compatible original run. Both denotes stem and options.
+\end{minipage}\end{table*}
